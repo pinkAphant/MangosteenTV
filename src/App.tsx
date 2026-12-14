@@ -4,8 +4,21 @@ import { Canvas } from '@react-three/fiber'
 import { GizmoHelper, GizmoViewport, Grid, OrbitControls } from '@react-three/drei'
 import { signal } from '@preact/signals-core'
 import { TrisotronTV } from './components/TrisotronTV'
+import { TabletopRemote } from './components/TabletopRemote'
+import { MangosteenConsole } from './components/MangosteenConsole'
+import { TealaOperator, type OperatorModelId } from './components/TealaOperator'
 import { StudioBar, type ActiveSourceId, type ToolMode } from './components/StudioBar'
 import type { ScreenPlacement } from './engine/displayCadCompiler'
+import {
+  CABLE_CHANNELS,
+  cycleConsoleCartridge,
+  getActiveCartridgeTitle,
+  rebootMangosteenConsole,
+  setArcadeInput,
+} from './engine/interdimensionalCable'
+import { cableAudio } from './engine/cableAudio'
+import { ant47Runtime } from './engine/ant47Model'
+import type { TactilePokeRequest } from './engine/vrmFingerIk'
 import {
   DEFAULT_TRISOTRON_SCREEN,
   exportAnnotatedKhrDisplayGlb,
@@ -18,34 +31,220 @@ export function App() {
   const [uploadedName, setUploadedName] = useState<string | null>(null)
   const [toolMode, setToolMode] = useState<ToolMode>('orbit')
   const [showWireframe, setShowWireframe] = useState(false)
+  const [channelIndex, setChannelIndex] = useState(0)
+  const [audioEnabled, setAudioEnabled] = useState(false)
+  const [speechMode, setSpeechMode] = useState(false)
+  const [operatorId, setOperatorId] = useState<OperatorModelId>('off')
+  const [pokeRequest, setPokeRequest] = useState<TactilePokeRequest | null>(null)
   const [screenPlacement, setScreenPlacement] = useState<ScreenPlacement | null>(
     DEFAULT_TRISOTRON_SCREEN,
   )
+  const [screenSelected, setScreenSelected] = useState(false)
   const [orbitTarget, setOrbitTarget] = useState<[number, number, number]>([0, 0.38, 0])
   const [shiftHeld, setShiftHeld] = useState(false)
 
   const activeSceneRef = useRef<THREE.Object3D | null>(null)
   const fileInputRef = useRef<HTMLInputElement>(null)
+  const pokeSeqRef = useRef(0)
+
+  const enqueuePoke = useCallback(
+    (req: Omit<TactilePokeRequest, 'seq'>) => {
+      if (operatorId === 'off') {
+        req.onMidPress?.()
+        return
+      }
+      pokeSeqRef.current += 1
+      setPokeRequest({
+        seq: pokeSeqRef.current,
+        ...req,
+      })
+    },
+    [operatorId],
+  )
 
   const statusSignal = useMemo(
-    () => signal('Hover triangles to preview snap | Shift+Drag or Draw Screen to place'),
+    () =>
+      signal(
+        'Click cyan remote or [ / ] to surf channels | M to unmute CRT speaker | Shift+Drag to snap screen',
+      ),
     [],
   )
+
+  const selectChannel = useCallback(
+    (nextIdx: number) => {
+      const wrapped = ((nextIdx % CABLE_CHANNELS.length) + CABLE_CHANNELS.length) % CABLE_CHANNELS.length
+      setChannelIndex(wrapped)
+      if (!cableAudio.isEnabled()) {
+        cableAudio.setEnabled(true)
+        setAudioEnabled(true)
+      } else {
+        cableAudio.playChannelClick()
+      }
+      const ch = CABLE_CHANNELS[wrapped]
+      if (ch.id === 0) {
+        rebootMangosteenConsole()
+      } else if (ch.id === 41) {
+        ant47Runtime.ensureLoaded()
+      }
+      statusSignal.value =
+        ch.id === 0
+          ? `MANGOSTEEN-128 [${getActiveCartridgeTitle()}] -> A/D + Space to play | C to swap cart | R to cold-boot`
+          : ch.id === 41
+            ? 'ANT-47 LIVE (136.4K int8 params, 47 Genuine Fake Fruit Breakfasts) | A/D: pick plate | Space: auto-morph'
+            : `Tuned ${ch.code}: ${ch.title} (${ch.fps} FPS broadcast / 120 FPS room)`
+    },
+    [statusSignal],
+  )
+
+  const handleBootConsole = useCallback(() => {
+    setChannelIndex(0)
+    if (!cableAudio.isEnabled()) {
+      cableAudio.setEnabled(true)
+      setAudioEnabled(true)
+    }
+    rebootMangosteenConsole()
+    statusSignal.value = `MANGOSTEEN-128 Cold-Boot [${getActiveCartridgeTitle()}] -> A/D + Space | C: next cart`
+  }, [statusSignal])
+
+  const handleCycleCartridge = useCallback(() => {
+    setChannelIndex(0)
+    if (!cableAudio.isEnabled()) {
+      cableAudio.setEnabled(true)
+      setAudioEnabled(true)
+    } else {
+      cableAudio.playButtonTactile(true)
+    }
+    const nextTitle = cycleConsoleCartridge()
+    statusSignal.value = `Loaded Cartridge: ${nextTitle} (A/D + Space to play | R to cold-boot)`
+  }, [statusSignal])
+
+  const handleCycleOperator = useCallback(() => {
+    setOperatorId((prev) => {
+      const next: OperatorModelId =
+        prev === 'tris4kq' ? 'teala' : prev === 'teala' ? 'off' : 'tris4kq'
+      statusSignal.value =
+        next === 'tris4kq'
+          ? 'Operator: Tris 4kQ (55-bone VRM finger IK active)'
+          : next === 'teala'
+            ? 'Operator: Teala VRM (55-bone finger IK active)'
+            : 'Operator: Hidden (instant button dispatch)'
+      return next
+    })
+  }, [statusSignal])
+
+  const handlePrevChannel = useCallback(() => {
+    selectChannel(channelIndex - 1)
+  }, [channelIndex, selectChannel])
+
+  const handleNextChannel = useCallback(() => {
+    selectChannel(channelIndex + 1)
+  }, [channelIndex, selectChannel])
+
+  const handleToggleAudio = useCallback(() => {
+    const on = cableAudio.toggleEnabled()
+    setAudioEnabled(on)
+    statusSignal.value = on ? 'CRT Speaker Audio: ON' : 'CRT Speaker Audio: MUTED'
+  }, [statusSignal])
+
+  const handleToggleVoiceMode = useCallback(() => {
+    if (!cableAudio.isEnabled()) {
+      cableAudio.setEnabled(true)
+      setAudioEnabled(true)
+    }
+    const tts = cableAudio.toggleVoiceMode()
+    setSpeechMode(tts)
+    statusSignal.value = tts
+      ? 'Voice Engine: Browser Speech Synthesis'
+      : 'Voice Engine: Crunchy 2-Formant CRT Chatter'
+  }, [statusSignal])
 
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
       if (e.key === 'Shift') setShiftHeld(true)
+      const isAnt47 = CABLE_CHANNELS[channelIndex]?.id === 41
+      if (e.key === 'a' || e.key === 'A' || e.key === 'ArrowLeft') {
+        if (isAnt47) {
+          const entry = ant47Runtime.stepBreakfast(-1)
+          if (entry) {
+            cableAudio.playButtonTactile(false)
+            statusSignal.value = `ant-47 #${entry.index + 1}/47 [${entry.key.toUpperCase()}]: ${entry.name}`
+          }
+        } else {
+          setArcadeInput('left', true)
+        }
+      } else if (e.key === 'd' || e.key === 'D' || e.key === 'ArrowRight') {
+        if (isAnt47) {
+          const entry = ant47Runtime.stepBreakfast(1)
+          if (entry) {
+            cableAudio.playButtonTactile(true)
+            statusSignal.value = `ant-47 #${entry.index + 1}/47 [${entry.key.toUpperCase()}]: ${entry.name}`
+          }
+        } else {
+          setArcadeInput('right', true)
+        }
+      } else if (e.code === 'Space') {
+        e.preventDefault()
+        if (!cableAudio.isEnabled()) {
+          cableAudio.setEnabled(true)
+          setAudioEnabled(true)
+        }
+        if (isAnt47) {
+          ant47Runtime.clearPin()
+          statusSignal.value = 'ant-47: Auto-morphing through all 47 Genuine Fake Fruit Breakfasts!'
+        } else {
+          setArcadeInput('fire', true)
+        }
+      } else if (e.key === 'r' || e.key === 'R') {
+        handleBootConsole()
+      } else if (e.key === 'c' || e.key === 'C') {
+        handleCycleCartridge()
+      } else if (e.key === ']' || e.key === 'ArrowUp') {
+        e.preventDefault()
+        handleNextChannel()
+      } else if (e.key === '[' || e.key === 'ArrowDown') {
+        e.preventDefault()
+        handlePrevChannel()
+      } else if (e.key === 'm' || e.key === 'M') {
+        handleToggleAudio()
+      } else if (e.key === 'v' || e.key === 'V') {
+        handleToggleVoiceMode()
+      } else if (isAnt47 && e.key.length === 1) {
+        const entry = ant47Runtime.selectByKey(e.key)
+        if (entry) {
+          cableAudio.playButtonTactile(true)
+          statusSignal.value = `ant-47 [${entry.key.toUpperCase()}] #${entry.index + 1}/47: ${entry.name}`
+        }
+      }
     }
     const onKeyUp = (e: KeyboardEvent) => {
       if (e.key === 'Shift') setShiftHeld(false)
+      if (e.key === 'a' || e.key === 'A' || e.key === 'ArrowLeft') {
+        setArcadeInput('left', false)
+      } else if (e.key === 'd' || e.key === 'D' || e.key === 'ArrowRight') {
+        setArcadeInput('right', false)
+      }
+    }
+    const onBlur = () => {
+      setShiftHeld(false)
     }
     window.addEventListener('keydown', onKeyDown)
     window.addEventListener('keyup', onKeyUp)
+    window.addEventListener('blur', onBlur)
     return () => {
       window.removeEventListener('keydown', onKeyDown)
       window.removeEventListener('keyup', onKeyUp)
+      window.removeEventListener('blur', onBlur)
     }
-  }, [])
+  }, [
+    channelIndex,
+    handleBootConsole,
+    handleCycleCartridge,
+    handleNextChannel,
+    handlePrevChannel,
+    handleToggleAudio,
+    handleToggleVoiceMode,
+    statusSignal,
+  ])
 
   const handleActiveSceneReady = useCallback(
     (scene: THREE.Object3D, autoScreen: ScreenPlacement | null) => {
@@ -138,6 +337,9 @@ export function App() {
         style={{ touchAction: 'none' }}
         gl={{ localClippingEnabled: true }}
         camera={{ position: [0.68, 0.66, 1.84], fov: 38, near: 0.04, far: 80 }}
+        onPointerMissed={() => {
+          setScreenSelected(false)
+        }}
       >
         {/* Bright, crisp Dreamcast++ / Kolmo clear-air daylight backdrop (zero dark void, zero fog) */}
         <color attach="background" args={['#dbeafe']} />
@@ -157,14 +359,38 @@ export function App() {
             activeSource={activeSource}
             uploadedScene={uploadedScene}
             toolMode={toolMode}
+            shiftHeld={shiftHeld}
             showWireframe={showWireframe}
             screenPlacement={screenPlacement}
+            screenSelected={screenSelected}
+            channelIndex={channelIndex}
             statusSignal={statusSignal}
             onActiveSceneReady={handleActiveSceneReady}
+            onSelectScreen={setScreenSelected}
             onCommitScreen={(next) => {
               setScreenPlacement(next)
             }}
+            onFinishDrawScreen={(next) => {
+              setScreenPlacement(next)
+              setToolMode('orbit')
+              setShiftHeld(false)
+              setScreenSelected(true)
+              statusSignal.value =
+                'Screen selected: drag handles or press Arrow keys (1px) / Shift+Arrows (size) / Esc (done)'
+            }}
           />
+          <TabletopRemote
+            onPrevChannel={handlePrevChannel}
+            onNextChannel={handleNextChannel}
+            onToggleAudio={handleToggleAudio}
+            onPokeButton={enqueuePoke}
+          />
+          <MangosteenConsole
+            onBootConsole={handleBootConsole}
+            onCycleCartridge={handleCycleCartridge}
+            onPokeButton={enqueuePoke}
+          />
+          <TealaOperator operatorId={operatorId} pokeRequest={pokeRequest} />
         </Suspense>
 
         {/* Clean light-stone studio floor + metric SI grid so black cords & dark bezels pop cleanly */}
@@ -195,10 +421,32 @@ export function App() {
           uploadedName={uploadedName}
           toolMode={toolMode}
           showWireframe={showWireframe}
+          channelIndex={channelIndex}
+          audioEnabled={audioEnabled}
+          speechMode={speechMode}
+          operatorId={operatorId}
+          screenSelected={screenSelected}
           statusSignal={statusSignal}
-          onSelectSource={setActiveSource}
-          onSetToolMode={setToolMode}
+          onSelectSource={(src) => {
+            setScreenSelected(false)
+            setActiveSource(src)
+          }}
+          onSetToolMode={(mode) => {
+            setToolMode(mode)
+            if (mode === 'draw') setScreenSelected(false)
+          }}
+          onToggleSelectScreen={() => {
+            setToolMode('orbit')
+            setScreenSelected((v) => !v)
+          }}
           onToggleWireframe={() => setShowWireframe((v) => !v)}
+          onSelectChannel={selectChannel}
+          onPrevChannel={handlePrevChannel}
+          onNextChannel={handleNextChannel}
+          onCycleCartridge={handleCycleCartridge}
+          onCycleOperator={handleCycleOperator}
+          onToggleAudio={handleToggleAudio}
+          onToggleVoiceMode={handleToggleVoiceMode}
           onImportClick={() => fileInputRef.current?.click()}
           onExportClick={handleExport}
         />
@@ -206,10 +454,11 @@ export function App() {
         <OrbitControls
           makeDefault
           target={orbitTarget}
+          enabled={toolMode === 'orbit' && !shiftHeld}
           enableDamping
           dampingFactor={0.08}
-          enableRotate={toolMode === 'orbit' && !shiftHeld}
-          enablePan={toolMode === 'orbit' && !shiftHeld}
+          enableRotate
+          enablePan
           enableZoom
           maxPolarAngle={Math.PI * 0.495}
         />

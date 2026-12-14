@@ -24,20 +24,30 @@ export function TrisotronTV({
   activeSource,
   uploadedScene,
   toolMode,
+  shiftHeld,
   showWireframe,
   screenPlacement,
+  screenSelected,
+  channelIndex,
   statusSignal,
   onActiveSceneReady,
+  onSelectScreen,
   onCommitScreen,
+  onFinishDrawScreen,
 }: {
   activeSource: ActiveSourceId
   uploadedScene: THREE.Object3D | null
   toolMode: ToolMode
+  shiftHeld: boolean
   showWireframe: boolean
   screenPlacement: ScreenPlacement | null
+  screenSelected: boolean
+  channelIndex: number
   statusSignal: Signal<string>
   onActiveSceneReady: (scene: THREE.Object3D, autoScreen: ScreenPlacement | null) => void
+  onSelectScreen: (selected: boolean) => void
   onCommitScreen: (placement: ScreenPlacement) => void
+  onFinishDrawScreen: (placement: ScreenPlacement) => void
 }) {
   const { camera, size } = useThree()
   const trisotronGltf = useGLTF('/Trisotron_32Inch_tv.glb')
@@ -158,14 +168,27 @@ export function TrisotronTV({
     endSnappedCorner: false,
   })
 
-  // Always show BVH triangle-edge grey dot + 3px corner snap on hover!
-  // Dragging starts when toolMode === 'draw' OR when holding Shift in 'orbit' mode.
+  const drawArmed = toolMode === 'draw' || shiftHeld
+
+  useEffect(() => {
+    if (!drawArmed && !dragRef.current.active) {
+      snapRef.current.visible = false
+    }
+  }, [drawArmed])
+
+  // Only show BVH triangle-edge / corner snap gizmo when actively drawing (Draw Screen or Shift+Drag).
+  // In Watch Mode, hovering the TV chassis does not flash misleading authoring highlights.
   const handlePointerMove = (e: ThreeEvent<PointerEvent>) => {
+    const drag = dragRef.current
+    if (!drawArmed && !drag.active) {
+      snapRef.current.visible = false
+      return
+    }
+
     const ok = computeTriangleSnap(e, camera, size.width, size.height, snapRef.current)
     if (!ok) return
 
     const snap = snapRef.current
-    const drag = dragRef.current
 
     if (drag.active) {
       e.stopPropagation()
@@ -176,14 +199,10 @@ export function TrisotronTV({
       drag.vLen = dx * drag.vAxis.x + dy * drag.vAxis.y + dz * drag.vAxis.z
       drag.endSnappedCorner = snap.isCorner
       statusSignal.value = `Screen: ${Math.abs(drag.uLen).toFixed(3)}m x ${Math.abs(drag.vLen).toFixed(3)}m${snap.isCorner ? ' [Vertex Snap]' : ''}`
-    } else if (toolMode === 'draw' || e.shiftKey) {
+    } else {
       statusSignal.value = snap.isCorner
         ? 'Vertex corner snapped - drag to place screen'
         : 'Triangle edge hover - drag to place screen'
-    } else {
-      statusSignal.value = snap.isCorner
-        ? 'Vertex corner (Shift+Drag or Draw Screen to place)'
-        : 'Triangle edge (Shift+Drag or Draw Screen to place)'
     }
   }
 
@@ -231,15 +250,25 @@ export function TrisotronTV({
           </mesh>
         ))}
 
-      {screenPlacement && <TrisotronScreen placement={screenPlacement} showCorners />}
+      {screenPlacement && (
+        <TrisotronScreen
+          placement={screenPlacement}
+          channelIndex={channelIndex}
+          showCorners
+          selected={screenSelected}
+          drawArmed={drawArmed}
+          onSelectScreen={onSelectScreen}
+          onAdjustPlacement={onCommitScreen}
+        />
+      )}
 
-      {/* Always-live BVH Triangle Edge Dot+Circle & ~3px Corner Snap Indicator */}
+      {/* BVH Triangle Edge & Corner Snap Indicator (only active while drawing / Shift held) */}
       <SnapAuthoringGizmo
-        active
+        active={drawArmed}
         snapRef={snapRef}
         dragRef={dragRef}
         hudStatus={statusSignal}
-        onCommitScreen={onCommitScreen}
+        onCommitScreen={onFinishDrawScreen}
       />
     </group>
   )
