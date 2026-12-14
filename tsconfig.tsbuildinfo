@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/components/snapauthoringgizmo.tsx","./src/components/studiobar.tsx","./src/components/studioenvironment.tsx","./src/components/trisotronscreen.tsx","./src/components/trisotrontv.tsx","./src/components/tvmakerhud.tsx","./src/engine/displaycadcompiler.ts","./src/types/screenschema.ts"],"version":"5.8.3"}
