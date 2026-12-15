@@ -409,19 +409,26 @@ class CableAudioEngine {
     osc.stop(t0 + 0.105)
   }
 
-  // -63 cents flat of Bb1 (58.27 * 2^(-63/1200) = 56.19 Hz) beating against 60 Hz AC mains ballast!
+  // B-flat 1, 63 cents flat, beating against 60 Hz mains. CH 66 pulses
+  // this pair. CH 09 keeps it underneath the dialogue until the tuner leaves.
   playWardFridgeBallast(durSec = 0.55): void {
+    this.wardBallast(0.11, durSec)
+  }
+
+  startCarefakerHum(): (() => void) | undefined {
+    return this.wardBallast(0.0035)
+  }
+
+  private wardBallast(level: number, duration?: number): (() => void) | undefined {
     if (!this.enabled) return
     const ctx = this.ensureContext()
     if (!ctx) return
     const t0 = ctx.currentTime
     const master = ctx.createGain()
-    master.gain.setValueAtTime(0.001, t0)
-    master.gain.linearRampToValueAtTime(0.11, t0 + 0.04)
-    master.gain.exponentialRampToValueAtTime(0.001, t0 + durSec)
+    master.gain.setValueAtTime(0.0001, t0)
+    master.gain.linearRampToValueAtTime(level, t0 + 0.04)
     master.connect(ctx.destination)
-
-    for (const freq of [56.19, 60.0]) {
+    const oscillators = [440 * 2 ** ((34 - 69 - 0.63) / 12), 60].map(freq => {
       const osc = ctx.createOscillator()
       osc.type = 'sawtooth'
       osc.frequency.setValueAtTime(freq, t0)
@@ -431,7 +438,18 @@ class CableAudioEngine {
       osc.connect(lpf)
       lpf.connect(master)
       osc.start(t0)
-      osc.stop(t0 + durSec + 0.02)
+      return osc
+    })
+    if (duration !== undefined) {
+      master.gain.exponentialRampToValueAtTime(0.001, t0 + duration)
+      for (const osc of oscillators) osc.stop(t0 + duration + 0.02)
+      return
+    }
+    return () => {
+      const now = ctx.currentTime
+      master.gain.cancelScheduledValues(now)
+      master.gain.setTargetAtTime(0, now, 0.007)
+      for (const osc of oscillators) osc.stop(now + 0.04)
     }
   }
 

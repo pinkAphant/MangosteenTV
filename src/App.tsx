@@ -25,7 +25,7 @@ import {
   normalizeUploadedDisplayGlb,
 } from './types/screenSchema'
 
-export function App() {
+export function App({ worldSeed = 0 }: { worldSeed?: number }) {
   const [activeSource, setActiveSource] = useState<ActiveSourceId>('glb:trisotron')
   const [uploadedScene, setUploadedScene] = useState<THREE.Object3D | null>(null)
   const [uploadedName, setUploadedName] = useState<string | null>(null)
@@ -46,6 +46,12 @@ export function App() {
   const activeSceneRef = useRef<THREE.Object3D | null>(null)
   const fileInputRef = useRef<HTMLInputElement>(null)
   const pokeSeqRef = useRef(0)
+
+  useEffect(() => {
+    if (audioEnabled && CABLE_CHANNELS[channelIndex]?.id === 9) {
+      return cableAudio.startCarefakerHum()
+    }
+  }, [channelIndex, audioEnabled])
 
   const enqueuePoke = useCallback(
     (req: Omit<TactilePokeRequest, 'seq'>) => {
@@ -364,6 +370,7 @@ export function App() {
             screenPlacement={screenPlacement}
             screenSelected={screenSelected}
             channelIndex={channelIndex}
+            worldSeed={worldSeed}
             statusSignal={statusSignal}
             onActiveSceneReady={handleActiveSceneReady}
             onSelectScreen={setScreenSelected}

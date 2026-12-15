@@ -113,6 +113,7 @@ export function StudioBar({
     0: 'AV Console',
     4: '04 News',
     6: '06 Chase',
+    8: '08 Crown',
     9: '09 Clod',
     10: '10 Strike',
     14: '14 Puppets',

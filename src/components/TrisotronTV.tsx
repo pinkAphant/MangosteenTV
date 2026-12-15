@@ -29,6 +29,7 @@ export function TrisotronTV({
   screenPlacement,
   screenSelected,
   channelIndex,
+  worldSeed,
   statusSignal,
   onActiveSceneReady,
   onSelectScreen,
@@ -43,6 +44,7 @@ export function TrisotronTV({
   screenPlacement: ScreenPlacement | null
   screenSelected: boolean
   channelIndex: number
+  worldSeed?: number
   statusSignal: Signal<string>
   onActiveSceneReady: (scene: THREE.Object3D, autoScreen: ScreenPlacement | null) => void
   onSelectScreen: (selected: boolean) => void
@@ -254,6 +256,7 @@ export function TrisotronTV({
         <TrisotronScreen
           placement={screenPlacement}
           channelIndex={channelIndex}
+          worldSeed={worldSeed}
           showCorners
           selected={screenSelected}
           drawArmed={drawArmed}
