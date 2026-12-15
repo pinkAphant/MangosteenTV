@@ -103,7 +103,7 @@ export function StudioBar({
   showWireframe: boolean
   channelIndex: number
   audioEnabled: boolean
-  speechMode: boolean
+  speechMode: import('../engine/cableAudio').VoiceMode
   operatorId: OperatorModelId
   screenSelected: boolean
   statusSignal: Signal<string>
@@ -136,6 +136,7 @@ export function StudioBar({
     0: 'AV Console',
     4: '04 News',
     6: '06 Chase',
+    8: '08 Crown',
     9: '09 Clod',
     10: '10 Strike',
     14: '14 Puppets',
@@ -293,7 +294,8 @@ export function StudioBar({
                 onClick={onCycleCartridge}
               />
               <BarButton
-                label={speechMode ? 'TTS' : 'Voice'}
+                label={speechMode === 'browser' ? 'TTS'
+                  : speechMode === 'parlando' && activeChannel.id === 9 ? 'P5M' : 'Voice'}
                 width={62}
                 onClick={onToggleVoiceMode}
               />

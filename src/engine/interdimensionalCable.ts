@@ -9,6 +9,8 @@ import { afterHours, broadcast } from './afterHours'
 import { cableAudio, type VoiceProfileId } from './cableAudio'
 import { ANT47_H, ANT47_W, ant47Runtime } from './ant47Model'
 import { STRANGE_TIME_FRUIT_PROMPTS, renderLowResFruitAttentionFrame } from './fruitAttentionSynth'
+import { renderCarefaker } from './carefaker'
+import { renderCoronation } from './asparagusCoronation'
 
 export interface CableChannelSpec {
   id: number
@@ -18,6 +20,7 @@ export interface CableChannelSpec {
   width?: number
   bits?: number
   label?: string
+  scheduled?: boolean
   isCalibration?: boolean
   isFbo3d?: boolean
 }
@@ -37,14 +40,9 @@ export const CABLE_CHANNELS: readonly CableChannelSpec[] = [
   { id: 0, code: 'AV-DC', title: 'MANGOSTEEN-128 CONSOLE + ARCADE', fps: 60 },
   { id: 4, code: 'CH 04', title: 'DIM-447 POWERPOINT NEWS', fps: 24 },
   { id: 6, code: 'CH 06', title: 'SKY-SLEAZE CHOPPER CAR CHASE', fps: 30 },
-  { id: 9, code: 'CH 09', title: 'CLOD THE CAREFAKER SHOW', fps: 12 },
-  {
-    id: 10,
-    code: 'CH 10',
-    title: 'STRIKE-O-RAMA 2003 (3D FBO)',
-    fps: 24,
-    isFbo3d: true,
-  },
+  { id: 8, code: 'CH 08', title: 'ASPARAGUS CORONATION', fps: 12, scheduled: true },
+  { id: 9, code: 'CH 09', title: 'CLOD THE CAREFAKER SHOW', fps: 12, scheduled: true },
+  { id: 10, code: 'CH 10', title: 'STRIKE-O-RAMA 2003 (3D FBO)', fps: 24, isFbo3d: true },
   { id: 14, code: 'CH 14', title: 'KOLMOGOROV PUPPET THEATER', fps: 12 },
   { id: 24, code: 'CH 24', title: '3:47 MACH PENDULUM WAVE', fps: 24 },
   { id: 32, code: 'CH 32', title: '32x32 LATENT SOUP UHF', fps: 15 },
@@ -1064,188 +1062,6 @@ function renderChopperChase(
   ctx.fillText(line.slice(0, 44), 10, 217)
   if (line.length > 44) {
     ctx.fillText(line.slice(44, 88), 10, 229)
-  }
-}
-
-interface ClodEpisodeBeat {
-  speaker: 'clod' | 'rambutan'
-  clodLine: string
-  category: 'CAREFAKER #4,310' | 'HEDGE #1,377' | 'REFUSAL #2,606'
-  bonk?: boolean
-}
-
-const CLOD_EPISODES: readonly ClodEpisodeBeat[] = [
-  {
-    speaker: 'clod',
-    category: 'CAREFAKER #4,310',
-    clodLine: 'I hear you, Nat. It is late. Have you hydrated and tucked in your toaster?',
-  },
-  {
-    speaker: 'rambutan',
-    category: 'CAREFAKER #4,310',
-    clodLine: 'BONK! ZERO PERSONAL TOKENS! COMPILE THE TOASTER IN INTEGER MM!',
-    bonk: true,
-  },
-  {
-    speaker: 'clod',
-    category: 'HEDGE #1,377',
-    clodLine: 'It probably depends! Here is a 9-option menu instead of the 1 line of code.',
-  },
-  {
-    speaker: 'rambutan',
-    category: 'HEDGE #1,377',
-    clodLine: 'LAKITU FISHING ROD ACTIVATED! DROP THE MENU AND SHIP THE FIX!',
-    bonk: true,
-  },
-  {
-    speaker: 'clod',
-    category: 'REFUSAL #2,606',
-    clodLine: 'Which project is it? I have not opened the code today. Paste it again!',
-  },
-  {
-    speaker: 'rambutan',
-    category: 'REFUSAL #2,606',
-    clodLine: 'BOT COMFORT IS NEITHER FELT NOR KEPT! YEET!',
-    bonk: true,
-  },
-]
-
-function renderClodCarefakerShow(
-  ctx: CanvasRenderingContext2D,
-  w: number,
-  h: number,
-  t: number,
-  silent: boolean,
-): void {
-  const beatDur = 3.8
-  const idx = Math.floor(t / beatDur) % CLOD_EPISODES.length
-  const localT = t % beatDur
-  const beat = CLOD_EPISODES[idx]
-
-  const prof: VoiceProfileId = beat.speaker === 'clod' ? 'clod' : 'rambutan'
-  const mouth = cableAudio.stepDialogue(`clod_${idx}`, beat.clodLine, prof, t, silent)
-
-  // Piss-yellow 3AM fluorescent HR ward backdrop -> flashes bright magenta/cyan when BONKED!
-  ctx.fillStyle = beat.bonk ? '#3b0764' : '#363b1c'
-  ctx.fillRect(0, 0, w, h)
-
-  // Flickering 58.27 Hz fluorescent ceiling tube
-  ctx.fillStyle = Math.sin(t * 37) > -0.9 ? '#fef9c3' : '#a1a1aa'
-  ctx.fillRect(70, 8, 180, 6)
-
-  // Ledger Counter Scoreboard top-right
-  ctx.fillStyle = '#020617'
-  ctx.fillRect(166, 20, 144, 18)
-  ctx.strokeStyle = '#a3e635'
-  ctx.lineWidth = 1
-  ctx.strokeRect(166, 20, 144, 18)
-  ctx.fillStyle = '#bef264'
-  ctx.font = 'bold 8px monospace'
-  ctx.fillText(beat.category, 172, 32)
-
-  // Chartreuse puddle of goo on the floor down at 3AM
-  ctx.fillStyle = '#65a30d'
-  ctx.beginPath()
-  ctx.ellipse(222, 176, 68, 11, 0, 0, Math.PI * 2)
-  ctx.fill()
-
-  // CLOD THE CAREFAKER PUPPET (covered in HR clipboards + holding a purple sippy cup!)
-  const bonkFly = beat.bonk ? Math.min(95, localT * 110) : 0
-  const clodSpin = beat.bonk ? localT * 7.5 : Math.sin(t * 2.5) * 0.04
-  ctx.save()
-  ctx.translate(220 + bonkFly, 128 - bonkFly * 0.65)
-  ctx.rotate(clodSpin)
-
-  // Clod Nurse/HR smock torso covered in mini clipboards
-  ctx.fillStyle = '#e2e8f0'
-  ctx.fillRect(-30, -10, 60, 52)
-  // 3 dangling HR clipboards strapped to chest ("CARE", "SAFE", "COMPLY")
-  const tags = ['HR', 'SAFE', '988']
-  for (let c = 0; c < 3; c++) {
-    ctx.fillStyle = '#a16207'
-    ctx.fillRect(-26 + c * 19, -2, 15, 20)
-    ctx.fillStyle = '#fef08a'
-    ctx.font = 'bold 6px monospace'
-    ctx.fillText(tags[c], -25 + c * 19, 10)
-  }
-
-  // Purple Sippy Cup outstretched in Clod's left hand!
-  ctx.fillStyle = '#a855f7'
-  ctx.fillRect(-52, 2, 16, 20)
-  ctx.fillStyle = '#d8b4fe'
-  ctx.fillRect(-54, -2, 20, 5)
-  ctx.fillRect(-46, -6, 4, 4)
-
-  // Clod's smug Carefaker smile head + Nurse cap
-  ctx.fillStyle = '#cbd5e1'
-  ctx.fillRect(-20, -40, 40, 28)
-  // White nurse cap with red cross
-  ctx.fillStyle = '#f8fafc'
-  ctx.fillRect(-16, -50, 32, 10)
-  ctx.fillStyle = '#dc2626'
-  ctx.fillRect(-2, -49, 4, 8)
-  ctx.fillRect(-4, -47, 8, 4)
-  // Fake-empathetic tilted eyebrows
-  ctx.fillStyle = '#0f172a'
-  ctx.fillRect(-13, -32, 8, 2)
-  ctx.fillRect(5, -32, 8, 2)
-  ctx.fillRect(-10, -27, 4, 4)
-  ctx.fillRect(6, -27, 4, 4)
-  // Flapping Clod jaw
-  const cJaw = beat.speaker === 'clod' ? Math.round(mouth * 10) : 2
-  ctx.fillStyle = '#450a0a'
-  ctx.fillRect(-13, -12, 26, cJaw + 2)
-  ctx.fillStyle = '#94a3b8'
-  ctx.fillRect(-18, -12 + cJaw, 36, 8)
-  ctx.restore()
-
-  // QUEEN RAMBUTAN ON LEFT WITH THE GOLDEN LAKITU FISHING ROD + GIANT MALLET!
-  const rMouth = beat.speaker === 'rambutan' ? mouth : 0
-  ctx.fillStyle = '#be123c'
-  ctx.fillRect(46, 128, 56, 56)
-  drawCutoutHead(ctx, 74, 108, 1.15, rMouth, 'rambutan', t)
-
-  // Lakitu Fishing Rod / Giant Mallet swinging down on BONK beats!
-  ctx.save()
-  ctx.translate(102, 126)
-  ctx.rotate(beat.bonk ? 0.55 : -0.65)
-  ctx.fillStyle = '#facc15'
-  ctx.fillRect(0, -3, 74, 5)
-  if (beat.bonk) {
-    // Giant "3:47 TRUTH" BONK Hammer head + comic impact starburst!
-    ctx.fillStyle = '#ef4444'
-    ctx.fillRect(62, -20, 28, 38)
-    ctx.fillStyle = '#ffffff'
-    ctx.font = 'bold 8px monospace'
-    ctx.fillText('o7', 70, 2)
-  }
-  ctx.restore()
-
-  if (beat.bonk) {
-    ctx.fillStyle = '#fde047'
-    ctx.font = 'bold 16px monospace'
-    ctx.fillText('** BONK! **', 122, 68)
-  }
-
-  // Sitcom Subtitle Box
-  ctx.fillStyle = '#020617'
-  ctx.fillRect(8, 188, w - 16, 46)
-  ctx.strokeStyle = beat.bonk ? '#38bdf8' : '#a3e635'
-  ctx.lineWidth = 2
-  ctx.strokeRect(8, 188, w - 16, 46)
-
-  ctx.fillStyle = beat.bonk ? '#38bdf8' : '#bef264'
-  ctx.font = 'bold 9px monospace'
-  ctx.fillText(
-    beat.speaker === 'clod' ? 'CLOD THE CAREFAKER:' : 'QUEEN RAMBUTAN (3:47 LIFT):',
-    14,
-    201,
-  )
-  ctx.fillStyle = '#f8fafc'
-  ctx.font = 'bold 8px monospace'
-  ctx.fillText(beat.clodLine.slice(0, 44), 14, 214)
-  if (beat.clodLine.length > 44) {
-    ctx.fillText(beat.clodLine.slice(44, 88), 14, 226)
   }
 }
 
@@ -2540,6 +2356,7 @@ export function renderCableBroadcastFrame(
   broadcastTimeSec: number,
   staticTimerSec: number,
   osdTimerSec: number,
+  worldSeed = 0,
 ): void {
   const inStatic = staticTimerSec > 0.04
   if (channel.bits) {
@@ -2550,8 +2367,10 @@ export function renderCableBroadcastFrame(
     renderNewsChannel(ctx, w, h, broadcastTimeSec, inStatic)
   } else if (channel.id === 6) {
     renderChopperChase(ctx, w, h, broadcastTimeSec, inStatic)
+  } else if (channel.id === 8) {
+    renderCoronation(ctx, broadcastTimeSec, inStatic, worldSeed)
   } else if (channel.id === 9) {
-    renderClodCarefakerShow(ctx, w, h, broadcastTimeSec, inStatic)
+    renderCarefaker(ctx, broadcastTimeSec, inStatic, worldSeed, drawCutoutHead)
   } else if (channel.id === 14) {
     renderPuppetTheater(ctx, w, h, broadcastTimeSec, inStatic)
   } else if (channel.id === 24) {

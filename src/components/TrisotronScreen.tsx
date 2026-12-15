@@ -165,9 +165,11 @@ function CalibrationScreen({
 function BroadcastCanvasScreen({
   placement,
   channel,
+  worldSeed,
 }: {
   placement: ScreenPlacement
   channel: CableChannelSpec
+  worldSeed: number
 }) {
   const { canvas, ctx, texture } = useMemo(() => {
     const c = document.createElement('canvas')
@@ -221,7 +223,7 @@ function BroadcastCanvasScreen({
   }, [channel.id])
 
   // Outer game renders at 120 FPS; inner CRT buffer steps strictly on 1 / channel.fps (24, 30, 15, or 12 FPS!)
-  useFrame((_, dt) => {
+  useFrame(({ clock }, dt) => {
     const nextPaletteVersion = tuningRevision()
     if (nextPaletteVersion !== paletteVersion.current) {
       paletteVersion.current = nextPaletteVersion
@@ -244,9 +246,11 @@ function BroadcastCanvasScreen({
       canvas.width,
       canvas.height,
       channel,
-      c.broadcastTime,
+      // Scheduled stations stay in phase across TV remounts within one R3F world.
+      channel.scheduled ? clock.elapsedTime : c.broadcastTime,
       c.staticTimer,
       c.osdTimer,
+      worldSeed,
     )
     texture.needsUpdate = true
   })
@@ -775,6 +779,7 @@ function ScreenPixelAdjuster({
 export function TrisotronScreen({
   placement,
   channelIndex = 0,
+  worldSeed = 0,
   showCorners = true,
   selected = false,
   drawArmed = false,
@@ -783,6 +788,7 @@ export function TrisotronScreen({
 }: {
   placement: ScreenPlacement
   channelIndex?: number
+  worldSeed?: number
   showCorners?: boolean
   selected?: boolean
   drawArmed?: boolean
@@ -815,7 +821,7 @@ export function TrisotronScreen({
       ) : channel.isFbo3d ? (
         <BowlingStrikeChannel placement={placement} channel={channel} />
       ) : (
-        <BroadcastCanvasScreen placement={placement} channel={channel} />
+        <BroadcastCanvasScreen placement={placement} channel={channel} worldSeed={worldSeed} />
       )}
 
       {/* Click-to-select hit target in Watch Mode (allows orbit drag if moved >5px, selects on clean click) */}

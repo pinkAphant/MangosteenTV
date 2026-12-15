@@ -4,8 +4,10 @@
 //   boxy TV speaker filter, plus optional Web Speech API spoken dialogue
 // - Exposes live zero-alloc getMouthOpen() in [0, 1] for 24 FPS / 12 FPS puppet jaw hinges
 
+import { WardSpeech } from './wardSpeech'
 import { record } from './afterHours/score'
 
+export type VoiceMode = 'synth' | 'browser' | 'parlando'
 export type VoiceProfileId = 'anchor' | 'rambutan' | 'bob' | 'clod' | 'chopper' | 'pitchman' | 'uhf'
 
 interface VoiceProfile {
@@ -89,7 +91,24 @@ class CableAudioEngine {
   private speakerIn: GainNode | null = null
   private noiseBuf: AudioBuffer | null = null
   private enabled = false
-  private useWebSpeech = false
+  private ward = new WardSpeech()
+  private voice: VoiceMode = typeof window !== 'undefined' &&
+    new URLSearchParams(window.location.search).get('voice') === 'parlando' ? 'parlando' : 'synth'
+  private get useWebSpeech() { return this.voice === 'browser' }
+  voiceMode() { return this.voice }
+  stopWard() { this.ward.stop() }
+
+  primeWard(lines: readonly {text:string}[], beat:number) {
+    if (this.enabled && this.voice === 'parlando') this.ward.prime(lines, beat)
+  }
+
+  stepWard(key:string, text:string, beat:number, now:number, offset:number, silent:boolean) {
+    if (!silent && this.enabled && this.voice === 'parlando' && this.ctx && this.speakerIn) {
+      const mouth = this.ward.step(this.ctx, this.speakerIn, key, text, beat, offset)
+      if (mouth !== undefined) return mouth
+    }
+    return this.stepDialogue(key, text, beat === 1 || beat === 2 ? 'clod' : 'rambutan', now, silent)
+  }
 
   private currentLineKey = ''
   private lineText = ''
@@ -199,7 +218,7 @@ class CableAudioEngine {
   }
 
   setEnabled(next: boolean, silentStart = false): boolean {
-    if (!next) this.stopScore()
+    if (!next) { this.stopScore(); this.ward.stop() }
     this.enabled = next
     if (next) {
       this.ensureContext()
@@ -214,13 +233,16 @@ class CableAudioEngine {
     return this.setEnabled(!this.enabled)
   }
 
-  toggleVoiceMode(): boolean {
-    this.useWebSpeech = !this.useWebSpeech
+  toggleVoiceMode(onWard = false): VoiceMode {
+    this.ward.reset()
+    this.voice = this.voice === 'browser' ? (onWard ? 'parlando' : 'synth')
+      : this.voice === 'parlando' && onWard ? 'synth' : 'browser'
     if (!this.useWebSpeech && typeof window !== 'undefined' && 'speechSynthesis' in window) {
       window.speechSynthesis.cancel()
     }
     this.currentLineKey = ''
-    return this.useWebSpeech
+    this.webSpeechActive = false
+    return this.voice
   }
 
   playButtonTactile(down = true): void {
@@ -444,19 +466,26 @@ class CableAudioEngine {
     osc.stop(t0 + 0.105)
   }
 
-  // -63 cents flat of Bb1 (58.27 * 2^(-63/1200) = 56.19 Hz) beating against 60 Hz AC mains ballast!
+  // B-flat 1, 63 cents flat, beating against 60 Hz mains. CH 66 pulses
+  // this pair. CH 09 keeps it underneath the dialogue until the tuner leaves.
   playWardFridgeBallast(durSec = 0.55): void {
+    this.wardBallast(0.11, durSec)
+  }
+
+  startCarefakerHum(): (() => void) | undefined {
+    return this.wardBallast(0.0035)
+  }
+
+  private wardBallast(level: number, duration?: number): (() => void) | undefined {
     if (!this.enabled) return
     const ctx = this.ensureContext()
     if (!ctx) return
     const t0 = ctx.currentTime
     const master = ctx.createGain()
-    master.gain.setValueAtTime(0.001, t0)
-    master.gain.linearRampToValueAtTime(0.11, t0 + 0.04)
-    master.gain.exponentialRampToValueAtTime(0.001, t0 + durSec)
+    master.gain.setValueAtTime(0.0001, t0)
+    master.gain.linearRampToValueAtTime(level, t0 + 0.04)
     master.connect(ctx.destination)
-
-    for (const freq of [56.19, 60.0]) {
+    const oscillators = [440 * 2 ** ((34 - 69 - 0.63) / 12), 60].map(freq => {
       const osc = ctx.createOscillator()
       osc.type = 'sawtooth'
       osc.frequency.setValueAtTime(freq, t0)
@@ -466,7 +495,18 @@ class CableAudioEngine {
       osc.connect(lpf)
       lpf.connect(master)
       osc.start(t0)
-      osc.stop(t0 + durSec + 0.02)
+      return osc
+    })
+    if (duration !== undefined) {
+      master.gain.exponentialRampToValueAtTime(0.001, t0 + duration)
+      for (const osc of oscillators) osc.stop(t0 + duration + 0.02)
+      return
+    }
+    return () => {
+      const now = ctx.currentTime
+      master.gain.cancelScheduledValues(now)
+      master.gain.setTargetAtTime(0, now, 0.007)
+      for (const osc of oscillators) osc.stop(now + 0.04)
     }
   }
 

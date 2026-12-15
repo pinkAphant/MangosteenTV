@@ -27,7 +27,7 @@ import {
   normalizeUploadedDisplayGlb,
 } from './types/screenSchema'
 
-export function App() {
+export function App({ worldSeed = 0 }: { worldSeed?: number }) {
   const [activeSource, setActiveSource] = useState<ActiveSourceId>('glb:trisotron')
   const [uploadedScene, setUploadedScene] = useState<THREE.Object3D | null>(null)
   const [uploadedName, setUploadedName] = useState<string | null>(null)
@@ -38,7 +38,7 @@ export function App() {
     return Math.max(0, CABLE_CHANNELS.findIndex(ch => String(ch.id) === channel))
   })
   const [audioEnabled, setAudioEnabled] = useState(false)
-  const [speechMode, setSpeechMode] = useState(false)
+  const [speechMode, setSpeechMode] = useState(() => cableAudio.voiceMode())
   const [operatorId, setOperatorId] = useState<OperatorModelId>('off')
   const [pokeRequest, setPokeRequest] = useState<TactilePokeRequest | null>(null)
   const [screenPlacement, setScreenPlacement] = useState<ScreenPlacement | null>(
@@ -51,6 +51,13 @@ export function App() {
   const activeSceneRef = useRef<THREE.Object3D | null>(null)
   const fileInputRef = useRef<HTMLInputElement>(null)
   const pokeSeqRef = useRef(0)
+
+  useEffect(() => {
+    if (audioEnabled && CABLE_CHANNELS[channelIndex]?.id === 9) {
+      const stopHum = cableAudio.startCarefakerHum()
+      return () => { stopHum?.(); cableAudio.stopWard() }
+    }
+  }, [channelIndex, audioEnabled])
 
   const enqueuePoke = useCallback(
     (req: Omit<TactilePokeRequest, 'seq'>) => {
@@ -159,11 +166,21 @@ export function App() {
       cableAudio.setEnabled(true)
       setAudioEnabled(true)
     }
-    const tts = cableAudio.toggleVoiceMode()
+    const tts = cableAudio.toggleVoiceMode(CABLE_CHANNELS[channelIndex]?.id === 9)
     setSpeechMode(tts)
-    statusSignal.value = tts
-      ? 'Voice Engine: Browser Speech Synthesis'
+    statusSignal.value = tts === 'parlando' ? 'CH 09 · Parlando-5M · Local'
+      : tts === 'browser' ? 'Voice Engine: Browser Speech Synthesis'
       : 'Voice Engine: Crunchy 2-Formant CRT Chatter'
+  }, [statusSignal, channelIndex])
+
+  useEffect(() => {
+    const failed = () => {
+      if (cableAudio.voiceMode() !== 'parlando') return
+      setSpeechMode(cableAudio.toggleVoiceMode(true))
+      statusSignal.value = 'Parlando unavailable · CRT voice active · see console'
+    }
+    window.addEventListener('ward-voice-error', failed)
+    return () => window.removeEventListener('ward-voice-error', failed)
   }, [statusSignal])
 
   useEffect(() => {
@@ -402,6 +419,7 @@ export function App() {
             screenPlacement={screenPlacement}
             screenSelected={screenSelected}
             channelIndex={channelIndex}
+            worldSeed={worldSeed}
             statusSignal={statusSignal}
             onActiveSceneReady={handleActiveSceneReady}
             onSelectScreen={setScreenSelected}
