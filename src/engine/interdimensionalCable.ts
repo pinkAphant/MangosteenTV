@@ -563,6 +563,12 @@ function renderNewsChannel(
   ctx.restore()
 }
 
+const puppetState = {
+  beatIdx: 0,
+  beatStartSec: -1,
+  lastT: -1,
+}
+
 function renderPuppetTheater(
   ctx: CanvasRenderingContext2D,
   w: number,
@@ -570,12 +576,27 @@ function renderPuppetTheater(
   t: number,
   silent: boolean,
 ): void {
-  const beatDur = 3.6
-  const beatIdx = Math.floor(t / beatDur) % PUPPET_SCRIPT.length
+  if (puppetState.beatStartSec < 0 || t < puppetState.lastT) {
+    puppetState.beatIdx = 0
+    puppetState.beatStartSec = t
+  }
+  puppetState.lastT = t
+
+  const beatIdx = puppetState.beatIdx
   const beat = PUPPET_SCRIPT[beatIdx]
+  const lineKey = `puppet_${beatIdx}`
 
   const prof: VoiceProfileId = beat.speaker === 'rambutan' ? 'rambutan' : 'bob'
-  const mouth = cableAudio.stepDialogue(`puppet_${beatIdx}`, beat.line, prof, t, silent)
+  const mouth = cableAudio.stepDialogue(lineKey, beat.line, prof, t, silent)
+
+  const elapsed = t - puppetState.beatStartSec
+  if (
+    elapsed >= 1.2 &&
+    (cableAudio.isDialogueDone(lineKey, t) || elapsed >= 12.0)
+  ) {
+    puppetState.beatIdx = (beatIdx + 1) % PUPPET_SCRIPT.length
+    puppetState.beatStartSec = t
+  }
 
   // Cardboard Theater Backdrop
   ctx.fillStyle = beat.shout ? '#4c0519' : '#1e293b'

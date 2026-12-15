@@ -99,6 +99,7 @@ class CableAudioEngine {
   private nextSyllableTime = 0
   private syllableIndex = 0
   private mouthEnv = 0
+  private webSpeechActive = false
 
   isEnabled(): boolean {
     return this.enabled
@@ -545,6 +546,13 @@ class CableAudioEngine {
         u.pitch = prof.ttsPitch
         u.rate = prof.ttsRate
         u.volume = 0.85
+        this.webSpeechActive = true
+        u.onend = () => {
+          if (this.currentLineKey === lineKey) this.webSpeechActive = false
+        }
+        u.onerror = () => {
+          if (this.currentLineKey === lineKey) this.webSpeechActive = false
+        }
         window.speechSynthesis.speak(u)
       }
     }
@@ -619,6 +627,20 @@ class CableAudioEngine {
 
     osc.start(t0)
     osc.stop(t0 + durSec + 0.01)
+  }
+
+  isDialogueDone(lineKey: string, nowSec: number): boolean {
+    if (this.currentLineKey !== lineKey) return false
+    const elapsed = nowSec - this.lineStartSec
+    if (
+      this.enabled &&
+      this.useWebSpeech &&
+      typeof window !== 'undefined' &&
+      'speechSynthesis' in window
+    ) {
+      return !this.webSpeechActive && elapsed >= 0.4
+    }
+    return elapsed >= this.lineDurationSec
   }
 }
 
