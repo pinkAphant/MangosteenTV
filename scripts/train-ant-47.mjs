@@ -12,12 +12,8 @@
 //        - Deterministic culinary compositing / plating / steam / diner-sauce transforms
 //          to complete the exact 47-sample training corpus (`47/47` unique breakfasts).
 //   2. Trains a real conditional neural network via Adam + analytical backpropagation:
-//        - Shared Text/Prompt Encoder -> R^32 conditioning vector `c`
-//        - 4-Head Self-Attention Token Mixer over the breakfast prompt
-//        - Conditional Latent Autoencoder + Decoder (`z in R^24 -> 96 -> 2,304` RGB)
-//          with exact Adam momentum/RMSprop updates, Cosine LR decay, and real MSE/PSNR logging.
-//        - 32-token Character/Word Bigram-MLP Menu Caption Head (`h_text -> logits`)
-//          so ant-47 also hallucinates genuine fake fruit breakfast specials live!
+//        - Bag of words -> 20 tanh -> 56 SiLU -> 2,304 RGB sigmoid.
+//        - The optional vision and spelling networks train in train-ant-47-diner.mjs.
 //   3. Quantizes and exports `public/ant-47.weights.json` (real trained weights,
 //      loss curve history, dataset manifest, and 47 latent centroids for smooth interpolation).
 // ============================================================================
@@ -278,7 +274,7 @@ if (BREAKFAST_RECIPES.length !== 47) {
 // ----------------------------------------------------------------------------
 // Deterministic PRNG & Vocabulary Tokenizer
 // ----------------------------------------------------------------------------
-function mulberry32(seed) {
+export function mulberry32(seed) {
   let a = seed >>> 0
   return () => {
     a |= 0
@@ -289,7 +285,7 @@ function mulberry32(seed) {
   }
 }
 
-function buildDataset() {
+export function buildDataset() {
   const sheetPath = path.join(PUBLIC_DIR, 'breakfast-sheet-16.png')
   const atlasPath = path.join(PUBLIC_DIR, 'fruits-and-times-atlas.png')
   const bumperPath = path.join(PUBLIC_DIR, 'ant-holonomy-bumper.png')
@@ -644,7 +640,7 @@ function trainAnt47Model({ plates, vocab, condVectors }) {
 }
 
 // Symmetric int8 quantization with per-tensor scale -> Base64 string (compact & fast browser load!)
-function quantizeInt8Base64(arr) {
+export function quantizeInt8Base64(arr) {
   let maxAbs = 1e-6
   for (let i = 0; i < arr.length; i++) {
     const a = Math.abs(arr[i])
@@ -702,4 +698,4 @@ function main() {
   console.log(`[ant-47] Exported int8 quantized weights -> ${OUT_WEIGHTS} (${sizeKb} KB)`)
 }
 
-main()
+if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) main()

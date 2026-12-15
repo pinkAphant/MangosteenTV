@@ -4,14 +4,9 @@
 //   boxy TV speaker filter, plus optional Web Speech API spoken dialogue
 // - Exposes live zero-alloc getMouthOpen() in [0, 1] for 24 FPS / 12 FPS puppet jaw hinges
 
-export type VoiceProfileId =
-  | 'anchor'
-  | 'rambutan'
-  | 'bob'
-  | 'clod'
-  | 'chopper'
-  | 'pitchman'
-  | 'uhf'
+import { record } from './afterHours/score'
+
+export type VoiceProfileId = 'anchor' | 'rambutan' | 'bob' | 'clod' | 'chopper' | 'pitchman' | 'uhf'
 
 interface VoiceProfile {
   baseHz: number
@@ -140,13 +135,18 @@ class CableAudioEngine {
       lpf.frequency.value = 3300
       lpf.Q.value = 0.9
 
+      const musicGain = ctx.createGain()
+      musicGain.gain.value = 0.14
+
       const master = ctx.createGain()
       master.gain.value = 0.24
 
       hpf.connect(peak)
       peak.connect(lpf)
+      musicGain.connect(lpf)
       lpf.connect(master)
       master.connect(ctx.destination)
+      this.musicBus = musicGain
       this.speakerIn = hpf
 
       // Pre-allocate 0.35s white-noise static buffer once
@@ -164,11 +164,45 @@ class CableAudioEngine {
     return this.ctx
   }
 
-  setEnabled(next: boolean): boolean {
+  private musicBus?: AudioNode
+  private tape?: AudioBufferSourceNode
+  private station = -1
+  private scoreSpeed = 1
+
+  stopScore() {
+    this.tape?.stop()
+    this.tape = undefined
+    this.station = -1
+    this.scoreSpeed = 1
+  }
+
+  score(id: number, bpm: number, t: number, speed: number) {
+    if (!this.enabled || !this.ctx || !this.musicBus) return
+    if (this.station === id && this.scoreSpeed !== speed && this.tape) {
+      this.tape.playbackRate.value = speed
+      this.scoreSpeed = speed
+      return
+    }
+    if (this.station === id) return
+    this.stopScore()
+    this.station = id
+    this.scoreSpeed = speed
+    if (id === 113) return
+    const tape = this.ctx.createBufferSource()
+    tape.buffer = record(this.ctx, id, bpm)
+    tape.playbackRate.value = speed
+    tape.loop = true
+    tape.connect(this.musicBus)
+    tape.start(0, t % tape.buffer.duration)
+    this.tape = tape
+  }
+
+  setEnabled(next: boolean, silentStart = false): boolean {
+    if (!next) this.stopScore()
     this.enabled = next
     if (next) {
       this.ensureContext()
-      this.playChannelClick()
+      if (!silentStart) this.playChannelClick()
     } else if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
       window.speechSynthesis.cancel()
     }
@@ -493,7 +527,10 @@ class CableAudioEngine {
       this.lineStartSec = nowSec
       this.activeProfile = profileId
       const prof = PROFILES[profileId]
-      this.lineDurationSec = Math.max(1.2, Math.min(4.4, text.length / (prof.syllableRateHz * 1.65)))
+      this.lineDurationSec = Math.max(
+        1.2,
+        Math.min(4.4, text.length / (prof.syllableRateHz * 1.65)),
+      )
       this.syllableIndex = 0
       this.nextSyllableTime = nowSec
 

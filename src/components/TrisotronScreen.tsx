@@ -3,6 +3,7 @@ import * as THREE from 'three'
 import { useFrame, useThree, type ThreeEvent } from '@react-three/fiber'
 import { useCursor } from '@react-three/drei'
 import { Container, Text } from '@react-three/uikit'
+import { ChevronDown, ChevronLeft, ChevronRight, ChevronUp } from '@react-three/uikit-lucide'
 
 type UikitPointerEvent = THREE.Object3DEventMap['pointerdown']
 type UikitMouseEvent = THREE.Object3DEventMap['click']
@@ -13,7 +14,9 @@ import {
   renderCableBroadcastFrame,
   type CableChannelSpec,
 } from '../engine/interdimensionalCable'
-import { lockOrbitUntilPointerUp } from '../engine/orbitLock'
+import { isPrimaryPointer, lockOrbitUntilPointerUp } from '../engine/orbitLock'
+import { cableAudio } from '../engine/cableAudio'
+import { paletteBits, tuningRevision } from '../engine/afterHours'
 import { BowlingStrikeChannel } from './BowlingStrikeChannel'
 
 function CornerMarker({
@@ -168,8 +171,8 @@ function BroadcastCanvasScreen({
 }) {
   const { canvas, ctx, texture } = useMemo(() => {
     const c = document.createElement('canvas')
-    c.width = 320
-    c.height = 240
+    c.width = channel.width ?? 320
+    c.height = c.width * 0.75
     const context = c.getContext('2d')!
     context.imageSmoothingEnabled = false
 
@@ -179,13 +182,24 @@ function BroadcastCanvasScreen({
     tex.minFilter = THREE.NearestFilter
     tex.generateMipmaps = false
     return { canvas: c, ctx: context, texture: tex }
-  }, [])
+  }, [channel.width])
+  const material = useRef<THREE.MeshBasicMaterial>(null)
+  const paletteVersion = useRef(tuningRevision())
 
   useEffect(() => {
     return () => {
       texture.dispose()
     }
   }, [texture])
+
+  useEffect(() => {
+    if (!channel.bits) return
+    if (cableAudio.isSpeechMode()) window.speechSynthesis?.cancel()
+    return () => {
+      cableAudio.stopScore()
+      if (cableAudio.isSpeechMode()) window.speechSynthesis?.cancel()
+    }
+  }, [channel.id, channel.bits])
 
   const clockRef = useRef({
     accum: 1, // force immediate paint on mount
@@ -199,6 +213,7 @@ function BroadcastCanvasScreen({
     const c = clockRef.current
     if (c.lastChannelId !== channel.id) {
       c.lastChannelId = channel.id
+      if (channel.bits) c.broadcastTime = 0
       c.staticTimer = 0.12
       c.osdTimer = 2.4
       c.accum = 1 // paint first static frame immediately
@@ -207,6 +222,11 @@ function BroadcastCanvasScreen({
 
   // Outer game renders at 120 FPS; inner CRT buffer steps strictly on 1 / channel.fps (24, 30, 15, or 12 FPS!)
   useFrame((_, dt) => {
+    const nextPaletteVersion = tuningRevision()
+    if (nextPaletteVersion !== paletteVersion.current) {
+      paletteVersion.current = nextPaletteVersion
+      if (channel.bits && material.current) material.current.needsUpdate = true
+    }
     const clamped = Math.min(dt, 0.1)
     const c = clockRef.current
     const step = 1 / channel.fps
@@ -234,7 +254,22 @@ function BroadcastCanvasScreen({
   return (
     <mesh raycast={() => null}>
       <planeGeometry args={[placement.sizeX, placement.sizeY]} />
-      <meshBasicMaterial map={texture} toneMapped={false} />
+      <meshBasicMaterial
+        ref={material}
+        key={channel.bits ?? 0}
+        map={texture}
+        toneMapped={false}
+        customProgramCacheKey={() => 'cable-' + paletteBits(channel.id)}
+        onBeforeCompile={(shader) => {
+          if (!channel.bits) return
+          const levels = (2 ** paletteBits(channel.id) - 1).toFixed(1)
+          shader.fragmentShader = shader.fragmentShader.replace(
+            '#include <colorspace_fragment>',
+            `#include <colorspace_fragment>
+            gl_FragColor.rgb = floor(gl_FragColor.rgb * ${levels} + 0.5) / ${levels};`,
+          )
+        }}
+      />
     </mesh>
   )
 }
@@ -257,11 +292,14 @@ function StepPill({
   const hoverBg = primary ? '#0369a1' : accent ? '#9f1239' : '#334155'
   const fg = '#ffffff'
 
+  const isIcon = label === '<' || label === '>' || label === '^' || label === 'v'
+  const fixedWidth = isIcon ? 16 : label === 'Done' ? 32 : 20
+
   return (
     <Container
+      width={fixedWidth}
       height={16}
-      minWidth={16}
-      paddingX={4.5}
+      flexShrink={0}
       borderRadius={3}
       alignItems="center"
       justifyContent="center"
@@ -273,17 +311,29 @@ function StepPill({
       depthTest={false}
       renderOrder={998}
       onPointerDown={(e: UikitPointerEvent) => {
+        if (!isPrimaryPointer(e)) return
         e.stopPropagation?.()
-        lockOrbitUntilPointerUp(controls)
+        lockOrbitUntilPointerUp(controls, e)
       }}
       onClick={(e: UikitMouseEvent) => {
+        if (!isPrimaryPointer(e)) return
         e.stopPropagation?.()
         onStep()
       }}
     >
-      <Text fontSize={8.5} fontWeight="bold" color={fg}>
-        {label}
-      </Text>
+      {label === '<' ? (
+        <ChevronLeft width={5} height={8.5} flexShrink={0} color={fg} />
+      ) : label === '>' ? (
+        <ChevronRight width={5} height={8.5} flexShrink={0} color={fg} />
+      ) : label === '^' ? (
+        <ChevronUp width={8.5} height={5} flexShrink={0} color={fg} />
+      ) : label === 'v' ? (
+        <ChevronDown width={8.5} height={5} flexShrink={0} color={fg} />
+      ) : (
+        <Text fontSize={8.5} fontWeight="bold" color={fg}>
+          {label}
+        </Text>
+      )}
     </Container>
   )
 }
@@ -330,8 +380,9 @@ function ScreenPixelAdjuster({
   } | null>(null)
 
   const beginDrag = (sx: AxisSign, sy: AxisSign, e: UikitPointerEvent) => {
+    if (!isPrimaryPointer(e)) return
     e.stopPropagation?.()
-    lockOrbitUntilPointerUp(controls)
+    lockOrbitUntilPointerUp(controls, e)
 
     const cur = placementRef.current
     const q = quatRef.current
@@ -537,37 +588,44 @@ function ScreenPixelAdjuster({
         renderOrder={990}
         onPointerDown={(e: UikitPointerEvent) => beginDrag(0, 0, e)}
       >
-        {/* Top bar: strict-ASCII readout + 1px whole-screen nudge + Z depth + Done */}
+        {/* Top bar: fixed-position controls anchored left (zero shift on readout updates) + fixed-width readout */}
         <Container
           positionType="absolute"
           positionTop={-24}
           positionLeft={0}
+          width={320}
           height={20}
           paddingX={5}
           gap={3}
           borderRadius={4}
           flexDirection="row"
           alignItems="center"
+          justifyContent="space-between"
           backgroundColor="#0f172af2"
           borderWidth={1}
           borderColor="#ff2a6d"
           depthTest={false}
           renderOrder={995}
           onPointerDown={(e: UikitPointerEvent) => {
+            if (!isPrimaryPointer(e)) return
             e.stopPropagation?.()
-            lockOrbitUntilPointerUp(controls)
+            lockOrbitUntilPointerUp(controls, e)
           }}
         >
-          <Text fontSize={7.5} fontWeight="bold" color="#e2e8f0" paddingRight={3}>
-            {readoutSig}
-          </Text>
-          <StepPill label="<" onStep={() => nudgeWholeScreenPx(-1, 0)} />
-          <StepPill label="^" onStep={() => nudgeWholeScreenPx(0, 1)} />
-          <StepPill label="v" onStep={() => nudgeWholeScreenPx(0, -1)} />
-          <StepPill label=">" onStep={() => nudgeWholeScreenPx(1, 0)} />
-          <StepPill label="Z-" onStep={() => stepDepth(-0.0005)} />
-          <StepPill label="Z+" onStep={() => stepDepth(0.0005)} />
-          <StepPill label="Done" primary onStep={onDone} />
+          <Container flexDirection="row" alignItems="center" gap={3} flexShrink={0}>
+            <StepPill label="<" onStep={() => nudgeWholeScreenPx(-1, 0)} />
+            <StepPill label="^" onStep={() => nudgeWholeScreenPx(0, 1)} />
+            <StepPill label="v" onStep={() => nudgeWholeScreenPx(0, -1)} />
+            <StepPill label=">" onStep={() => nudgeWholeScreenPx(1, 0)} />
+            <StepPill label="Z-" onStep={() => stepDepth(-0.0005)} />
+            <StepPill label="Z+" onStep={() => stepDepth(0.0005)} />
+            <StepPill label="Done" primary onStep={onDone} />
+          </Container>
+          <Container width={142} flexShrink={0} alignItems="center" justifyContent="flex-end">
+            <Text fontSize={7.5} fontWeight="bold" color="#e2e8f0">
+              {readoutSig}
+            </Text>
+          </Container>
         </Container>
 
         {/* Top-Edge 1px Click Steppers (^ moves top edge 1px up, v moves top edge 1px down) */}
@@ -770,9 +828,14 @@ export function TrisotronScreen({
           }}
           onPointerOut={() => setHovered(false)}
           onPointerDown={(e: ThreeEvent<PointerEvent>) => {
-            downPosRef.current = { x: e.nativeEvent.clientX, y: e.nativeEvent.clientY }
+            if (!isPrimaryPointer(e)) return
+            downPosRef.current = {
+              x: e.nativeEvent.clientX,
+              y: e.nativeEvent.clientY,
+            }
           }}
           onClick={(e: ThreeEvent<MouseEvent>) => {
+            if (!isPrimaryPointer(e)) return
             const d = downPosRef.current
             if (d && Math.hypot(e.nativeEvent.clientX - d.x, e.nativeEvent.clientY - d.y) > 5) {
               return

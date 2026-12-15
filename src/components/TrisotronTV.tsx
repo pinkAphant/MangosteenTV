@@ -223,12 +223,12 @@ export function TrisotronTV({
 
   return (
     <group scale={[1, 1, 1]}>
-      <Bvh firstHitOnly>
+      <Bvh key={activeDisplay.scene.uuid} firstHitOnly>
         <primitive
           object={activeDisplay.scene}
-          onPointerMove={handlePointerMove}
-          onPointerOut={handlePointerOut}
-          onPointerDown={handlePointerDown}
+          onPointerMove={drawArmed ? handlePointerMove : undefined}
+          onPointerOut={drawArmed ? handlePointerOut : undefined}
+          onPointerDown={drawArmed ? handlePointerDown : undefined}
         />
       </Bvh>
 

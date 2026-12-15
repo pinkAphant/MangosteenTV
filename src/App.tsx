@@ -17,7 +17,9 @@ import {
   setArcadeInput,
 } from './engine/interdimensionalCable'
 import { cableAudio } from './engine/cableAudio'
+import { browseOriginals, currentSpecial, dinerKey } from './engine/ant47Diner'
 import { ant47Runtime } from './engine/ant47Model'
+import { handleStudioKey, sendPlateToStudio } from './engine/ant47Studio'
 import type { TactilePokeRequest } from './engine/vrmFingerIk'
 import {
   DEFAULT_TRISOTRON_SCREEN,
@@ -31,7 +33,10 @@ export function App() {
   const [uploadedName, setUploadedName] = useState<string | null>(null)
   const [toolMode, setToolMode] = useState<ToolMode>('orbit')
   const [showWireframe, setShowWireframe] = useState(false)
-  const [channelIndex, setChannelIndex] = useState(0)
+  const [channelIndex, setChannelIndex] = useState(() => {
+    const channel = new URLSearchParams(window.location.search).get('channel')
+    return Math.max(0, CABLE_CHANNELS.findIndex(ch => String(ch.id) === channel))
+  })
   const [audioEnabled, setAudioEnabled] = useState(false)
   const [speechMode, setSpeechMode] = useState(false)
   const [operatorId, setOperatorId] = useState<OperatorModelId>('off')
@@ -72,26 +77,29 @@ export function App() {
 
   const selectChannel = useCallback(
     (nextIdx: number) => {
-      const wrapped = ((nextIdx % CABLE_CHANNELS.length) + CABLE_CHANNELS.length) % CABLE_CHANNELS.length
+      const wrapped =
+        ((nextIdx % CABLE_CHANNELS.length) + CABLE_CHANNELS.length) % CABLE_CHANNELS.length
+      const ch = CABLE_CHANNELS[wrapped]
       setChannelIndex(wrapped)
       if (!cableAudio.isEnabled()) {
-        cableAudio.setEnabled(true)
+        cableAudio.setEnabled(true, ch.id === 113)
         setAudioEnabled(true)
-      } else {
+      } else if (ch.id !== 113) {
         cableAudio.playChannelClick()
       }
-      const ch = CABLE_CHANNELS[wrapped]
       if (ch.id === 0) {
         rebootMangosteenConsole()
-      } else if (ch.id === 41) {
+      } else if (ch.id === 41 || ch.id === 43) {
         ant47Runtime.ensureLoaded()
       }
       statusSignal.value =
         ch.id === 0
           ? `MANGOSTEEN-128 [${getActiveCartridgeTitle()}] -> A/D + Space to play | C to swap cart | R to cold-boot`
           : ch.id === 41
-            ? 'ANT-47 LIVE (136.4K int8 params, 47 Genuine Fake Fruit Breakfasts) | A/D: pick plate | Space: auto-morph'
-            : `Tuned ${ch.code}: ${ch.title} (${ch.fps} FPS broadcast / 120 FPS room)`
+            ? 'ANT-47 EATS TV | Arrows tune | Space eat again | Enter talk | Esc original menu'
+            : ch.id === 43
+              ? 'ANT-47 | Type a prompt | Left/right change mode | Enter random | Esc demo | / sound'
+              : `Tuned ${ch.code}: ${ch.title} (${ch.fps} FPS broadcast / 120 FPS room)`
     },
     [statusSignal],
   )
@@ -162,8 +170,35 @@ export function App() {
     const onKeyDown = (e: KeyboardEvent) => {
       if (e.key === 'Shift') setShiftHeld(true)
       const isAnt47 = CABLE_CHANNELS[channelIndex]?.id === 41
+      const isPromptStudio = CABLE_CHANNELS[channelIndex]?.id === 43
+      if ((isPromptStudio || isAnt47) && (e.metaKey || e.ctrlKey || e.altKey)) return
+      if (isAnt47 && dinerKey(e.key)) {
+        e.preventDefault()
+        if (!e.repeat) cableAudio.playButtonTactile()
+        return
+      }
+      if (isAnt47 && e.key === 'Enter') {
+        e.preventDefault()
+        if (e.repeat) return
+        const plate = currentSpecial() ?? ant47Runtime.getActiveBreakfast()
+        if (plate) {
+          sendPlateToStudio(plate)
+          selectChannel(CABLE_CHANNELS.findIndex((ch) => ch.id === 43))
+        }
+        return
+      }
+      if (isPromptStudio && e.key === '/') {
+        e.preventDefault()
+        if (!e.repeat) handleToggleAudio()
+        return
+      }
+      if (isPromptStudio && ((e.key === 'Enter' && e.repeat) || handleStudioKey(e.key))) {
+        e.preventDefault()
+        return
+      }
       if (e.key === 'a' || e.key === 'A' || e.key === 'ArrowLeft') {
         if (isAnt47) {
+          browseOriginals()
           const entry = ant47Runtime.stepBreakfast(-1)
           if (entry) {
             cableAudio.playButtonTactile(false)
@@ -174,6 +209,7 @@ export function App() {
         }
       } else if (e.key === 'd' || e.key === 'D' || e.key === 'ArrowRight') {
         if (isAnt47) {
+          browseOriginals()
           const entry = ant47Runtime.stepBreakfast(1)
           if (entry) {
             cableAudio.playButtonTactile(true)
@@ -211,6 +247,7 @@ export function App() {
       } else if (isAnt47 && e.key.length === 1) {
         const entry = ant47Runtime.selectByKey(e.key)
         if (entry) {
+          browseOriginals()
           cableAudio.playButtonTactile(true)
           statusSignal.value = `ant-47 [${entry.key.toUpperCase()}] #${entry.index + 1}/47: ${entry.name}`
         }
@@ -237,6 +274,7 @@ export function App() {
     }
   }, [
     channelIndex,
+    selectChannel,
     handleBootConsole,
     handleCycleCartridge,
     handleNextChannel,
@@ -337,8 +375,8 @@ export function App() {
         style={{ touchAction: 'none' }}
         gl={{ localClippingEnabled: true }}
         camera={{ position: [0.68, 0.66, 1.84], fov: 38, near: 0.04, far: 80 }}
-        onPointerMissed={() => {
-          setScreenSelected(false)
+        onPointerMissed={(e) => {
+          if (e.button === 0) setScreenSelected(false)
         }}
       >
         {/* Bright, crisp Dreamcast++ / Kolmo clear-air daylight backdrop (zero dark void, zero fog) */}

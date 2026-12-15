@@ -10,7 +10,7 @@ import { useFrame, useThree, type ThreeEvent } from '@react-three/fiber'
 import { useCursor, useTexture } from '@react-three/drei'
 import { sweepPipe } from '@pinkaphant/kolmo/cad'
 import { cableAudio } from '../engine/cableAudio'
-import { lockOrbitUntilPointerUp } from '../engine/orbitLock'
+import { isPrimaryPointer, lockOrbitUntilPointerUp } from '../engine/orbitLock'
 import type { TactilePokeRequest } from '../engine/vrmFingerIk'
 
 export function MangosteenConsole({
@@ -188,10 +188,12 @@ export function MangosteenConsole({
           }}
           onPointerOut={() => setHovered(false)}
           onPointerDown={(e: ThreeEvent<PointerEvent>) => {
+            if (!isPrimaryPointer(e)) return
             e.stopPropagation()
-            lockOrbitUntilPointerUp(controls)
+            lockOrbitUntilPointerUp(controls, e)
           }}
           onClick={(e: ThreeEvent<MouseEvent>) => {
+            if (!isPrimaryPointer(e)) return
             e.stopPropagation()
             triggerPoke(pwrBtnRef.current, () => {
               animRef.current.pwr = 1
@@ -215,10 +217,12 @@ export function MangosteenConsole({
           }}
           onPointerOut={() => setHovered(false)}
           onPointerDown={(e: ThreeEvent<PointerEvent>) => {
+            if (!isPrimaryPointer(e)) return
             e.stopPropagation()
-            lockOrbitUntilPointerUp(controls)
+            lockOrbitUntilPointerUp(controls, e)
           }}
           onClick={(e: ThreeEvent<MouseEvent>) => {
+            if (!isPrimaryPointer(e)) return
             e.stopPropagation()
             triggerPoke(cartBtnRef.current, () => {
               animRef.current.cart = 1
@@ -242,10 +246,12 @@ export function MangosteenConsole({
           }}
           onPointerOut={() => setHovered(false)}
           onPointerDown={(e: ThreeEvent<PointerEvent>) => {
+            if (!isPrimaryPointer(e)) return
             e.stopPropagation()
-            lockOrbitUntilPointerUp(controls)
+            lockOrbitUntilPointerUp(controls, e)
           }}
           onClick={(e: ThreeEvent<MouseEvent>) => {
+            if (!isPrimaryPointer(e)) return
             e.stopPropagation()
             triggerPoke(ejectBtnRef.current, () => {
               animRef.current.eject = 1

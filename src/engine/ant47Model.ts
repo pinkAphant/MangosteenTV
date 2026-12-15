@@ -94,7 +94,7 @@ const BAYER_4X4 = new Float32Array([
   15, 7, 13, 5,
 ])
 
-function dequantizeInt8(tensor: QuantizedTensorJson): Float32Array {
+export function dequantizeInt8(tensor: QuantizedTensorJson): Float32Array {
   const bin = atob(tensor.b64)
   const n = bin.length
   const out = new Float32Array(n)
@@ -120,9 +120,8 @@ class Ant47Runtime {
   private ctx: CanvasRenderingContext2D | null = null
   private imgData: ImageData | null = null
 
-  // Interactive slot pinning / prompt override
+  // Interactive slot pinning on CH 41
   private pinnedBreakfastIdx: number | null = null
-  private customPrompt: string | null = null
   private lastMorphIndexA = 0
   private lastMorphIndexB = 1
   private lastMorphAlpha = 0
@@ -198,6 +197,11 @@ class Ant47Runtime {
     return this.error
   }
 
+  // Reuse the decoder output for feedback without a GPU canvas readback.
+  getPixelView(): Uint8ClampedArray | undefined {
+    return this.imgData?.data
+  }
+
   getLatentView(): Float32Array {
     return this.zBuf
   }
@@ -209,7 +213,6 @@ class Ant47Runtime {
     const idx = m.breakfasts.findIndex((b) => b.key === lower)
     if (idx >= 0) {
       this.pinnedBreakfastIdx = idx
-      this.customPrompt = null
       return m.breakfasts[idx]
     }
     return null
@@ -221,18 +224,17 @@ class Ant47Runtime {
     const cur = this.pinnedBreakfastIdx ?? this.lastMorphIndexA
     const next = ((cur + delta) % m.breakfasts.length + m.breakfasts.length) % m.breakfasts.length
     this.pinnedBreakfastIdx = next
-    this.customPrompt = null
     return m.breakfasts[next]
   }
 
   clearPin(): void {
     this.pinnedBreakfastIdx = null
-    this.customPrompt = null
   }
 
-  setPrompt(promptText: string | null): void {
-    this.customPrompt = promptText && promptText.trim() ? promptText.trim() : null
-    if (this.customPrompt) this.pinnedBreakfastIdx = null
+  getActiveBreakfast(): Ant47BreakfastEntry | undefined {
+    const index = this.pinnedBreakfastIdx ??
+      (this.lastMorphAlpha > 0.5 ? this.lastMorphIndexB : this.lastMorphIndexA)
+    return this.model?.breakfasts[index]
   }
 
   getMorphState(): { indexA: number; indexB: number; alpha: number; pinned: boolean } {
@@ -240,7 +242,7 @@ class Ant47Runtime {
       indexA: this.lastMorphIndexA,
       indexB: this.lastMorphIndexB,
       alpha: this.lastMorphAlpha,
-      pinned: this.pinnedBreakfastIdx !== null || this.customPrompt !== null,
+      pinned: this.pinnedBreakfastIdx !== null,
     }
   }
 
@@ -265,6 +267,19 @@ class Ant47Runtime {
       if (idx !== undefined) {
         this.xBuf[idx] += 1
         matched++
+      } else {
+        // Give nonsense words a repeatable flavor using the same vocabulary
+        // the encoder learned. Each borrows one recipe's bag of tags.
+        let hash = 2166136261
+        for (let j = 0; j < words[i].length; j++) {
+          hash = Math.imul(hash ^ words[i].charCodeAt(j), 16777619)
+        }
+        const tags = m.breakfasts[(hash >>> 0) % m.breakfasts.length].tags
+        const weight = 1 / Math.sqrt(tags.length)
+        for (const tag of tags) {
+          const token = m.vocabMap.get(tag)
+          if (token !== undefined) this.xBuf[token] += weight
+        }
       }
     }
 
@@ -354,6 +369,17 @@ class Ant47Runtime {
     return this.canvas
   }
 
+  renderPrompt(prompt: string, t: number): HTMLCanvasElement | null {
+    const m = this.getModel()
+    if (!m) return null
+    this.encodePromptIntoZ(prompt)
+    for (let d = 0; d < m.dims.z; d++) {
+      const wobble = Math.sin(t * 2.1 + d * 0.7) * 0.03
+      this.zBuf[d] = Math.max(-1, Math.min(1, this.zBuf[d] + wobble))
+    }
+    return this.decodeCurrentZToCanvas()
+  }
+
   /**
    * Evaluates a live breakfast frame at broadcast time `t`:
    * - If pinned to a specific ANSI key (1..sh), decodes that exact breakfast with subtle latent breathing.
@@ -383,22 +409,6 @@ class Ant47Runtime {
     }
 
     const Z = m.dims.z
-    if (this.customPrompt) {
-      this.encodePromptIntoZ(this.customPrompt)
-      // Gentle living micro-oscillation in latent space so the CRT image feels alive
-      for (let d = 0; d < Z; d++) {
-        this.zBuf[d] = Math.max(-1, Math.min(1, this.zBuf[d] + Math.sin(t * 2.1 + d * 0.7) * 0.03))
-      }
-      const canvas = this.decodeCurrentZToCanvas(true)
-      return {
-        canvas,
-        entryA: m.breakfasts[0],
-        entryB: m.breakfasts[0],
-        morphAlpha: 0,
-        promptUsed: this.customPrompt,
-      }
-    }
-
     if (this.pinnedBreakfastIdx !== null) {
       const entry = m.breakfasts[this.pinnedBreakfastIdx]
       this.lastMorphIndexA = entry.index

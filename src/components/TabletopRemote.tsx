@@ -7,7 +7,7 @@ import * as THREE from 'three'
 import { useFrame, useThree, type ThreeEvent } from '@react-three/fiber'
 import { useCursor } from '@react-three/drei'
 import { cableAudio } from '../engine/cableAudio'
-import { lockOrbitUntilPointerUp } from '../engine/orbitLock'
+import { isPrimaryPointer, lockOrbitUntilPointerUp } from '../engine/orbitLock'
 import type { TactilePokeRequest } from '../engine/vrmFingerIk'
 
 export function TabletopRemote({
@@ -80,10 +80,12 @@ export function TabletopRemote({
         }}
         onPointerOut={() => setHovered(false)}
         onPointerDown={(e: ThreeEvent<PointerEvent>) => {
+          if (!isPrimaryPointer(e)) return
           e.stopPropagation()
-          lockOrbitUntilPointerUp(controls)
+          lockOrbitUntilPointerUp(controls, e)
         }}
         onClick={(e: ThreeEvent<MouseEvent>) => {
+          if (!isPrimaryPointer(e)) return
           e.stopPropagation()
           fireWithIk(chUpRef.current, () => {
             pressAnim.current.up = 1
@@ -107,10 +109,12 @@ export function TabletopRemote({
         }}
         onPointerOut={() => setHovered(false)}
         onPointerDown={(e: ThreeEvent<PointerEvent>) => {
+          if (!isPrimaryPointer(e)) return
           e.stopPropagation()
-          lockOrbitUntilPointerUp(controls)
+          lockOrbitUntilPointerUp(controls, e)
         }}
         onClick={(e: ThreeEvent<MouseEvent>) => {
+          if (!isPrimaryPointer(e)) return
           e.stopPropagation()
           fireWithIk(chDnRef.current, () => {
             pressAnim.current.dn = 1
@@ -134,10 +138,12 @@ export function TabletopRemote({
         }}
         onPointerOut={() => setHovered(false)}
         onPointerDown={(e: ThreeEvent<PointerEvent>) => {
+          if (!isPrimaryPointer(e)) return
           e.stopPropagation()
-          lockOrbitUntilPointerUp(controls)
+          lockOrbitUntilPointerUp(controls, e)
         }}
         onClick={(e: ThreeEvent<MouseEvent>) => {
+          if (!isPrimaryPointer(e)) return
           e.stopPropagation()
           fireWithIk(muteRef.current, () => {
             pressAnim.current.mute = 1

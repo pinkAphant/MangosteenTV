@@ -3,22 +3,21 @@
 // 12 FPS cartoon-on-twos puppet theater, 15 FPS 32x32 starved-VAE UHF fever dream)
 // while the outer R3F studio runs at native 120 FPS.
 
+import { renderDiner } from './ant47Diner'
+import { renderAnt47Studio } from './ant47Studio'
+import { afterHours, broadcast } from './afterHours'
 import { cableAudio, type VoiceProfileId } from './cableAudio'
-import {
-  ANT47_H,
-  ANT47_W,
-  ant47Runtime,
-} from './ant47Model'
-import {
-  STRANGE_TIME_FRUIT_PROMPTS,
-  renderLowResFruitAttentionFrame,
-} from './fruitAttentionSynth'
+import { ANT47_H, ANT47_W, ant47Runtime } from './ant47Model'
+import { STRANGE_TIME_FRUIT_PROMPTS, renderLowResFruitAttentionFrame } from './fruitAttentionSynth'
 
 export interface CableChannelSpec {
   id: number
   code: string
   title: string
   fps: number
+  width?: number
+  bits?: number
+  label?: string
   isCalibration?: boolean
   isFbo3d?: boolean
 }
@@ -39,15 +38,30 @@ export const CABLE_CHANNELS: readonly CableChannelSpec[] = [
   { id: 4, code: 'CH 04', title: 'DIM-447 POWERPOINT NEWS', fps: 24 },
   { id: 6, code: 'CH 06', title: 'SKY-SLEAZE CHOPPER CAR CHASE', fps: 30 },
   { id: 9, code: 'CH 09', title: 'CLOD THE CAREFAKER SHOW', fps: 12 },
-  { id: 10, code: 'CH 10', title: 'STRIKE-O-RAMA 2003 (3D FBO)', fps: 24, isFbo3d: true },
+  {
+    id: 10,
+    code: 'CH 10',
+    title: 'STRIKE-O-RAMA 2003 (3D FBO)',
+    fps: 24,
+    isFbo3d: true,
+  },
   { id: 14, code: 'CH 14', title: 'KOLMOGOROV PUPPET THEATER', fps: 12 },
   { id: 24, code: 'CH 24', title: '3:47 MACH PENDULUM WAVE', fps: 24 },
   { id: 32, code: 'CH 32', title: '32x32 LATENT SOUP UHF', fps: 15 },
-  { id: 41, code: 'CH 41', title: 'ANT-47: 47 FAKE FRUIT BREAKFASTS', fps: 24 },
+  { id: 41, code: 'CH 41', title: 'ANT-47 EATS TV', fps: 24 },
+  { id: 42, code: 'CH 42', title: 'FOOD YUM TV: 1-PX TELEPHONE', fps: 24 },
+  { id: 43, code: 'CH 43', title: 'ANT-47: PROMPT STUDIO', fps: 24 },
   { id: 47, code: 'CH 47', title: '3:47 AM KOLMO TELE-SHOP', fps: 24 },
   { id: 66, code: 'CH 66', title: 'WARD 3AM LIMINAL PSX++', fps: 15 },
   { id: 77, code: 'CH 77', title: 'BLUESTORM BALATRO SEED TV', fps: 24 },
-  { id: 99, code: 'CH 99', title: 'VIDEO 1 SOCKET CALIBRATION', fps: 60, isCalibration: true },
+  {
+    id: 99,
+    code: 'CH 99',
+    title: 'VIDEO 1 SOCKET CALIBRATION',
+    fps: 60,
+    isCalibration: true,
+  },
+  ...afterHours,
 ]
 
 interface NewsStory {
@@ -193,8 +207,7 @@ const TELE_PRODUCTS: readonly TeleProduct[] = [
 // Pre- allocated 32x32 RGB pixel scratchpad for CH 32 + News B-roll (zero per-frame allocs)
 const LOWRES_W = 32
 const LOWRES_H = 24
-const lowResCanvas =
-  typeof document !== 'undefined' ? document.createElement('canvas') : null
+const lowResCanvas = typeof document !== 'undefined' ? document.createElement('canvas') : null
 if (lowResCanvas) {
   lowResCanvas.width = LOWRES_W
   lowResCanvas.height = LOWRES_H
@@ -299,7 +312,7 @@ function drawScanlinesAndOsd(
     ctx.fillRect(w - 78, 8, 68, 16)
     ctx.fillStyle = '#fbbf24'
     ctx.font = 'bold 9px monospace'
-    ctx.fillText('MUTED [M]', w - 73, 19)
+    ctx.fillText(ch.id === 43 ? 'MUTED [/]' : 'MUTED [M]', w - 73, 19)
   }
 }
 
@@ -434,13 +447,7 @@ function renderNewsChannel(
   const story = NEWS_STORIES[storyIdx]
   const line = story.lines[beatIdx]
 
-  const mouth = cableAudio.stepDialogue(
-    `news_${storyIdx}_${beatIdx}`,
-    line,
-    'anchor',
-    t,
-    silent,
-  )
+  const mouth = cableAudio.stepDialogue(`news_${storyIdx}_${beatIdx}`, line, 'anchor', t, silent)
 
   // Studio backdrop
   ctx.fillStyle = '#0f172a'
@@ -568,13 +575,7 @@ function renderPuppetTheater(
   const beat = PUPPET_SCRIPT[beatIdx]
 
   const prof: VoiceProfileId = beat.speaker === 'rambutan' ? 'rambutan' : 'bob'
-  const mouth = cableAudio.stepDialogue(
-    `puppet_${beatIdx}`,
-    beat.line,
-    prof,
-    t,
-    silent,
-  )
+  const mouth = cableAudio.stepDialogue(`puppet_${beatIdx}`, beat.line, prof, t, silent)
 
   // Cardboard Theater Backdrop
   ctx.fillStyle = beat.shout ? '#4c0519' : '#1e293b'
@@ -585,7 +586,7 @@ function renderPuppetTheater(
     ctx.strokeStyle = '#fb7185'
     ctx.lineWidth = 2
     for (let i = 0; i < 12; i++) {
-      const y = ((i * 23 + Math.floor(t * 40)) % 180)
+      const y = (i * 23 + Math.floor(t * 40)) % 180
       ctx.beginPath()
       ctx.moveTo(0, y)
       ctx.lineTo(48, y + 6)
@@ -804,9 +805,18 @@ function drawSpinningWireGadget(
     ]
     const p = v.map(([x, y, z]) => proj(x, y, z))
     const edges = [
-      [0, 1], [1, 2], [2, 3], [3, 0],
-      [4, 5], [5, 6], [6, 7], [7, 4],
-      [0, 4], [1, 5], [2, 6], [3, 7],
+      [0, 1],
+      [1, 2],
+      [2, 3],
+      [3, 0],
+      [4, 5],
+      [5, 6],
+      [6, 7],
+      [7, 4],
+      [0, 4],
+      [1, 5],
+      [2, 6],
+      [3, 7],
     ]
     for (const [i, j] of edges) {
       ctx.beginPath()
@@ -831,13 +841,7 @@ function renderTeleShop(
   const prod = TELE_PRODUCTS[prodIdx]
   const line = prod.pitch[beatIdx]
 
-  const mouth = cableAudio.stepDialogue(
-    `tele_${prodIdx}_${beatIdx}`,
-    line,
-    'pitchman',
-    t,
-    silent,
-  )
+  const mouth = cableAudio.stepDialogue(`tele_${prodIdx}_${beatIdx}`, line, 'pitchman', t, silent)
 
   // Gaudy 3:47 AM shopping gradient backdrop
   ctx.fillStyle = '#311042'
@@ -1258,7 +1262,11 @@ const arcadeState = {
   rpgLastAttack: 'THE 1,749-FACE NURSE SMILES AT YOU.',
   lastBallastSec: 0,
   lastCrackCycle: -1,
-  bolts: Array.from({ length: 8 }, (): ArcadeBolt => ({ active: false, x: 0, y: 0 })),
+  bolts: Array.from({ length: 8 }, (): ArcadeBolt => ({
+    active: false,
+    x: 0,
+    y: 0,
+  })),
   targets: Array.from({ length: 7 }, (_, i): ArcadeTarget => ({
     active: true,
     x: 42 + i * 38,
@@ -1438,20 +1446,28 @@ function renderMangosteenConsoleAndArcade(
         if (u < 0.5) {
           // South Cusp -> Outer Equatorial Rim (2:00 / 4:00) -> Upper Heart Lobe Peak (2:47 / 4:47)
           evalCubicBezier(
-            cuspX, cuspY,
-            cx + sgn * R * 0.52, cy + R * 0.86,
-            cx + sgn * R * 1.38, cy + R * 0.14,
-            cx + sgn * R * 1.06, cy - R * 0.74,
+            cuspX,
+            cuspY,
+            cx + sgn * R * 0.52,
+            cy + R * 0.86,
+            cx + sgn * R * 1.38,
+            cy + R * 0.14,
+            cx + sgn * R * 1.06,
+            cy - R * 0.74,
             u * 2,
             out,
           )
         } else {
           // Upper Heart Lobe Peak (2:47 / 4:47) -> High Arch -> Top Heart Cleft (3:47 Rosette!)
           evalCubicBezier(
-            cx + sgn * R * 1.06, cy - R * 0.74,
-            cx + sgn * R * 0.86, cy - R * 1.34,
-            cx + sgn * R * 0.22, cy - R * 1.22,
-            cleftX, cleftY,
+            cx + sgn * R * 1.06,
+            cy - R * 0.74,
+            cx + sgn * R * 0.86,
+            cy - R * 1.34,
+            cx + sgn * R * 0.22,
+            cy - R * 1.22,
+            cleftX,
+            cleftY,
             (u - 0.5) * 2,
             out,
           )
@@ -1670,12 +1686,22 @@ function renderMangosteenConsoleAndArcade(
 }
 
 const LONG_BLIND_CARDS = [
-  { name: 'PERKEO [SOUL]', edition: 'NEGATIVE', jamlHit: true, color: '#f59e0b' },
+  {
+    name: 'PERKEO [SOUL]',
+    edition: 'NEGATIVE',
+    jamlHit: true,
+    color: '#f59e0b',
+  },
   { name: 'BLUEPRINT', edition: 'POLYCHROME', jamlHit: true, color: '#38bdf8' },
   { name: 'BRAINSTORM', edition: 'FOIL', jamlHit: true, color: '#fb7185' },
   { name: 'OOPS! ALL 6s', edition: 'ETERNAL', jamlHit: true, color: '#22c55e' },
   { name: 'LUCKY CAT', edition: 'HOLO', jamlHit: true, color: '#facc15' },
-  { name: 'INVISIBLE JKR', edition: 'GOLD STAKE', jamlHit: false, color: '#a855f7' },
+  {
+    name: 'INVISIBLE JKR',
+    edition: 'GOLD STAKE',
+    jamlHit: false,
+    color: '#a855f7',
+  },
   { name: 'DIET COLA', edition: 'FREE TAG', jamlHit: false, color: '#38bdf8' },
   { name: 'GROS MICHEL', edition: '1 IN 6', jamlHit: false, color: '#eab308' },
 ] as const
@@ -1731,7 +1757,7 @@ function renderLongBlindCartridge(
   // Perspective scrolling yellow centerline dashes
   ctx.fillStyle = '#facc15'
   for (let i = 0; i < 7; i++) {
-    const u = (((i / 7) + (arcadeState.highwayZ * 0.025)) % 1)
+    const u = (i / 7 + arcadeState.highwayZ * 0.025) % 1
     const p = u * u
     const y = 96 + p * (h - 96)
     const dh = Math.max(2, p * 18)
@@ -2031,7 +2057,7 @@ function renderPendulumWaveChannel(
     const scale = 1.0 - depth * 0.58
     const pivotX = 160
     const pivotY = 28 + depth * 22
-    const stringLen = (132 - depth * 56)
+    const stringLen = 132 - depth * 56
     const freq = N0 + n
     const theta = 0.62 * Math.cos(Math.PI * 2 * freq * u)
     const bobX = pivotX + Math.sin(theta) * stringLen * 1.15
@@ -2187,6 +2213,7 @@ function renderStrangeTimeFruitsChannel(
   t: number,
   silent: boolean,
 ): void {
+  if (renderDiner(ctx, t, silent)) return
   const model = ant47Runtime.getModel()
   const out = ant47Runtime.renderBroadcastBreakfast(t, 3.2, 1.2)
 
@@ -2335,8 +2362,8 @@ function renderStrangeTimeFruitsChannel(
     ctx.fillStyle = '#a3e635'
     ctx.font = 'bold 7px monospace'
     const modeTag = ant47Runtime.getMorphState().pinned
-      ? 'PINNED  |  A/D:BROWSE 47  SPACE:AUTO-MORPH'
-      : 'AUTO-MORPHING 47 BREAKFASTS | A/D:PICK PLATE'
+      ? 'A/D:PICK  SPACE:AUTO  ENTER:TALK  ESC:EAT TV'
+      : 'AUTO-MORPH  A/D:PICK  ENTER:TALK  ESC:EAT TV'
     ctx.fillText(modeTag, 15, 223)
   } else {
     // Loading state while fetching /ant-47.weights.json
@@ -2350,6 +2377,140 @@ function renderStrangeTimeFruitsChannel(
   }
 }
 
+// ----------------------------------------------------------------------------
+// CH 42: FOOD YUM TV — 1-Pixel Random RGB Inference Telephone Loop
+// Samples 1 random pixel from the current 32x24 ant-47 frame, maps its RGB
+// to one of the 47 breakfasts, warps ant-47 toward it, and shouts the guess!
+// ----------------------------------------------------------------------------
+const foodYumState = {
+  lastStepBucket: -1,
+  pxX: 16,
+  pxY: 12,
+  r: 180,
+  g: 120,
+  b: 90,
+  currentIdx: 7,
+  prevIdx: 0,
+  chain: ['LYCHEE PARFAIT', 'MANGOSTEEN', 'WAFFLE', 'CROISSANT'] as string[],
+}
+
+function renderFoodYumTelephoneChannel(
+  ctx: CanvasRenderingContext2D,
+  w: number,
+  h: number,
+  t: number,
+  _inStatic: boolean,
+): void {
+  ant47Runtime.ensureLoaded()
+
+  ctx.fillStyle = '#0b0816'
+  ctx.fillRect(0, 0, w, h)
+
+  // Header
+  ctx.fillStyle = '#18102b'
+  ctx.fillRect(0, 0, w, 24)
+  ctx.fillStyle = '#ff6b9d'
+  ctx.font = 'bold 10px monospace'
+  ctx.fillText('FOOD YUM TV // 1-PX INFERENCE TELEPHONE', 10, 15)
+
+  const bucket = Math.floor(t / 1.35)
+  const model = ant47Runtime.getModel()
+  if (model && bucket !== foodYumState.lastStepBucket) {
+    foodYumState.lastStepBucket = bucket
+    ant47Runtime.encodePromptIntoZ(model.breakfasts[foodYumState.currentIdx].name)
+    ant47Runtime.decodeCurrentZToCanvas(false)
+    const pixels = ant47Runtime.getPixelView()
+    const rx = (bucket * 13 + Math.floor(t * 7)) % 32
+    const ry = (bucket * 7 + Math.floor(t * 11)) % 24
+    foodYumState.pxX = rx
+    foodYumState.pxY = ry
+    if (pixels) {
+      const offset = (ry * ANT47_W + rx) * 4
+      foodYumState.r = pixels[offset]
+      foodYumState.g = pixels[offset + 1]
+      foodYumState.b = pixels[offset + 2]
+    }
+    const nextIdx = (foodYumState.r * 3 + foodYumState.g * 5 + foodYumState.b * 7 + bucket) % 47
+    foodYumState.prevIdx = foodYumState.currentIdx
+    foodYumState.currentIdx = nextIdx
+    const entry = model.breakfasts[nextIdx]
+    const shortName = (entry?.name ?? `PLATE #${nextIdx + 1}`).slice(0, 18)
+    foodYumState.chain.push(shortName)
+    if (foodYumState.chain.length > 4) foodYumState.chain.shift()
+  }
+
+  const vx = 14
+  const vy = 32
+  const vw = 160
+  const vh = 120
+
+  const prompt = model?.breakfasts[foodYumState.currentIdx].name ?? 'DIALING...'
+  const plate = ant47Runtime.renderPrompt(prompt, t)
+  if (plate) {
+    ctx.imageSmoothingEnabled = false
+    ctx.drawImage(plate, vx, vy, vw, vh)
+    ctx.strokeStyle = '#ff6b9d'
+    ctx.lineWidth = 2
+    ctx.strokeRect(vx, vy, vw, vh)
+
+    // Highlight the 1 sampled pixel
+    const sx = vx + (foodYumState.pxX / 32) * vw
+    const sy = vy + (foodYumState.pxY / 24) * vh
+    ctx.strokeStyle = '#fde047'
+    ctx.lineWidth = 1.5
+    ctx.strokeRect(sx - 2, sy - 2, vw / 32 + 4, vh / 24 + 4)
+  }
+
+  // Right telemetry: 1-bit/RGB pixel readout + telephone chain
+  const rx = 184
+  ctx.fillStyle = '#141126'
+  ctx.fillRect(rx, vy, 124, vh)
+  ctx.strokeStyle = '#334155'
+  ctx.lineWidth = 1
+  ctx.strokeRect(rx, vy, 124, vh)
+
+  ctx.fillStyle = '#fde047'
+  ctx.font = 'bold 8px monospace'
+  ctx.fillText(`1-PX (${foodYumState.pxX},${foodYumState.pxY})`, rx + 6, vy + 14)
+
+  ctx.fillStyle = `rgb(${foodYumState.r},${foodYumState.g},${foodYumState.b})`
+  ctx.fillRect(rx + 6, vy + 20, 16, 16)
+  ctx.strokeStyle = '#ffffff'
+  ctx.strokeRect(rx + 6, vy + 20, 16, 16)
+
+  ctx.fillStyle = '#e2e8f0'
+  ctx.font = '7px monospace'
+  ctx.fillText(`R:${foodYumState.r} G:${foodYumState.g}`, rx + 28, vy + 27)
+  ctx.fillText(`B:${foodYumState.b} -> #${foodYumState.currentIdx + 1}`, rx + 28, vy + 36)
+
+  ctx.fillStyle = '#38bdf8'
+  ctx.font = 'bold 8px monospace'
+  ctx.fillText('TELEPHONE GUESS:', rx + 6, vy + 52)
+  for (let i = 0; i < foodYumState.chain.length; i++) {
+    ctx.fillStyle = i === foodYumState.chain.length - 1 ? '#fde047' : '#94a3b8'
+    ctx.font = i === foodYumState.chain.length - 1 ? 'bold 7.5px monospace' : '7px monospace'
+    ctx.fillText(
+      `${i === foodYumState.chain.length - 1 ? '> ' : '  '}${foodYumState.chain[i]}`,
+      rx + 6,
+      vy + 64 + i * 13,
+    )
+  }
+
+  // Bottom banner
+  ctx.fillStyle = '#18102b'
+  ctx.fillRect(14, 162, w - 28, 64)
+  ctx.strokeStyle = '#ff6b9d'
+  ctx.strokeRect(14, 162, w - 28, 64)
+  ctx.fillStyle = '#fde047'
+  ctx.font = 'bold 9px monospace'
+  ctx.fillText(`"${prompt.slice(0, 34)}?"`, 22, 182)
+  ctx.fillStyle = '#cbd5e1'
+  ctx.font = '8px monospace'
+  ctx.fillText('1-PIXEL RGB -> HASH -> ANT-47 AUTO-WARP LOOP', 22, 200)
+  ctx.fillStyle = '#94a3b8'
+  ctx.fillText('CH 43: MAKE YOUR BREAKFAST TALK', 22, 215)
+}
+
 export function renderCableBroadcastFrame(
   ctx: CanvasRenderingContext2D,
   w: number,
@@ -2360,7 +2521,9 @@ export function renderCableBroadcastFrame(
   osdTimerSec: number,
 ): void {
   const inStatic = staticTimerSec > 0.04
-  if (channel.id === 0) {
+  if (channel.bits) {
+    broadcast(ctx, channel.id, broadcastTimeSec)
+  } else if (channel.id === 0) {
     renderMangosteenConsoleAndArcade(ctx, w, h, broadcastTimeSec)
   } else if (channel.id === 4) {
     renderNewsChannel(ctx, w, h, broadcastTimeSec, inStatic)
@@ -2376,6 +2539,10 @@ export function renderCableBroadcastFrame(
     renderStarvedVaeChannel(ctx, w, h, broadcastTimeSec, inStatic)
   } else if (channel.id === 41) {
     renderStrangeTimeFruitsChannel(ctx, w, h, broadcastTimeSec, inStatic)
+  } else if (channel.id === 42) {
+    renderFoodYumTelephoneChannel(ctx, w, h, broadcastTimeSec, inStatic)
+  } else if (channel.id === 43) {
+    renderAnt47Studio(ctx, broadcastTimeSec, inStatic)
   } else if (channel.id === 66) {
     renderWard3amPsxRpg(ctx, w, h, broadcastTimeSec, 1 / 15, false)
   } else if (channel.id === 77) {
@@ -2388,5 +2555,8 @@ export function renderCableBroadcastFrame(
     drawStaticBurst(ctx, w, h, Math.min(1, staticTimerSec / 0.11))
   }
 
-  drawScanlinesAndOsd(ctx, w, h, channel, osdTimerSec, cableAudio.isEnabled())
+  ctx.save()
+  ctx.scale(w / 320, h / 240)
+  drawScanlinesAndOsd(ctx, 320, 240, channel, osdTimerSec, cableAudio.isEnabled())
+  ctx.restore()
 }
