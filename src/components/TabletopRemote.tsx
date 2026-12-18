@@ -1,4 +1,4 @@
-// Low-poly [1, 1, 1] SI Dreamcast++ cyan tabletop TV remote seated on y = 0.000m
+// Low-poly [1, 1, 1] SI cyan tabletop TV remote seated on y = 0.000m
 // Right of the TV: floating button caps plunge 1.5 mm into continuous top deck,
 // trigger 55-bone character finger-poke IK, and depress -3.5 mm with zero-alloc spring return.
 

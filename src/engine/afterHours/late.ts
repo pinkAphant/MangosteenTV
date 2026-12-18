@@ -15,13 +15,12 @@ import {
   say,
   push,
   pop,
-  camera,
   milk,
   ink,
   gold,
   rose,
   mint,
-} from './ink'
+} from './ink.ts'
 export function fold(t: number, b: number) {
   bg('#e6ddc8')
   box('#b8ae9a', 29, 38, 262, 166)
@@ -82,7 +81,7 @@ export function disk(t: number, b: number) {
     box(i < wrap(f(t * 1.3), 21) ? mint : '#36374b', x, 184, 11, 8)
   }
   txt('DEFRAGMENTING C: / HEARTS.DAT', 160, 17, 12, mint)
-  txt(Math.min(100, f(t * 2) % 101) + '% COMPLETE', 160, 205, 11, milk)
+  txt(Math.min(100, f(t * 2) % 101) + '% COMPLETE', 160, 199, 11, milk)
   say(
     [
       'Moving three blocks for one file.',
@@ -177,9 +176,10 @@ export function spoon(t: number, b: number) {
   oval('#9ae3ed', 7, -30, 3)
   pop()
   box('#202333', 14, 12, 136, 30)
-  txt('CURSED ROADSHOW', 82, 27, 11, gold, 1)
-  txt('1997 PLASTIC SPOON', 157, 201, 11, milk)
-  txt('$4,200,000', 245, 27, 16, '#ffe779', 1)
+  txt('HAUNTED LOTS', 82, 27, 11, gold, 1)
+  txt('1997 PLASTIC SPOON', 157, 190, 11, milk)
+  box('#202333', 157, 12, 80, 30)
+  txt('$4,200,000', 197, 27, 13, '#ffe779', 1)
   say(
     [
       'The dots are individually haunted.',
@@ -208,16 +208,16 @@ export function paint(t: number, b: number) {
     oval('#f4ecda', x + 15, 76 + 12 * s(t * 0.3 + i), 20, 7)
     oval('#f4ecda', x + 36, 75 + 12 * s(t * 0.3 + i), 12, 5)
   }
-  txt('HAPPY LITTLE POLYGONS', 160, 21, 14, ink, 2)
-  txt('voice bar:  ▂▅▃▆▂▁▃', 160, 213, 10, milk)
+  txt('WET PAINT FORECAST', 160, 21, 14, ink, 2)
+  txt('voice bar:  ▂▅▃▆▂▁▃', 160, 194, 10, milk)
   for (let i = 0; i < 9; i++)
     star(i % 2 ? '#fff2cf' : '#f3cc5b', 25 + i * 35, 150 + hash(i) * 61, 2 + hash(i + 2) * 3, 5)
   say(
     [
-      'Let us give that mountain a friend.',
-      'A happy little vertex goes right here.',
-      'The cloud is doing its very best.',
-      'There are no mistakes, only extra faces.',
+      'I painted two mountains this morning.',
+      'By noon they had made their own weather.',
+      'That cloud is heading for my lunch.',
+      'The sandwich will need a small umbrella.',
     ],
     t,
     'bob',
@@ -239,11 +239,11 @@ export function quiz(t: number, b: number, id: number) {
   txt('HEX $' + value.toString(16).toUpperCase().padStart(2, '0'), 160, 142, 17, '#ffdc54', 1)
   for (let i = 0; i < 2; i++) {
     const x = 90 + i * 140
-    box(i === f(t / 2) % 2 ? rose : '#443d67', x - 39, 167, 78, 26)
-    txt(i === 0 ? 'BUZZ A' : 'BUZZ B', x, 180, 10, milk)
+    box(i === f(t / 2) % 2 ? rose : '#443d67', x - 39, 157, 78, 24)
+    txt(i === 0 ? 'BUZZ A' : 'BUZZ B', x, 169, 10, milk)
   }
   if (f(t * 2) % 2 === 0)
-    txt(['A', 'B'][f(t / 2) % 2] + '!  THE BYTE IS ' + value, 160, 222, 11, mint)
+    txt(['A', 'B'][f(t / 2) % 2] + '!  THE BYTE IS ' + value, 160, 195, 11, mint)
   say(
     [
       'Contestant A is a calculator.',
@@ -338,8 +338,8 @@ export function metro(t: number, b: number) {
   }
   const x = wrap(t * 27, 278) + 21
   oval('#342e47', x, 57 + 18 * s(t * 3), 7, 5)
-  box('#25263b', 13, 218, 294, 15)
-  txt('SERVICE ALERT: BANANA LINE HAS SPLIT', 160, 226, 9, rose, 1)
+  box('#25263b', 13, 189, 294, 15)
+  txt('SERVICE ALERT: BANANA LINE HAS SPLIT', 160, 197, 9, rose, 1)
   say(
     [
       'Transfer at Guacamole Junction.',
@@ -389,7 +389,7 @@ export function fire(t: number, b: number) {
   }
   box('#2e3037', 73, 182, 174, 14)
   txt('MANGOSTEEN • YULE 24/7', 160, 13, 11, mint, 1)
-  txt('VOLUME: COZY', 160, 214, 10, '#f8c876')
+  txt('VOLUME: COZY', 160, 189, 10, '#f8c876')
   say(
     [
       'The log has excellent posture.',

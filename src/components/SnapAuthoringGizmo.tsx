@@ -4,12 +4,14 @@ import { useFrame, useThree, type ThreeEvent } from '@react-three/fiber'
 import type { Signal } from '@preact/signals-core'
 import type { ScreenPlacement } from '../types/screenSchema'
 
-// ~3.5 - 4.5 CSS pixels snap threshold to lock onto a triangle vertex corner
-const CORNER_SNAP_PX = 4.5
+// Limit magnetic snapping to a few CSS pixels regardless of zoom.
+const CORNER_SNAP_PX = 6
+const EDGE_SNAP_PX = 4
 
 export interface SnapState {
   visible: boolean
   isCorner: boolean
+  isEdge: boolean
   point: THREE.Vector3
   normal: THREE.Vector3
   triA: THREE.Vector3
@@ -117,13 +119,19 @@ export function computeTriangleSnap(
     }
   }
 
+  _proj.copy(_bestEdgePt).project(camera)
+  const edgePx = Math.hypot(
+    (_proj.x - e.pointer.x) * viewportW / 2,
+    (_proj.y - e.pointer.y) * viewportH / 2,
+  )
   out.visible = true
+  out.isEdge = edgePx <= EDGE_SNAP_PX
   if (bestCornerDistPx <= CORNER_SNAP_PX && bestCornerIdx >= 0) {
     out.isCorner = true
     out.point.copy(corners[bestCornerIdx])
   } else {
     out.isCorner = false
-    out.point.copy(_bestEdgePt)
+    out.point.copy(out.isEdge ? _bestEdgePt : e.point)
   }
 
   return true
@@ -217,7 +225,14 @@ export function SnapAuthoringGizmo({
 
   // Global window pointerup listener so releasing outside the mesh always commits cleanly
   useEffect(() => {
-    if (!active) return
+    const cancel = () => {
+      dragRef.current.active = false
+      snapRef.current.visible = false
+    }
+    if (!active) {
+      cancel()
+      return
+    }
 
     const handleWindowPointerMove = () => {
       const drag = dragRef.current
@@ -268,9 +283,13 @@ export function SnapAuthoringGizmo({
 
     window.addEventListener('pointermove', handleWindowPointerMove)
     window.addEventListener('pointerup', handleWindowPointerUp)
+    window.addEventListener('pointercancel', cancel)
+    window.addEventListener('blur', cancel)
     return () => {
       window.removeEventListener('pointermove', handleWindowPointerMove)
       window.removeEventListener('pointerup', handleWindowPointerUp)
+      window.removeEventListener('pointercancel', cancel)
+      window.removeEventListener('blur', cancel)
     }
   }, [active, camera, dragRef, hudStatus, onCommitScreen, pointer, raycaster, snapRef])
 
@@ -318,7 +337,7 @@ export function SnapAuthoringGizmo({
 
       // Update hovered triangle outline + active edge highlight
       triOutlineLine.visible = true
-      activeEdgeLine.visible = true
+      activeEdgeLine.visible = snap.isEdge
 
       const tArr = triGeo.attributes.position.array as Float32Array
       const offX = snap.normal.x * 0.0004

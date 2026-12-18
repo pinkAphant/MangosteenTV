@@ -2,7 +2,7 @@ import { useEffect, useMemo, useRef } from 'react'
 import * as THREE from 'three'
 import { createPortal, useFrame } from '@react-three/fiber'
 import { Container, Text } from '@react-three/uikit'
-import { signal } from '@preact/signals-core'
+import { batch, signal } from '@preact/signals-core'
 import type { ScreenPlacement } from '../engine/displayCadCompiler'
 import type { CableChannelSpec } from '../engine/interdimensionalCable'
 import { cableAudio } from '../engine/cableAudio'
@@ -46,7 +46,7 @@ const ROUNDS: readonly RoundSpec[] = [
   },
   {
     ball: 'crt',
-    label: 'BALL: TRISOTRON 32-INCH',
+    label: 'BALL: 32-INCH TV',
     outcome: 'TURKEY!!',
     bannerColor: '#00f5d4',
     gutterSign: 0,
@@ -202,8 +202,8 @@ export function BowlingStrikeChannel({
 
   const virtualCam = useMemo(() => {
     const cam = new THREE.PerspectiveCamera(50, FBO_W / FBO_H, 0.05, 40)
-    cam.position.set(0.6, 0.85, 3.6)
-    cam.lookAt(0, 0.25, -4.5)
+    cam.position.set(0, 1.35, 2.8)
+    cam.lookAt(0, 0.25, -1.1)
     return cam
   }, [])
 
@@ -257,9 +257,11 @@ export function BowlingStrikeChannel({
     if (s.lastRoundIdx !== roundIdx) {
       s.lastRoundIdx = roundIdx
       s.impactFired = false
-      roundSig.value = spec.label
-      bannerTextSig.value = ''
-      bannerVisibleSig.value = 0
+      batch(() => {
+        roundSig.value = spec.label
+        bannerTextSig.value = ''
+        bannerVisibleSig.value = 0
+      })
 
       for (let i = 0; i < 10; i++) {
         const pin = pinRefs.current[i]
@@ -310,9 +312,11 @@ export function BowlingStrikeChannel({
     // Impact trigger
     if (t >= IMPACT_T && !s.impactFired) {
       s.impactFired = true
-      bannerTextSig.value = spec.outcome
-      bannerColorSig.value = spec.bannerColor
-      bannerVisibleSig.value = 1
+      batch(() => {
+        bannerTextSig.value = spec.outcome
+        bannerColorSig.value = spec.bannerColor
+        bannerVisibleSig.value = 1
+      })
 
       if (cableAudio.isEnabled()) {
         if (spec.gutterSign !== 0) {
@@ -342,26 +346,6 @@ export function BowlingStrikeChannel({
       }
     }
 
-    // Y2K LightWave camera choreography
-    if (t < IMPACT_T) {
-      const p = t / IMPACT_T
-      virtualCam.position.set(
-        Math.sin(p * Math.PI) * 0.85,
-        0.72 - p * 0.28,
-        3.5 - p * 5.4,
-      )
-      virtualCam.lookAt(0, 0.24, -5.6)
-    } else {
-      const post = (t - IMPACT_T) / (ROUND_SEC - IMPACT_T)
-      const angle = post * Math.PI * 0.9
-      virtualCam.position.set(
-        Math.sin(angle) * 2.1,
-        0.55 + post * 1.15,
-        -4.2 + Math.cos(angle) * 1.8,
-      )
-      virtualCam.lookAt(0, 0.3, -5.8)
-    }
-
     // Pulse neon lane rails
     if (neonStripRef.current) {
       const hue = ((s.elapsed * 0.22) % 1 + 1) % 1
@@ -370,7 +354,7 @@ export function BowlingStrikeChannel({
 
     speakerSig.value = cableAudio.isEnabled() ? 'SPK ON' : 'MUTED'
 
-    // Render virtual 3D scene into 320x240 NearestFilter FBO
+    // Keep the lane fixed as the ball approaches and the pins fall.
     const prevTarget = state.gl.getRenderTarget()
     state.gl.setRenderTarget(fbo)
     state.gl.clear()
@@ -382,7 +366,7 @@ export function BowlingStrikeChannel({
 
   return (
     <group>
-      {/* Offscreen 3D Y2K Bowling Alley Scene rendered into 320x240 FBO */}
+      {/* Offscreen 3D Y2K Bowling Alley Scene rendered into 640x480 FBO */}
       {createPortal(
         <>
           <ambientLight intensity={0.75} color="#b8c4ff" />

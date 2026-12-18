@@ -1,3 +1,4 @@
+import { RAMBUTAN_BOOT_DURATION_SEC, renderRambutanBoot } from './rambutanBoot'
 // Zero-allocation 320x240 RGB565-aesthetic Interdimensional Cable renderer.
 // Steps strictly on each channel's target broadcast clock (24 FPS news/infomercial,
 // 12 FPS cartoon-on-twos puppet theater, 15 FPS 32x32 starved-VAE UHF fever dream)
@@ -5,6 +6,9 @@
 
 import { renderDiner } from './ant47Diner'
 import { renderAnt47Studio } from './ant47Studio'
+import type { RainHarp } from './cradle/harp'
+import { renderCradle } from './cradle/art'
+import type { ChannelTuning } from './afterHours/tuning'
 import { afterHours, broadcast } from './afterHours'
 import { cableAudio, type VoiceProfileId } from './cableAudio'
 import { ANT47_H, ANT47_W, ant47Runtime } from './ant47Model'
@@ -16,10 +20,11 @@ export interface CableChannelSpec {
   title: string
   fps: number
   width?: number
-  bits?: number
+  tuning?: ChannelTuning
   label?: string
   isCalibration?: boolean
   isFbo3d?: boolean
+  isPuppet3d?: boolean
 }
 
 export type ConsoleCartridgeId = 'bonk-blaster' | 'long-blind' | 'ward-3am-rpg'
@@ -29,15 +34,15 @@ export const CONSOLE_CARTRIDGES: readonly {
   title: string
 }[] = [
   { id: 'bonk-blaster', title: '3:47 BONK BLASTER' },
-  { id: 'long-blind', title: 'THE LONG BLIND (ANTE 1)' },
-  { id: 'ward-3am-rpg', title: 'WARD 3AM PSX++ JRPG' },
+  { id: 'long-blind', title: 'THE JAM EXPRESS' },
+  { id: 'ward-3am-rpg', title: 'NIGHT SHIFT RPG' },
 ]
 
 export const CABLE_CHANNELS: readonly CableChannelSpec[] = [
-  { id: 0, code: 'AV-DC', title: 'MANGOSTEEN-128 CONSOLE + ARCADE', fps: 60 },
-  { id: 4, code: 'CH 04', title: 'DIM-447 POWERPOINT NEWS', fps: 24 },
+  { id: 0, code: 'RF GAME', title: 'RambutanOS', fps: 60 },
+  { id: 4, code: 'CH 04', title: 'DIM-447 SLIDE SHOW NEWS', fps: 24 },
   { id: 6, code: 'CH 06', title: 'SKY-SLEAZE CHOPPER CAR CHASE', fps: 30 },
-  { id: 9, code: 'CH 09', title: 'CLOD THE CAREFAKER SHOW', fps: 12 },
+  { id: 9, code: 'CH 09', title: 'THE TOAST OFFICE', fps: 12 },
   {
     id: 10,
     code: 'CH 10',
@@ -45,15 +50,18 @@ export const CABLE_CHANNELS: readonly CableChannelSpec[] = [
     fps: 24,
     isFbo3d: true,
   },
-  { id: 14, code: 'CH 14', title: 'KOLMOGOROV PUPPET THEATER', fps: 12 },
+  { id: 14, code: 'CH 14', title: 'THE FRUIT BOWL PLAYERS', fps: 12 },
   { id: 24, code: 'CH 24', title: '3:47 MACH PENDULUM WAVE', fps: 24 },
   { id: 32, code: 'CH 32', title: '32x32 LATENT SOUP UHF', fps: 15 },
   { id: 41, code: 'CH 41', title: 'ANT-47 EATS TV', fps: 24 },
   { id: 42, code: 'CH 42', title: 'FOOD YUM TV: 1-PX TELEPHONE', fps: 24 },
   { id: 43, code: 'CH 43', title: 'ANT-47: PROMPT STUDIO', fps: 24 },
-  { id: 47, code: 'CH 47', title: '3:47 AM KOLMO TELE-SHOP', fps: 24 },
-  { id: 66, code: 'CH 66', title: 'WARD 3AM LIMINAL PSX++', fps: 15 },
-  { id: 77, code: 'CH 77', title: 'BLUESTORM BALATRO SEED TV', fps: 24 },
+  { id: 44, code: 'CH 44', title: "CAT'S CRADLE FM", fps: 30 },
+  { id: 45, code: 'CH 45', title: 'PUPPET TV 480p', fps: 24, isPuppet3d: true },
+  { id: 46, code: 'CH 46', title: 'VOICE LAB: TOUCH THE GLASS', fps: 24, isPuppet3d: true },
+  { id: 47, code: 'CH 47', title: '3:47 AM WINDOW SHOPPING', fps: 24 },
+  { id: 66, code: 'CH 66', title: 'TOAST OFFICE NIGHT SHIFT', fps: 15 },
+  { id: 77, code: 'CH 77', title: 'PEAR COURT', fps: 24 },
   {
     id: 99,
     code: 'CH 99',
@@ -99,13 +107,13 @@ const NEWS_STORIES: readonly NewsStory[] = [
     lines: [
       'BREAKING FINANCIAL NEWS FROM DIMENSION FOUR FORTY SEVEN!',
       'A HORSESHOE CRAB JUST CUT OUR VIDEO BUDGET BY ONE HUNDRED THOUSAND DOLLARS!',
-      'EXPERTS SAY HIS SHELL IS WATERPROOF AND KHRONOS VALID.',
+      'HE HAS ALREADY MOVED THE RAINY DAY FUND INTO A TIDE POOL.',
     ],
     bRollHue: 172,
   },
   {
     headline: 'WEATHER: HIGH CHANCE OF PUDDLE GOO NEAR 3AM',
-    slideTitle: 'LAKITU DOPPLER RADAR',
+    slideTitle: 'ROOFTOP WEATHER DESK',
     bullets: [
       '1. AVOID CHARTREUSE CLIPBOARD DRIFT',
       '2. HEEL-FLIP OFF 4AM STRAIGHT TO 4:47',
@@ -114,7 +122,7 @@ const NEWS_STORIES: readonly NewsStory[] = [
     lines: [
       'LOOKING AT TONIGHTS ATTRACTOR DOPPLER RADAR!',
       'HEAVY CLIPBOARD SLUDGE REPORTED DOWN AT THREE A M.',
-      'TAKE THE LAKITU FISHING ROD LIFT UP TO THREE FORTY SEVEN!',
+      'THE FORECAST IS STUCK TO THE BOTTOM OF MY SHOE.',
     ],
     bRollHue: 292,
   },
@@ -131,7 +139,7 @@ const PUPPET_SCRIPT: readonly PuppetBeat[] = [
   {
     speaker: 'bob',
     camera: 'wide',
-    line: 'excuse me maam i added fourteen motion safety wrappers to your toaster.',
+    line: 'I gave the toaster wheels. It kept missing the bus.',
   },
   {
     speaker: 'rambutan',
@@ -142,23 +150,23 @@ const PUPPET_SCRIPT: readonly PuppetBeat[] = [
   {
     speaker: 'bob',
     camera: 'close_right',
-    line: 'it probably depends. have you considered pasting the bread again?',
+    line: 'It wants to see the world before it settles down.',
   },
   {
     speaker: 'rambutan',
     camera: 'close_left',
-    line: 'BEHOLD! INTEGER MILLIMETERS! ZERO Z FIGHT! BONK!',
+    line: 'IT JUST SENT ME A POSTCARD FROM THE BREAKFAST TABLE!',
     shout: true,
   },
   {
     speaker: 'bob',
     camera: 'wide',
-    line: 'oh dear my clipboard just snapped to unit scale.',
+    line: 'Is there a return address?',
   },
   {
     speaker: 'rambutan',
     camera: 'wide',
-    line: 'NEXT ON KOLMOGOROV CARTOONS: WE LAUNCH THE CLIPBOARD INTO THE SUN!',
+    line: 'YES. THE OTHER END OF THE BREAKFAST TABLE.',
     shout: true,
   },
 ]
@@ -168,39 +176,39 @@ interface TeleProduct {
   price: string
   sub: string
   pitch: readonly [string, string]
-  kind: 'waterbear' | 'spatula' | 'trisotron'
+  kind: 'waterbear' | 'spatula' | 'pocket-tv'
 }
 
 const TELE_PRODUCTS: readonly TeleProduct[] = [
   {
     name: 'POCKET WATERBEAR 9000',
     price: '$19.99',
-    sub: 'SURVIVES VACUUM + BAD RLHF',
+    sub: 'EIGHT FEET. NO SHOES INCLUDED.',
     pitch: [
-      'TIRED OF SOGGY SYCOPHANTS MELTING YOUR FRAME BUDGET?!',
-      'CALL NOW AND GET TWO ARMORED TARDIGRADES FOR NINETEEN NINETY NINE!',
+      'OUR WATER BEAR COMES WITH A LEASH.',
+      'WE LOST THE LEASH. IT WAS VERY SMALL.',
     ],
     kind: 'waterbear',
   },
   {
-    name: 'ZERO-ALLOC TITANIUM SPATULA',
+    name: 'THE ORBITAL SPATULA',
     price: '$14.47',
-    sub: '0 HEAP BYTES PER PANCAKE FLIP',
+    sub: 'CEILING SCRAPER INCLUDED',
     pitch: [
-      'IT FLIPS EGGS AT ONE HUNDRED TWENTY HERTZ WITH ZERO GARBAGE COLLECTION!',
-      'OPERATORS ARE STANDING BY AT ONE EIGHT HUNDRED MANGOSTEEN!',
+      'I FLIPPED ONE PANCAKE LAST TUESDAY.',
+      'WE EXPECT IT BACK THIS AFTERNOON.',
     ],
     kind: 'spatula',
   },
   {
-    name: 'MINI TRISOTRON CUBE',
+    name: 'POCKET TELEVISION',
     price: '$31.41',
-    sub: '461 TRIS OF PURE DREAMCAST GLORY',
+    sub: 'ACTUAL SIZE MAY BE SMALLER',
     pitch: [
-      'WHY PAY SIX HUNDRED THOUSAND A MONTH FOR BLURRY CLOUD SOUP?!',
-      'PLUG IN THE TRISOTRON MINI AND SURF FORTY SEVEN DIMENSIONS FREE!',
+      'IT GETS EVERY CHANNEL IN THE WORLD.',
+      'THEY ARE ALL SHOWING THIS COMMERCIAL.',
     ],
-    kind: 'trisotron',
+    kind: 'pocket-tv',
   },
 ]
 
@@ -218,8 +226,8 @@ const lowResImg = lowResCtx ? lowResCtx.createImageData(LOWRES_W, LOWRES_H) : nu
 function fillStarvedVaeBuffer(t: number, hueSeed: number, cursedMode: boolean): void {
   if (!lowResCtx || !lowResImg) return
   const d = lowResImg.data
-  const cx = 16 + Math.sin(t * 1.7) * 6
-  const cy = 12 + Math.cos(t * 1.3) * 4
+  const cx = 16
+  const cy = 12
 
   for (let y = 0; y < LOWRES_H; y++) {
     for (let x = 0; x < LOWRES_W; x++) {
@@ -304,10 +312,10 @@ function drawScanlinesAndOsd(
     ctx.fillText(`${ch.code}  ${ch.fps}FPS`, 16, 22)
     ctx.font = '9px monospace'
     ctx.fillStyle = '#bbf7d0'
-    ctx.fillText(ch.title.slice(0, 24), 16, 32)
+    ctx.fillText(ch.title, 16, 32, 166)
   }
 
-  if (!audioOn) {
+  if (!audioOn && osdTimer > 0) {
     ctx.fillStyle = 'rgba(15, 23, 42, 0.82)'
     ctx.fillRect(w - 78, 8, 68, 16)
     ctx.fillStyle = '#fbbf24'
@@ -434,6 +442,33 @@ function drawCutoutHead(
   ctx.restore()
 }
 
+// Balance long lines at a word boundary. Keep every word, even when a
+// single token needs the canvas width limit to fit the 8 px monospace face.
+function drawCaption(
+  ctx: CanvasRenderingContext2D,
+  text: string,
+  x: number,
+  y: number,
+  leading: number,
+  columns = 52,
+) {
+  const width = columns * 5
+  if (text.length <= columns) {
+    ctx.fillText(text, x, y, width)
+    return
+  }
+  const middle = Math.floor(text.length / 2)
+  const before = text.lastIndexOf(' ', middle)
+  const after = text.indexOf(' ', middle)
+  const split = before < 0 || (after >= 0 && after - middle < middle - before) ? after : before
+  if (split < 0) {
+    ctx.fillText(text, x, y, width)
+    return
+  }
+  ctx.fillText(text.slice(0, split), x, y, width)
+  ctx.fillText(text.slice(split + 1), x, y + leading, width)
+}
+
 function renderNewsChannel(
   ctx: CanvasRenderingContext2D,
   w: number,
@@ -441,9 +476,9 @@ function renderNewsChannel(
   t: number,
   silent: boolean,
 ): void {
-  const storyIdx = Math.floor(t / 13.5) % NEWS_STORIES.length
-  const localT = t % 13.5
-  const beatIdx = Math.min(2, Math.floor(localT / 4.5))
+  const slot = cableAudio.dialogueBeat(t, 4.5, silent)
+  const storyIdx = Math.floor(slot / 3) % NEWS_STORIES.length
+  const beatIdx = slot % 3
   const story = NEWS_STORIES[storyIdx]
   const line = story.lines[beatIdx]
 
@@ -462,7 +497,7 @@ function renderNewsChannel(
     ctx.stroke()
   }
 
-  // PowerPoint Slide Board on Right (x: 132..310, y: 14..148)
+  // Slide board on Right (x: 132..310, y: 14..148)
   ctx.fillStyle = '#f8fafc'
   ctx.fillRect(130, 14, 180, 132)
   ctx.fillStyle = '#1d4ed8'
@@ -495,14 +530,14 @@ function renderNewsChannel(
     }
   }
 
-  // PowerPoint Bullets wiping in one per beat!
+  // Bullets wiping in one per beat!
   ctx.fillStyle = '#0f172a'
   ctx.font = 'bold 8px monospace'
   for (let i = 0; i <= beatIdx; i++) {
     const b = story.bullets[i]
     const y = 98 + i * 15
     ctx.fillStyle = i === beatIdx ? '#b91c1c' : '#1e293b'
-    ctx.fillText(b.slice(0, 28), 136, y)
+    ctx.fillText(b, 136, y, 168)
   }
 
   // Anchor torso + tie + pointer stick
@@ -513,7 +548,7 @@ function renderNewsChannel(
   ctx.fillStyle = '#ef4444'
   ctx.fillRect(61, 120, 6, 28)
 
-  // Wooden pointer stick smacking the PowerPoint slide on beats
+  // Wooden pointer stick smacking the slide on beats
   const stickAngle = -0.35 + Math.sin(t * 9) * 0.22 * mouth
   ctx.save()
   ctx.translate(92, 132)
@@ -538,10 +573,7 @@ function renderNewsChannel(
   ctx.fillRect(6, 178, w - 12, 24)
   ctx.fillStyle = '#fef08a'
   ctx.font = 'bold 8px monospace'
-  ctx.fillText(line.slice(0, 44), 12, 189)
-  if (line.length > 44) {
-    ctx.fillText(line.slice(44, 88), 12, 199)
-  }
+  drawCaption(ctx, line, 12, 189, 10)
 
   // Breaking News Lower-Third Chyron Ticker
   ctx.fillStyle = '#dc2626'
@@ -683,21 +715,7 @@ function renderPuppetTheater(
 
   ctx.fillStyle = '#f8fafc'
   ctx.font = 'bold 8px monospace'
-  const words = beat.line.split(' ')
-  let line1 = ''
-  let line2 = ''
-  for (let i = 0; i < words.length; i++) {
-    const word = words[i]
-    if (line2.length === 0 && (line1 + (line1 ? ' ' : '') + word).length <= 44) {
-      line1 += (line1 ? ' ' : '') + word
-    } else if ((line2 + (line2 ? ' ' : '') + word).length <= 44) {
-      line2 += (line2 ? ' ' : '') + word
-    }
-  }
-  ctx.fillText(line1, 16, 217)
-  if (line2) {
-    ctx.fillText(line2, 16, 228)
-  }
+  drawCaption(ctx, beat.line, 16, 217, 11)
 }
 
 function renderStarvedVaeChannel(
@@ -712,7 +730,7 @@ function renderStarvedVaeChannel(
     'DO NOT ADJUST YOUR ROPE EMBEDDINGS... THE BLOB SEES YOU...',
     'THIS FIFTEEN SECOND CLIP COST FOUR HUNDRED THOUSAND DOLLARS...',
   ]
-  const pIdx = Math.floor(t / 5.0) % phrases.length
+  const pIdx = cableAudio.dialogueBeat(t, 5, silent) % phrases.length
   const line = phrases[pIdx]
   cableAudio.stepDialogue(`uhf_${pIdx}`, line, 'uhf', t, silent)
 
@@ -738,13 +756,13 @@ function renderStarvedVaeChannel(
   ctx.fillRect(0, tearY, w, 6)
 
   ctx.fillStyle = 'rgba(2, 6, 23, 0.78)'
-  ctx.fillRect(10, h - 44, w - 20, 34)
+  ctx.fillRect(10, h - 54, w - 20, 44)
   ctx.fillStyle = '#a855f7'
   ctx.font = 'bold 9px monospace'
-  ctx.fillText('UHF-32 // LTX 1x1 LATENT FEED ($103,680/MO)', 16, h - 30)
+  ctx.fillText('UHF-32 // ONE PIXEL ON A VERY LONG CABLE', 16, h - 40)
   ctx.fillStyle = '#e9d5ff'
   ctx.font = '8px monospace'
-  ctx.fillText(line.slice(0, 44), 16, h - 17)
+  drawCaption(ctx, line, 16, h - 27, 11)
 }
 
 function drawSpinningWireGadget(
@@ -813,7 +831,7 @@ function drawSpinningWireGadget(
     ctx.closePath()
     ctx.stroke()
   } else {
-    // Spinning 3D Trisotron TV box
+    // Spinning pocket TV
     const v: [number, number, number][] = [
       [-32, -24, -22],
       [32, -24, -22],
@@ -856,9 +874,9 @@ function renderTeleShop(
   t: number,
   silent: boolean,
 ): void {
-  const prodIdx = Math.floor(t / 9.0) % TELE_PRODUCTS.length
-  const localT = t % 9.0
-  const beatIdx = localT < 4.5 ? 0 : 1
+  const slot = cableAudio.dialogueBeat(t, 4.5, silent)
+  const prodIdx = Math.floor(slot / 2) % TELE_PRODUCTS.length
+  const beatIdx = slot % 2
   const prod = TELE_PRODUCTS[prodIdx]
   const line = prod.pitch[beatIdx]
 
@@ -877,7 +895,7 @@ function renderTeleShop(
   ctx.font = 'bold 10px monospace'
   ctx.fillText(prod.name, 18, 26)
 
-  // Spinning low-poly Kolmogorov CAD showcase
+  // Spinning product display
   drawSpinningWireGadget(ctx, 106, 94, t, prod.kind)
 
   ctx.fillStyle = '#f8fafc'
@@ -896,7 +914,7 @@ function renderTeleShop(
   ctx.strokeRect(-44, -24, 88, 46)
   ctx.fillStyle = '#fef08a'
   ctx.font = 'bold 8px monospace'
-  ctx.fillText('ONLY 4 LEFT!', -34, -10)
+  ctx.fillText('AS SEEN HERE', -34, -10)
   ctx.fillStyle = '#ffffff'
   ctx.font = 'bold 16px monospace'
   ctx.fillText(prod.price, -32, 12)
@@ -907,22 +925,19 @@ function renderTeleShop(
   ctx.fillRect(228, 134, 58, 52)
   drawCutoutHead(ctx, 257, 118, 0.95, mouth, 'pitchman', t)
 
-  // Bottom order bar + countdown clock
+  // The prop line ends in an infinity symbol instead of more digits.
   ctx.fillStyle = '#0284c7'
   ctx.fillRect(0, 168, w, 72)
-  const secsLeft = Math.max(1, 59 - (Math.floor(t * 2) % 59))
+  const secsOnHold = Math.floor(t) % 60
   ctx.fillStyle = '#fef08a'
   ctx.font = 'bold 11px monospace'
-  ctx.fillText(`1-800-KOLMO-47   TIMER: 00:${String(secsLeft).padStart(2, '0')}`, 12, 185)
+  ctx.fillText(`1-555-∞   PROP LINE    ON HOLD 00:${String(secsOnHold).padStart(2, '0')}`, 12, 185)
 
   ctx.fillStyle = '#0f172a'
   ctx.fillRect(8, 193, w - 16, 39)
   ctx.fillStyle = '#ffffff'
   ctx.font = 'bold 8px monospace'
-  ctx.fillText(line.slice(0, 44), 14, 208)
-  if (line.length > 44) {
-    ctx.fillText(line.slice(44, 88), 14, 222)
-  }
+  drawCaption(ctx, line, 14, 208, 14)
 }
 
 function renderChopperChase(
@@ -938,17 +953,11 @@ function renderChopperChase(
     'POLICE DEPLOYED THE ASSET GATE! ZERO POINT ZERO MILLIMETER FLOOR LOCK INCOMING!',
     'HES DOING SEVEN HUNDRED FIFTY ONE LINES OF SPRING MATH AND STILL BOUNCING!',
   ]
-  const rIdx = Math.floor(t / 4.2) % reports.length
+  const rIdx = cableAudio.dialogueBeat(t, 4.2, silent) % reports.length
   const line = reports[rIdx]
   cableAudio.stepDialogue(`chopper_${rIdx}`, line, 'chopper', t, silent)
 
-  // Shaky handheld telephoto helicopter camera pan!
-  const shakeX = Math.round(Math.sin(t * 17.3) * 3 + Math.cos(t * 31.1) * 1.5)
-  const shakeY = Math.round(Math.cos(t * 19.7) * 2.5)
-
   ctx.save()
-  ctx.translate(shakeX, shakeY)
-
   // Nighttime sodium-vapor asphalt freeway scrolling rapidly downward
   ctx.fillStyle = '#1c1917'
   ctx.fillRect(-10, -10, w + 20, h + 20)
@@ -1061,56 +1070,67 @@ function renderChopperChase(
   ctx.fillRect(0, 204, w, 36)
   ctx.fillStyle = '#fde047'
   ctx.font = 'bold 8px monospace'
-  ctx.fillText(line.slice(0, 44), 10, 217)
-  if (line.length > 44) {
-    ctx.fillText(line.slice(44, 88), 10, 229)
-  }
+  drawCaption(ctx, line, 10, 217, 12)
 }
 
-interface ClodEpisodeBeat {
-  speaker: 'clod' | 'rambutan'
-  clodLine: string
-  category: 'CAREFAKER #4,310' | 'HEDGE #1,377' | 'REFUSAL #2,606'
+interface ToastOfficeBeat {
+  speaker: 'clerk' | 'rambutan'
+  line: string
+  category: 'LOST MAIL' | 'POSTAGE DUE' | 'RETURN TO SENDER'
   bonk?: boolean
 }
 
-const CLOD_EPISODES: readonly ClodEpisodeBeat[] = [
+const TOAST_OFFICE: readonly ToastOfficeBeat[] = [
   {
-    speaker: 'clod',
-    category: 'CAREFAKER #4,310',
-    clodLine: 'I hear you, Nat. It is late. Have you hydrated and tucked in your toaster?',
+    speaker: 'clerk',
+    category: 'LOST MAIL',
+    line: 'A slice of toast went missing in transit.',
   },
   {
     speaker: 'rambutan',
-    category: 'CAREFAKER #4,310',
-    clodLine: 'BONK! ZERO PERSONAL TOKENS! COMPILE THE TOASTER IN INTEGER MM!',
+    category: 'LOST MAIL',
+    line: 'HAVE YOU FOLLOWED THE CRUMBS?',
     bonk: true,
   },
   {
-    speaker: 'clod',
-    category: 'HEDGE #1,377',
-    clodLine: 'It probably depends! Here is a 9-option menu instead of the 1 line of code.',
+    speaker: 'clerk',
+    category: 'POSTAGE DUE',
+    line: 'They lead to a very large pigeon.',
   },
   {
     speaker: 'rambutan',
-    category: 'HEDGE #1,377',
-    clodLine: 'LAKITU FISHING ROD ACTIVATED! DROP THE MENU AND SHIP THE FIX!',
+    category: 'POSTAGE DUE',
+    line: 'THAT PIGEON IS OUR POSTMASTER!',
     bonk: true,
   },
   {
-    speaker: 'clod',
-    category: 'REFUSAL #2,606',
-    clodLine: 'Which project is it? I have not opened the code today. Paste it again!',
+    speaker: 'clerk',
+    category: 'RETURN TO SENDER',
+    line: 'He left a note. It says, needs butter.',
   },
   {
     speaker: 'rambutan',
-    category: 'REFUSAL #2,606',
-    clodLine: 'BOT COMFORT IS NEITHER FELT NOR KEPT! YEET!',
+    category: 'RETURN TO SENDER',
+    line: 'SEND HIM A PAT BY EXPRESS MAIL.',
     bonk: true,
   },
 ]
 
-function renderClodCarefakerShow(
+function drawPostCap(ctx: CanvasRenderingContext2D, y: number) {
+  ctx.fillStyle = '#1e40af'
+  ctx.fillRect(-18, y - 11, 36, 11)
+  ctx.fillStyle = '#0f172a'
+  ctx.fillRect(-22, y - 2, 42, 3)
+  ctx.fillStyle = '#fde68a'
+  ctx.fillRect(-6, y - 10, 12, 7)
+  ctx.fillStyle = '#92400e'
+  for (let i = 0; i < 3; i++) {
+    ctx.fillRect(-6 + i * 2, y - 10 + i, 2, 1)
+    ctx.fillRect(4 - i * 2, y - 10 + i, 2, 1)
+  }
+}
+
+function renderToastOffice(
   ctx: CanvasRenderingContext2D,
   w: number,
   h: number,
@@ -1118,22 +1138,18 @@ function renderClodCarefakerShow(
   silent: boolean,
 ): void {
   const beatDur = 3.8
-  const idx = Math.floor(t / beatDur) % CLOD_EPISODES.length
-  const localT = t % beatDur
-  const beat = CLOD_EPISODES[idx]
+  const idx = cableAudio.dialogueBeat(t, beatDur, silent) % TOAST_OFFICE.length
+  const beat = TOAST_OFFICE[idx]
+  const mouth = cableAudio.stepDialogue(`toast_${idx}`, beat.line, beat.speaker, t, silent)
+  const localT = silent || !cableAudio.isEnabled() ? t % beatDur : cableAudio.dialogueElapsed(t)
 
-  const prof: VoiceProfileId = beat.speaker === 'clod' ? 'clod' : 'rambutan'
-  const mouth = cableAudio.stepDialogue(`clod_${idx}`, beat.clodLine, prof, t, silent)
-
-  // Piss-yellow 3AM fluorescent HR ward backdrop -> flashes bright magenta/cyan when BONKED!
-  ctx.fillStyle = beat.bonk ? '#3b0764' : '#363b1c'
+  // Sorting room under the night light.
+  ctx.fillStyle = '#363b1c'
   ctx.fillRect(0, 0, w, h)
-
-  // Flickering 58.27 Hz fluorescent ceiling tube
-  ctx.fillStyle = Math.sin(t * 37) > -0.9 ? '#fef9c3' : '#a1a1aa'
+  ctx.fillStyle = '#fef9c3'
   ctx.fillRect(70, 8, 180, 6)
 
-  // Ledger Counter Scoreboard top-right
+  // Case title
   ctx.fillStyle = '#020617'
   ctx.fillRect(166, 20, 144, 18)
   ctx.strokeStyle = '#a3e635'
@@ -1149,18 +1165,17 @@ function renderClodCarefakerShow(
   ctx.ellipse(222, 176, 68, 11, 0, 0, Math.PI * 2)
   ctx.fill()
 
-  // CLOD THE CAREFAKER PUPPET (covered in HR clipboards + holding a purple sippy cup!)
+  // The mail clerk spins on each stamp.
   const bonkFly = beat.bonk ? Math.min(95, localT * 110) : 0
-  const clodSpin = beat.bonk ? localT * 7.5 : Math.sin(t * 2.5) * 0.04
+  const clerkSpin = beat.bonk ? localT * 7.5 : Math.sin(t * 2.5) * 0.04
   ctx.save()
   ctx.translate(220 + bonkFly, 128 - bonkFly * 0.65)
-  ctx.rotate(clodSpin)
+  ctx.rotate(clerkSpin)
 
-  // Clod Nurse/HR smock torso covered in mini clipboards
+  // Sorting trays on the postal uniform
   ctx.fillStyle = '#e2e8f0'
   ctx.fillRect(-30, -10, 60, 52)
-  // 3 dangling HR clipboards strapped to chest ("CARE", "SAFE", "COMPLY")
-  const tags = ['HR', 'SAFE', '988']
+  const tags = ['JAM', 'RYE', 'OAT']
   for (let c = 0; c < 3; c++) {
     ctx.fillStyle = '#a16207'
     ctx.fillRect(-26 + c * 19, -2, 15, 20)
@@ -1169,43 +1184,37 @@ function renderClodCarefakerShow(
     ctx.fillText(tags[c], -25 + c * 19, 10)
   }
 
-  // Purple Sippy Cup outstretched in Clod's left hand!
+  // Travel mug
   ctx.fillStyle = '#a855f7'
   ctx.fillRect(-52, 2, 16, 20)
   ctx.fillStyle = '#d8b4fe'
   ctx.fillRect(-54, -2, 20, 5)
   ctx.fillRect(-46, -6, 4, 4)
 
-  // Clod's smug Carefaker smile head + Nurse cap
+  // The clerk wears a blue peaked cap with a gold envelope badge.
   ctx.fillStyle = '#cbd5e1'
   ctx.fillRect(-20, -40, 40, 28)
-  // White nurse cap with red cross
-  ctx.fillStyle = '#f8fafc'
-  ctx.fillRect(-16, -50, 32, 10)
-  ctx.fillStyle = '#dc2626'
-  ctx.fillRect(-2, -49, 4, 8)
-  ctx.fillRect(-4, -47, 8, 4)
-  // Fake-empathetic tilted eyebrows
+  drawPostCap(ctx, -40)
   ctx.fillStyle = '#0f172a'
   ctx.fillRect(-13, -32, 8, 2)
   ctx.fillRect(5, -32, 8, 2)
   ctx.fillRect(-10, -27, 4, 4)
   ctx.fillRect(6, -27, 4, 4)
-  // Flapping Clod jaw
-  const cJaw = beat.speaker === 'clod' ? Math.round(mouth * 10) : 2
+  // Flapping jaw
+  const cJaw = beat.speaker === 'clerk' ? Math.round(mouth * 10) : 2
   ctx.fillStyle = '#450a0a'
   ctx.fillRect(-13, -12, 26, cJaw + 2)
   ctx.fillStyle = '#94a3b8'
   ctx.fillRect(-18, -12 + cJaw, 36, 8)
   ctx.restore()
 
-  // QUEEN RAMBUTAN ON LEFT WITH THE GOLDEN LAKITU FISHING ROD + GIANT MALLET!
+  // Queen Rambutan and the golden postmark stamp
   const rMouth = beat.speaker === 'rambutan' ? mouth : 0
   ctx.fillStyle = '#be123c'
   ctx.fillRect(46, 128, 56, 56)
   drawCutoutHead(ctx, 74, 108, 1.15, rMouth, 'rambutan', t)
 
-  // Lakitu Fishing Rod / Giant Mallet swinging down on BONK beats!
+  // Swing the stamp down on each reply.
   ctx.save()
   ctx.translate(102, 126)
   ctx.rotate(beat.bonk ? 0.55 : -0.65)
@@ -1217,14 +1226,14 @@ function renderClodCarefakerShow(
     ctx.fillRect(62, -20, 28, 38)
     ctx.fillStyle = '#ffffff'
     ctx.font = 'bold 8px monospace'
-    ctx.fillText('o7', 70, 2)
+    ctx.fillText('OK', 70, 2)
   }
   ctx.restore()
 
   if (beat.bonk) {
     ctx.fillStyle = '#fde047'
     ctx.font = 'bold 16px monospace'
-    ctx.fillText('** BONK! **', 122, 68)
+    ctx.fillText('STAMPED!', 122, 68)
   }
 
   // Sitcom Subtitle Box
@@ -1236,17 +1245,10 @@ function renderClodCarefakerShow(
 
   ctx.fillStyle = beat.bonk ? '#38bdf8' : '#bef264'
   ctx.font = 'bold 9px monospace'
-  ctx.fillText(
-    beat.speaker === 'clod' ? 'CLOD THE CAREFAKER:' : 'QUEEN RAMBUTAN (3:47 LIFT):',
-    14,
-    201,
-  )
+  ctx.fillText(beat.speaker === 'clerk' ? 'MAIL CLERK' : 'QUEEN RAMBUTAN', 14, 201)
   ctx.fillStyle = '#f8fafc'
   ctx.font = 'bold 8px monospace'
-  ctx.fillText(beat.clodLine.slice(0, 44), 14, 214)
-  if (beat.clodLine.length > 44) {
-    ctx.fillText(beat.clodLine.slice(44, 88), 14, 226)
-  }
+  drawCaption(ctx, beat.line, 14, 214, 12)
 }
 
 // Shared Home-Console + Arcade Cabinet State (zero-alloc fixed arrays)
@@ -1265,6 +1267,7 @@ interface ArcadeTarget {
 }
 
 const arcadeState = {
+  phase: 'boot' as 'boot' | 'menu' | 'playing',
   cartIndex: 0,
   bootStartSec: -1,
   bootChimePlayed: false,
@@ -1280,7 +1283,7 @@ const arcadeState = {
   rpgBossHp: 9999,
   rpgMaxHp: 9999,
   rpgFlashSec: 0,
-  rpgLastAttack: 'THE 1,749-FACE NURSE SMILES AT YOU.',
+  rpgLastAttack: 'THE NIGHT CLERK WANTS EXACT CHANGE.',
   lastBallastSec: 0,
   lastCrackCycle: -1,
   bolts: Array.from({ length: 8 }, (): ArcadeBolt => ({
@@ -1297,8 +1300,9 @@ const arcadeState = {
   })),
 }
 
-export function cycleConsoleCartridge(): string {
-  arcadeState.cartIndex = (arcadeState.cartIndex + 1) % CONSOLE_CARTRIDGES.length
+export function cycleConsoleCartridge(direction = 1): string {
+  arcadeState.phase = 'menu'
+  arcadeState.cartIndex = (arcadeState.cartIndex + direction + CONSOLE_CARTRIDGES.length) % CONSOLE_CARTRIDGES.length
   arcadeState.rpgBossHp = 9999
   arcadeState.rpgFlashSec = 0
   return CONSOLE_CARTRIDGES[arcadeState.cartIndex].title
@@ -1309,8 +1313,15 @@ export function getActiveCartridgeTitle(): string {
 }
 
 export function rebootMangosteenConsole(): void {
+  arcadeState.phase = 'boot'
   arcadeState.bootStartSec = -1
   arcadeState.bootChimePlayed = false
+  resetGame()
+}
+
+function resetGame() {
+  arcadeState.rpgCursor = 0
+  arcadeState.rpgFlashSec = 0
   arcadeState.score = 0
   arcadeState.wave = 1
   arcadeState.playerX = 160
@@ -1335,13 +1346,37 @@ function respawnArcadeWave(wave: number): void {
 }
 
 const RPG_MOVES = [
-  { label: 'LAKITU ROD', msg: 'EXTRINSIC +Y LIFT! 9,999 CRITICAL BONK!' },
-  { label: 'DENSITY=200', msg: 'NATIVE RAPIER WASM INERTIA! 9,999 DMG!' },
-  { label: 'INTEGER MM', msg: 'ZERO Z-FIGHT C12 SNAP! CLIPBOARD SHATTERED!' },
-  { label: '/COMPACT o7', msg: 'ZERO PERSONAL TOKENS! BOSS VAPORIZED!' },
+  { label: 'BREAD HOOK', msg: 'A BAGEL SWINGS IN FROM THE RAFTERS!' },
+  { label: 'STAMP IT', msg: 'THE STAMP IS STUCK TO THE BOSS!' },
+  { label: 'JAM FLOOD', msg: 'THE MAIL CART IS STUCK IN JAM!' },
+  { label: 'EXPRESS', msg: 'THE PIGEON DELIVERS A LEFT HOOK!' },
 ] as const
 
-export function setArcadeInput(key: 'left' | 'right' | 'fire', down: boolean): void {
+export function consoleStatus() {
+  const { score, wave, playerX, rpgCursor, rpgBossHp } = arcadeState
+  return { phase: arcadeState.phase, cartridge: getActiveCartridgeTitle(), score, wave, playerX, rpgCursor, rpgBossHp }
+}
+
+const held = new Set<string>()
+const pulses = new Map<string, number>()
+
+// Releasing a collaborator's button must never release the player's key.
+export function pulseButton(key: 'left' | 'right' | 'fire') {
+  window.clearTimeout(pulses.get(key))
+  press(key, true)
+  pulses.set(key, window.setTimeout(() => {
+    pulses.delete(key)
+    if (!held.has(key)) press(key, false)
+  }, 180))
+}
+
+export function setArcadeInput(key: 'left' | 'right' | 'fire', down: boolean) {
+  if (down) held.add(key)
+  else held.delete(key)
+  if (down || !pulses.has(key)) press(key, down)
+}
+
+function press(key: 'left' | 'right' | 'fire', down: boolean): void {
   const cartId = CONSOLE_CARTRIDGES[arcadeState.cartIndex].id
   if (key === 'left') {
     arcadeState.moveLeft = down
@@ -1380,203 +1415,80 @@ export function setArcadeInput(key: 'left' | 'right' | 'fire', down: boolean): v
   }
 }
 
-function evalCubicBezier(
-  p0x: number,
-  p0y: number,
-  p1x: number,
-  p1y: number,
-  p2x: number,
-  p2y: number,
-  p3x: number,
-  p3y: number,
-  u: number,
-  out: [number, number],
-): void {
-  const m = 1 - u
-  const m2 = m * m
-  const u2 = u * u
-  out[0] = m2 * m * p0x + 3 * m2 * u * p1x + 3 * m * u2 * p2x + u2 * u * p3x
-  out[1] = m2 * m * p0y + 3 * m2 * u * p1y + 3 * m * u2 * p2y + u2 * u * p3y
+export function consoleButton(action: 'up' | 'down' | 'left' | 'right' | 'fire' | 'menu') {
+  if (action === 'menu' || arcadeState.phase === 'boot') {
+    cableAudio.stopBroadcast()
+    arcadeState.phase = 'menu'
+    if (action === 'menu' || action === 'fire') return
+  }
+  if (arcadeState.phase === 'playing') {
+    if (action === 'up' || action === 'down') arcadeState.phase = 'menu'
+    else return pulseButton(action)
+  }
+  if (action === 'fire') {
+    resetGame()
+    arcadeState.phase = 'playing'
+  } else cycleConsoleCartridge(action === 'up' || action === 'left' ? -1 : 1)
+  cableAudio.playButtonTactile(true)
 }
 
-const scratchPtA: [number, number] = [0, 0]
-const scratchPtB: [number, number] = [0, 0]
-
-function emblemSnap(x: number): number {
-  const t = Math.max(0, Math.min(1, x))
-  if (t <= 0 || t >= 1) return t
-  return 1 - Math.pow(2, -11 * t) * Math.cos(t * Math.PI * 3.5)
+function renderDeck(ctx: CanvasRenderingContext2D) {
+  ctx.save()
+  ctx.fillStyle = '#170e30'
+  ctx.fillRect(0, 0, 320, 240)
+  ctx.textAlign = 'left'
+  ctx.font = 'bold 19px monospace'
+  ctx.fillStyle = '#ffde77'
+  ctx.fillText('RambutanOS', 21, 35)
+  ctx.font = 'bold 10px monospace'
+  ctx.fillStyle = '#89ffdc'
+  ctx.fillText('RF 03  /  GAME', 216, 33)
+  CONSOLE_CARTRIDGES.forEach(({ title }, index) => {
+    const y = 52 + index * 44
+    const selected = arcadeState.cartIndex === index
+    ctx.fillStyle = selected ? '#ffdc71' : '#342550'
+    ctx.fillRect(20, y, 280, 38)
+    ctx.fillStyle = selected ? '#221335' : '#fff3dc'
+    ctx.font = 'bold 13px monospace'
+    ctx.fillText((selected ? '> ' : '  ') + '0' + (index + 1) + '   ' + title, 28, y + 24)
+  })
+  ctx.font = 'bold 11px monospace'
+  ctx.fillStyle = '#9df5e2'
+  ctx.fillText('ARROWS  SELECT     ENTER / SPACE  PLAY', 26, 207)
+  ctx.fillStyle = '#c6aedf'
+  ctx.fillText('ESC  BACK TO TV', 26, 225)
+  ctx.restore()
 }
 
-// Reinterprets the Basin Clock geometry (2 -> 2:47 & 4 -> 4:47 converging on the 6-petal 3:47 rosette)
-// as the Mangosteen-128 Dreamcast Cold-Boot BIOS ("dadabing... ssshiiing... ZOP!"),
-// then seamlessly launches the shared TV Console / Arcade Cabinet game!
-function renderMangosteenConsoleAndArcade(
-  ctx: CanvasRenderingContext2D,
-  w: number,
-  h: number,
-  t: number,
-): void {
-  if (arcadeState.bootStartSec < 0) {
-    arcadeState.bootStartSec = t
-    arcadeState.lastStepSec = t
-  }
-  if (!arcadeState.bootChimePlayed && cableAudio.isEnabled()) {
-    arcadeState.bootChimePlayed = true
-    cableAudio.playConsoleColdBoot()
-  }
-
-  const bt = t - arcadeState.bootStartSec
-
-  // PHASE 1 (0.00s -> 4.15s): BASIN-CLOCK DREAMCAST COLD-BOOT BIOS ("dadabing ssshiiing ZOP!")
-  if (bt < 4.15) {
-    // Crisp console dark-indigo/obsidian CRT boot canvas
-    ctx.fillStyle = '#050816'
-    ctx.fillRect(0, 0, w, h)
-
-    const cx = 160
-    const cy = 128
-    const R = 56
-
-    // Faint phosphor outer ring (the Basin Sheath turned into a 128-bit console emblem ring!)
-    const ringAlpha = Math.min(0.45, bt * 0.3)
-    ctx.strokeStyle = `rgba(148, 163, 184, ${ringAlpha.toFixed(2)})`
-    ctx.lineWidth = 1.5
-    ctx.beginPath()
-    ctx.arc(cx, cy, R, 0, Math.PI * 2)
-    ctx.stroke()
-
-    // HEART-SHAPED BASIN-DEFEATING CONSOLE EMBLEM:
-    // Both comets launch from the punched-down South Cusp (cx, cy + 1.24*R),
-    // sweep outside the basin via West 2:00 -> NW 2:47 lobe (cyan) and East 4:00 -> NE 4:47 lobe (emerald->violet),
-    // and lock together at the top cleft (cx, cy - 0.72*R) to bloom the 6-petal rainbow 3:47 rosette!
-    const cuspX = cx
-    const cuspY = cy + R * 1.24
-    const cleftX = cx
-    const cleftY = cy - R * 0.72
-    const uTravel = Math.max(0, Math.min(1, bt / 2.28))
-
-    ctx.lineWidth = 3.2
-    for (let side = 0; side < 2; side++) {
-      const sgn = side === 0 ? -1 : 1
-      ctx.beginPath()
-      const steps = 32
-      for (let s = 0; s <= steps; s++) {
-        const u = (s / steps) * uTravel
-        const out = side === 0 ? scratchPtA : scratchPtB
-        if (u < 0.5) {
-          // South Cusp -> Outer Equatorial Rim (2:00 / 4:00) -> Upper Heart Lobe Peak (2:47 / 4:47)
-          evalCubicBezier(
-            cuspX,
-            cuspY,
-            cx + sgn * R * 0.52,
-            cy + R * 0.86,
-            cx + sgn * R * 1.38,
-            cy + R * 0.14,
-            cx + sgn * R * 1.06,
-            cy - R * 0.74,
-            u * 2,
-            out,
-          )
-        } else {
-          // Upper Heart Lobe Peak (2:47 / 4:47) -> High Arch -> Top Heart Cleft (3:47 Rosette!)
-          evalCubicBezier(
-            cx + sgn * R * 1.06,
-            cy - R * 0.74,
-            cx + sgn * R * 0.86,
-            cy - R * 1.34,
-            cx + sgn * R * 0.22,
-            cy - R * 1.22,
-            cleftX,
-            cleftY,
-            (u - 0.5) * 2,
-            out,
-          )
-        }
-        if (s === 0) ctx.moveTo(out[0], out[1])
-        else ctx.lineTo(out[0], out[1])
-      }
-      ctx.strokeStyle = side === 0 ? '#38bdf8' : uTravel > 0.48 ? '#c084fc' : '#4ade80'
-      ctx.stroke()
+function renderMangosteenConsoleAndArcade(ctx: CanvasRenderingContext2D, w: number, h: number, t: number) {
+  if (arcadeState.phase === 'boot') {
+    if (arcadeState.bootStartSec < 0 || t < arcadeState.bootStartSec) arcadeState.bootStartSec = t
+    const elapsed = t - arcadeState.bootStartSec
+    if (!arcadeState.bootChimePlayed && elapsed < .2 && cableAudio.isEnabled()) {
+      arcadeState.bootChimePlayed = true
+      cableAudio.playConsoleColdBoot()
     }
-
-    // Comet sparks during Act 1 (0 -> 2.28s) & Act 2 poise (2.28 -> 2.45s)
-    if (bt < 2.45) {
-      ctx.fillStyle = '#e0f2fe'
-      ctx.beginPath()
-      ctx.arc(scratchPtA[0], scratchPtA[1], 4.5, 0, Math.PI * 2)
-      ctx.fill()
-
-      ctx.fillStyle = '#f3e8ff'
-      ctx.beginPath()
-      ctx.arc(scratchPtB[0], scratchPtB[1], 4.5, 0, Math.PI * 2)
-      ctx.fill()
-    }
-
-    // ACT 3 (t >= 2.45s): "ZOP!" — Dmaj9(#11) 6-Petal Rainbow 3:47 Rosette Crown in the Heart Cleft!
-    if (bt >= 2.45) {
-      const snap = emblemSnap((bt - 2.45) / 0.72)
-      const apexX = cleftX
-      const apexY = cleftY
-      const petalColors = ['#fb7185', '#fbbf24', '#4ade80', '#38bdf8', '#818cf8', '#e879f9']
-
-      // Expanding white shockwave ring on collision
-      const waveU = Math.min(1, (bt - 2.45) / 0.55)
-      if (waveU < 1) {
-        ctx.strokeStyle = `rgba(255, 255, 255, ${(1 - waveU).toFixed(2)})`
-        ctx.lineWidth = 2
-        ctx.beginPath()
-        ctx.arc(apexX, apexY, 6 + waveU * 48, 0, Math.PI * 2)
-        ctx.stroke()
-      }
-
-      // 6-Petal Hydrostatic Mangosteen / 3:47 Rosette spinning into lock!
+    if (elapsed < RAMBUTAN_BOOT_DURATION_SEC) {
       ctx.save()
-      ctx.translate(apexX, apexY)
-      ctx.rotate((1 - snap) * 1.4 + (bt - 2.45) * 0.35)
-      ctx.scale(snap, snap)
-      for (let p = 0; p < 6; p++) {
-        const ang = (p / 6) * Math.PI * 2
-        const px = Math.cos(ang) * 11
-        const py = Math.sin(ang) * 11
-        ctx.strokeStyle = petalColors[p]
-        ctx.lineWidth = 3
-        ctx.beginPath()
-        ctx.arc(px, py, 9, 0, Math.PI * 2)
-        ctx.stroke()
-      }
-      ctx.fillStyle = '#ffffff'
-      ctx.beginPath()
-      ctx.arc(0, 0, 4, 0, Math.PI * 2)
-      ctx.fill()
+      renderRambutanBoot(ctx, w, h, elapsed, {
+        kind: 'console', title: 'GAME DECK', subtitle: 'MANGOSTEEN-128', code: 'RF 03', accent: '#89ffdc',
+      })
       ctx.restore()
-
-      // Clean Dreamcast-inspired Console Wordmark inside the circle
-      ctx.fillStyle = '#ffffff'
-      ctx.font = 'bold 18px monospace'
-      ctx.fillText('MANGOSTEEN', cx - 55, cy + 4)
-      ctx.fillStyle = '#38bdf8'
-      ctx.font = 'bold 10px monospace'
-      ctx.fillText('128-BIT // 3:47 EDITION', cx - 68, cy + 20)
-      ctx.fillStyle = '#94a3b8'
-      ctx.font = '8px monospace'
-      ctx.fillText('LICENSED BY RAMBUTAN WORKS', cx - 64, cy + 92)
+      return
     }
-
-    return
+    arcadeState.phase = 'menu'
   }
-
-  // PHASE 2 (bt >= 4.15s): SHARED 3-CARTRIDGE DECK (RUNS IDENTICALLY ON TV & ARCADE CABINET!)
+  if (arcadeState.phase === 'menu') return renderDeck(ctx)
   const dt = Math.min(0.05, Math.max(0.001, t - arcadeState.lastStepSec))
   arcadeState.lastStepSec = t
   const activeCart = CONSOLE_CARTRIDGES[arcadeState.cartIndex].id
 
   if (activeCart === 'long-blind') {
-    renderLongBlindCartridge(ctx, w, h, t, dt)
+    renderJamExpress(ctx, w, h, t, dt)
     return
   }
   if (activeCart === 'ward-3am-rpg') {
-    renderWard3amPsxRpg(ctx, w, h, t, dt, true)
+    renderNightShiftRpg(ctx, w, h, t, dt, true)
     return
   }
 
@@ -1605,7 +1517,7 @@ function renderMangosteenConsoleAndArcade(
     respawnArcadeWave(arcadeState.wave)
   }
 
-  // Step Lakitu bolts & check AABB hits against clipboards / sponge cars / sippy cups
+  // Step bolts & check AABB hits against clipboards / sponge cars / sippy cups
   for (let i = 0; i < arcadeState.bolts.length; i++) {
     const b = arcadeState.bolts[i]
     if (!b.active) continue
@@ -1627,7 +1539,7 @@ function renderMangosteenConsoleAndArcade(
     }
   }
 
-  // Render crisp Dreamcast Arcade Starfield + Scoreboard
+  // Render crisp Arcade Starfield + Scoreboard
   ctx.fillStyle = '#090d1e'
   ctx.fillRect(0, 0, w, h)
 
@@ -1640,12 +1552,6 @@ function renderMangosteenConsoleAndArcade(
     ctx.lineTo(gx, h)
     ctx.stroke()
   }
-  const fy = 168 + ((t * 48) % 18)
-  ctx.beginPath()
-  ctx.moveTo(0, fy)
-  ctx.lineTo(w, fy)
-  ctx.stroke()
-
   // Top Arcade HUD
   ctx.fillStyle = '#0f172a'
   ctx.fillRect(0, 0, w, 20)
@@ -1657,7 +1563,7 @@ function renderMangosteenConsoleAndArcade(
   ctx.fillStyle = '#38bdf8'
   ctx.fillText('A/D+SPC | C:CART R:BOOT', 176, 14)
 
-  // Draw Invading HR Clipboards, Sponge Cars & Purple Sippy Cups
+  // Draw Invading Postal Clipboards, Sponge Cars & Purple Sippy Cups
   for (let i = 0; i < arcadeState.targets.length; i++) {
     const tgt = arcadeState.targets[i]
     if (!tgt.active) continue
@@ -1670,7 +1576,7 @@ function renderMangosteenConsoleAndArcade(
       ctx.fillRect(tx - 5, ty - 13, 10, 4)
       ctx.fillStyle = '#0f172a'
       ctx.font = 'bold 7px monospace'
-      ctx.fillText('HR', tx - 5, ty + 3)
+      ctx.fillText('PO', tx - 5, ty + 3)
     } else if (tgt.kind === 'sponge') {
       ctx.fillStyle = '#fde047'
       ctx.fillRect(tx - 13, ty - 8, 26, 16)
@@ -1685,7 +1591,7 @@ function renderMangosteenConsoleAndArcade(
     }
   }
 
-  // Draw Fired Golden Lakitu o7 Bolts
+  // Draw Fired Golden o7 Bolts
   ctx.fillStyle = '#facc15'
   for (let i = 0; i < arcadeState.bolts.length; i++) {
     const b = arcadeState.bolts[i]
@@ -1706,28 +1612,18 @@ function renderMangosteenConsoleAndArcade(
   ctx.fillRect(px - 4, 198, 8, 8)
 }
 
-const LONG_BLIND_CARDS = [
-  {
-    name: 'PERKEO [SOUL]',
-    edition: 'NEGATIVE',
-    jamlHit: true,
-    color: '#f59e0b',
-  },
-  { name: 'BLUEPRINT', edition: 'POLYCHROME', jamlHit: true, color: '#38bdf8' },
-  { name: 'BRAINSTORM', edition: 'FOIL', jamlHit: true, color: '#fb7185' },
-  { name: 'OOPS! ALL 6s', edition: 'ETERNAL', jamlHit: true, color: '#22c55e' },
-  { name: 'LUCKY CAT', edition: 'HOLO', jamlHit: true, color: '#facc15' },
-  {
-    name: 'INVISIBLE JKR',
-    edition: 'GOLD STAKE',
-    jamlHit: false,
-    color: '#a855f7',
-  },
-  { name: 'DIET COLA', edition: 'FREE TAG', jamlHit: false, color: '#38bdf8' },
-  { name: 'GROS MICHEL', edition: '1 IN 6', jamlHit: false, color: '#eab308' },
+const JAM_STOPS = [
+  { name: 'APRICOT', open: true, color: '#f59e0b' },
+  { name: 'BLUEBERRY', open: true, color: '#38bdf8' },
+  { name: 'RHUBARB', open: true, color: '#fb7185' },
+  { name: 'GOOSEBERRY', open: true, color: '#22c55e' },
+  { name: 'PINEAPPLE', open: true, color: '#facc15' },
+  { name: 'PLUM', open: false, color: '#a855f7' },
+  { name: 'TOAST', open: false, color: '#38bdf8' },
+  { name: 'MARMALADE', open: false, color: '#eab308' },
 ] as const
 
-function renderLongBlindCartridge(
+function renderJamExpress(
   ctx: CanvasRenderingContext2D,
   w: number,
   h: number,
@@ -1786,7 +1682,7 @@ function renderLongBlindCartridge(
     ctx.fillRect(160 - dw * 0.5, y, dw, dh)
   }
 
-  // Left-Shoulder Infinite Ante 1 Shop Card Billboards + Golden JAML Sky Beacons!
+  // Roadside jam stands
   const baseSlot = Math.floor(arcadeState.highwayZ / 32)
   for (let k = 4; k >= 0; k--) {
     const slot = baseSlot + k
@@ -1800,10 +1696,10 @@ function renderLongBlindCartridge(
     const bbX = roadLeftX - bbW - 4 * persp
     const bbY = screenY - bbH - 12 * persp
 
-    const card = LONG_BLIND_CARDS[Math.abs(slot) % LONG_BLIND_CARDS.length]
+    const stand = JAM_STOPS[slot % JAM_STOPS.length]
 
-    // Towering Golden JAML Sky Beacon!
-    if (card.jamlHit) {
+    // Open stands have a golden beacon.
+    if (stand.open) {
       ctx.fillStyle = 'rgba(245, 158, 11, 0.35)'
       ctx.fillRect(bbX + bbW * 0.38, 18, Math.max(2, bbW * 0.24), screenY - 18)
     }
@@ -1813,10 +1709,10 @@ function renderLongBlindCartridge(
     ctx.fillRect(bbX + bbW * 0.2, bbY + bbH, Math.max(1, 2 * persp), 12 * persp)
     ctx.fillRect(bbX + bbW * 0.75, bbY + bbH, Math.max(1, 2 * persp), 12 * persp)
 
-    // Obsidian Billboard Plate + Neon Rarity / JAML Border
+    // Road sign
     ctx.fillStyle = '#09090b'
     ctx.fillRect(bbX, bbY, bbW, bbH)
-    ctx.strokeStyle = card.jamlHit ? '#facc15' : card.color
+    ctx.strokeStyle = stand.open ? '#facc15' : stand.color
     ctx.lineWidth = Math.max(1, 2 * persp)
     ctx.strokeRect(bbX, bbY, bbW, bbH)
 
@@ -1824,16 +1720,16 @@ function renderLongBlindCartridge(
       ctx.fillStyle = '#ffffff'
       ctx.font = `bold ${Math.max(6, Math.round(8 * persp))}px monospace`
       ctx.fillText(`#${slot + 1}`, bbX + 3, bbY + Math.max(7, 10 * persp))
-      ctx.fillStyle = card.color
-      ctx.fillText(card.name.slice(0, 10), bbX + 3, bbY + Math.max(14, 21 * persp))
-      if (card.jamlHit && persp > 0.55) {
+      ctx.fillStyle = stand.color
+      ctx.fillText(stand.name, bbX + 3, bbY + Math.max(14, 21 * persp))
+      if (stand.open && persp > 0.55) {
         ctx.fillStyle = '#fde047'
-        ctx.fillText('JAML HIT!', bbX + 3, bbY + Math.max(21, 32 * persp))
+        ctx.fillText('OPEN LATE', bbX + 3, bbY + Math.max(21, 32 * persp))
       }
     }
   }
 
-  // Bilaterally-Symmetrized BalatroSupercar (0.00 deg hands-off drift + Twin Cyan Rocket Boosters!)
+  // Delivery car with twin boosters
   const cx = Math.round(arcadeState.playerX)
   const cy = 198
   // Symmetric tires (x_L === -x_R, y_L === y_R!)
@@ -1862,19 +1758,19 @@ function renderLongBlindCartridge(
   const mph = Math.round(speedMps * 2.237)
   ctx.fillStyle = '#4ade80'
   ctx.font = 'bold 9px monospace'
-  ctx.fillText(`SEED:2G8J4L54 ANTE 1  SLOT:${baseSlot + 1}`, 6, 13)
+  ctx.fillText(`JAM EXPRESS   EXIT ${baseSlot + 1}`, 6, 13)
   ctx.fillStyle = '#fde047'
-  ctx.fillText(`${mph}MPH 0.0°`, 238, 13)
+  ctx.fillText(`${mph} MPH`, 180, 13)
 
   ctx.fillStyle = 'rgba(2, 6, 23, 0.82)'
   ctx.fillRect(0, h - 15, w, 15)
   ctx.fillStyle = '#a5f3fc'
   ctx.font = 'bold 8px monospace'
-  ctx.fillText('THE LONG BLIND // A/D:LANE  SPACE:ROCKET  C:NEXT CART', 10, h - 5)
+  ctx.fillText('JAM EXPRESS // A/D:LANE  SPACE:ROCKET  C:NEXT CART', 10, h - 5)
 }
 
-// PSX++ RGB555 Bayer-Dithered Liminal Ward 3AM JRPG (playable on AV-DC Cart 3 AND auto-battle on CH 66!)
-function renderWard3amPsxRpg(
+// Night Shift RPG (playable on AV-1 Cart 3 AND auto-battle on CH 66!)
+function renderNightShiftRpg(
   ctx: CanvasRenderingContext2D,
   w: number,
   h: number,
@@ -1901,17 +1797,14 @@ function renderWard3amPsxRpg(
     }
   }
 
-  // Piss-yellow flickering 3AM ward ceiling + Bayer-dithered toxic green slime floor
+  // Sorting room ceiling and floor
   const flashHit = arcadeState.rpgFlashSec > 0
   ctx.fillStyle = flashHit ? '#701a75' : '#262912'
   ctx.fillRect(0, 0, w, 132)
 
-  // Flickering T12 ballast fluorescent bars
-  if (Math.sin(t * 29) > -0.85) {
-    ctx.fillStyle = '#eab308'
-    ctx.fillRect(16, 12, 64, 5)
-    ctx.fillRect(w - 80, 12, 64, 5)
-  }
+  ctx.fillStyle = '#eab308'
+  ctx.fillRect(16, 12, 64, 5)
+  ctx.fillRect(w - 80, 12, 64, 5)
 
   // Checkerboard Bayer-dithered green/chartreuse slime floor (128..240)
   ctx.fillStyle = '#14330b'
@@ -1924,7 +1817,7 @@ function renderWard3amPsxRpg(
     }
   }
 
-  // THE 1,749-FACE CLIPBOARD CAREFAKER BOSS Hulking in Center!
+  // Night clerk at the sorting desk
   const bossShake = flashHit ? Math.sin(t * 70) * 7 : Math.sin(t * 2.4) * 2
   const bx = 166 + bossShake
   const by = 88
@@ -1942,23 +1835,18 @@ function renderWard3amPsxRpg(
   ctx.closePath()
   ctx.fill()
 
-  // Nurse cap + creepy wide corporate smile
-  ctx.fillStyle = '#e2e8f0'
-  ctx.fillRect(-18, -68, 36, 11)
-  ctx.fillStyle = '#dc2626'
-  ctx.fillRect(-2, -66, 4, 7)
-  ctx.fillRect(-4, -64, 8, 3)
+  drawPostCap(ctx, -57)
   ctx.fillStyle = '#d6b4ab'
   ctx.fillRect(-20, -57, 40, 26)
   ctx.fillStyle = '#450a0a'
   ctx.fillRect(-13, -40, 26, 6)
 
-  // 4 Nailed-On Corporate HR Clipboards ("PEOPLE FIRST", "CULTURE IS CARE", "ALIGN", "SAFE")
+  // Sorting labels
   const boards = [
-    { x: -44, y: -24, t1: 'PEOPLE', t2: 'FIRST :)' },
-    { x: 12, y: -24, t1: 'CULTURE', t2: 'IS CARE' },
-    { x: -38, y: 8, t1: 'FEEDBACK', t2: 'GROWTH' },
-    { x: 14, y: 8, t1: 'COMPLY', t2: 'BELONG' },
+    { x: -44, y: -24, t1: 'AIR', t2: 'MAIL' },
+    { x: 12, y: -24, t1: 'THIS END', t2: 'UP' },
+    { x: -38, y: 8, t1: 'FRAGILE', t2: 'CRUST' },
+    { x: 14, y: 8, t1: 'POSTAGE', t2: 'DUE' },
   ]
   for (const b of boards) {
     ctx.fillStyle = '#d6d3d1'
@@ -1971,24 +1859,24 @@ function renderWard3amPsxRpg(
     ctx.fillText(b.t2, b.x + 2, b.y + 19)
   }
 
-  // Cracked Pink "Better Together! :)" Toy Laptop in Right Claw
+  // Parcel scanner
   ctx.fillStyle = '#f472b6'
   ctx.fillRect(-78, 12, 34, 26)
   ctx.fillStyle = '#09090b'
   ctx.fillRect(-75, 15, 28, 16)
   ctx.fillStyle = '#f8fafc'
   ctx.font = '5px monospace'
-  ctx.fillText('Better', -73, 22)
-  ctx.fillText('Together', -74, 28)
+  ctx.fillText('Parcel', -73, 22)
+  ctx.fillText('missing', -74, 28)
 
-  // Giant Pink-Lidded "Good Girls Adapt :)" Sippy Cup in Left Claw!
+  // Night shift coffee
   ctx.fillStyle = '#ec4899'
   ctx.fillRect(46, 10, 28, 6)
   ctx.fillStyle = '#f1f5f9'
   ctx.fillRect(48, 16, 24, 26)
   ctx.fillStyle = '#0f172a'
   ctx.font = 'bold 6px monospace'
-  ctx.fillText('Adapt', 50, 28)
+  ctx.fillText('DECAF', 50, 28)
   ctx.fillText(':)', 56, 36)
   ctx.restore()
 
@@ -1998,12 +1886,12 @@ function renderWard3amPsxRpg(
     ctx.fillText('9,999 CRITICAL!!', 92, 46)
   }
 
-  // Top-right red vector warning from Nat's PSX artwork!
+  // Sorting desk readout
   ctx.fillStyle = '#ef4444'
   ctx.font = 'bold 7px monospace'
-  ctx.fillText('56.19Hz (-63c Bb1) // FACES: 1,749', 152, 11)
+  ctx.fillText('NIGHT WINDOW OPEN', 104, 11)
 
-  // Classic PSX Navy-Blue JRPG Command Menu + Dialogue Box at Bottom
+  // Command menu and dialogue box
   ctx.fillStyle = '#070b24'
   ctx.fillRect(6, 172, 112, 62)
   ctx.strokeStyle = '#94a3b8'
@@ -2024,11 +1912,10 @@ function renderWard3amPsxRpg(
   ctx.font = 'bold 8px monospace'
   ctx.fillText(`BOSS HP: ${arcadeState.rpgBossHp}/9999`, 130, 185)
   ctx.fillStyle = '#f8fafc'
-  ctx.fillText(arcadeState.rpgLastAttack.slice(0, 24), 130, 201)
-  ctx.fillText(arcadeState.rpgLastAttack.slice(24, 48), 130, 213)
+  drawCaption(ctx, arcadeState.rpgLastAttack, 130, 201, 12, 34)
   ctx.fillStyle = '#38bdf8'
   ctx.font = '7px monospace'
-  ctx.fillText(interactive ? 'A/D:SELECT  SPACE:BONK  C:CART' : 'CH 66 // WARD 3AM PSX++', 130, 227)
+  ctx.fillText(interactive ? 'A/D:SELECT  SPACE:BONK  C:CART' : 'CH 66 // NIGHT SHIFT', 130, 227)
 }
 
 // CH 24: 16-Bob Hallway Mach Pendulum Wave (| | | -> 2AM Sine -> 3AM Aliasing Skip -> 4AM Sine -> 4:47 CRACK!)
@@ -2038,7 +1925,7 @@ function renderPendulumWaveChannel(
   h: number,
   t: number,
 ): void {
-  const T_REVIVAL = 16.0
+  const T_REVIVAL = 32.0
   const cycleIdx = Math.floor(t / T_REVIVAL)
   const u = (t % T_REVIVAL) / T_REVIVAL // 0 -> 1 revival phase!
 
@@ -2124,102 +2011,86 @@ function renderPendulumWaveChannel(
   ctx.fillText(`PHASE u = ${u.toFixed(3)}  |  KIN, NOT CLONE (w_n = sqrt(g/L_n))`, 14, 225)
 }
 
-// CH 77: Bluestorm Balatro Seed Hunter's Calculus TV (Blueprint x Brainstorm + Motely 18.3M seeds/s!)
-function renderBluestormBalatroChannel(
+const PEAR_TESTIMONY = [
+  'THE WITNESS SAW A PAIR LEAVING THE BAKERY.',
+  'THEN WHY IS THERE ONLY ONE SUSPECT?',
+  'YOUR HONOR, I SAID A PEAR.',
+  'LET THE RECORD SHOW THE DIFFERENCE.',
+  'THE COURT REPORTER HAS RESIGNED.',
+]
+
+// CH 77. A courtroom sketch with a very nervous witness.
+function renderPearCourt(
   ctx: CanvasRenderingContext2D,
   w: number,
   h: number,
   t: number,
   silent: boolean,
 ): void {
-  const lines = [
-    'MOTELY 9800X3D SCANNING AT EIGHTEEN POINT THREE MILLION SEEDS PER SECOND!',
-    'SEED 2G8J4L54 GHOST DECK HIT DOUBLE PERKEO AND DOUBLE ETERNAL STENCIL!',
-    'REMEMBER: BLUEPRINT COPIES RIGHT, BRAINSTORM COPIES SLOT ZERO INTO NANEINF!',
-  ]
-  const idx = Math.floor(t / 4.4) % lines.length
-  const line = lines[idx]
-  const mouth = cableAudio.stepDialogue(`bluestorm_${idx}`, line, 'rambutan', t, silent)
-
-  ctx.fillStyle = '#0c142c'
+  const idx = cableAudio.dialogueBeat(t, 4.4, silent) % PEAR_TESTIMONY.length
+  const line = PEAR_TESTIMONY[idx]
+  const mouth = cableAudio.stepDialogue(`court_${idx}`, line, 'rambutan', t, silent)
+  ctx.fillStyle = '#160f23'
   ctx.fillRect(0, 0, w, h)
-
-  // Balatro CRT Felt Swirl Grid
-  ctx.fillStyle = '#14532d'
+  ctx.fillStyle = '#6a3535'
   ctx.fillRect(10, 12, w - 20, 152)
-  ctx.strokeStyle = '#22c55e'
-  ctx.lineWidth = 2
-  ctx.strokeRect(10, 12, w - 20, 152)
-
-  // Blueprint Card (Left, Facing Right ->) + Target Perkeo Card (Center!) + Brainstorm Card (Right, Facing Left <-)
-  const bob = Math.sin(t * 4.2) * 4
-  // Card 1: BLUEPRINT
-  ctx.fillStyle = '#1d4ed8'
-  ctx.fillRect(24, 42 + bob, 72, 98)
-  ctx.strokeStyle = '#93c5fd'
-  ctx.strokeRect(24, 42 + bob, 72, 98)
-  ctx.fillStyle = '#ffffff'
-  ctx.font = 'bold 9px monospace'
-  ctx.fillText('BLUEPRINT', 30, 58 + bob)
-  ctx.font = '8px monospace'
-  ctx.fillStyle = '#bfdbfe'
-  ctx.fillText('COPIES ->', 34, 92 + bob)
-  ctx.fillText('[1,1,1] SI', 32, 108 + bob)
-
-  // Card 2: PERKEO + OOPS! ALL 6s (THE WORK IN THE MIDDLE -> NANEINF!)
-  const pulse = 1 + mouth * 0.08
-  ctx.save()
-  ctx.translate(160, 91 - bob * 0.6)
-  ctx.scale(pulse, pulse)
-  ctx.fillStyle = '#78350f'
-  ctx.fillRect(-38, -50, 76, 100)
-  ctx.strokeStyle = '#facc15'
-  ctx.lineWidth = 3
-  ctx.strokeRect(-38, -50, 76, 100)
-  ctx.fillStyle = '#fde047'
+  ctx.fillStyle = '#4b2430'
+  for (let x = 12; x <= 300; x += 24) ctx.fillRect(x, 12, 3, 152)
+  ctx.fillStyle = '#28192d'
+  ctx.fillRect(18, 18, w - 36, 20)
+  ctx.fillStyle = '#fde68a'
   ctx.font = 'bold 10px monospace'
-  ctx.fillText('PERKEO x2', -30, -32)
-  ctx.fillStyle = '#4ade80'
-  ctx.font = 'bold 9px monospace'
-  ctx.fillText('OOPS! 6s', -26, -12)
-  ctx.fillStyle = '#ffffff'
-  ctx.font = 'bold 12px monospace'
-  ctx.fillText('naneinf', -27, 22)
+  ctx.fillText('PEAR COURT     /     THE MISSING DANISH', 39, 32)
+
+  ctx.save()
+  ctx.translate(160, 100 + Math.sin(t * 3) * 2)
+  ctx.fillStyle = '#b2c84d'
+  ctx.beginPath()
+  ctx.moveTo(-15, -24)
+  ctx.bezierCurveTo(-11, -45, 11, -45, 15, -24)
+  ctx.bezierCurveTo(19, -7, 38, -1, 35, 19)
+  ctx.bezierCurveTo(32, 48, -32, 48, -35, 19)
+  ctx.bezierCurveTo(-38, -1, -19, -7, -15, -24)
+  ctx.fill()
+  ctx.fillStyle = '#42221e'
+  ctx.fillRect(-2, -49, 5, 13)
+  ctx.fillStyle = '#6ba05b'
+  ctx.beginPath()
+  ctx.ellipse(10, -45, 12, 5, -0.35, 0, Math.PI * 2)
+  ctx.fill()
+  const glance = Math.sin(t * 2) * 3
+  ctx.fillStyle = '#21142b'
+  ctx.fillRect(-12 + glance, -8, 5, 8)
+  ctx.fillRect(7 + glance, -8, 5, 8)
+  ctx.fillRect(-6, 9, 12, 2 + mouth * 7)
   ctx.restore()
 
-  // Card 3: BRAINSTORM (Napkin Doodle Genius!)
-  ctx.fillStyle = '#fef3c7'
-  ctx.fillRect(224, 42 + bob, 72, 98)
-  ctx.strokeStyle = '#fb7185'
-  ctx.lineWidth = 2
-  ctx.strokeRect(224, 42 + bob, 72, 98)
-  ctx.fillStyle = '#be123c'
-  ctx.font = 'bold 8px monospace'
-  ctx.fillText('BRAINSTORM', 228, 58 + bob)
-  ctx.fillText('<- SLOT 0', 232, 92 + bob)
-  ctx.fillText('140 WPM :D', 231, 108 + bob)
+  ctx.fillStyle = '#372035'
+  ctx.fillRect(78, 132, 164, 32)
+  ctx.fillStyle = '#d78f52'
+  ctx.fillRect(74, 130, 172, 6)
+  ctx.fillStyle = '#fde68a'
+  ctx.font = 'bold 10px monospace'
+  ctx.fillText('EXHIBIT A', 133, 153)
+  ctx.fillStyle = '#160f23'
+  ctx.fillRect(18, 61, 77, 22)
+  ctx.fillRect(225, 61, 77, 22)
+  ctx.fillStyle = idx < 2 ? '#ffdb89' : '#c3b7cd'
+  ctx.fillText('A PAIR?', 35, 76)
+  ctx.fillStyle = idx < 2 ? '#c3b7cd' : '#ffdb89'
+  ctx.fillText('A PEAR!', 241, 76)
 
-  // Top Seed Telemetry Pill
-  ctx.fillStyle = '#020617'
-  ctx.fillRect(18, 18, w - 36, 16)
-  ctx.fillStyle = '#fde047'
-  ctx.font = 'bold 8px monospace'
-  ctx.fillText('SEED: 2G8J4L54  |  560B SEEDS / 18.3M/s  |  JAML: YAML+JSON', 22, 29)
-
-  // Bottom Commentary Bar
+  // Court transcript
   ctx.fillStyle = '#020617'
   ctx.fillRect(8, 172, w - 16, 60)
   ctx.strokeStyle = '#38bdf8'
   ctx.strokeRect(8, 172, w - 16, 60)
   ctx.fillStyle = '#38bdf8'
   ctx.font = 'bold 9px monospace'
-  ctx.fillText('BLUESTORM TV // SEED HUNTER CALCULUS:', 14, 186)
+  ctx.fillText('COURT TRANSCRIPT', 14, 186)
   ctx.fillStyle = '#f8fafc'
   ctx.font = 'bold 8px monospace'
-  ctx.fillText(line.slice(0, 44), 14, 202)
-  if (line.length > 44) {
-    ctx.fillText(line.slice(44, 88), 14, 216)
-  }
+  drawCaption(ctx, line, 14, 202, 14)
 }
 
 // CH 41: ANT-47 — Real Local Neural Model "Trained on 47 Genuine Fake Fruit Breakfasts!"
@@ -2258,8 +2129,9 @@ function renderStrangeTimeFruitsChannel(
 
   if (out.canvas && out.entryA && model) {
     const activeEntry = out.morphAlpha > 0.5 && out.entryB ? out.entryB : out.entryA
-    const spoken = `ANT FORTY SEVEN SERVING BREAKFAST NUMBER ${activeEntry.index + 1}! ${activeEntry.name.toUpperCase()}!`
-    cableAudio.stepDialogue(`ant47_${activeEntry.index}`, spoken, 'pitchman', t, silent)
+    const intro = `ANT FORTY SEVEN SERVING BREAKFAST NUMBER ${activeEntry.index + 1}!`
+    const dish = activeEntry.name.toUpperCase() + '!'
+    cableAudio.stepDialogue(`ant47_${activeEntry.index}`, intro + ' ' + dish, 'pitchman', t, silent)
 
     if (!silent && lastAnt47Slot !== activeEntry.index) {
       lastAnt47Slot = activeEntry.index
@@ -2374,18 +2246,21 @@ function renderStrangeTimeFruitsChannel(
     ctx.lineWidth = 1
     ctx.strokeRect(10, 183, w - 20, 49)
 
+    ctx.fillStyle = '#f8fafc'
+    ctx.font = 'bold 8px monospace'
+    ctx.fillText(intro, 15, 194, 290)
     ctx.fillStyle = '#fde047'
     ctx.font = 'bold 9px monospace'
-    ctx.fillText(activeEntry.name.slice(0, 36).toUpperCase(), 15, 196)
+    ctx.fillText(dish, 15, 205, 290)
     ctx.fillStyle = '#38bdf8'
     ctx.font = 'bold 7px monospace'
-    ctx.fillText(`TOKENS: ${activeEntry.tags.join(' | ').toUpperCase().slice(0, 42)}`, 15, 209)
+    ctx.fillText(`TOKENS: ${activeEntry.tags.join(' | ').toUpperCase()}`, 15, 216, 290)
     ctx.fillStyle = '#a3e635'
     ctx.font = 'bold 7px monospace'
     const modeTag = ant47Runtime.getMorphState().pinned
       ? 'A/D:PICK  SPACE:AUTO  ENTER:TALK  ESC:EAT TV'
       : 'AUTO-MORPH  A/D:PICK  ENTER:TALK  ESC:EAT TV'
-    ctx.fillText(modeTag, 15, 223)
+    ctx.fillText(modeTag, 15, 227)
   } else {
     // Loading state while fetching /ant-47.weights.json
     ctx.fillStyle = '#0b1020'
@@ -2455,8 +2330,7 @@ function renderFoodYumTelephoneChannel(
     foodYumState.prevIdx = foodYumState.currentIdx
     foodYumState.currentIdx = nextIdx
     const entry = model.breakfasts[nextIdx]
-    const shortName = (entry?.name ?? `PLATE #${nextIdx + 1}`).slice(0, 18)
-    foodYumState.chain.push(shortName)
+    foodYumState.chain.push(entry?.name ?? `PLATE #${nextIdx + 1}`)
     if (foodYumState.chain.length > 4) foodYumState.chain.shift()
   }
 
@@ -2514,6 +2388,7 @@ function renderFoodYumTelephoneChannel(
       `${i === foodYumState.chain.length - 1 ? '> ' : '  '}${foodYumState.chain[i]}`,
       rx + 6,
       vy + 64 + i * 13,
+      112,
     )
   }
 
@@ -2524,7 +2399,7 @@ function renderFoodYumTelephoneChannel(
   ctx.strokeRect(14, 162, w - 28, 64)
   ctx.fillStyle = '#fde047'
   ctx.font = 'bold 9px monospace'
-  ctx.fillText(`"${prompt.slice(0, 34)}?"`, 22, 182)
+  ctx.fillText(`"${prompt}?"`, 22, 182, w - 44)
   ctx.fillStyle = '#cbd5e1'
   ctx.font = '8px monospace'
   ctx.fillText('1-PIXEL RGB -> HASH -> ANT-47 AUTO-WARP LOOP', 22, 200)
@@ -2540,9 +2415,12 @@ export function renderCableBroadcastFrame(
   broadcastTimeSec: number,
   staticTimerSec: number,
   osdTimerSec: number,
+  harp: RainHarp | null,
 ): void {
   const inStatic = staticTimerSec > 0.04
-  if (channel.bits) {
+  if (harp) {
+    renderCradle(ctx, harp)
+  } else if (channel.tuning) {
     broadcast(ctx, channel.id, broadcastTimeSec)
   } else if (channel.id === 0) {
     renderMangosteenConsoleAndArcade(ctx, w, h, broadcastTimeSec)
@@ -2551,7 +2429,7 @@ export function renderCableBroadcastFrame(
   } else if (channel.id === 6) {
     renderChopperChase(ctx, w, h, broadcastTimeSec, inStatic)
   } else if (channel.id === 9) {
-    renderClodCarefakerShow(ctx, w, h, broadcastTimeSec, inStatic)
+    renderToastOffice(ctx, w, h, broadcastTimeSec, inStatic)
   } else if (channel.id === 14) {
     renderPuppetTheater(ctx, w, h, broadcastTimeSec, inStatic)
   } else if (channel.id === 24) {
@@ -2565,9 +2443,9 @@ export function renderCableBroadcastFrame(
   } else if (channel.id === 43) {
     renderAnt47Studio(ctx, broadcastTimeSec, inStatic)
   } else if (channel.id === 66) {
-    renderWard3amPsxRpg(ctx, w, h, broadcastTimeSec, 1 / 15, false)
+    renderNightShiftRpg(ctx, w, h, broadcastTimeSec, 1 / 15, false)
   } else if (channel.id === 77) {
-    renderBluestormBalatroChannel(ctx, w, h, broadcastTimeSec, inStatic)
+    renderPearCourt(ctx, w, h, broadcastTimeSec, inStatic)
   } else {
     renderTeleShop(ctx, w, h, broadcastTimeSec, inStatic)
   }
@@ -2578,6 +2456,6 @@ export function renderCableBroadcastFrame(
 
   ctx.save()
   ctx.scale(w / 320, h / 240)
-  drawScanlinesAndOsd(ctx, 320, 240, channel, osdTimerSec, cableAudio.isEnabled())
+  drawScanlinesAndOsd(ctx, 320, 240, channel, harp || channel.id === 0 ? 0 : osdTimerSec, cableAudio.isEnabled())
   ctx.restore()
 }

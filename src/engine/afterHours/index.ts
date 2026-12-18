@@ -1,9 +1,10 @@
-import { begin, pop } from './ink'
-import { kitchen, forest, race, temple, nursery, skate, alley, swamp, mall } from './shows'
-import { music } from './music'
-import { mars, knit, tank, orb, attic, iron, fruit, ufo } from './access'
-import { fold, disk, train, spoon, paint, quiz, space, metro, fire, bars } from './late'
-import { cableAudio } from '../cableAudio'
+import { createTuning } from './tuning.ts'
+import { begin, finish } from './ink.ts'
+import { kitchen, forest, race, temple, nursery, skate, alley, swamp, mall } from './shows.ts'
+import { music } from './music.ts'
+import { mars, knit, tank, orb, attic, iron, fruit, ufo } from './access.ts'
+import { fold, disk, train, spoon, paint, quiz, space, metro, fire, bars } from './late.ts'
+import { cableAudio } from '../cableAudio.ts'
 
 function station(
   label: string,
@@ -14,7 +15,7 @@ function station(
   bits = 5,
   width = 640,
 ) {
-  return { label, title, draw, bpm, fps, bits, width, speed: 1, chaos: 0.3 }
+  return { label, title, draw, bpm, fps, width, tuning: createTuning(bits) }
 }
 export const afterHours = [
   station('Chef', 'MICROWAVE EUCLID', kitchen, 120),
@@ -30,7 +31,7 @@ export const afterHours = [
   station('Rap', 'BOOM BAP', music, 92),
   station('DJ', 'EDM / DJ', music, 128),
   station('Salsa', 'SALSA', music, 108),
-  station('Cage', '4\'33" • JOHN CAGE', music, 60),
+  station('Break', 'THE MISSING BATON', music, 60),
   station('Noise', 'MODULAR NOISE', music, 173, 15, 3, 320),
   station('VHS', 'LO-FI SYNTHWAVE', music, 80),
   station('Jazz', 'JAZZ FUSION', music, 116),
@@ -50,8 +51,8 @@ export const afterHours = [
   station('Fold', 'ORIGAMI HOUR', fold, 80),
   station('Disk', 'DEFRAGMENTER TV', disk, 120, 15, 3, 320),
   station('Rail', 'CABOOSE CAM', train, 100, 30, 5, 320),
-  station('Relics', 'CURSED ROADSHOW', spoon, 72),
-  station('Paint', 'HAPPY LITTLE POLYGONS', paint, 68),
+  station('Relics', 'HAUNTED LOTS', spoon, 72),
+  station('Paint', 'WET PAINT FORECAST', paint, 68),
   station('Byte', 'GUESS THAT BYTE!', quiz, 120, 15, 3, 320),
   station('Space', 'SPACE TRAFFIC CONTROL', space, 60),
   station('Metro', 'SNACK TRANSIT', metro, 96),
@@ -63,35 +64,12 @@ export const afterHours = [
   code: 'CH ' + (100 + i),
   label: 100 + i + ' ' + spec.label,
 }))
-let revision = 0
 
-export function paletteBits(id: number) {
-  return afterHours[id - 100]?.bits ?? 5
-}
-
-export function tuningRevision() {
-  return revision
-}
-
-export function tune(id: number, control: 'speed' | 'chaos' | 'palette', change: number) {
+export function broadcast(ctx: CanvasRenderingContext2D, id: number, t: number) {
   const show = afterHours[id - 100]
-  if (!show) return
-  if (control === 'speed') show.speed = Math.max(0.5, Math.min(2, show.speed + change * 0.1))
-  else if (control === 'chaos') show.chaos = Math.max(0, Math.min(2, show.chaos + change * 0.25))
-  else {
-    show.bits = show.bits === 3 ? 5 : 3
-    revision++
-  }
-}
-
-export function broadcast(ctx: CanvasRenderingContext2D, id: number, time: number) {
-  const show = afterHours[id - 100],
-    t = time * show.speed
-  cableAudio.score(id, show.bpm, t, show.speed)
-  ctx.save()
-  ctx.translate(Math.sin(t * 7) * show.chaos * 2, Math.cos(t * 5.1) * show.chaos * 2)
+  const chaos = show.tuning.chaos.value
+  cableAudio.score(id, show.bpm, t, show.tuning.speed.value)
   begin(ctx)
-  show.draw(t, (t * show.bpm) / 60, id, show.chaos)
-  pop()
-  ctx.restore()
+  show.draw(t, (t * show.bpm) / 60, id, chaos)
+  finish(id)
 }

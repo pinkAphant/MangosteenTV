@@ -1,0 +1,235 @@
+{
+  "format": "mangosteen-show/1",
+  "title": "DOGS AND BUGS",
+  "episode": "S1E1 The Great Crumb Audit",
+  "seed": 47,
+  "set": "yard",
+  "cast": {
+    "biscuit": {
+      "name": "Biscuit",
+      "look": "dog",
+      "color": "#d9a24a",
+      "accent": "#f6e3b4",
+      "scale": 1.15,
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "happy": 0.8,
+          "loud": 0.5
+        },
+        "pitch": -1,
+        "speed": 1.02,
+        "range": 1.5
+      }
+    },
+    "mortimer": {
+      "name": "Mortimer",
+      "look": "dog",
+      "color": "#8a8f98",
+      "accent": "#d7d9de",
+      "scale": 1.0,
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "tired": 0.45,
+          "sad": 0.3
+        },
+        "pitch": -5,
+        "speed": 0.98,
+        "range": 0.6
+      }
+    },
+    "pip": {
+      "name": "Pip",
+      "look": "bug",
+      "color": "#d6322f",
+      "accent": "#f4f0e6",
+      "scale": 0.8,
+      "voice": {
+        "voice": "EN_F2",
+        "style": {
+          "excited": 0.9,
+          "happy": 0.3
+        },
+        "pitch": 6,
+        "speed": 1.04,
+        "range": 1.7
+      }
+    },
+    "beatrice": {
+      "name": "Lady Beatrice",
+      "look": "bug",
+      "color": "#2f6f4e",
+      "accent": "#bfe6a8",
+      "scale": 1.0,
+      "voice": {
+        "voice": "EN_F1",
+        "style": {
+          "tender": 0.7,
+          "angry": 0.3
+        },
+        "pitch": -1.5,
+        "speed": 0.97,
+        "range": 1.1
+      }
+    }
+  },
+  "cues": [
+    {
+      "do": "title",
+      "text": "DOGS AND BUGS",
+      "sub": "S1E1  THE GREAT CRUMB AUDIT",
+      "hold": 3
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "biscuit",
+      "text": "Good morning, yard! I am Biscuit and I am a very good boy!",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "biscuit",
+      "anim": "hop",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "mortimer"
+    },
+    {
+      "do": "say",
+      "who": "mortimer",
+      "text": "Somebody ate the last crumb. I smell a crime.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "cam",
+      "shot": "pip"
+    },
+    {
+      "do": "say",
+      "who": "pip",
+      "text": "Not me! I was busy being tiny and scared of the hose!",
+      "emote": "panicked"
+    },
+    {
+      "do": "act",
+      "who": "pip",
+      "anim": "wiggle",
+      "hold": 0.9
+    },
+    {
+      "do": "cam",
+      "shot": "beatrice"
+    },
+    {
+      "do": "say",
+      "who": "beatrice",
+      "text": "Mortimer, darling. A crumb is a bug's whole retirement plan.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "biscuit",
+      "text": "Then it is an audit! I will sniff every single thing in the yard!",
+      "emote": "shout"
+    },
+    {
+      "do": "act",
+      "who": "biscuit",
+      "anim": "spin",
+      "hold": 1.1
+    },
+    {
+      "do": "say",
+      "who": "mortimer",
+      "text": "I have sniffed the yard before. It smells like Tuesday.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "cam",
+      "shot": "biscuit"
+    },
+    {
+      "do": "say",
+      "who": "biscuit",
+      "text": "Wait. Wait. My tail knocked it into the doghouse!",
+      "emote": "panicked"
+    },
+    {
+      "do": "act",
+      "who": "biscuit",
+      "anim": "bonk",
+      "hold": 0.9
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "beatrice",
+      "text": "The doghouse has been condemned by the moon since March.",
+      "emote": "furious"
+    },
+    {
+      "do": "say",
+      "who": "pip",
+      "text": "The moon is a landlord! Everyone knows the moon is a landlord!",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "mortimer",
+      "anim": "shrug",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "mortimer"
+    },
+    {
+      "do": "say",
+      "who": "mortimer",
+      "text": "I have been sleeping on the crumb this whole time. Sorry.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "beatrice",
+      "text": "Then the crumb is evidence, and you are a mattress.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "biscuit",
+      "text": "Case closed! We will share it with a very small trumpet!",
+      "emote": "shout"
+    },
+    {
+      "do": "act",
+      "who": "pip",
+      "anim": "hop",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "pip",
+      "text": "Tune in next time, when the hose finds out what we did!",
+      "emote": "whisper"
+    }
+  ]
+}

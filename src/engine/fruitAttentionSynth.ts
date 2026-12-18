@@ -141,7 +141,7 @@ function quantizeImageRegionToLowRes(
   tctx.imageSmoothingEnabled = false
   tctx.drawImage(img, sx, sy, sw, sh, 0, 0, FRUIT_LATENT_W, FRUIT_LATENT_H)
   const raw = tctx.getImageData(0, 0, FRUIT_LATENT_W, FRUIT_LATENT_H).data
-  // Crunch directly to authentic 15-bit PSX RGB555 + 4x4 Bayer ordered dither
+  // Crunch directly to authentic 15-bit RGB555 + 4x4 Bayer ordered dither
   const out = new Uint8ClampedArray(raw.length)
   for (let y = 0; y < FRUIT_LATENT_H; y++) {
     for (let x = 0; x < FRUIT_LATENT_W; x++) {
@@ -532,7 +532,7 @@ export function renderLowResFruitAttentionFrame(
       fg += aG * eqSeam * 0.65 + 245 * env.flash
       fb += cB * eqSeam * 0.65 + 255 * env.flash
 
-      // 4x4 Bayer ordered dither -> 15-bit PSX / Dreamcast RGB555 quantization
+      // 4x4 Bayer ordered dither -> 15-bit RGB555 quantization
       const bayer = BAYER_4X4[(py & 3) * 4 + (px & 3)] - 7.5
       const qr = Math.max(0, Math.min(255, fr + bayer * 1.7))
       const qg = Math.max(0, Math.min(255, fg + bayer * 1.7))

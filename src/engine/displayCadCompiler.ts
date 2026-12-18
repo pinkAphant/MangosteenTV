@@ -518,10 +518,11 @@ export function compileDisplayCadRig(archetype: DisplayArchetypeId): CompiledDis
 
     root.add(
       boxPart('KioskPedestal', [0.46, 0.08, 0.38], [0, 0.04, 0], matCharcoal),
+      // Keep the rear housing behind the top edge of the inclined glass.
       loftSections(
         'KioskRear',
         { z: -0.22, yBot: 0.1, yTop: 0.38, halfWBot: 0.18, halfWTop: 0.16 },
-        { z: 0.12, yBot: 0.08, yTop: 0.46, halfWBot: 0.25, halfWTop: 0.24 },
+        { z: 0.087, yBot: 0.08, yTop: 0.46, halfWBot: 0.25, halfWTop: 0.24 },
         matSlateRear,
       ),
     )

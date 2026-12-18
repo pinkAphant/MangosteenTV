@@ -1,7 +1,7 @@
 import { useMemo } from 'react'
 import * as THREE from 'three'
 
-export type BackdropPreset = 'daylight' | 'dreamcast' | 'terracotta'
+export type BackdropPreset = 'daylight' | 'arcade' | 'terracotta'
 
 const PALETTES: Record<
   BackdropPreset,
@@ -26,7 +26,7 @@ const PALETTES: Record<
     hemiSky: '#ffffff',
     hemiGround: '#d8cfc0',
   },
-  dreamcast: {
+  arcade: {
     sky: '#c7e3ff',
     wallUpper: '#eef6ff',
     wallWainscot: '#bdd7f5',
@@ -49,7 +49,7 @@ const PALETTES: Record<
 }
 
 /**
- * Crisp Dreamcast++ / HD-emulator sunlit atelier backdrop (zero fog, zero black void).
+ * Crisp sunlit atelier backdrop (zero fog, zero black void).
  * Uses nearest-neighbor texel-snapped checker tiles, faceted wainscot studio wall,
  * and a 3D faceted ivory duplex wall outlet where the Trisotron's black AC cord plugs in.
  */

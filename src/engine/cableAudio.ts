@@ -1,12 +1,15 @@
+import { playRambutanBootChime } from './rambutanBoot'
 // Zero-allocation WebAudio CRT broadcast synthesizer:
 // - 85 ms white-noise static burst + 58.27 Hz Bb1 CRT degauss thump on channel surf
 // - Character-voiced 2-formant (F1/F2) syllable chatter routed through a 350 Hz - 3.2 kHz
 //   boxy TV speaker filter, plus optional Web Speech API spoken dialogue
 // - Exposes live zero-alloc getMouthOpen() in [0, 1] for 24 FPS / 12 FPS puppet jaw hinges
 
-import { record } from './afterHours/score'
+import { record } from './afterHours/score.ts'
+import type { ParlandoOptions } from './parlandoTts'
 
-export type VoiceProfileId = 'anchor' | 'rambutan' | 'bob' | 'clod' | 'chopper' | 'pitchman' | 'uhf'
+export type VoiceProfileId =
+  'anchor' | 'rambutan' | 'bob' | 'clerk' | 'chopper' | 'pitchman' | 'uhf'
 
 interface VoiceProfile {
   baseHz: number
@@ -21,92 +24,114 @@ interface VoiceProfile {
 const PROFILES: Record<VoiceProfileId, VoiceProfile> = {
   anchor: {
     baseHz: 118,
-    pitchRangeHz: 34,
+    pitchRangeHz: 14,
     syllableRateHz: 7.4,
     f1Base: 520,
     f2Base: 1480,
-    ttsPitch: 0.82,
+    ttsPitch: 0.94,
     ttsRate: 1.06,
   },
   rambutan: {
     baseHz: 238,
-    pitchRangeHz: 86,
+    pitchRangeHz: 32,
     syllableRateHz: 10.5,
     f1Base: 680,
     f2Base: 2150,
-    ttsPitch: 1.32,
+    ttsPitch: 1.12,
     ttsRate: 1.18,
   },
   bob: {
     baseHz: 104,
-    pitchRangeHz: 12,
+    pitchRangeHz: 7,
     syllableRateHz: 5.6,
     f1Base: 430,
     f2Base: 1120,
-    ttsPitch: 0.65,
+    ttsPitch: 0.87,
     ttsRate: 0.92,
   },
-  clod: {
+  clerk: {
     baseHz: 142,
-    pitchRangeHz: 8,
+    pitchRangeHz: 5,
     syllableRateHz: 5.1,
     f1Base: 470,
     f2Base: 1290,
-    ttsPitch: 0.92,
+    ttsPitch: 0.97,
     ttsRate: 0.84,
   },
   chopper: {
     baseHz: 196,
-    pitchRangeHz: 78,
+    pitchRangeHz: 27,
     syllableRateHz: 11.4,
     f1Base: 710,
     f2Base: 1960,
-    ttsPitch: 1.18,
+    ttsPitch: 1.07,
     ttsRate: 1.28,
   },
   pitchman: {
     baseHz: 168,
-    pitchRangeHz: 95,
+    pitchRangeHz: 26,
     syllableRateHz: 12.2,
     f1Base: 640,
     f2Base: 1890,
-    ttsPitch: 1.22,
+    ttsPitch: 1.05,
     ttsRate: 1.34,
   },
   uhf: {
     baseHz: 82,
-    pitchRangeHz: 46,
+    pitchRangeHz: 12,
     syllableRateHz: 4.2,
     f1Base: 380,
     f2Base: 980,
-    ttsPitch: 0.55,
+    ttsPitch: 0.82,
     ttsRate: 0.82,
   },
 }
+
+const PARLANDO_PROFILES: Record<VoiceProfileId, ParlandoOptions> = {
+  anchor: { voice: 'EN_M1', style: 'loud', speed: 1.05, pitchSemitones: 0.0, pitchRange: 0.55 },
+  rambutan: { voice: 'EN_F2', style: 'excited', speed: 1.08, pitchSemitones: 1.5, pitchRange: 0.6 },
+  bob: { voice: 'EN_M1', style: 'tired', speed: 0.92, pitchSemitones: -1.5, pitchRange: 0.48 },
+  clerk: { voice: 'EN_F1', style: 'tender', speed: 0.9, pitchSemitones: -0.5, pitchRange: 0.58 },
+  chopper: { voice: 'EN_F2', style: 'angry', speed: 1.18, pitchSemitones: 1.0, pitchRange: 0.56 },
+  pitchman: { voice: 'EN_M1', style: 'happy', speed: 1.15, pitchSemitones: 0.5, pitchRange: 0.54 },
+  uhf: { voice: 'EN_F1', style: 'whisper', speed: 0.85, pitchSemitones: -2.0, pitchRange: 0.5 },
+}
+
+export type VoiceMode = 'Parlando' | 'Browser' | 'Synth'
 
 class CableAudioEngine {
   private ctx: AudioContext | null = null
   private speakerIn: GainNode | null = null
   private noiseBuf: AudioBuffer | null = null
   private enabled = false
-  private useWebSpeech = false
+  // True once the viewer's first click or tap has been used as the audio consent gesture.
+  gestureSeen = false
+  private voice: VoiceMode = 'Parlando'
+  private effects = new Set<AudioScheduledSourceNode>()
+  private worker?: Worker
+  private cue = 0
+  private delivery: 'synth' | 'pending' | 'playing' | 'finished' = 'synth'
+  private speech?: SpeechSynthesisUtterance
+  private voiceSource?: AudioBufferSourceNode
+  private voiceStart = 0
 
   private currentLineKey = ''
   private lineText = ''
   private lineStartSec = 0
   private lineDurationSec = 2.4
+  private beatIndex = -1
   private activeProfile: VoiceProfileId = 'anchor'
+  private voiceOverride?: ParlandoOptions
   private nextSyllableTime = 0
   private syllableIndex = 0
   private mouthEnv = 0
-  private webSpeechActive = false
 
   isEnabled(): boolean {
     return this.enabled
   }
 
-  isSpeechMode(): boolean {
-    return this.useWebSpeech
+  voiceMode() {
+    return this.voice
   }
 
   private ensureContext(): AudioContext | null {
@@ -198,29 +223,62 @@ class CableAudioEngine {
     this.tape = tape
   }
 
+  // Include future notes in the console boot jingle when changing channels or muting.
+  private schedule(source: AudioScheduledSourceNode, start: number, end: number) {
+    this.effects.add(source)
+    source.onended = () => this.effects.delete(source)
+    source.start(start)
+    source.stop(end)
+  }
+
+  stopBroadcast() {
+    this.stopScore()
+    this.stopDialogue()
+    this.beatIndex = -1
+    for (const source of this.effects) source.stop()
+    this.effects.clear()
+  }
+
   setEnabled(next: boolean, silentStart = false): boolean {
-    if (!next) this.stopScore()
+    this.stopBroadcast()
     this.enabled = next
     if (next) {
       this.ensureContext()
       if (!silentStart) this.playChannelClick()
-    } else if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
-      window.speechSynthesis.cancel()
     }
     return this.enabled
   }
 
-  toggleEnabled(): boolean {
-    return this.setEnabled(!this.enabled)
+  toggleVoiceMode(): VoiceMode {
+    this.stopDialogue()
+    this.voice =
+      this.voice === 'Parlando' ? 'Browser' : this.voice === 'Browser' ? 'Synth' : 'Parlando'
+    return this.voice
   }
 
-  toggleVoiceMode(): boolean {
-    this.useWebSpeech = !this.useWebSpeech
-    if (!this.useWebSpeech && typeof window !== 'undefined' && 'speechSynthesis' in window) {
-      window.speechSynthesis.cancel()
+  // Each impact excites a new note. Use the music bus so the low strings
+  // survive the cabinet's speech high-pass filter.
+  playHarp(hz: number, x: number, strength: number) {
+    const ctx = this.ctx
+    if (!this.enabled || !ctx || !this.musicBus) return
+    const t = ctx.currentTime
+    const pan = ctx.createStereoPanner()
+    pan.pan.value = (x - 160) / 240
+    pan.connect(this.musicBus)
+
+    // A soft fundamental, an octave and a brief, slightly sharp glass partial.
+    for (let i = 0; i < 3; i++) {
+      const osc = ctx.createOscillator()
+      const envelope = ctx.createGain()
+      const end = t + (i === 0 ? 1.45 : i === 1 ? 0.7 : 0.23)
+      const gain = strength * (i === 0 ? 0.76 : i === 1 ? 0.24 : 0.13)
+      osc.frequency.value = hz * (i === 0 ? 1 : i === 1 ? 2 : 3.012)
+      envelope.gain.setValueAtTime(0, t)
+      envelope.gain.linearRampToValueAtTime(gain, t + 0.005)
+      envelope.gain.exponentialRampToValueAtTime(0.0001, end)
+      osc.connect(envelope).connect(pan)
+      this.schedule(osc, t, end)
     }
-    this.currentLineKey = ''
-    return this.useWebSpeech
   }
 
   playButtonTactile(down = true): void {
@@ -238,18 +296,13 @@ class CableAudioEngine {
     g.gain.exponentialRampToValueAtTime(0.001, t0 + 0.02)
     osc.connect(g)
     g.connect(ctx.destination)
-    osc.start(t0)
-    osc.stop(t0 + 0.022)
+    this.schedule(osc, t0, t0 + 0.022)
   }
 
   playChannelClick(): void {
     if (!this.enabled) return
     const ctx = this.ensureContext()
     if (!ctx || !this.speakerIn || !this.noiseBuf) return
-
-    if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
-      window.speechSynthesis.cancel()
-    }
 
     const t0 = ctx.currentTime
 
@@ -261,8 +314,7 @@ class CableAudioEngine {
     ng.gain.exponentialRampToValueAtTime(0.005, t0 + 0.095)
     src.connect(ng)
     ng.connect(this.speakerIn)
-    src.start(t0)
-    src.stop(t0 + 0.1)
+    this.schedule(src, t0, t0 + 0.1)
 
     // 2. 58.27 Hz Bb1 CRT coil thump
     const thump = ctx.createOscillator()
@@ -274,138 +326,13 @@ class CableAudioEngine {
     tg.gain.exponentialRampToValueAtTime(0.001, t0 + 0.12)
     thump.connect(tg)
     tg.connect(ctx.destination)
-    thump.start(t0)
-    thump.stop(t0 + 0.125)
+    this.schedule(thump, t0, t0 + 0.125)
   }
 
-  // Sakamoto / Dreamcast Cold-Boot Synth ported from ../Ant2/cartridges/BootMangosteen.jsx:
-  // Act 1 (0.00-2.28s): 58.27 Hz Bb1 hum -> D3 + 8 rising quartal glass bells ("dadabing ssshiiing")
-  // Act 2 (2.28-2.45s): 170ms cold-air vacuum silence
-  // Act 3 (2.45-3.35s): Turgid membrane pop + D1 sub-drop + warm Dmaj9(#11) lock ("ZOP!")
   playConsoleColdBoot(): void {
     if (!this.enabled) return
     const ctx = this.ensureContext()
-    if (!ctx) return
-
-    if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
-      window.speechSynthesis.cancel()
-    }
-
-    const now = ctx.currentTime + 0.015
-    const master = ctx.createGain()
-    master.gain.setValueAtTime(0.28, now)
-    master.connect(ctx.destination)
-
-    const buildDur = 2.28
-    const sealOsc = ctx.createOscillator()
-    const sealFilter = ctx.createBiquadFilter()
-    const sealGain = ctx.createGain()
-    sealOsc.type = 'triangle'
-    sealOsc.frequency.setValueAtTime(58.27, now)
-    sealOsc.frequency.exponentialRampToValueAtTime(146.83, now + buildDur)
-    sealFilter.type = 'lowpass'
-    sealFilter.Q.setValueAtTime(5.5, now)
-    sealFilter.frequency.setValueAtTime(160, now)
-    sealFilter.frequency.exponentialRampToValueAtTime(1800, now + buildDur)
-    sealGain.gain.setValueAtTime(0.0001, now)
-    sealGain.gain.linearRampToValueAtTime(0.22, now + 0.25)
-    sealGain.gain.setValueAtTime(0.22, now + buildDur - 0.03)
-    sealGain.gain.exponentialRampToValueAtTime(0.0001, now + buildDur)
-    sealOsc.connect(sealFilter)
-    sealFilter.connect(sealGain)
-    sealGain.connect(master)
-    sealOsc.start(now)
-    sealOsc.stop(now + buildDur + 0.02)
-
-    const bellNotes = [220.0, 293.66, 392.0, 440.0, 587.33, 659.25, 739.99, 880.0]
-    for (let i = 0; i < bellNotes.length; i++) {
-      const freq = bellNotes[i]
-      const u = i / bellNotes.length
-      const t0 = now + 0.14 + u * 1.92
-      const dur = Math.max(0.08, 2.29 - (0.14 + u * 1.92))
-
-      const crick = ctx.createOscillator()
-      const crickFilt = ctx.createBiquadFilter()
-      const crickGain = ctx.createGain()
-      crick.type = 'sawtooth'
-      crick.frequency.setValueAtTime(1200 + i * 240, t0)
-      crick.frequency.exponentialRampToValueAtTime(280, t0 + 0.028)
-      crickFilt.type = 'bandpass'
-      crickFilt.Q.setValueAtTime(9.0, t0)
-      crickFilt.frequency.setValueAtTime(1650 + i * 180, t0)
-      crickGain.gain.setValueAtTime(0.11, t0)
-      crickGain.gain.exponentialRampToValueAtTime(0.0001, t0 + 0.03)
-      crick.connect(crickFilt)
-      crickFilt.connect(crickGain)
-      crickGain.connect(master)
-      crick.start(t0)
-      crick.stop(t0 + 0.035)
-
-      for (let pIdx = 0; pIdx < 2; pIdx++) {
-        const ratio = pIdx === 0 ? 1.0 : 3.0
-        const osc = ctx.createOscillator()
-        const g = ctx.createGain()
-        osc.type = pIdx === 0 ? 'sine' : 'triangle'
-        osc.frequency.setValueAtTime(freq * ratio, t0)
-        g.gain.setValueAtTime(0.0001, t0)
-        g.gain.linearRampToValueAtTime(pIdx === 0 ? 0.12 : 0.035, t0 + 0.008)
-        g.gain.exponentialRampToValueAtTime(0.0001, t0 + dur)
-        osc.connect(g)
-        g.connect(master)
-        osc.start(t0)
-        osc.stop(t0 + dur + 0.01)
-      }
-    }
-
-    const tLock = now + 2.45
-    const lockDur = 0.92
-    const popOsc = ctx.createOscillator()
-    const popGain = ctx.createGain()
-    popOsc.type = 'sine'
-    popOsc.frequency.setValueAtTime(1480, tLock)
-    popOsc.frequency.exponentialRampToValueAtTime(195, tLock + 0.042)
-    popGain.gain.setValueAtTime(0.36, tLock)
-    popGain.gain.exponentialRampToValueAtTime(0.0001, tLock + 0.05)
-    popOsc.connect(popGain)
-    popGain.connect(master)
-    popOsc.start(tLock)
-    popOsc.stop(tLock + 0.06)
-
-    const subOsc = ctx.createOscillator()
-    const subGain = ctx.createGain()
-    subOsc.type = 'sine'
-    subOsc.frequency.setValueAtTime(110.0, tLock)
-    subOsc.frequency.exponentialRampToValueAtTime(36.71, tLock + 0.45)
-    subGain.gain.setValueAtTime(0.45, tLock)
-    subGain.gain.exponentialRampToValueAtTime(0.0001, tLock + 0.65)
-    subOsc.connect(subGain)
-    subGain.connect(master)
-    subOsc.start(tLock)
-    subOsc.stop(tLock + 0.68)
-
-    const lockChord = [146.83, 220.0, 329.63, 369.99, 415.3, 554.37, 659.25, 880.0]
-    for (let idx = 0; idx < lockChord.length; idx++) {
-      const freq = lockChord[idx]
-      const osc = ctx.createOscillator()
-      const filt = ctx.createBiquadFilter()
-      const g = ctx.createGain()
-      osc.type = idx % 2 === 0 ? 'triangle' : 'sine'
-      osc.frequency.setValueAtTime(freq * 0.997, tLock)
-      osc.frequency.exponentialRampToValueAtTime(freq, tLock + 0.03)
-      osc.detune.setValueAtTime((idx - 3.5) * 4.0, tLock)
-      filt.type = 'lowpass'
-      filt.Q.setValueAtTime(3.2, tLock)
-      filt.frequency.setValueAtTime(6800, tLock)
-      filt.frequency.exponentialRampToValueAtTime(2400, tLock + lockDur)
-      g.gain.setValueAtTime(0.0001, tLock)
-      g.gain.linearRampToValueAtTime(0.14 / Math.sqrt(idx + 1), tLock + 0.015)
-      g.gain.exponentialRampToValueAtTime(0.0001, tLock + lockDur)
-      osc.connect(filt)
-      filt.connect(g)
-      g.connect(master)
-      osc.start(tLock)
-      osc.stop(tLock + lockDur + 0.02)
-    }
+    if (ctx) playRambutanBootChime(ctx, (osc, start, end) => this.schedule(osc, start, end))
   }
 
   playArcadeLaser(): void {
@@ -422,8 +349,7 @@ class CableAudioEngine {
     g.gain.exponentialRampToValueAtTime(0.001, t0 + 0.08)
     osc.connect(g)
     g.connect(this.speakerIn)
-    osc.start(t0)
-    osc.stop(t0 + 0.085)
+    this.schedule(osc, t0, t0 + 0.085)
   }
 
   playArcadeBonk(): void {
@@ -440,8 +366,7 @@ class CableAudioEngine {
     g.gain.exponentialRampToValueAtTime(0.001, t0 + 0.1)
     osc.connect(g)
     g.connect(this.speakerIn)
-    osc.start(t0)
-    osc.stop(t0 + 0.105)
+    this.schedule(osc, t0, t0 + 0.105)
   }
 
   // -63 cents flat of Bb1 (58.27 * 2^(-63/1200) = 56.19 Hz) beating against 60 Hz AC mains ballast!
@@ -465,8 +390,7 @@ class CableAudioEngine {
       lpf.frequency.value = 195
       osc.connect(lpf)
       lpf.connect(master)
-      osc.start(t0)
-      osc.stop(t0 + durSec + 0.02)
+      this.schedule(osc, t0, t0 + durSec + 0.02)
     }
   }
 
@@ -485,8 +409,7 @@ class CableAudioEngine {
       g.gain.exponentialRampToValueAtTime(0.001, t0 + i * 0.035 + 0.09)
       osc.connect(g)
       g.connect(this.speakerIn)
-      osc.start(t0 + i * 0.035)
-      osc.stop(t0 + i * 0.035 + 0.1)
+      this.schedule(osc, t0 + i * 0.035, t0 + i * 0.035 + 0.1)
     }
   }
 
@@ -504,9 +427,29 @@ class CableAudioEngine {
       g.gain.exponentialRampToValueAtTime(0.0005, t0 + 0.42)
       osc.connect(g)
       g.connect(ctx.destination)
-      osc.start(t0)
-      osc.stop(t0 + 0.44)
+      this.schedule(osc, t0, t0 + 0.44)
     }
+  }
+
+  // Start on the station's current line. Allow the voice to run over its slot
+  // without cutting it off or skipping the next caption to catch up.
+  dialogueBeat(nowSec: number, seconds: number, silent: boolean): number {
+    const scheduled = Math.floor(nowSec / seconds)
+    if (silent || !this.enabled) return scheduled
+    const elapsed = nowSec - this.lineStartSec
+    if (this.beatIndex < 0 || elapsed < 0) {
+      this.beatIndex = scheduled
+    } else if (this.currentLineKey && elapsed >= seconds) {
+      // Match the puppet show's timeout if a speech provider never responds.
+      if (this.delivery === 'finished' || this.delivery === 'synth' || elapsed >= 12) {
+        this.beatIndex++
+      }
+    }
+    return this.beatIndex
+  }
+
+  dialogueElapsed(nowSec: number): number {
+    return nowSec - this.lineStartSec
   }
 
   // Zero-alloc per-tick driver called from the 24 Hz / 12 Hz broadcast clock
@@ -516,6 +459,7 @@ class CableAudioEngine {
     profileId: VoiceProfileId,
     nowSec: number,
     silent = false,
+    voiceOverride?: ParlandoOptions,
   ): number {
     if (silent || !text) {
       this.mouthEnv *= 0.55
@@ -523,10 +467,12 @@ class CableAudioEngine {
     }
 
     if (lineKey !== this.currentLineKey) {
+      this.stopDialogue()
       this.currentLineKey = lineKey
       this.lineText = text
       this.lineStartSec = nowSec
       this.activeProfile = profileId
+      this.voiceOverride = voiceOverride
       const prof = PROFILES[profileId]
       this.lineDurationSec = Math.max(
         1.2,
@@ -534,29 +480,39 @@ class CableAudioEngine {
       )
       this.syllableIndex = 0
       this.nextSyllableTime = nowSec
-
-      if (
-        this.enabled &&
-        this.useWebSpeech &&
-        typeof window !== 'undefined' &&
-        'speechSynthesis' in window
-      ) {
-        window.speechSynthesis.cancel()
-        const u = new SpeechSynthesisUtterance(text)
-        u.pitch = prof.ttsPitch
-        u.rate = prof.ttsRate
-        u.volume = 0.85
-        this.webSpeechActive = true
-        u.onend = () => {
-          if (this.currentLineKey === lineKey) this.webSpeechActive = false
+      if (this.enabled && this.voice === 'Parlando') {
+        this.requestVoice(text, profileId)
+      } else if (this.enabled && this.voice === 'Browser' && window.speechSynthesis) {
+        const speech = new SpeechSynthesisUtterance(text)
+        speech.pitch = prof.ttsPitch
+        speech.rate = prof.ttsRate
+        speech.volume = 0.85
+        this.speech = speech
+        this.delivery = 'playing'
+        speech.onend = () => {
+          if (this.speech === speech) this.delivery = 'finished'
         }
-        u.onerror = () => {
-          if (this.currentLineKey === lineKey) this.webSpeechActive = false
+        speech.onerror = () => {
+          if (this.speech === speech) this.delivery = 'synth'
         }
-        window.speechSynthesis.speak(u)
+        window.speechSynthesis.speak(speech)
       }
     }
 
+    // Sample the current voice, so the puppets' jaws follow the actual performance.
+    if (this.voiceSource?.buffer && this.ctx) {
+      const buffer = this.voiceSource.buffer
+      const samples = buffer.getChannelData(0)
+      const i = Math.max(
+        0,
+        Math.floor((this.ctx.currentTime - this.voiceStart) * buffer.sampleRate),
+      )
+      const end = Math.min(samples.length, i + 960)
+      let energy = 0
+      for (let j = i; j < end; j++) energy += samples[j] * samples[j]
+      return Math.min(1, Math.sqrt(energy / 960) * 12)
+    }
+    if (this.delivery === 'pending' || this.delivery === 'finished') return 0
     const elapsed = nowSec - this.lineStartSec
     if (elapsed > this.lineDurationSec) {
       this.mouthEnv *= 0.45
@@ -580,7 +536,7 @@ class CableAudioEngine {
         const emph = ch >= 65 && ch <= 90 ? 1.25 : 1.0
         this.mouthEnv = Math.min(1.0, (0.38 + (hash / 255) * 0.58) * emph)
 
-        if (this.enabled && !this.useWebSpeech) {
+        if (this.enabled && this.delivery === 'synth') {
           this.triggerFormantGrain(prof, hash, emph, period * 0.82)
         }
       }
@@ -603,12 +559,12 @@ class CableAudioEngine {
 
     const t0 = ctx.currentTime
     const norm = hash / 255
-    const f0 = prof.baseHz + (norm - 0.35) * prof.pitchRangeHz * emph
+    const f0 = prof.baseHz + (norm - 0.5) * prof.pitchRangeHz
 
     const osc = ctx.createOscillator()
     osc.type = 'sawtooth'
-    osc.frequency.setValueAtTime(Math.max(55, f0), t0)
-    osc.frequency.linearRampToValueAtTime(Math.max(52, f0 * (0.94 + norm * 0.14)), t0 + durSec)
+    osc.frequency.setValueAtTime(f0, t0)
+    osc.frequency.linearRampToValueAtTime(f0 * (0.985 + norm * 0.03), t0 + durSec)
 
     const f1 = ctx.createBiquadFilter()
     f1.type = 'bandpass'
@@ -625,22 +581,70 @@ class CableAudioEngine {
     f1.connect(g)
     g.connect(this.speakerIn)
 
-    osc.start(t0)
-    osc.stop(t0 + durSec + 0.01)
+    this.schedule(osc, t0, t0 + durSec + 0.01)
+  }
+
+  stopDialogue() {
+    this.cue++
+    this.currentLineKey = ''
+    this.delivery = 'synth'
+    this.mouthEnv = 0
+    if (this.speech) {
+      this.speech = undefined
+      window.speechSynthesis.cancel()
+    }
+    this.voiceSource?.stop()
+    this.voiceSource?.disconnect()
+    this.voiceSource = undefined
+  }
+
+  private requestVoice(text: string, profile: VoiceProfileId) {
+    try {
+      if (!this.worker) {
+        this.worker = new Worker(new URL('./parlando.worker.ts', import.meta.url), {
+          type: 'module',
+        })
+        this.worker.onerror = () => {
+          this.worker?.terminate()
+          this.worker = undefined
+          if (this.delivery === 'pending') this.delivery = 'synth'
+        }
+        this.worker.onmessage = ({ data }) => {
+          // A tune-away and back can reuse the same line key. Only the cue is unique.
+          if (data.id !== this.cue) return
+          if (data.error || !this.ctx || !this.speakerIn) {
+            this.delivery = 'synth'
+            return
+          }
+          const { samples, sampleRate } = data
+          const buffer = this.ctx.createBuffer(1, samples.length, sampleRate)
+          buffer.copyToChannel(samples, 0)
+          const source = this.ctx.createBufferSource()
+          source.buffer = buffer
+          source.connect(this.speakerIn)
+          source.onended = () => {
+            if (this.voiceSource !== source) return
+            this.voiceSource = undefined
+            this.delivery = 'finished'
+          }
+          this.delivery = 'playing'
+          this.voiceSource = source
+          this.voiceStart = this.ctx.currentTime
+          source.start()
+        }
+      }
+      this.delivery = 'pending'
+      this.worker.postMessage({ id: this.cue, text, options: this.voiceOverride ?? PARLANDO_PROFILES[profile] })
+    } catch {
+      this.delivery = 'synth'
+    }
   }
 
   isDialogueDone(lineKey: string, nowSec: number): boolean {
     if (this.currentLineKey !== lineKey) return false
     const elapsed = nowSec - this.lineStartSec
-    if (
-      this.enabled &&
-      this.useWebSpeech &&
-      typeof window !== 'undefined' &&
-      'speechSynthesis' in window
-    ) {
-      return !this.webSpeechActive && elapsed >= 0.4
-    }
-    return elapsed >= this.lineDurationSec
+    if (this.delivery === 'synth') return elapsed >= this.lineDurationSec
+    return this.delivery === 'finished' && elapsed >= 0.4
   }
 }
 

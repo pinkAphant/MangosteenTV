@@ -1,17 +1,5 @@
-// ============================================================================
-// ant-47 Browser Runtime — Real Trained Neural Network Inference (Zero-Alloc)
-// "Trained on 47 Genuine Fake Fruit Breakfasts!"
-//
-// Loads `/ant-47.weights.json` (136,424 int8-quantized params trained via AdamW
-// on 47 real 32x24 RGB breakfast plates), dequantizes once on load, and runs
-// live forward passes (`x -> z in R^20 -> h in R^56 -> y in [0,1]^{32x24x3}`)
-// directly in the browser with:
-//   - Prompt tokenization -> live latent encoding (`encodePrompt`)
-//   - Continuous spherical/linear latent-space breakfast morphing (`decodeLatent`)
-//   - Live neural activation telemetry (active `z[0..19]` + loss curve history)
-//   - 4x4 Bayer RGB555 CRT quantization onto a reusable offscreen 32x24 canvas
-// ============================================================================
-
+// ANT-47 encodes menu words into 20 numbers and decodes them into a 32×24 plate.
+// The 47 saved training codes also give us a distribution to sample new plates from.
 export interface Ant47BreakfastEntry {
   index: number
   key: string
@@ -110,6 +98,7 @@ export function dequantizeInt8(tensor: QuantizedTensorJson): Float32Array {
 class Ant47Runtime {
   private model: Ant47LoadedModel | null = null
   private loading = false
+  private retryAfter = 0
   private error: string | null = null
 
   // Pre-allocated zero-GC inference buffers
@@ -138,7 +127,7 @@ class Ant47Runtime {
   }
 
   ensureLoaded(): void {
-    if (this.model || this.loading || typeof fetch === 'undefined') return
+    if (this.model || this.loading || typeof fetch === 'undefined' || Date.now() < this.retryAfter) return
     this.loading = true
     fetch('/ant-47.weights.json')
       .then((res) => {
@@ -146,6 +135,7 @@ class Ant47Runtime {
         return res.json() as Promise<Ant47WeightsJson>
       })
       .then((raw) => {
+        this.error = null
         const vocabMap = new Map<string, number>()
         for (let i = 0; i < raw.vocab.length; i++) {
           vocabMap.set(raw.vocab[i], i)
@@ -181,6 +171,7 @@ class Ant47Runtime {
         }
       })
       .catch((err) => {
+        this.retryAfter = Date.now() + 5000
         this.error = err instanceof Error ? err.message : String(err)
       })
       .finally(() => {
@@ -246,9 +237,8 @@ class Ant47Runtime {
     }
   }
 
-  /**
-   * Runs the trained Encoder layer (`x -> z = tanh(x W1 + b1)`) on any arbitrary prompt!
-   */
+  // Ignore out-of-vocabulary words here. The studio can supply extra
+  // menu words from the local writer once the whole prompt is available.
   encodePromptIntoZ(prompt: string): number {
     const m = this.model
     if (!m) return 0
@@ -267,19 +257,6 @@ class Ant47Runtime {
       if (idx !== undefined) {
         this.xBuf[idx] += 1
         matched++
-      } else {
-        // Give nonsense words a repeatable flavor using the same vocabulary
-        // the encoder learned. Each borrows one recipe's bag of tags.
-        let hash = 2166136261
-        for (let j = 0; j < words[i].length; j++) {
-          hash = Math.imul(hash ^ words[i].charCodeAt(j), 16777619)
-        }
-        const tags = m.breakfasts[(hash >>> 0) % m.breakfasts.length].tags
-        const weight = 1 / Math.sqrt(tags.length)
-        for (const tag of tags) {
-          const token = m.vocabMap.get(tag)
-          if (token !== undefined) this.xBuf[token] += weight
-        }
       }
     }
 

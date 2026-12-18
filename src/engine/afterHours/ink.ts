@@ -1,4 +1,4 @@
-import { cableAudio, type VoiceProfileId } from '../cableAudio'
+import { cableAudio, type VoiceProfileId } from '../cableAudio.ts'
 
 // Immediate-mode cel stand. All shows share a 320 x 240 layout, including double-resolution masters.
 export let c: CanvasRenderingContext2D
@@ -23,8 +23,10 @@ const fonts = ['monospace', 'Arial, sans-serif', 'Georgia, serif', 'Impact, fant
   Array.from({ length: 90 }, (_, i) => 'bold ' + i + 'px ' + name),
 )
 let silentPreview = false
+let caption = ''
 export function begin(ctx: CanvasRenderingContext2D, silent = false) {
   silentPreview = silent
+  caption = ''
   c = ctx
   c.save()
   c.scale(c.canvas.width / 320, c.canvas.height / 240)
@@ -41,10 +43,6 @@ export function push(x: number, y: number, r = 0, z = 1, h = z) {
 }
 export function pop() {
   c.restore()
-}
-export function camera(x: number, y: number, z: number, r = 0) {
-  push(160, 120, r, z)
-  c.translate(-x, -y)
 }
 export function box(color: string, x: number, y: number, w: number, h: number) {
   c.fillStyle = color
@@ -89,7 +87,10 @@ export function line(color: string, w: number, x: number, y: number, u: number, 
   c.stroke()
 }
 export function poly(color: string, ...args: (number | string)[]) {
-  const width = typeof args[args.length - 1] === 'number' ? Number(args.pop()) : 2
+  // A width is only present after a stroke color. Otherwise the last number is Y.
+  const width = typeof args.at(-2) === 'string' && typeof args.at(-1) === 'number'
+    ? Number(args.pop())
+    : 2
   const edge = typeof args[args.length - 1] === 'string' ? String(args.pop()) : ''
   c.beginPath()
   c.moveTo(Number(args[0]), Number(args[1]))
@@ -129,9 +130,19 @@ export function face(x: number, y: number, t: number, mouth = 0, z = 1) {
 }
 export function say(lines: string[], t: number, profile: VoiceProfileId = 'bob', interval = 4) {
   const text = lines[f(t / interval) % lines.length]
-  box('#100e22df', 12, 207, 296, 22)
-  txt(text, 160, 218, 11, milk, 0, 286)
+  caption = text
   return silentPreview ? 0 : cableAudio.stepDialogue(text, text, profile, t)
+}
+// Characters need the jaw position before drawing. Composite their words last
+// so title cards and skateboards can't cover the punchline.
+export function finish(id: number) {
+  // Leave the station name visible on the sign-off card.
+  const captionY = id === 139 ? 145 : 218
+  if (caption) {
+    box('#100e22df', 12, captionY - 11, 296, 22)
+    txt(caption, 160, captionY, 11, milk, 0, 286)
+  }
+  pop()
 }
 export function pine(x: number, y: number, h: number, color: string) {
   box(color, x - h * 0.04, y - h * 0.38, h * 0.08, h * 0.38)

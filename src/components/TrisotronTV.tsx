@@ -1,10 +1,13 @@
-import { useEffect, useMemo, useRef } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import * as THREE from 'three'
 import { useThree, type ThreeEvent } from '@react-three/fiber'
-import { Bvh, useGLTF } from '@react-three/drei'
+import { Bvh, Line, useCursor, useGLTF } from '@react-three/drei'
 import { sweepPipe } from '@pinkaphant/kolmo/cad'
 import type { Signal } from '@preact/signals-core'
+import type { View } from './WatchScene'
+import { fitScreen } from '../engine/screenFit'
 import { TrisotronScreen } from './TrisotronScreen'
+import { CABLE_CHANNELS } from '../engine/interdimensionalCable'
 import {
   SnapAuthoringGizmo,
   computeTriangleSnap,
@@ -20,36 +23,48 @@ import {
 } from '../engine/displayCadCompiler'
 import { DEFAULT_TRISOTRON_SCREEN, readScreenFromGLTF } from '../types/screenSchema'
 
+const fullPicture: ScreenPlacement = {
+  center: [0, 0, 0],
+  quaternion: [0, 0, 0, 1],
+  sizeX: 1,
+  sizeY: 0.75,
+  normalOffset: 0,
+}
+
 export function TrisotronTV({
+  view,
+  onZoom,
   activeSource,
   uploadedScene,
   toolMode,
   shiftHeld,
   showWireframe,
   screenPlacement,
-  screenSelected,
   channelIndex,
   statusSignal,
   onActiveSceneReady,
-  onSelectScreen,
+  onFitScreen,
+  onFitMiss,
   onCommitScreen,
   onFinishDrawScreen,
 }: {
+  view: View
+  onZoom: () => void
   activeSource: ActiveSourceId
   uploadedScene: THREE.Object3D | null
   toolMode: ToolMode
   shiftHeld: boolean
   showWireframe: boolean
   screenPlacement: ScreenPlacement | null
-  screenSelected: boolean
   channelIndex: number
   statusSignal: Signal<string>
   onActiveSceneReady: (scene: THREE.Object3D, autoScreen: ScreenPlacement | null) => void
-  onSelectScreen: (selected: boolean) => void
+  onFitScreen: (placement: ScreenPlacement) => void
+  onFitMiss: () => void
   onCommitScreen: (placement: ScreenPlacement) => void
   onFinishDrawScreen: (placement: ScreenPlacement) => void
 }) {
-  const { camera, size } = useThree()
+  const { camera, size, gl } = useThree()
   const trisotronGltf = useGLTF('/Trisotron_32Inch_tv.glb')
 
   // Prepare default Trisotron GLB (untouched original albedo texture, true flat shading, nearest-neighbor texels)
@@ -147,6 +162,7 @@ export function TrisotronTV({
   const snapRef = useRef<SnapState>({
     visible: false,
     isCorner: false,
+    isEdge: false,
     point: new THREE.Vector3(),
     normal: new THREE.Vector3(0, 0, 1),
     triA: new THREE.Vector3(),
@@ -168,20 +184,109 @@ export function TrisotronTV({
     endSnappedCorner: false,
   })
 
-  const drawArmed = toolMode === 'draw' || shiftHeld
+  const drawArmed = toolMode === 'draw' || (toolMode === 'orbit' && shiftHeld)
+  const playHarp = view !== 'studio' && CABLE_CHANNELS[channelIndex].id === 44
+  const picking = toolMode === 'pick'
+  const [hovered, setHovered] = useState(false)
+  useCursor(hovered && toolMode !== 'adjust' && !drawArmed, 'pointer')
+  const preview = useRef<THREE.Group>(null)
+  const localPoint = useMemo(() => new THREE.Vector3(), [])
+  const rotation = useMemo(() => new THREE.Quaternion(), [])
+  const cache = useMemo(
+    () => new WeakMap<THREE.Object3D, Map<number, ScreenPlacement | null>>(),
+    [activeDisplay],
+  )
+
+  // Only the display model participates. The video plane is deliberately
+  // transparent to raycasts, so a new pick can correct an old placement.
+  function candidate(hit: ThreeEvent<MouseEvent>) {
+    const { object, faceIndex } = hit
+    if (faceIndex == null) return null
+    let regions = cache.get(object)
+    if (!regions) {
+      regions = new Map()
+      cache.set(object, regions)
+    }
+    // A two-sided material can be viewed from the opposite side after orbiting.
+    const cached = regions.get(faceIndex)
+    if (cached) {
+      const normal = localPoint.set(0, 0, 1).applyQuaternion(rotation.set(...cached.quaternion))
+      if (normal.dot(hit.ray.direction) > 0) regions.delete(faceIndex)
+    }
+    if (!regions.has(faceIndex)) {
+      const fit = fitScreen(hit, hit.ray.direction, regions)
+      regions.set(faceIndex, fit)
+    }
+    return regions.get(faceIndex) ?? null
+  }
+
+  function overGlass(point: THREE.Vector3, p: ScreenPlacement | null) {
+    if (!p) return false
+    localPoint
+      .set(...p.center)
+      .sub(point)
+      .applyQuaternion(rotation.set(...p.quaternion).invert())
+    return (
+      Math.abs(localPoint.x) <= p.sizeX / 2 + 0.002 &&
+      Math.abs(localPoint.y) <= p.sizeY / 2 + 0.002 &&
+      Math.abs(localPoint.z) < 0.025
+    )
+  }
+  function accepts(point: THREE.Vector3) {
+    return (
+      picking ||
+      drawArmed ||
+      !screenPlacement ||
+      overGlass(point, screenPlacement) ||
+      overGlass(point, activeDisplay.defaultScreen)
+    )
+  }
+  const handleClick = (e: ThreeEvent<MouseEvent>) => {
+    // A rejected front face must also block picks on geometry behind it.
+    e.stopPropagation()
+    if (playHarp || e.button !== 0 || e.delta > 4 || !accepts(e.point)) return
+    hover(false)
+    if (view === 'watch') return onZoom()
+    const next = candidate(e)
+    if (next) onFitScreen(next)
+    else if (picking || drawArmed) onFitMiss()
+    else if (screenPlacement) onCommitScreen(screenPlacement)
+  }
 
   useEffect(() => {
-    if (!drawArmed && !dragRef.current.active) {
-      snapRef.current.visible = false
+    if (!hovered || toolMode !== 'orbit' || drawArmed) return
+    const canvas = gl.domElement
+    canvas.title = view === 'watch' ? 'Enlarge picture' : 'Click to fit the screen · Drag to rotate'
+    return () => {
+      canvas.removeAttribute('title')
     }
-  }, [drawArmed])
+  }, [drawArmed, gl, hovered, toolMode, view])
+
+  const hoverRef = useRef(false)
+  function hover(next: boolean) {
+    if (next === hoverRef.current) return
+    hoverRef.current = next
+    setHovered(next)
+  }
 
   // Only show BVH triangle-edge / corner snap gizmo when actively drawing (Draw Screen or Shift+Drag).
   // In Watch Mode, hovering the TV chassis does not flash misleading authoring highlights.
   const handlePointerMove = (e: ThreeEvent<PointerEvent>) => {
+    e.stopPropagation()
     const drag = dragRef.current
     if (!drawArmed && !drag.active) {
-      snapRef.current.visible = false
+      const show = !playHarp && !e.buttons && accepts(e.point)
+      if (picking && preview.current) {
+        const fit = show && candidate(e)
+        preview.current.visible = !!fit
+        if (fit) {
+          preview.current.position.set(...fit.center)
+          preview.current.quaternion.set(...fit.quaternion)
+          preview.current.translateZ(fit.normalOffset + 0.001)
+          preview.current.scale.set(fit.sizeX, fit.sizeY, 1)
+        }
+        hover(!!fit)
+      } else hover(show)
       return
     }
 
@@ -191,7 +296,6 @@ export function TrisotronTV({
     const snap = snapRef.current
 
     if (drag.active) {
-      e.stopPropagation()
       const dx = snap.point.x - drag.origin.x
       const dy = snap.point.y - drag.origin.y
       const dz = snap.point.z - drag.origin.z
@@ -202,11 +306,15 @@ export function TrisotronTV({
     } else {
       statusSignal.value = snap.isCorner
         ? 'Vertex corner snapped - drag to place screen'
-        : 'Triangle edge hover - drag to place screen'
+        : snap.isEdge
+          ? 'Edge snapped - drag to place screen'
+          : 'Drag to place screen'
     }
   }
 
   const handlePointerOut = () => {
+    if (preview.current) preview.current.visible = false
+    hover(false)
     snapRef.current.visible = false
   }
 
@@ -223,14 +331,46 @@ export function TrisotronTV({
 
   return (
     <group scale={[1, 1, 1]}>
-      <Bvh key={activeDisplay.scene.uuid} firstHitOnly>
+      <Bvh key={activeDisplay.scene.uuid} visible={view !== 'picture'} firstHitOnly indirect>
         <primitive
           object={activeDisplay.scene}
-          onPointerMove={drawArmed ? handlePointerMove : undefined}
-          onPointerOut={drawArmed ? handlePointerOut : undefined}
+          onClick={toolMode === 'adjust' || view === 'picture' ? undefined : handleClick}
+          onPointerMove={
+            toolMode === 'adjust' || view === 'picture' ? undefined : handlePointerMove
+          }
+          onPointerOut={toolMode === 'adjust' || view === 'picture' ? undefined : handlePointerOut}
           onPointerDown={drawArmed ? handlePointerDown : undefined}
         />
       </Bvh>
+
+      {picking && (
+        <group ref={preview} visible={false}>
+          <mesh renderOrder={990} raycast={() => null}>
+            <planeGeometry />
+            <meshBasicMaterial
+              color="#38bdf8"
+              transparent
+              opacity={0.38}
+              depthWrite={false}
+              toneMapped={false}
+            />
+          </mesh>
+          <Line
+            points={[
+              [-0.5, -0.5, 0],
+              [0.5, -0.5, 0],
+              [0.5, 0.5, 0],
+              [-0.5, 0.5, 0],
+              [-0.5, -0.5, 0],
+            ]}
+            lineWidth={2}
+            color="#e0f7ff"
+            toneMapped={false}
+            depthWrite={false}
+            raycast={() => null}
+          />
+        </group>
+      )}
 
       {(showWireframe || toolMode === 'draw') &&
         wireMeshes.map((item) => (
@@ -252,12 +392,10 @@ export function TrisotronTV({
 
       {screenPlacement && (
         <TrisotronScreen
-          placement={screenPlacement}
+          placement={view === 'picture' ? fullPicture : screenPlacement}
           channelIndex={channelIndex}
-          showCorners
-          selected={screenSelected}
-          drawArmed={drawArmed}
-          onSelectScreen={onSelectScreen}
+          playHarp={playHarp}
+          selected={toolMode === 'adjust'}
           onAdjustPlacement={onCommitScreen}
         />
       )}

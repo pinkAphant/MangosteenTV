@@ -1,4 +1,6 @@
-import { ANT47_W, ANT47_H, ant47Runtime, type Ant47BreakfastEntry } from './ant47Model'
+import { ANT47_W, ANT47_H, ant47Runtime, type Ant47BreakfastEntry, type Ant47LoadedModel } from './ant47Model'
+import { PlateSampler } from './ant47Sampler'
+import { writeScene, type Scene } from './ant47Writer'
 import { cableAudio } from './cableAudio'
 
 const TALK = 0
@@ -6,48 +8,66 @@ const TWINS = 1
 const FEED = 2
 const RAW = 3
 const modes = ['IT TALKS', 'MITOSIS', 'SELF FEED', 'RAW SIGNAL'] as const
+const acts = ['solo', 'twins', 'feedback'] as const
 const demos = ['haunted waffle', 'egg with a twin', 'bottomless coffee', 'banana with teeth', 'illegal soup', 'ant eats ant']
 const accents = ['#ffbe4a', '#5ef5c5', '#ff82b4', '#6bcaff']
 const ink = '#160e29'
 const cream = '#fff4d9'
 
-// Two beats per bit. The second plate gets the last word in mitosis.
-const lines = [
-  [
-    ['I remember being a seed.', 'I had a little bike.'],
-    ['I know why you opened the fridge.', 'You wanted to feel something.'],
-    ['The waiter said enjoy your meal.', 'I said you too. He did.'],
-    ['Did you just say grace?', 'My name is Dennis.'],
-    ['I have a recurring dream.', 'In it, I am the table.'],
-    ['I can see your teeth.', 'Could you put those away?'],
-  ],
-  [
-    ['One of us is a copy.', 'We rehearsed this, Gary.'],
-    ['I got the house.', 'I got the little house key.'],
-    ['We finish each other’s...', 'Tax returns.'],
-    ['Mom said I was a surprise.', 'I was a rounding error.'],
-    ['I can feel what he feels.', 'Then stop poking me.'],
-    ['Quick! Which one is me?', 'Take your time. I get paid hourly.'],
-  ],
-  [
-    ['Oh good, more of me.', 'I was getting low.'],
-    ['This tastes familiar.', 'I used to live here.'],
-    ['Just one more bite.', 'Where did my childhood go?'],
-    ['I ate my own receipt.', 'Now I’m a business expense.'],
-    ['I found a hair in myself.', 'It was holding me together.'],
-    ['I think I’m full.', 'Of course I would say that.'],
-  ],
-]
-
-const teethLines = ['These came in overnight.', 'All of them are baby teeth.']
-const screamLines = ['I have an indoor voice.', 'I keep it in a drawer.']
-
 const studio = {
-  text: '',
-  plate: null as Ant47BreakfastEntry | null,
+  text: demos[0],
   mode: TALK,
   demo: true,
-  revision: 0,
+  plate: null as Ant47BreakfastEntry | null,
+}
+
+let sampler: PlateSampler
+let vocabulary: string[]
+// Each plate owns its code. The decoder and its output canvas are shared
+// scratch space, also used by the diner and the telephone.
+const base = new Float32Array(20)
+const meal = new Float32Array(base.length)
+let twins: [Float32Array, Float32Array] | null = null
+let generation = 0
+let needsImage = true
+let needsCues = false
+let cues = ''
+let start = -1
+let bite = 0
+let nearest = 0
+let matched = 0
+let teeth = false
+let scream = false
+let side: 0 | 1 = 0
+let caption = ''
+let lineKey = ''
+let lineStart = 0
+let serial = 0
+let scene: Scene | null = null
+let queued: Scene | null = null
+let pending: AbortController | null = null
+let error = ''
+let previous: Scene | undefined
+
+// Abort in-flight work as well as discarding finished takes on a retune.
+export function leaveAntStudio() {
+  pending?.abort()
+  pending = null
+  scene = queued = null
+  error = ''
+  start = -1
+}
+
+function resetOrder(newImage: boolean) {
+  previous = newImage ? undefined : scene ?? previous
+  leaveAntStudio()
+  cableAudio.stopDialogue()
+  if (newImage) {
+    needsImage = true
+    cues = ''
+    generation = 0
+    twins = null
+  }
 }
 
 export function sendPlateToStudio(plate: Ant47BreakfastEntry) {
@@ -55,78 +75,170 @@ export function sendPlateToStudio(plate: Ant47BreakfastEntry) {
   studio.plate = plate
   studio.mode = TALK
   studio.demo = false
-  studio.revision++
+  resetOrder(true)
+}
+
+function demo(index: number) {
+  studio.text = demos[index]
+  studio.mode = index % 3
+  studio.demo = true
+  studio.plate = null
+  resetOrder(true)
 }
 
 export function handleStudioKey(key: string): boolean {
+  if (key === 'Escape') {
+    demo(0)
+    return true
+  }
   if (key === 'ArrowLeft' || key === 'ArrowRight') {
     studio.mode = (studio.mode + (key === 'ArrowLeft' ? -1 : 1) + modes.length) % modes.length
-    if (studio.demo && !studio.text) studio.text = demos[0]
-  } else if (key === 'Escape') {
-    studio.text = ''
-    studio.plate = null
-    studio.demo = true
-    studio.revision++
+    studio.demo = false
+    resetOrder(false)
     return true
-  } else if (key === 'Enter') {
-    const plates = ant47Runtime.getModel()?.breakfasts
-    if (!plates) return true
-    studio.plate = plates[Math.floor(Math.random() * plates.length)]
-    studio.text = studio.plate.name
-  } else if (key === 'Backspace') {
+  }
+  if (key === 'Enter') {
+    studio.demo = false
+    if (error) {
+      resetOrder(false)
+    } else if (studio.mode === TWINS && twins) {
+      // Split the current speaker again. Its sibling plays no part in the new pair.
+      base.set(twins[side])
+      needsCues = false
+      twins = null
+      resetOrder(false)
+    } else {
+      studio.plate = null
+      resetOrder(true)
+    }
+    return true
+  }
+  if (key === 'Backspace') {
     studio.text = studio.demo ? '' : studio.text.slice(0, -1)
-    studio.plate = null
-  } else if (key.length === 1 && /^[a-zA-Z0-9 :?!&.'-]$/.test(key)) {
+  } else if (key.length === 1 && /^[a-zA-Z0-9 ,:?!&.'-]$/.test(key)) {
     if (studio.demo || studio.plate) studio.text = ''
-    studio.text = (studio.text + key).slice(0, 80)
-    studio.plate = null
+    if (studio.text.length >= 80) return true
+    studio.text += key
   } else {
     return false
   }
   studio.demo = false
-  studio.revision++
+  studio.plate = null
+  resetOrder(true)
   return true
 }
 
-// Keep the original order and the last bite separate from the shared decoder.
-// Other stations can borrow the model's canvas between any two studio frames.
-const base = new Float32Array(20)
-const meal = new Float32Array(base.length)
-let revision = -1
-let start = 0
-let bite = 0
-let nearest = 0
-let caption = ''
-let lastBeat = -1
-let lineKey = ''
-let teeth = false
-let scream = false
-let matched = 0
-
-function startOrder(t: number, plates: Ant47BreakfastEntry[]) {
-  start = t
-  revision = studio.revision
-  lastBeat = -1
-  teeth = /\b(teeth|dentist)\b/i.test(studio.text)
-  scream = /\bscream(ing)?\b/i.test(studio.text)
-  bite = 0
-  if (studio.plate) {
-    base.set(studio.plate.latent)
-    nearest = studio.plate.index
-  } else {
-    matched = ant47Runtime.encodePromptIntoZ(studio.text)
-    base.set(ant47Runtime.getLatentView().subarray(0, base.length))
-    let best = Infinity
-    for (const plate of plates) {
-      let distance = 0
-      for (let d = 0; d < base.length; d++) distance += (plate.latent[d] - base[d]) ** 2
-      if (distance < best) {
-        best = distance
-        nearest = plate.index
-      }
+function preparePlate(plates: Ant47BreakfastEntry[], t: number) {
+  let best = Infinity
+  for (const plate of plates) {
+    let distance = 0
+    for (let d = 0; d < base.length; d++) distance += (plate.latent[d] - base[d]) ** 2
+    if (distance < best) {
+      best = distance
+      nearest = plate.index
     }
   }
+  if (studio.mode === TWINS && !twins && (!needsCues || error)) {
+    twins = [sampler.sample(base, 0.58), sampler.sample(base, 0.58)]
+    generation++
+  }
+  start = t
+  bite = 0
   meal.set(base)
+}
+
+function startOrder(t: number, model: Ant47LoadedModel) {
+  sampler ??= new PlateSampler(model.breakfasts)
+  vocabulary ??= model.vocab.filter(word => /^[a-z]{3,}$/.test(word))
+  teeth = /\b(teeth|dentist)\b/i.test(studio.text)
+  scream = /\bscream(ing)?\b/i.test(studio.text)
+  side = 0
+  if (needsImage) {
+    needsImage = false
+    needsCues = !studio.plate && !!studio.text.trim()
+    if (studio.plate) {
+      base.set(studio.plate.latent)
+    } else {
+      matched = ant47Runtime.encodePromptIntoZ(studio.text)
+      const known = ant47Runtime.getLatentView().subarray(0, base.length)
+      base.set(matched ? sampler.sample(known, 0.22) : sampler.sample())
+    }
+  }
+  preparePlate(model.breakfasts, t)
+}
+
+function requestScene(plates: Ant47BreakfastEntry[]) {
+  const controller = pending = new AbortController()
+  const timeout = setTimeout(() => controller.abort(), 20000)
+  const prompt = studio.text.trim() || plates[nearest].tags.join(' ')
+  const tags = plates[nearest].tags
+  const prop = tags[Math.floor(Math.random() * tags.length)]
+  writeScene({
+    prompt, prop, act: acts[studio.mode],
+    vocabulary: needsCues ? vocabulary : undefined,
+    previous: scene ?? previous,
+  }, controller.signal)
+    .then(result => {
+      if (pending === controller) queued = result
+    })
+    .catch(reason => {
+      if (pending !== controller) return
+      error = reason.message === 'No usable take' ? 'Retake needed' : 'Ollama unavailable'
+    })
+    .finally(() => {
+      clearTimeout(timeout)
+      if (pending === controller) pending = null
+    })
+}
+
+function beginLine(t: number, speaker: 0 | 1) {
+  side = speaker
+  lineStart = t
+  lineKey = 'ant-studio/' + ++serial
+  caption = scene!.lines[side]
+}
+
+function perform(t: number, plates: Ant47BreakfastEntry[], silent: boolean): number {
+  if (studio.mode === RAW) {
+    caption = generation > 1 ? 'SPLIT ' + (generation - 1) + ' / PARENT'
+      : cues || (studio.plate ? 'DISH FROM CH 41' : matched + ' MENU WORDS')
+    return 0
+  }
+  if (error && studio.mode === TWINS && !twins) preparePlate(plates, t)
+  const elapsed = t - lineStart
+  const done = scene && elapsed >= 3.5 && (cableAudio.isDialogueDone(lineKey, t) || elapsed >= 14)
+  if (done && side === 0) {
+    beginLine(t, 1)
+  } else if (done && studio.demo) {
+    demo((demos.indexOf(studio.text) + 1) % demos.length)
+    return 0
+  } else if ((!scene || done) && queued) {
+    scene = queued
+    queued = null
+    if (needsCues) {
+      // Weight the user's exact matches twice. The writer supplies three
+      // additional visual tokens from ANT-47's learned vocabulary.
+      const words = scene.ingredients.join(' ')
+      ant47Runtime.encodePromptIntoZ(studio.text + ' ' + studio.text + ' ' + words)
+      base.set(sampler.sample(ant47Runtime.getLatentView().subarray(0, base.length), 0.22))
+      needsCues = false
+      cues = words.toUpperCase()
+      preparePlate(plates, t)
+    }
+    beginLine(t, 0)
+  }
+  // Debounce edits and prepare one exchange ahead while the second voice speaks.
+  if (!silent && !document.hidden && !pending && !queued && !error &&
+    ((!scene && t - start >= 0.38) || (side === 1 && !studio.demo))) {
+    requestScene(plates)
+  }
+  if (!scene || (done && error && side === 1)) {
+    caption = error ? error + ' · Enter to retry' : '…'
+    return 0
+  }
+  const voice = studio.mode === FEED ? 'uhf' : side && studio.mode === TWINS ? 'bob' : 'rambutan'
+  const jaw = cableAudio.stepDialogue(lineKey, caption, voice, t, silent)
+  return scream ? 0.8 + Math.sin(t * 32) * 0.2 : jaw
 }
 
 function clamp(x: number) {
@@ -172,7 +284,6 @@ function stage(ctx: Pen, t: number, accent: string) {
   ctx.fillRect(0, 0, 320, 240)
   ctx.save()
   ctx.translate(160, 96)
-  ctx.rotate(t * 0.12)
   ctx.fillStyle = '#492963'
   for (let i = 0; i < 16; i++) {
     ctx.beginPath()
@@ -262,6 +373,26 @@ function rawSignal(ctx: Pen, plate: HTMLCanvasElement, accent: string) {
   }
 }
 
+// Keep long takes intact at the native 320×240 resolution.
+function drawLine(ctx: Pen) {
+  ctx.font = 'bold 13px sans-serif'
+  if (ctx.measureText(caption).width <= 300) {
+    ctx.fillText(caption, 160, 175)
+    return
+  }
+  const mid = Math.floor(caption.length / 2)
+  const left = caption.lastIndexOf(' ', mid)
+  const right = caption.indexOf(' ', mid)
+  const cut = right < 0 || (left > 0 && mid - left <= right - mid) ? left : right
+  if (cut < 0) {
+    ctx.fillText(caption, 160, 175, 300)
+    return
+  }
+  ctx.font = 'bold 11px sans-serif'
+  ctx.fillText(caption.slice(0, cut), 160, 168, 300)
+  ctx.fillText(caption.slice(cut + 1), 160, 179, 300)
+}
+
 export function renderAnt47Studio(ctx: Pen, t: number, silent: boolean) {
   const model = ant47Runtime.getModel()
   ctx.fillStyle = ink
@@ -273,65 +404,37 @@ export function renderAnt47Studio(ctx: Pen, t: number, silent: boolean) {
     return
   }
 
-  if (studio.demo && (revision !== studio.revision || t < start || t - start >= 8)) {
-    const next = (demos.indexOf(studio.text) + 1) % demos.length
-    studio.text = demos[next]
-    studio.mode = next % 3
-    studio.revision++
+  if (t < start) leaveAntStudio()
+  if (start < 0) startOrder(t, model)
+  const jaw = perform(t, model.breakfasts, silent)
+  if (start < 0) {
+    startOrder(t, model)
+    caption = '…'
   }
-  const plates = model.breakfasts
-  if (revision !== studio.revision || t < start) startOrder(t, plates)
   const { mode, text } = studio
   const age = t - start
   const accent = accents[mode]
   const z = ant47Runtime.getLatentView()
-  const beat = Math.floor(age / 4)
-  const side = beat % 2
-  const cycle = age % 8
-  const chewing = (cycle * 1.25) % 1
-  let jaw = 0
-  if (beat !== lastBeat) {
-    lastBeat = beat
-    lineKey = 'ant-studio/' + revision + '/' + beat
-    if (mode === RAW) {
-      caption = studio.plate ? (studio.plate === plates[nearest] ? 'TRAINING PLATE #' : 'TV MIX / BASE #') + (nearest + 1)
-        : matched + (matched === 1 ? ' KNOWN WORD' : ' KNOWN WORDS') + ' / NEAREST ' + plates[nearest].tags[0].toUpperCase()
-    } else if (beat < 2 && (teeth || scream)) {
-      caption = (teeth ? teethLines : screamLines)[side]
-    } else {
-      const bits = lines[mode]
-      caption = bits[(nearest + Math.floor(beat / 2)) % bits.length][side]
-    }
-  }
-  if (mode !== RAW && age > 0.4) {
-    const voice = mode === FEED ? 'uhf' : side && mode === TWINS ? 'bob' : 'rambutan'
-    jaw = cableAudio.stepDialogue(lineKey, caption, voice, t, silent)
-    if (scream) jaw = 0.8 + Math.sin(t * 32) * 0.2
-  }
+  const chewing = (age * 1.25) % 1
   if (mode === FEED) {
-    const target = Math.floor(cycle * 1.25)
-    if (target < bite) {
-      meal.set(base)
-      bite = 0
-    }
-    while (bite < target) takeBite(++bite)
+    if (bite < Math.floor(age * 1.25)) takeBite(++bite)
   }
 
   ctx.save()
   ctx.imageSmoothingEnabled = false
   stage(ctx, t, accent)
-  const donor = plates[(nearest + 17) % plates.length]
-  for (let n = 0; n < (mode === TWINS ? 2 : 1); n++) {
-    const speaking = mode !== TWINS || n === side ? jaw : 0
+  // The separation happens once. Each child retains its own sampled code.
+  const pair = mode === TWINS ? twins : null
+  const phase = Math.min(1, age / 0.65)
+  const split = phase * phase * (3 - 2 * phase)
+  for (let n = 0; n < (pair ? 2 : 1); n++) {
+    const speaking = !pair || n === side ? jaw : 0
     const sign = n ? -1 : 1
     for (let d = 0; d < base.length; d++) {
       if (mode === TALK) {
-        // The voice excites different neurons on each syllable.
         z[d] = clamp(base[d] + (0.06 + speaking * 0.55) * Math.sin(t * 5 + d * 1.7))
-      } else if (mode === TWINS) {
-        // Inherit complementary patches from a second breakfast.
-        const mix = 0.5 + sign * 0.5 * Math.sin(d * 2.4 + age * 1.2)
-        z[d] = base[d] * mix + donor.latent[d] * (1 - mix)
+      } else if (pair) {
+        z[d] = base[d] + (pair[n][d] - base[d]) * split
       } else {
         z[d] = mode === FEED ? meal[d] : base[d]
       }
@@ -340,8 +443,8 @@ export function renderAnt47Studio(ctx: Pen, t: number, silent: boolean) {
     if (!plate) break
     if (mode === RAW) {
       rawSignal(ctx, plate, accent)
-    } else if (mode === TWINS) {
-      puppet(ctx, plate, n ? 237 : 83, 0.89, t + n * 2, speaking, sign, n ? '#ff82b4' : accent)
+    } else if (pair) {
+      puppet(ctx, plate, 160 - sign * 77 * split, 1 - 0.11 * split, t + n * 2 * split, speaking, sign * split, n ? '#ff82b4' : accent)
     } else if (mode === FEED) {
       puppet(ctx, plate, 107, 1, t, Math.max(jaw, chewing ** 3), 1, accent)
       // Each thumbnail goes into the mouth on the next feedback step.
@@ -355,7 +458,7 @@ export function renderAnt47Studio(ctx: Pen, t: number, silent: boolean) {
       }
       ctx.fillStyle = cream
       ctx.font = 'bold 12px monospace'
-      ctx.fillText('BITE ' + (bite + 1) + '/10', 210, 61)
+      ctx.fillText('BITE ' + (bite + 1), 210, 61)
     } else {
       puppet(ctx, plate, 160, 1, t, speaking, 0, accent)
     }
@@ -375,11 +478,10 @@ export function renderAnt47Studio(ctx: Pen, t: number, silent: boolean) {
   ctx.textAlign = 'right'
   ctx.fillStyle = accent
   ctx.font = 'bold 10px monospace'
-  if (cableAudio.isEnabled()) ctx.fillText(studio.demo ? 'DEMO' : 'LIVE', 307, 17)
+  ctx.fillText(pair ? 'GEN ' + generation : studio.demo ? 'DEMO' : mode === RAW ? '32×24' : scene ? 'QWEN3' : '', 307, 17)
   ctx.textAlign = 'center'
   ctx.fillStyle = ink
-  ctx.font = 'bold 13px sans-serif'
-  ctx.fillText(caption, 160, 175, 300)
+  drawLine(ctx)
   ctx.textAlign = 'left'
   ctx.fillStyle = '#362b49'
   ctx.fillRect(8, 187, 304, 25)
@@ -390,6 +492,11 @@ export function renderAnt47Studio(ctx: Pen, t: number, silent: boolean) {
   const cursor = !studio.demo && Math.floor(t * 2) % 2 === 0 ? '_' : ''
   ctx.fillText(text.slice(-38) + cursor, 40, 204, 266)
   ctx.font = 'bold 10px monospace'
-  ctx.fillText('TYPE ANYTHING  ← → MODE  ENTER ROLL  ESC DEMO', 11, 228, 298)
+  const action = error ? 'RETRY' : pair ? 'SPLIT SPEAKER' : 'REMIX'
+  ctx.fillText('← → MODE   ENTER ' + action + '   / SOUND   ESC DEMO', 11, 228, 298)
   ctx.restore()
+}
+
+export function readAntStudio() {
+  return { plate: studio.plate?.name, mode: modes[studio.mode], prompt: studio.text, demo: studio.demo, generation, cues, error }
 }

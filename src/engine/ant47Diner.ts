@@ -1,5 +1,5 @@
 import { afterHours } from './afterHours'
-import { begin, pop } from './afterHours/ink'
+import { begin, finish } from './afterHours/ink'
 import { cableAudio } from './cableAudio'
 import { ant47Runtime, dequantizeInt8, type Ant47BreakfastEntry } from './ant47Model'
 import { alphabet, forward, imageInput, letterInput, type Net } from './ant47DinerNet'
@@ -39,6 +39,32 @@ function invent(seed: string, latent: number[], vocab: Map<string, number>) {
     if (word.length < 12 && !vocab.has(word.toLowerCase()) && /[AEIOUY]/.test(word)) break
   }
   return word
+}
+
+// Nudge the image code toward the sampled spelling. Differentiate the
+// letter log likelihood through the frozen classifier, updating only the
+// plate. An invented word need never appear in the image vocabulary.
+function season(latent: number[], word: string) {
+  const gradient = new Float32Array(latent.length)
+  for (let i = 2; i < word.length; i++) {
+    const x = letterInput(word.slice(0, i), latent)
+    forward(spelling, x, hidden, letters)
+    const target = alphabet.indexOf(word[i])
+    const peak = Math.max(...letters)
+    let sum = 0
+    for (let k = 0; k < letters.length; k++) sum += letters[k] = Math.exp(letters[k] - peak)
+    for (let j = 0; j < hidden.length; j++) {
+      const row = j * letters.length
+      let delta = spelling.out[row + target]
+      for (let k = 0; k < letters.length; k++) delta -= spelling.out[row + k] * letters[k] / sum
+      delta *= (1 - hidden[j] ** 2) * 0.24
+      for (let d = 0; d < latent.length; d++) {
+        gradient[d] += delta * spelling.w[(x.length - latent.length + d) * hidden.length + j]
+      }
+    }
+  }
+  const scale = 0.75 / Math.max(0.001, Math.hypot(...gradient))
+  for (let d = 0; d < latent.length; d++) latent[d] = Math.max(-1, Math.min(1, latent[d] + gradient[d] * scale))
 }
 
 type Special = Ant47BreakfastEntry & { parents: string; batch: number }
@@ -94,10 +120,10 @@ function surface(width: number) {
 
 function tune(t: number) {
   const show = afterHours[source]
-  const clock = t * show.speed
+  const clock = t * show.tuning.speed.value
   begin(preview!, true)
-  show.draw(clock, clock * show.bpm / 60, show.id, show.chaos)
-  pop()
+  show.draw(clock, clock * show.bpm / 60, show.id, show.tuning.chaos.value)
+  finish(show.id)
 }
 
 function cook(pixels: Uint8ClampedArray): Special {
@@ -109,15 +135,7 @@ function cook(pixels: Uint8ClampedArray): Special {
   const latent = first.latent.map((v, i) => 0.6 * v + 0.4 * second.latent[i])
   const word = invent(first.tags[0], latent, model.vocabMap)
   const food = second.name.split(' ').pop()!.toUpperCase()
-  // The invented word goes back through the original prompt encoder. Its
-  // activation and the visual matches jointly determine the new dish.
-  ant47Runtime.encodePromptIntoZ(word)
-  const flavor = ant47Runtime.getLatentView()
-  for (let i = 0; i < latent.length; i++) {
-    const mix = 0.48 + 0.38 * Math.tanh(3 * flavor[i])
-    const blend = first.latent[i] * mix + second.latent[i] * (1 - mix)
-    latent[i] = Math.max(-1, Math.min(1, blend + flavor[i] * 0.58))
-  }
+  season(latent, word)
   return {
     ...first, name: word + ' ' + food, latent, batch: ++serial,
     parents: (first.tags[0] + ' + ' + second.tags[0]).toUpperCase(),
@@ -182,8 +200,9 @@ function display(ctx: Pen, t: number, dish: Special, plate: HTMLCanvasElement, s
   const age = t - start
   const show = afterHours[source]
   const ready = age > 1.4
+  const order = dish.name + '!'
   const jaw = ready
-    ? cableAudio.stepDialogue('order' + dish.batch, dish.name + '!', 'pitchman', t, silent)
+    ? cableAudio.stepDialogue('order' + dish.batch, order, 'pitchman', t, silent)
     : Math.abs(Math.sin(t * 14))
   ctx.save()
   ctx.textAlign = 'center'
@@ -243,7 +262,7 @@ function display(ctx: Pen, t: number, dish: Special, plate: HTMLCanvasElement, s
   ctx.fillText(dish.parents, 160, 170)
   ctx.font = '900 21px sans-serif'
   ctx.fillStyle = ink
-  ctx.fillText(dish.name.slice(0, Math.ceil(progress * dish.name.length)), 160, 196, 290)
+  ctx.fillText(ready ? order : order.slice(0, Math.ceil(progress * order.length)), 160, 196, 290)
   box(ctx, red, 6, 206, Math.round(308 * Math.max(0, 1 - age / 8)), 3)
   ctx.font = 'bold 10px monospace'
   ctx.fillStyle = gold

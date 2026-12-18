@@ -46,7 +46,7 @@ function PillButton({
 
 const PRESET_LABELS: Record<BackdropPreset, string> = {
   daylight: 'Studio Daylight',
-  dreamcast: 'Dreamcast Sky',
+  arcade: 'Arcade Sky',
   terracotta: 'Warm Terracotta',
 }
 
@@ -131,7 +131,7 @@ export function TvMakerHud({
           />
           <PillButton label="Upload .GLB" accent onClick={onUploadClick} />
           <PillButton label="Export .GLB (extras)" onClick={onExportClick} />
-          <PillButton label="Reset Trisotron" onClick={onResetDefault} />
+          <PillButton label="Reset TV" onClick={onResetDefault} />
         </Container>
 
         {/* Visual & Shader Controls */}

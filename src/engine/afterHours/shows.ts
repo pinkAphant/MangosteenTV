@@ -9,7 +9,6 @@ import {
   ramp,
   push,
   pop,
-  camera,
   box,
   bg,
   txt,
@@ -27,7 +26,7 @@ import {
   mint,
   digits,
   wrap,
-} from './ink'
+} from './ink.ts'
 const recipes = ['POLYGON SOUP', 'RGB TOAST', 'INFINITE PIE']
 const chef = [
   'Fold space into a microwave-safe bowl.',
@@ -42,7 +41,6 @@ export function kitchen(t: number) {
     i = f(t / 8) % 3
   bg('#e9aa7b')
   const m = say(chef, t, 'pitchman')
-  camera(160 + 45 * ramp(u - 4) * ramp(8 - u), 120, 1 + 0.35 * ramp(u - 4) * ramp(8 - u))
   for (let x = 0; x < 340; x += 25)
     for (let y = 0; y < 166; y += 25) box((x + y) % 2 ? '#f6c594' : '#f9d9a6', x, y, 23, 23)
   box('#23777b', 0, 166, 320, 74)
@@ -89,9 +87,7 @@ export function kitchen(t: number) {
   line(ink, 5, 33, 71, 64, 36 + 8 * s(8 * t))
   oval(milk, 64, 36 + 8 * s(8 * t), 12, 14, ink)
   pop()
-  pop()
   txt(recipes[i], 212, 33, 17, ink, 1)
-  say(chef, t, 'pitchman')
 }
 const whispers = [
   'Quiet. A cube is shedding its edges.',
@@ -102,62 +98,57 @@ const whispers = [
 export function forest(t: number) {
   bg('#c4d2be')
   const x = 160 + 46 * s(t * 0.8),
-    y = 110 + 15 * k(t * 1.7),
-    z = 1 + 0.56 * ramp((t % 8) - 3) * ramp(8 - (t % 8))
-  camera(x + 9 * s(t), y, z, 0.025 * s(t))
+    y = 110 + 15 * k(t * 1.7)
   for (let j = 0; j < 5; j++) {
     const color = woods[j]
     box(color, -90, 127 + j * 28, 560, 130)
     for (let i = -3; i < 18; i++)
       pine(
-        28 * i + hash(i + j) * 24 - s(t * 0.4) * j * 6,
+        28 * i + hash(i + j) * 24,
         132 + j * 28,
         60 + hash(i + 41 * j) * 112,
         color,
       )
-    if (j === 2) {
-      oval('#17273377', x, 162, 22, 6)
-      push(x, y, 0.2 * s(3 * t))
-      if (t % 16 < 8) {
-        const w = 22 * k(t),
-          d = 22 * s(t)
-        for (let n = 0; n < 4; n++) {
-          const b = t + (n * tau) / 4,
-            p = 31 * s(b),
-            q = 31 * k(b)
-          if (p < q)
-            poly(
-              n % 2 ? '#a979bc' : '#eeb2fa',
-              p,
-              -18 + k(b) * 8,
-              q,
-              -18 - s(b) * 8,
-              q,
-              24 - s(b) * 8,
-              p,
-              24 + k(b) * 8,
-            )
-        }
-        poly(
-          '#ffe4ff',
-          w * 1.41,
-          -18 - d * 0.36,
-          d * 1.41,
-          -18 + w * 0.36,
-          -w * 1.41,
-          -18 + d * 0.36,
-          -d * 1.41,
-          -18 - w * 0.36,
-        )
-      } else {
-        box(ink, -28, 18, 56, 6)
-        poly('#ff7628', -21, 18, 0, -33, 21, 18)
-        poly(milk, -12, -3, 12, -3, 8, -13, -8, -13)
-      }
-      face(0, 0, t, 0.4, 0.61)
-      pop()
-    }
   }
+  oval('#17273377', x, 162, 22, 6)
+  push(x, y, 0.2 * s(3 * t))
+  if (t % 16 < 8) {
+    const w = 22 * k(t),
+      d = 22 * s(t)
+    for (let n = 0; n < 4; n++) {
+      const b = t + (n * tau) / 4,
+        p = 31 * s(b),
+        q = 31 * k(b)
+      if (p < q)
+        poly(
+          n % 2 ? '#a979bc' : '#eeb2fa',
+          p,
+          -18 + k(b) * 8,
+          q,
+          -18 - s(b) * 8,
+          q,
+          24 - s(b) * 8,
+          p,
+          24 + k(b) * 8,
+        )
+    }
+    poly(
+      '#ffe4ff',
+      w * 1.41,
+      -18 - d * 0.36,
+      d * 1.41,
+      -18 + w * 0.36,
+      -w * 1.41,
+      -18 + d * 0.36,
+      -d * 1.41,
+      -18 - w * 0.36,
+    )
+  } else {
+    box(ink, -28, 18, 56, 6)
+    poly('#ff7628', -21, 18, 0, -33, 21, 18)
+    poly(milk, -12, -3, 12, -3, 8, -13, -8, -13)
+  }
+  face(0, 0, t, 0.4, 0.61)
   pop()
   c.beginPath()
   c.rect(0, 0, 320, 240)
@@ -166,8 +157,8 @@ export function forest(t: number) {
   c.fill('evenodd')
   oval('transparent', 160, 115, 97, 97, '#fff8', 1)
   txt('GLASS', 33, 29, 12, mint)
-  txt(z > 1.4 ? '6x' : '4x', 285, 29)
-  say(whispers, t, 'clod')
+  txt('4x', 285, 29)
+  say(whispers, t, 'clerk')
 }
 const woods = ['#abbfb2', '#89a899', '#59817a', '#305554', '#17353b']
 const cars = [rose, gold, mint, '#bd83f8', milk, '#6493ff']
@@ -175,12 +166,6 @@ export function race(t: number, b: number) {
   const theta = (b * tau) / 8,
     mode = f(b / 8) % 3
   bg('#4b9453')
-  camera(
-    mode === 1 ? 160 + 110 * k(theta) : 160,
-    mode === 1 ? 120 + 64 * s(theta) : 120,
-    mode === 1 ? 2.25 : 1.06,
-    mode === 2 ? -theta - 0.4 : 0.04 * s(t),
-  )
   for (let i = 0; i < 72; i++) {
     const q = (i * tau) / 72
     push(160 + 153 * k(q), 120 + 109 * s(q), q)
@@ -206,7 +191,6 @@ export function race(t: number, b: number) {
     poly('#92f2ff', -5, -4, 6, 0, -5, 4)
     pop()
   }
-  pop()
   push(59, 34, -0.1, 1 + 0.2 * (1 - (b % 1)))
   box(ink, -45, -16, 90, 32)
   txt('LAP', -19, 0, 17, gold, 3)
@@ -225,7 +209,6 @@ const sermon = [
 const glass = ['#e68244', '#a74368', '#3175a8', '#7bbcac', '#f5c85d']
 export function temple(t: number, b: number) {
   bg('#341f39')
-  camera(160, 115 + 8 * k(t * 0.4), 1.06 + 0.06 * s(t * 0.5))
   for (let i = -1; i <= 1; i++) {
     push(160 + i * 125, 91 + 40 * a(i), 0, i ? 0.61 : 1)
     oval('#1f1936', 0, 0, 89, 89, gold, 4)
@@ -245,13 +228,11 @@ export function temple(t: number, b: number) {
     oval('#ffe197aa', hash(j) * 320, wrap(hash(j + 5) * 240 - t * 6, 240), 0.9 + 0.6 * s(j + t))
   for (let i = 0; i < 5; i++)
     poly('#fff2b613', 104 + i * 20, 66, 154 + i * 20, 66, 80 + i * 45, 240, -80 + i * 45, 240)
-  pop()
   txt('T R I S T E M P L E', 160, 188, 16, gold, 2)
   say(sermon, t)
 }
 export function nursery(t: number, b: number) {
   bg('#a8deef')
-  camera(160 + 6 * s(t * 0.5), 120, 1.08)
   for (let j = 0; j < 12; j++)
     oval('#fffbf5', wrap(47 * j - t * 4, 420) - 50, 35 + 19 * k(j), 27, 17)
   push(224 + 44 * s(t * 0.33), 63 + 8 * s(t * 0.6))
@@ -275,7 +256,6 @@ export function nursery(t: number, b: number) {
     face(0, -8, t + j, 0.15 + h * 0.3, 1.15)
     pop()
   }
-  pop()
 }
 const pastel = ['#ffafc4', '#bcadfa', '#ffdf85']
 const radical = ['GRIND THE HORIZON!', 'MOM SAID WE CAN KEEP GRAVITY!', 'KICKFLIP THE MOON!']
@@ -327,8 +307,7 @@ const rent = [
 ]
 export function alley(t: number) {
   bg('#47607c')
-  const m = say(rent, t, 'clod')
-  camera(160 + 12 * s(t), 112, t % 8 > 4 ? 1.32 : 1.09, 0.055)
+  const m = say(rent, t, 'clerk')
   oval('#82efd0', 165, 49, 27)
   for (let i = -1; i <= 1; i += 2) {
     push(160, 0, 0, i, 1)
@@ -360,8 +339,6 @@ export function alley(t: number) {
   box('#352546', 239, 122, 54, 65)
   oval('#718e94', 267, 122, 34, 7, ink)
   if (t % 8 > 4) face(266, 144, t, 1 - m)
-  pop()
-  say(rent, t, 'clod')
 }
 const warning = [
   'Get out of my polygon.',
@@ -372,7 +349,6 @@ const warning = [
 export function swamp(t: number, b: number, id: number, chaos: number) {
   bg('#819554')
   const m = say(warning, t, 'uhf')
-  camera(160 + 12 * s(t), 119, 1.1 + 0.18 * k(t * 0.8) ** 4, 0.025 * s(t * 4))
   for (let i = 0; i < 26; i++)
     pine(i * 17 - 40, 142, 80 + hash(i) * 130, i % 2 ? '#414c3c' : '#637341')
   box('#333335', -30, 132, 400, 150)
@@ -400,19 +376,16 @@ export function swamp(t: number, b: number, id: number, chaos: number) {
   line(ink, 6, 35, -37, 8, -24)
   pop()
   for (let i = 0; i < 14; i++) oval('#e5ffb913', 160 + 152 * s(t * 0.34 + i), 116 + i * 6, 170, 17)
-  pop()
   txt('H E C K', 53, 35, 19, milk, 2)
-  say(warning, t, 'uhf')
 }
 const signs = ['FOOD COURT   →', 'NO DIVING', 'EXIT   →   EXIT']
 export function mall(t: number) {
   const mode = f(t / 12) % 3
   bg(mode === 1 ? '#8acece' : '#c4ad90')
-  camera(160 + 8 * s(t * 0.5), 120 + 2 * k(t * 1.3), 1.1, 0.013 * s(t * 0.7))
-  // Nested portal planes, projected by reciprocal distance. The last doorway becomes the next hall.
+  // Keep the corridor still while the lights, signs and water change.
   for (let i = 34; i >= 0; i--) {
-    const z = 1 / (i + 1.15 - ((t * 0.75) % 1))
-    push(160 + 25 * s(t * 0.35) * (1 - z), 113, 0, z)
+    const z = 1 / (i + 0.95)
+    push(160, 113, 0, z)
     for (let j = -1; j <= 1; j += 2) {
       box(mode === 2 ? '#a88351' : '#557173', j === 1 ? 135 : -218, -123, 83, 233)
       box(mode === 1 ? '#a6dada' : '#e1d3b4', j === 1 ? 129 : -149, -132, 20, 261)
@@ -431,5 +404,4 @@ export function mall(t: number) {
   if (mode === 1)
     for (let y = 132; y < 240; y += 2)
       line('#faffff65', 1, 160 + 86 * s(y * 4 + t), y, 160 + 92 * s(y * 4 + t) + 27, y)
-  pop()
 }

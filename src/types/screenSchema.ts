@@ -18,12 +18,12 @@ export interface RenderScreenExtras {
   }
 }
 
-// Exact binary-extracted 2-triangle #00FF00 quad from Trisotron_32Inch_tv.glb
+// Front rim of the recessed glass in Trisotron_32Inch_tv.glb (in metres).
 export const DEFAULT_TRISOTRON_SCREEN: ScreenPlacement = {
-  center: [0.0147, 0.43835, 0.3571],
+  center: [0.013699, 0.439335, 0.374755],
   quaternion: [0, 0, 0, 1],
-  sizeX: 0.7162,
-  sizeY: 0.5401,
+  sizeX: 0.7182,
+  sizeY: 0.54599,
   normalOffset: 0.0005,
 }
 

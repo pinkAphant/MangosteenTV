@@ -14,7 +14,6 @@ import {
   say,
   push,
   pop,
-  camera,
   wrap,
   hash,
   milk,
@@ -23,7 +22,7 @@ import {
   gold,
   rose,
   mint,
-} from './ink'
+} from './ink.ts'
 const towns = [
   'DUSTBOWL  •  72°',
   'MARS DENVER  •  -63°',
@@ -167,15 +166,15 @@ export function orb(t: number, b: number) {
   }
   pop()
   star('#fb3d53', 67, 59 + 8 * s(t * 5), 30, 12, t, 0.56)
-  txt('CALL NOW!', 67, 59 + 8 * s(t * 5), 12, milk, 1)
-  txt('THE ORB™', 160, 184, 17, gold, 1)
-  txt('$19.99 + S&H', 160, 204, 13, milk)
+  txt('NO EDGES!', 67, 59 + 8 * s(t * 5), 12, milk, 1)
+  txt('THE ORB', 160, 176, 17, gold, 1)
+  txt('$19.99 + S&H', 160, 196, 13, milk)
   say(
     [
-      'The orb knows your room dimensions.',
-      'Three easy payments of $6.67.',
+      'Our first model was a cube.',
+      'We have taken the corners off.',
       'It rotates so you do not have to.',
-      'Our operators are also spherical.',
+      'The corners are sold separately.',
     ],
     t,
     'pitchman',
@@ -240,7 +239,7 @@ export function iron(t: number, b: number) {
   box('#22263b', 224, 12, 84, 38)
   txt('SCORE', 266, 23, 9, milk)
   txt(('000' + (f(b * 41) % 10000)).slice(-4), 266, 38, 15, gold, 1)
-  txt('IRONING ON A MOUNTAIN', 160, 223, 11, milk)
+  txt('IRONING ON A MOUNTAIN', 160, 198, 11, milk)
   say(
     [
       'A crisp collar at 900 metres.',
@@ -281,8 +280,8 @@ export function fruit(t: number, b: number) {
       98 + i * 40,
     )
   }
-  box('#e64155', 0, 201, 320, 28)
-  txt('SELL DUR IAN   /   BUY A SMALL SAFE', 160, 212, 11, milk, 1)
+  box('#e64155', 0, 184, 320, 20)
+  txt('SELL DUR IAN   /   BUY A SMALL SAFE', 160, 194, 11, milk, 1)
   say(
     [
       'Markets open. Kumquat is nervous.',
@@ -299,7 +298,6 @@ export function ufo(t: number, b: number) {
   bg('#091511')
   for (let i = 0; i < 300; i++) box('#75fa6940', hash(i) * 320, hash(i + 11) * 220, 1, 1)
   for (let j = 0; j < 5; j++) pine(j * 83 - 30, 225, 60 + hash(j) * 60, '#10271d')
-  camera(160 + 13 * s(t * 1.7), 120 + 7 * k(t * 2.4), 1.12 + 0.28 * s(t * 0.5))
   const x = 159 + 54 * s(t * 0.39),
     y = 95 + 22 * k(t * 0.53)
   for (let i = 0; i < 3; i++) oval('#87fa5722', x, y, 17 + i * 13, 7 + i * 6)
@@ -310,7 +308,6 @@ export function ufo(t: number, b: number) {
   pop()
   txt('REC ●', 43, 28, 12, rose, 1)
   txt('IS IT REAL?', 238, 199, 15, '#94ff7e', 1)
-  pop()
   say(
     [
       'The camera was perfectly still.',

@@ -259,5 +259,3 @@ export function TealaOperator({
   const url = operatorId === 'tris4kq' ? '/tris4kq-8kp.glb' : '/Teala_Rigged.glb'
   return <RiggedOperatorInstance key={url} url={url} pokeRequest={pokeRequest} />
 }
-
-useGLTF.preload('/tris4kq-8kp.glb')

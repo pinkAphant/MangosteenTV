@@ -16,13 +16,13 @@ import {
   gold,
   rose,
   mint,
-} from './ink'
+} from './ink.ts'
 const names = [
   'ORCHESTRAL',
   'BOOM BAP',
   'EDM / DJ',
   'SALSA',
-  '4\'33" • JOHN CAGE',
+  'THE MISSING BATON',
   'MODULAR NOISE',
   'LO-FI SYNTHWAVE',
   'JAZZ FUSION',
@@ -55,15 +55,18 @@ export function music(t: number, b: number, id: number) {
     box('#c9c6bd', 0, 0, 320, 240)
     for (let i = 0; i < 14; i++) box('#d4d1c8', i * 26, 0, 1, 240)
     for (let i = 0; i < 10; i++) box('#d4d1c8', 0, i * 26, 320, 1)
-    txt('NOW PLAYING', 160, 36, 15, '#282530', 1)
-    txt('4\'33" • JOHN CAGE', 160, 59, 14, '#282530', 2)
+    txt('INTERMISSION', 160, 36, 15, '#282530', 1)
+    txt(names[n], 160, 59, 14, '#282530', 2)
     for (let j = 0; j < 4; j++) box('#25232e', 96 + j * 34, 95, 4, 48)
     oval('#16151d', 160, 143, 69, 9)
-    txt('PLEASE ENJOY THE HVAC', 160, 172, 10, '#57535a')
-    const left = 273 - (Math.floor(t) % 274)
+    const tip = 136 + Math.sin(t * 0.6) * 43
+    box('#282530', tip, 146, 42, 2)
+    box(gold, tip, 145, 10, 4)
+    txt('HAS ANYONE CHECKED UNDER THE STAGE?', 160, 172, 10, '#57535a')
+    const left = 227 - (Math.floor(t) % 228)
     box('#25232e', 57, 203, 206, 24)
     txt(
-      'SILENCE   ' + Math.floor(left / 60) + ':' + ('0' + (left % 60)).slice(-2),
+      'BACK IN   ' + Math.floor(left / 60) + ':' + ('0' + (left % 60)).slice(-2),
       160,
       215,
       13,

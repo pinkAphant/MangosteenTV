@@ -1,4 +1,4 @@
-// Low-poly [1, 1, 1] SI Dreamcast++ "MANGOSTEEN-128" Game Console seated at minY = 0.000m
+// Low-poly [1, 1, 1] SI "MANGOSTEEN-128" Game Console seated at minY = 0.000m
 // Left of the TV:
 // - Clamshell GD-ROM disc lid that pops open 38 deg to reveal a spinning rainbow GD-ROM disc
 // - Tactile POWER/BOOT, GAME CART SELECT, and OPEN/EJECT buttons with -3mm spring travel
@@ -7,17 +7,20 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import * as THREE from 'three'
 import { useFrame, useThree, type ThreeEvent } from '@react-three/fiber'
-import { useCursor, useTexture } from '@react-three/drei'
+import { Text, useCursor, useTexture } from '@react-three/drei'
 import { sweepPipe } from '@pinkaphant/kolmo/cad'
 import { cableAudio } from '../engine/cableAudio'
 import { isPrimaryPointer, lockOrbitUntilPointerUp } from '../engine/orbitLock'
 import type { TactilePokeRequest } from '../engine/vrmFingerIk'
 
 export function MangosteenConsole({
+  game, onSwitchRF,
   onBootConsole,
   onCycleCartridge,
   onPokeButton,
 }: {
+  game: boolean
+  onSwitchRF: () => void
   onBootConsole: () => void
   onCycleCartridge: () => void
   onPokeButton?: (req: Omit<TactilePokeRequest, 'seq'>) => void
@@ -27,7 +30,7 @@ export function MangosteenConsole({
   const [lidOpen, setLidOpen] = useState(false)
   useCursor(hovered, 'pointer', 'auto')
 
-  // Pixelated low-res Dreamcast GD-ROM jewel-case cover art (`/ant-holonomy-bumper.png`)
+  // Pixelated low-res disc jewel-case cover art (`/ant-holonomy-bumper.png`)
   const jewelTexture = useTexture('/ant-holonomy-bumper.png')
   useEffect(() => {
     jewelTexture.colorSpace = THREE.SRGBColorSpace
@@ -120,6 +123,30 @@ export function MangosteenConsole({
   return (
     <group scale={[1, 1, 1]}>
       <primitive object={avCablesGroup} />
+      <group name="RF Adapter" position={[-0.51, 0.032, 0.405]} rotation={[-0.45, 0.22, 0]}
+        onPointerOver={e => { e.stopPropagation(); setHovered(true) }}
+        onPointerOut={() => setHovered(false)}
+        onPointerDown={e => { e.stopPropagation(); lockOrbitUntilPointerUp(controls, e) }}
+        onClick={e => {
+          e.stopPropagation()
+          if (!isPrimaryPointer(e)) return
+          cableAudio.playButtonTactile(true)
+          onSwitchRF()
+        }}>
+        <mesh castShadow>
+          <boxGeometry args={[0.18, 0.067, 0.046]} />
+          <meshStandardMaterial color="#262239" />
+        </mesh>
+        <Text position={[0, .016, .024]} fontSize={.014} color="#fff4cc">TV    RF    GAME</Text>
+        <mesh position={[0, -.011, .024]}>
+          <boxGeometry args={[.145, .021, .005]} />
+          <meshStandardMaterial color="#0c091a" />
+        </mesh>
+        <mesh position={[game ? .048 : -.048, -.011, .031]}>
+          <boxGeometry args={[.05, .024, .015]} />
+          <meshStandardMaterial color={game ? '#5ffacf' : '#ffcb55'} />
+        </mesh>
+      </group>
 
       {/* Console chassis positioned left-front of the Trisotron TV, seated cleanly at minY = 0.000m */}
       <group position={[-0.52, 0, 0.24]} rotation={[0, 0.28, 0]} scale={[1, 1, 1]}>
@@ -129,7 +156,7 @@ export function MangosteenConsole({
           <meshStandardMaterial color="#4c1d95" roughness={0.45} metalness={0.08} flatShading />
         </mesh>
 
-        {/* Upper Dreamcast pearl-white deck (0.244m x 0.028m x 0.234m -> top deck at y = 0.064m) */}
+        {/* Upper pearl-white deck (0.244m x 0.028m x 0.234m -> top deck at y = 0.064m) */}
         <mesh position={[0, 0.05, 0]} castShadow receiveShadow>
           <boxGeometry args={[0.244, 0.028, 0.234]} />
           <meshStandardMaterial color="#f1f5f9" roughness={0.38} metalness={0.04} flatShading />
@@ -206,7 +233,7 @@ export function MangosteenConsole({
           <meshStandardMaterial color="#e11d48" roughness={0.32} flatShading />
         </mesh>
 
-        {/* Center-Left Button: CYCLE GAME CARTRIDGE (Cyan — Bonk Blaster / Long Blind / Ward 3AM RPG!) */}
+        {/* Center-Left Button: CYCLE GAME CARTRIDGE (Cyan — Bonk Blaster / Jam Express / Night Shift RPG!) */}
         <mesh
           ref={cartBtnRef}
           position={[-0.092, 0.068, 0.028]}
@@ -265,7 +292,7 @@ export function MangosteenConsole({
         </mesh>
       </group>
 
-      {/* Low-Res Pixelated Dreamcast GD-ROM Jewel Case seated at minY = 0.000m beside the console! */}
+      {/* Low-Res Pixelated disc Jewel Case seated at minY = 0.000m beside the console! */}
       <group position={[-0.75, 0, 0.16]} rotation={[0, 0.42, 0]} scale={[1, 1, 1]}>
         {/* Dark indigo spine / tray base (0.142m x 0.098m x 0.012m upright on display stand) */}
         <mesh position={[0, 0.006, 0]} castShadow receiveShadow>
@@ -278,7 +305,7 @@ export function MangosteenConsole({
             <boxGeometry args={[0.144, 0.124, 0.01]} />
             <meshStandardMaterial color="#e2e8f0" roughness={0.25} metalness={0.1} flatShading />
           </mesh>
-          {/* Left Dreamcast-orange spine strip */}
+          {/* Left orange spine strip */}
           <mesh position={[-0.063, 0, 0.0056]}>
             <planeGeometry args={[0.014, 0.116]} />
             <meshBasicMaterial color="#ff6b35" />
