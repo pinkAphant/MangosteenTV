@@ -372,7 +372,8 @@ export function makeSet(name: SetName): { group: THREE.Group; background: string
     mesh(new THREE.BoxGeometry(1.5, 0.08, 1.2), lam('#2a4a28'), -3.2, 1.14, -2.6)
     mesh(new THREE.CylinderGeometry(0.28, 0.32, 0.7, 5), lam('#6a6a72'), 3.1, 0.35, -2.4)
     mesh(new THREE.BoxGeometry(0.7, 0.45, 0.5), lam('#c4a06a'), 2.2, 0.22, -2.8)
-    const moon = mesh(new THREE.IcosahedronGeometry(0.45, 0), basic('#f4f0c8'), -2.4, 4.2, -8)
+    // In front of the brick wall (z=-4.2) so the wide and close-up cameras can see it.
+    const moon = mesh(new THREE.IcosahedronGeometry(0.45, 0), basic('#f4f0c8'), -2.6, 3.55, -3.55)
     moon.name = 'sun'
     return { group, background: '#1a1830', fog: '#1a1830', dispose: () => owned.forEach((o) => o.dispose()) }
   }

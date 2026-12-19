@@ -33,20 +33,20 @@
   "cues": [
     { "do": "title", "text": "ALLEY CATS", "sub": "A SHORT ALLEY HELLO", "hold": 2.4 },
     { "do": "cam", "shot": "wide" },
-    { "do": "say", "who": "pickles", "text": "This dumpster is my sofa. Please bounce quietly.", "emote": "sleepy" },
+    { "do": "say", "who": "pickles", "text": "This dumpster is my sofa, so please bounce quietly.", "emote": "sleepy" },
     { "do": "act", "who": "pickles", "anim": "hop", "hold": 0.8 },
-    { "do": "say", "who": "miso", "text": "Hello alley. I waved first, so I am winning manners.", "emote": "smug" },
+    { "do": "say", "who": "miso", "text": "Hello alley, I waved first so I am winning manners.", "emote": "smug" },
     { "do": "act", "who": "miso", "anim": "wave", "hold": 0.9 },
     { "do": "cam", "shot": "crumb" },
     { "do": "say", "who": "crumb", "text": "I found a bottle cap and I am keeping it as a moon!", "emote": "giddy" },
     { "do": "act", "who": "crumb", "anim": "spin", "hold": 1.0 },
     { "do": "cam", "shot": "wide" },
-    { "do": "say", "who": "pickles", "text": "Fine. One hop for the bottle cap moon, then naps.", "emote": "neutral" },
+    { "do": "say", "who": "pickles", "text": "Fine, one hop for the bottle cap moon and then naps.", "emote": "neutral" },
     { "do": "act", "who": "miso", "anim": "hop", "hold": 0.7 },
-    { "do": "say", "who": "crumb", "text": "The moon is sticky and I love it more than naps.", "emote": "giddy" },
+    { "do": "say", "who": "crumb", "text": "The moon is sticky and I love it more than naps.", "emote": "whisper" },
     { "do": "act", "who": "crumb", "anim": "wave", "hold": 0.8 },
-    { "do": "say", "who": "miso", "text": "Alley closed. The dumpster thanks you for your quiet.", "emote": "whisper" },
-    { "do": "say", "who": "crumb", "text": "I will guard the moon by sitting on it, gently.", "emote": "whisper" },
-    { "do": "say", "who": "pickles", "text": "Goodnight bottle cap. Please do not roll away.", "emote": "sleepy" }
+    { "do": "say", "who": "miso", "text": "Alley closed, and the dumpster thanks you for your quiet.", "emote": "whisper" },
+    { "do": "say", "who": "crumb", "text": "I will guard the moon by sitting on it gently.", "emote": "giddy" },
+    { "do": "say", "who": "pickles", "text": "Goodnight bottle cap, please do not roll away.", "emote": "sleepy" }
   ]
 }

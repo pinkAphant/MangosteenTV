@@ -33,9 +33,9 @@
   "cues": [
     { "do": "title", "text": "BUNNY HELLO", "sub": "A SHORT CARROT SCENE", "hold": 2.4 },
     { "do": "cam", "shot": "wide" },
-    { "do": "say", "who": "clover", "text": "Good morning ears! A carrot is money if you believe hard.", "emote": "giddy" },
+    { "do": "say", "who": "clover", "text": "Good morning ears, a carrot is money if you believe hard.", "emote": "giddy" },
     { "do": "act", "who": "clover", "anim": "hop", "hold": 0.8 },
-    { "do": "say", "who": "thump", "text": "I vote with my foot. The foot says bounce, then spin.", "emote": "shout" },
+    { "do": "say", "who": "thump", "text": "I vote with my foot, and the foot says bounce then spin.", "emote": "shout" },
     { "do": "act", "who": "thump", "anim": "hop", "hold": 0.7 },
     { "do": "act", "who": "thump", "anim": "spin", "hold": 1.0 },
     { "do": "cam", "shot": "nib" },
@@ -46,8 +46,8 @@
     { "do": "act", "who": "clover", "anim": "wave", "hold": 0.8 },
     { "do": "say", "who": "nib", "text": "I will hop once for every carrot that believes in us.", "emote": "giddy" },
     { "do": "act", "who": "nib", "anim": "hop", "hold": 0.7 },
-    { "do": "say", "who": "thump", "text": "Meeting over. Please keep your ears pointed at the sky.", "emote": "neutral" },
+    { "do": "say", "who": "thump", "text": "Meeting over, so please keep your ears pointed at the sky.", "emote": "neutral" },
     { "do": "say", "who": "nib", "text": "I saved a hop in my pocket for later.", "emote": "smug" },
-    { "do": "say", "who": "clover", "text": "Goodbye ears. The carrot will mail us later.", "emote": "whisper" }
+    { "do": "say", "who": "clover", "text": "Goodbye ears, the carrot will mail us later.", "emote": "whisper" }
   ]
 }

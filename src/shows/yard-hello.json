@@ -41,9 +41,9 @@
   "cues": [
     { "do": "title", "text": "DOGS AND BUGS", "sub": "A SHORT YARD HELLO", "hold": 2.4 },
     { "do": "cam", "shot": "wide" },
-    { "do": "say", "who": "biscuit", "text": "Hello yard! I am Biscuit and I bounce because I love you!", "emote": "giddy" },
+    { "do": "say", "who": "biscuit", "text": "Hello yard, I am Biscuit and I bounce because I love you!", "emote": "giddy" },
     { "do": "act", "who": "biscuit", "anim": "hop", "hold": 0.8 },
-    { "do": "say", "who": "pip", "text": "Hello! I am tiny and I wave with my whole entire body!", "emote": "panicked" },
+    { "do": "say", "who": "pip", "text": "Hello, I am tiny and I wave with my whole entire body!", "emote": "panicked" },
     { "do": "act", "who": "pip", "anim": "wave", "hold": 0.8 },
     { "do": "cam", "shot": "mortimer" },
     { "do": "say", "who": "mortimer", "text": "I would spin, but spinning is just standing up in a circle.", "emote": "sleepy" },
@@ -54,9 +54,9 @@
     { "do": "cam", "shot": "wide" },
     { "do": "say", "who": "pip", "text": "I hopped and now the grass knows my secret name!", "emote": "giddy" },
     { "do": "act", "who": "pip", "anim": "wiggle", "hold": 0.8 },
-    { "do": "say", "who": "mortimer", "text": "The grass already knew. Grass is like that.", "emote": "gloomy" },
-    { "do": "say", "who": "beatrice", "text": "Then we shall wave at the grass and call it diplomacy.", "emote": "smug" },
+    { "do": "say", "who": "mortimer", "text": "The grass already knew, because grass is like that.", "emote": "gloomy" },
+    { "do": "say", "who": "beatrice", "text": "Then we shall wave at the grass and call it diplomacy.", "emote": "furious" },
     { "do": "act", "who": "beatrice", "anim": "wave", "hold": 0.8 },
-    { "do": "say", "who": "biscuit", "text": "Yard meeting over. The hose may nap now.", "emote": "shout" }
+    { "do": "say", "who": "biscuit", "text": "Yard meeting over, and the hose may nap now.", "emote": "shout" }
   ]
 }

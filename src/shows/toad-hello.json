@@ -33,20 +33,20 @@
   "cues": [
     { "do": "title", "text": "TOAD HELLO", "sub": "A SHORT STUMP SCENE", "hold": 2.4 },
     { "do": "cam", "shot": "wide" },
-    { "do": "say", "who": "grumble", "text": "This stump is city hall. I sat on it, so that is the law.", "emote": "sleepy" },
+    { "do": "say", "who": "grumble", "text": "This stump is city hall because I sat on it.", "emote": "sleepy" },
     { "do": "act", "who": "grumble", "anim": "nod", "hold": 0.8 },
-    { "do": "say", "who": "pebble", "text": "I brought a rock named Tuesday. Tuesday would like to vote.", "emote": "giddy" },
+    { "do": "say", "who": "pebble", "text": "I brought a rock named Tuesday who would like to vote.", "emote": "giddy" },
     { "do": "act", "who": "pebble", "anim": "hop", "hold": 0.8 },
     { "do": "cam", "shot": "moss" },
     { "do": "say", "who": "moss", "text": "I agree with the stump, and also with the rock, softly.", "emote": "whisper" },
     { "do": "act", "who": "moss", "anim": "wave", "hold": 0.9 },
     { "do": "cam", "shot": "wide" },
-    { "do": "say", "who": "grumble", "text": "Motion passed. Everyone bounce once for the stump.", "emote": "neutral" },
+    { "do": "say", "who": "grumble", "text": "Motion passed, so everyone bounce once for the stump.", "emote": "neutral" },
     { "do": "act", "who": "grumble", "anim": "hop", "hold": 0.7 },
     { "do": "act", "who": "pebble", "anim": "spin", "hold": 1.0 },
-    { "do": "say", "who": "moss", "text": "I bounced in my heart, which is the official toad method.", "emote": "whisper" },
+    { "do": "say", "who": "moss", "text": "I bounced in my heart, which is the official toad method.", "emote": "smug" },
     { "do": "say", "who": "pebble", "text": "Tuesday says thank you by being a rock even harder.", "emote": "smug" },
-    { "do": "say", "who": "moss", "text": "Goodnight stump. Please remain a stump until morning.", "emote": "sleepy" },
-    { "do": "say", "who": "grumble", "text": "City hall is closed. The stump will see you tomorrow.", "emote": "neutral" }
+    { "do": "say", "who": "moss", "text": "Goodnight stump, please remain a stump until morning.", "emote": "sleepy" },
+    { "do": "say", "who": "grumble", "text": "City hall is closed until the stump sees you tomorrow.", "emote": "gloomy" }
   ]
 }

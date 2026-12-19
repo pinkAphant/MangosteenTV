@@ -14,6 +14,9 @@ export const LAB_LINES = [
 
 const LEVELS = [0, 0.6, 1.2, 1.8]
 const KEY = 'mangosteen.voicelab'
+// Older builds only know guy, dog, and bug. Keep those on the shared key so a rollback can start CH 46.
+const LOOK_KEY = 'mangosteen.voicelab.look'
+const LEGACY_LOOKS = new Set(['guy', 'dog', 'bug'])
 
 export const lab = {
   look: 'dog' as Look,
@@ -31,16 +34,25 @@ export const lab = {
 try {
   const saved = JSON.parse(localStorage.getItem(KEY) ?? 'null')
   if (saved) Object.assign(lab, saved, { nonce: 1, version: 0, toast: '' })
+  const savedLook = localStorage.getItem(LOOK_KEY) ?? lab.look
+  lab.look = LOOKS.includes(savedLook as Look) ? savedLook as Look : 'dog'
+  if (saved) persist()
 } catch { /* first run */ }
+if (!LOOKS.includes(lab.look)) lab.look = 'dog'
 
 const clamp = (v: number, lo: number, hi: number) => Math.min(hi, Math.max(lo, v))
 const round = (v: number, d = 2) => +v.toFixed(d)
 
+function persist() {
+  try {
+    localStorage.setItem(KEY, JSON.stringify({ look: LEGACY_LOOKS.has(lab.look) ? lab.look : 'dog', voice: lab.voice, style: lab.style, pitch: lab.pitch, speed: lab.speed, range: lab.range, line: lab.line }))
+    localStorage.setItem(LOOK_KEY, lab.look)
+  } catch { /* private mode */ }
+}
+
 function touch() {
   lab.version++
-  try {
-    localStorage.setItem(KEY, JSON.stringify({ look: lab.look, voice: lab.voice, style: lab.style, pitch: lab.pitch, speed: lab.speed, range: lab.range, line: lab.line }))
-  } catch { /* private mode */ }
+  persist()
 }
 
 export function setLab(change: Partial<Pick<typeof lab, 'look' | 'voice' | 'style' | 'pitch' | 'speed' | 'range'>>, speak = false) {

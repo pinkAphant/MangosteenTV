@@ -2,7 +2,7 @@
 //   node --experimental-strip-types scripts/validate-show.mjs src/shows/my-episode.json
 // Exits 1 if any script is invalid. Prints warnings for things that are valid but weak.
 import { readFileSync } from 'node:fs'
-import { validateShow } from '../src/engine/showScript.ts'
+import { ANIMS, SETS, validateShow } from '../src/engine/showScript.ts'
 
 const files = process.argv.slice(2)
 if (!files.length) {
@@ -46,6 +46,10 @@ for (const file of files) {
     if (says.length < 8) warn.push('fewer than 8 lines; probably too short for an episode')
     if (!acts) warn.push('no act cues; the puppets will only talk')
     if (!show.cues.some((c) => c.do === 'cam')) warn.push('no camera cuts; every shot will be the wide')
+    if (typeof raw.set === 'string' && raw.set !== show.set) warn.push(`set "${raw.set}" is not in ${SETS.join(', ')} and was replaced with "${show.set}"`)
+    for (const [i, c] of (raw.cues ?? []).entries()) {
+      if (c?.do === 'act' && typeof c.anim === 'string' && !ANIMS.includes(c.anim)) warn.push(`cues[${i}] anim "${c.anim}" is not in ${ANIMS.join(', ')} and was replaced with hop`)
+    }
     for (const w of warn) console.log('  warn: ' + w)
   } catch (error) {
     failed = true
