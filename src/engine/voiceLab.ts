@@ -60,12 +60,16 @@ export function labOptions(): ParlandoOptions {
   return { voice: lab.voice, style: { ...lab.style }, speed: lab.speed, pitchSemitones: lab.pitch, pitchRange: lab.range }
 }
 
-const COLORS: Record<Look, [string, string]> = { guy: ['#3b7a57', '#f2e2b8'], dog: ['#d9a24a', '#f6e3b4'], bug: ['#d6322f', '#f4f0e6'] }
+const COLORS: Record<Look, [string, string]> = {
+  guy: ['#3b7a57', '#f2e2b8'], dog: ['#d9a24a', '#f6e3b4'], bug: ['#d6322f', '#f4f0e6'],
+  frog: ['#3d9a45', '#c8e86a'], toad: ['#7a6a38', '#c4b06a'], bunny: ['#e8d8c8', '#f6eee4'], cat: ['#c46a2a', '#f0d0a0'],
+}
 
 export function labMember(): CastMember {
   const [color, accent] = COLORS[lab.look]
   return {
-    name: 'LAB', look: lab.look, color, accent, scale: lab.look === 'bug' ? 1.2 : 1,
+    name: 'LAB', look: lab.look, color, accent,
+    scale: lab.look === 'bug' || lab.look === 'frog' || lab.look === 'toad' ? 1.2 : 1,
     hair: lab.look === 'guy' ? '#2b1b12' : undefined,
     voice: { voice: lab.voice, style: { ...lab.style }, speed: lab.speed, pitch: lab.pitch, range: lab.range },
   }
@@ -91,10 +95,10 @@ function buttons(): Button[] {
   const out: Button[] = []
   const add = (kind: Kind, x: number, y: number, w: number, h: number, label: string, run: () => void, on = false, fill?: number) => out.push({ kind, x, y, w, h, label, run, on, fill })
   VOICES.forEach((v, i) => add('chip', 64 + i * 74, 72, 70, 26, v, () => setLab({ voice: v }, true), lab.voice === v))
-  LOOKS.forEach((l, i) => add('chip', 64 + i * 74, 104, 70, 26, l.toUpperCase(), () => setLab({ look: l }, true), lab.look === l))
+  LOOKS.forEach((l, i) => add('chip', 64 + (i % 4) * 78, 104 + Math.floor(i / 4) * 28, 74, 24, l.toUpperCase(), () => setLab({ look: l }, true), lab.look === l))
   STYLES.filter((s) => s !== 'neutral').forEach((s, i) => {
     const w = lab.style[s] ?? 0
-    add('chip', 64 + (i % 4) * 78, 142 + Math.floor(i / 4) * 30, 74, 26, s, () => {
+    add('chip', 64 + (i % 4) * 78, 164 + Math.floor(i / 4) * 26, 74, 24, s, () => {
       const at = LEVELS.findIndex((l) => Math.abs(l - w) < 0.15)
       const next = LEVELS[(at + 1) % LEVELS.length]
       setLab({ style: { ...lab.style, [s]: next } }, true)
@@ -106,16 +110,16 @@ function buttons(): Button[] {
     add('value', 174, y, 70, 26, value, () => {})
     add('step', 248, y, 32, 26, '+', () => { inc(); lab.nonce++ })
   }
-  slider(240, 'PITCH', `${lab.pitch >= 0 ? '+' : ''}${lab.pitch}st`, () => setLab({ pitch: lab.pitch - 1 }), () => setLab({ pitch: lab.pitch + 1 }))
-  slider(270, 'SPEED', `x${lab.speed.toFixed(2)}`, () => setLab({ speed: lab.speed - 0.05 }), () => setLab({ speed: lab.speed + 0.05 }))
-  slider(300, 'RANGE', `x${lab.range.toFixed(1)}`, () => setLab({ range: lab.range - 0.1 }), () => setLab({ range: lab.range + 0.1 }))
-  add('action', 64, 340, 92, 30, 'SPEAK', () => { lab.nonce++; touch() })
-  add('action', 162, 340, 112, 30, 'NEXT LINE', () => { lab.line++; lab.nonce++; touch() })
-  add('action', 280, 340, 96, 30, 'RANDOM', () => {
+  slider(246, 'PITCH', `${lab.pitch >= 0 ? '+' : ''}${lab.pitch}st`, () => setLab({ pitch: lab.pitch - 1 }), () => setLab({ pitch: lab.pitch + 1 }))
+  slider(274, 'SPEED', `x${lab.speed.toFixed(2)}`, () => setLab({ speed: lab.speed - 0.05 }), () => setLab({ speed: lab.speed + 0.05 }))
+  slider(302, 'RANGE', `x${lab.range.toFixed(1)}`, () => setLab({ range: lab.range - 0.1 }), () => setLab({ range: lab.range + 0.1 }))
+  add('action', 64, 338, 92, 30, 'SPEAK', () => { lab.nonce++; touch() })
+  add('action', 162, 338, 112, 30, 'NEXT LINE', () => { lab.line++; lab.nonce++; touch() })
+  add('action', 280, 338, 96, 30, 'RANDOM', () => {
     const r = randomVoice(Date.now() >>> 0)
     setLab({ voice: r.voice, style: r.style, pitch: r.pitch, speed: r.speed, range: r.range }, true)
   })
-  add('action', 64, 376, 190, 26, 'COPY CAST JSON', () => {
+  add('action', 64, 374, 190, 26, 'COPY CAST JSON', () => {
     const { name: _n, ...rest } = labMember()
     const json = JSON.stringify({ name: 'NAME', ...rest }, null, 1)
     if (!navigator.clipboard) {
@@ -166,7 +170,7 @@ export function drawLab(ctx: CanvasRenderingContext2D, caption: string) {
     const darkText = lit && (b.fill === undefined || b.fill > 0.5)
     text(b.label, b.x + b.w / 2, b.y + b.h / 2, 14, darkText ? '#1b0b2e' : '#ffffff', 'center')
   }
-  if (lab.toast) text(lab.toast, 264, 389, 14, '#ffda51')
+  if (lab.toast) text(lab.toast, 264, 387, 14, '#ffda51')
   if (caption) {
     ctx.font = 'bold 16px "Courier New", monospace'
     const words = caption.split(' ')

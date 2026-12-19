@@ -281,7 +281,7 @@ export function usePuppetPlayer(channel: CableChannelSpec, crt: RefObject<THREE.
       if (s.labSaying) {
         const key = `lab:${lab.nonce}`
         speaking = 'lab'
-        env = cableAudio.stepDialogue(key, s.labLine, lab.look === 'bug' ? 'uhf' : lab.look === 'dog' ? 'pitchman' : 'anchor', now, false, labOptions())
+        env = cableAudio.stepDialogue(key, s.labLine, profileFor({ name: 'LAB', look: lab.look, color: '#ffffff', voice: { voice: lab.voice, style: lab.style } }), now, false, labOptions())
         caption = s.labLine
         if (cableAudio.isDialogueDone(key, now)) {
           s.labSaying = false

@@ -1,0 +1,52 @@
+{
+  "format": "mangosteen-show/1",
+  "title": "TOAD HELLO",
+  "episode": "A short stump scene",
+  "seed": 62,
+  "set": "yard",
+  "cast": {
+    "grumble": {
+      "name": "Grumble",
+      "look": "toad",
+      "color": "#7a6a38",
+      "accent": "#c4b06a",
+      "scale": 1.15,
+      "voice": { "voice": "EN_M1", "style": { "tired": 0.4, "sad": 0.3 }, "pitch": -5, "speed": 0.97, "range": 0.55 }
+    },
+    "pebble": {
+      "name": "Pebble",
+      "look": "toad",
+      "color": "#8a7844",
+      "accent": "#d8c888",
+      "scale": 0.9,
+      "voice": { "voice": "EN_F2", "style": { "excited": 0.5, "happy": 0.4 }, "pitch": 3, "speed": 1.03, "range": 1.3 }
+    },
+    "moss": {
+      "name": "Moss",
+      "look": "toad",
+      "color": "#5e6a32",
+      "accent": "#b7c46a",
+      "scale": 1.05,
+      "voice": { "voice": "EN_F1", "style": { "soft": 0.6, "tender": 0.4 }, "pitch": -2, "speed": 0.98, "range": 0.8 }
+    }
+  },
+  "cues": [
+    { "do": "title", "text": "TOAD HELLO", "sub": "A SHORT STUMP SCENE", "hold": 2.4 },
+    { "do": "cam", "shot": "wide" },
+    { "do": "say", "who": "grumble", "text": "This stump is city hall. I sat on it, so that is the law.", "emote": "sleepy" },
+    { "do": "act", "who": "grumble", "anim": "nod", "hold": 0.8 },
+    { "do": "say", "who": "pebble", "text": "I brought a rock named Tuesday. Tuesday would like to vote.", "emote": "giddy" },
+    { "do": "act", "who": "pebble", "anim": "hop", "hold": 0.8 },
+    { "do": "cam", "shot": "moss" },
+    { "do": "say", "who": "moss", "text": "I agree with the stump, and also with the rock, softly.", "emote": "whisper" },
+    { "do": "act", "who": "moss", "anim": "wave", "hold": 0.9 },
+    { "do": "cam", "shot": "wide" },
+    { "do": "say", "who": "grumble", "text": "Motion passed. Everyone bounce once for the stump.", "emote": "neutral" },
+    { "do": "act", "who": "grumble", "anim": "hop", "hold": 0.7 },
+    { "do": "act", "who": "pebble", "anim": "spin", "hold": 1.0 },
+    { "do": "say", "who": "moss", "text": "I bounced in my heart, which is the official toad method.", "emote": "whisper" },
+    { "do": "say", "who": "pebble", "text": "Tuesday says thank you by being a rock even harder.", "emote": "smug" },
+    { "do": "say", "who": "moss", "text": "Goodnight stump. Please remain a stump until morning.", "emote": "sleepy" },
+    { "do": "say", "who": "grumble", "text": "City hall is closed. The stump will see you tomorrow.", "emote": "neutral" }
+  ]
+}
