@@ -5,11 +5,11 @@ import type { VoiceProfileId } from './cableAudio'
 // turns it into 480p N64-style puppets, and Parlando turns `say` cues into voices.
 export const SHOW_FORMAT = 'mangosteen-show/1'
 
-export const LOOKS = ['guy', 'dog', 'bug'] as const
+export const LOOKS = ['guy', 'dog', 'bug', 'frog', 'toad', 'bunny', 'cat'] as const
 export type Look = (typeof LOOKS)[number]
-export const SETS = ['yard', 'desk'] as const
+export const SETS = ['yard', 'desk', 'alley'] as const
 export type SetName = (typeof SETS)[number]
-export const ANIMS = ['nod', 'shrug', 'bonk', 'hop', 'spin', 'wiggle'] as const
+export const ANIMS = ['nod', 'shrug', 'bonk', 'hop', 'spin', 'wiggle', 'wave'] as const
 export type Anim = (typeof ANIMS)[number]
 
 export const VOICES: readonly ParlandoVoice[] = ['EN_F1', 'EN_F2', 'EN_M1']
@@ -125,7 +125,9 @@ export function randomVoice(seed: number): VoiceSpec {
 
 export function profileFor(member: CastMember): VoiceProfileId {
   // The legacy syllable chatter only matters while muted or if the voice model fails.
-  return member.look === 'bug' ? 'uhf' : member.look === 'dog' ? 'pitchman' : 'anchor'
+  if (member.look === 'bug' || member.look === 'frog' || member.look === 'bunny') return 'uhf'
+  if (member.look === 'dog' || member.look === 'toad' || member.look === 'cat') return 'pitchman'
+  return 'anchor'
 }
 
 const MAX_TEXT = 96

@@ -92,6 +92,83 @@ export function makePuppet(member: CastMember): Puppet {
     arm(armL, -1, 1.06, main)
     arm(armR, 1, 1.06, main)
     height = 1.8
+  } else if (member.look === 'frog') {
+    // Kolmogorov frog: squat ball, two eye bumps, wide grin. Color and accent re-skin it.
+    add(body, new THREE.SphereGeometry(0.36, 6, 4), main, 0, 0.46, 0).scale.set(1.2, 0.8, 1.05)
+    add(body, new THREE.SphereGeometry(0.22, 6, 4), accent, 0, 0.38, 0.16).scale.set(1.15, 0.8, 0.7)
+    for (const s of [-1, 1]) add(body, new THREE.BoxGeometry(0.18, 0.16, 0.24), main, s * 0.28, 0.1, 0.06)
+    head.position.set(0, 0.9, 0.04)
+    add(head, new THREE.SphereGeometry(0.3, 6, 4), main).scale.set(1.15, 0.82, 1)
+    for (const s of [-1, 1]) eye(head, s * 0.16, 0.24, 0.08, 0.1)
+    add(head, new THREE.BoxGeometry(0.42, 0.04, 0.16), mouthInside, 0, -0.1, 0.2)
+    jaw.position.set(0, -0.1, 0.1)
+    add(jaw, new THREE.BoxGeometry(0.46, 0.08, 0.2), accent, 0, -0.03, 0.12)
+    arm(armL, -1, 0.6, main, 0.1, 0.32)
+    arm(armR, 1, 0.6, main, 0.1, 0.32)
+    height = 1.35
+  } else if (member.look === 'toad') {
+    // Kolmogorov toad: wider and flatter than the frog, three wart boxes, side eyes.
+    add(body, new THREE.SphereGeometry(0.4, 6, 4), main, 0, 0.42, 0).scale.set(1.3, 0.68, 1.1)
+    add(body, new THREE.SphereGeometry(0.24, 6, 4), accent, 0, 0.34, 0.16).scale.set(1.2, 0.65, 0.65)
+    for (const [x, y, z] of [[-0.16, 0.58, 0.1], [0.18, 0.54, 0.14], [0.0, 0.64, -0.08]] as const) {
+      add(body, new THREE.BoxGeometry(0.08, 0.06, 0.08), accent, x, y, z)
+    }
+    for (const s of [-1, 1]) add(body, new THREE.BoxGeometry(0.2, 0.12, 0.22), main, s * 0.32, 0.08, 0.04)
+    head.position.set(0, 0.82, 0.06)
+    add(head, new THREE.SphereGeometry(0.32, 6, 4), main).scale.set(1.28, 0.68, 1.05)
+    for (const s of [-1, 1]) eye(head, s * 0.26, 0.1, 0.16, 0.075)
+    add(head, new THREE.BoxGeometry(0.46, 0.035, 0.14), mouthInside, 0, -0.12, 0.2)
+    jaw.position.set(0, -0.11, 0.1)
+    add(jaw, new THREE.BoxGeometry(0.5, 0.08, 0.18), accent, 0, -0.03, 0.1)
+    arm(armL, -1, 0.54, main, 0.11, 0.28)
+    arm(armR, 1, 0.54, main, 0.11, 0.28)
+    height = 1.28
+  } else if (member.look === 'bunny') {
+    // Kolmogorov bunny: oval, two tall ear boxes, buck teeth, puff tail.
+    add(body, new THREE.SphereGeometry(0.3, 6, 4), main, 0, 0.7, 0).scale.set(1, 1.2, 0.9)
+    add(body, new THREE.SphereGeometry(0.18, 6, 4), accent, 0, 0.58, 0.16)
+    for (const s of [-1, 1]) add(body, new THREE.BoxGeometry(0.16, 0.36, 0.18), main, s * 0.14, 0.2, 0)
+    head.position.set(0, 1.28, 0.02)
+    add(head, new THREE.SphereGeometry(0.26, 6, 4), main)
+    add(head, new THREE.BoxGeometry(0.1, 0.08, 0.08), accent, 0, -0.04, 0.26)
+    eye(head, -0.1, 0.06, 0.2, 0.055)
+    eye(head, 0.1, 0.06, 0.2, 0.055)
+    for (const s of [-1, 1]) add(head, new THREE.BoxGeometry(0.1, 0.62, 0.06), main, s * 0.12, 0.46, -0.02).rotation.z = s * 0.12
+    add(head, new THREE.BoxGeometry(0.16, 0.025, 0.12), mouthInside, 0, -0.14, 0.16)
+    jaw.position.set(0, -0.12, 0.08)
+    add(jaw, new THREE.BoxGeometry(0.18, 0.06, 0.14), accent, 0, -0.02, 0.1)
+    add(jaw, new THREE.BoxGeometry(0.08, 0.07, 0.04), white, 0, -0.01, 0.16)
+    tail = new THREE.Group()
+    tail.position.set(0, 0.48, -0.22)
+    add(tail, new THREE.SphereGeometry(0.1, 5, 4), accent)
+    body.add(tail)
+    arm(armL, -1, 0.92, main, 0.1, 0.4)
+    arm(armR, 1, 0.92, main, 0.1, 0.4)
+    height = 2.05
+  } else if (member.look === 'cat') {
+    // Kolmogorov cat: box body, two cone ears, two whiskers, one tail stick.
+    add(body, new THREE.BoxGeometry(0.5, 0.7, 0.34), main, 0, 0.78, 0)
+    add(body, new THREE.BoxGeometry(0.28, 0.42, 0.05), accent, 0, 0.74, 0.18)
+    for (const s of [-1, 1]) add(body, new THREE.BoxGeometry(0.16, 0.48, 0.16), main, s * 0.13, 0.24, 0)
+    head.position.set(0, 1.4, 0)
+    add(head, new THREE.SphereGeometry(0.27, 6, 4), main)
+    add(head, new THREE.BoxGeometry(0.16, 0.1, 0.14), accent, 0, -0.06, 0.26)
+    eye(head, -0.1, 0.07, 0.22, 0.055)
+    eye(head, 0.1, 0.07, 0.22, 0.055)
+    for (const s of [-1, 1]) {
+      add(head, new THREE.ConeGeometry(0.1, 0.28, 4), main, s * 0.16, 0.28, -0.02).rotation.z = s * -0.25
+      add(head, new THREE.BoxGeometry(0.22, 0.012, 0.012), black, s * 0.22, -0.06, 0.28).rotation.z = s * -0.1
+    }
+    add(head, new THREE.BoxGeometry(0.16, 0.025, 0.12), mouthInside, 0, -0.13, 0.18)
+    jaw.position.set(0, -0.12, 0.1)
+    add(jaw, new THREE.BoxGeometry(0.18, 0.06, 0.14), accent, 0, -0.02, 0.08)
+    tail = new THREE.Group()
+    tail.position.set(0.04, 0.52, -0.18)
+    add(tail, new THREE.BoxGeometry(0.06, 0.06, 0.55), main, 0, 0.18, -0.22).rotation.x = 0.85
+    body.add(tail)
+    arm(armL, -1, 1.02, main, 0.1, 0.46)
+    arm(armR, 1, 1.02, main, 0.1, 0.46)
+    height = 1.85
   } else if (member.look === 'dog') {
     add(body, new THREE.BoxGeometry(0.6, 0.74, 0.4), main, 0, 0.8, 0)
     add(body, new THREE.BoxGeometry(0.36, 0.5, 0.05), accent, 0, 0.78, 0.21)
@@ -198,6 +275,10 @@ export function animatePuppet(p: Puppet, anim: Anim | null, t: number, speaking:
     case 'hop': p.body.position.y = Math.abs(Math.sin(u * Math.PI * 2)) * 0.45; break
     case 'spin': p.group.rotation.y = u * Math.PI * 2; break
     case 'wiggle': p.body.rotation.z = Math.sin(u * Math.PI * 8) * 0.18; break
+    case 'wave':
+      p.armR.rotation.z = -1.35 + Math.sin(u * Math.PI * 6) * 0.4
+      p.armR.rotation.x = -0.25
+      break
   }
 }
 
@@ -264,6 +345,36 @@ export function makeSet(name: SetName): { group: THREE.Group; background: string
     mesh(new THREE.ConeGeometry(0.85, 0.6, 4), lam('#7b2a20'), 3.4, 1.2, -3.4).rotation.y = Math.PI / 4
     mesh(new THREE.BoxGeometry(0.34, 0.34, 0.05), basic('#101015'), 3.4, 0.35, -2.88)
     return { group, background: '#bfe6ff', fog: '#bfe6ff', dispose: () => owned.forEach((o) => o.dispose()) }
+  }
+
+  if (name === 'alley') {
+    const bricks = pixelTexture(32, 32, (c) => {
+      c.fillStyle = '#6a3a32'
+      c.fillRect(0, 0, 32, 32)
+      c.fillStyle = '#8a4a3e'
+      for (let y = 0; y < 32; y += 8) {
+        for (let x = (y / 8) % 2 ? 0 : 8; x < 32; x += 16) c.fillRect(x, y + 1, 14, 6)
+      }
+    }, true)
+    bricks.repeat.set(6, 3)
+    owned.push(bricks)
+    const ground = pixelTexture(16, 16, (c) => {
+      c.fillStyle = '#3a3a42'
+      c.fillRect(0, 0, 16, 16)
+      c.fillStyle = '#2c2c34'
+      for (let i = 0; i < 18; i++) c.fillRect((i * 5) % 16, (i * 9) % 16, 2, 1)
+    }, true)
+    ground.repeat.set(8, 8)
+    owned.push(ground)
+    mesh(new THREE.PlaneGeometry(24, 18), new THREE.MeshLambertMaterial({ map: ground }), 0, 0, -2).rotation.x = -Math.PI / 2
+    mesh(new THREE.PlaneGeometry(16, 6), new THREE.MeshLambertMaterial({ map: bricks }), 0, 3, -4.2)
+    mesh(new THREE.BoxGeometry(1.4, 1.1, 1.1), lam('#3d6b3a'), -3.2, 0.55, -2.6)
+    mesh(new THREE.BoxGeometry(1.5, 0.08, 1.2), lam('#2a4a28'), -3.2, 1.14, -2.6)
+    mesh(new THREE.CylinderGeometry(0.28, 0.32, 0.7, 5), lam('#6a6a72'), 3.1, 0.35, -2.4)
+    mesh(new THREE.BoxGeometry(0.7, 0.45, 0.5), lam('#c4a06a'), 2.2, 0.22, -2.8)
+    const moon = mesh(new THREE.IcosahedronGeometry(0.45, 0), basic('#f4f0c8'), -2.4, 4.2, -8)
+    moon.name = 'sun'
+    return { group, background: '#1a1830', fog: '#1a1830', dispose: () => owned.forEach((o) => o.dispose()) }
   }
 
   // desk: news set

@@ -1,0 +1,52 @@
+{
+  "format": "mangosteen-show/1",
+  "title": "POND HELLO",
+  "episode": "A short pond scene",
+  "seed": 61,
+  "set": "yard",
+  "cast": {
+    "dot": {
+      "name": "Dot",
+      "look": "frog",
+      "color": "#3d9a45",
+      "accent": "#c8e86a",
+      "scale": 1.05,
+      "voice": { "voice": "EN_F2", "style": { "happy": 0.7, "excited": 0.4 }, "pitch": 4, "speed": 1.02, "range": 1.4 }
+    },
+    "ripple": {
+      "name": "Ripple",
+      "look": "frog",
+      "color": "#2f7f78",
+      "accent": "#b7e3c8",
+      "scale": 0.95,
+      "voice": { "voice": "EN_M1", "style": { "happy": 0.5 }, "pitch": 2, "speed": 1.0, "range": 1.1 }
+    },
+    "waffle": {
+      "name": "Waffle",
+      "look": "frog",
+      "color": "#7aaa3a",
+      "accent": "#efe08a",
+      "scale": 1.1,
+      "voice": { "voice": "EN_F1", "style": { "tender": 0.6, "happy": 0.3 }, "pitch": -1, "speed": 0.98, "range": 1.0 }
+    }
+  },
+  "cues": [
+    { "do": "title", "text": "POND HELLO", "sub": "A SHORT POND SCENE", "hold": 2.4 },
+    { "do": "cam", "shot": "wide" },
+    { "do": "say", "who": "dot", "text": "Hello pond! I am Dot and I bounce on purpose!", "emote": "giddy" },
+    { "do": "act", "who": "dot", "anim": "hop", "hold": 0.8 },
+    { "do": "say", "who": "ripple", "text": "I counted the hops. There were two, plus one secret hop.", "emote": "smug" },
+    { "do": "act", "who": "ripple", "anim": "wave", "hold": 0.9 },
+    { "do": "cam", "shot": "waffle" },
+    { "do": "say", "who": "waffle", "text": "If a lily pad is round, then lunch is also round.", "emote": "giddy" },
+    { "do": "act", "who": "waffle", "anim": "spin", "hold": 1.0 },
+    { "do": "cam", "shot": "wide" },
+    { "do": "say", "who": "dot", "text": "Then we wave at lunch, in case lunch is shy.", "emote": "whisper" },
+    { "do": "act", "who": "dot", "anim": "wave", "hold": 0.8 },
+    { "do": "say", "who": "waffle", "text": "I waved at a cloud and the cloud did not bounce back.", "emote": "gloomy" },
+    { "do": "act", "who": "ripple", "anim": "hop", "hold": 0.7 },
+    { "do": "say", "who": "ripple", "text": "I counted the cloud. It is one cloud, and it is busy.", "emote": "neutral" },
+    { "do": "say", "who": "waffle", "text": "I will nap on the round lunch and call it science.", "emote": "sleepy" },
+    { "do": "say", "who": "dot", "text": "Pond meeting adjourned. Please hop responsibly.", "emote": "neutral" }
+  ]
+}
