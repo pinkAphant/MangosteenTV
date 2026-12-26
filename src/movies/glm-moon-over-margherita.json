@@ -4,6 +4,11 @@
   "seed": 2,
   "channel": 35,
   "set": "pizzeria",
+  "sets": [
+    "pizzeria",
+    "spaceship",
+    "moon"
+  ],
   "opening": [],
   "cast": {
     "raccoon": {
@@ -36,7 +41,7 @@
           "excited": 1.74,
           "whisper": 1.79
         },
-        "speed": 1.07,
+        "speed": 1.06,
         "pitch": -1.7,
         "range": 0.7
       }

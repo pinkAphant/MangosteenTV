@@ -72,3 +72,41 @@ test('pixel art paints episode and film cues from the studio stage without chang
     assert.deepEqual(structuredClone(show), before)
   }
 })
+
+test('screenSchema GLB write excludes PowerCord from cabinet collider and round-trips Socket_Screen', async () => {
+  const THREE = await import('three')
+  const { loadKhrGlb, parseGlbJson, validateKhrGlb } = await import('@khr3/core')
+  const {
+    DEFAULT_TRISOTRON_SCREEN,
+    buildAnnotatedKhrDisplayGlbBytes,
+    readScreenFromGLTF,
+  } = await import('../src/types/screenSchema.ts')
+
+  const root = new THREE.Group()
+  root.name = 'Trisotron_Body'
+  const cabinet = new THREE.Mesh(new THREE.BoxGeometry(0.88, 0.68, 0.56))
+  cabinet.position.set(0.01, 0.34, 0.06)
+  root.add(cabinet)
+
+  const cord = new THREE.Mesh(new THREE.BoxGeometry(0.02, 0.02, 0.96))
+  cord.name = 'PowerCord'
+  cord.position.set(0.24, 0.01, -0.48)
+  root.add(cord)
+
+  const glb = await buildAnnotatedKhrDisplayGlbBytes(root, DEFAULT_TRISOTRON_SCREEN)
+  assert.equal(validateKhrGlb(glb).valid, true)
+  const parsed = await loadKhrGlb(glb)
+  assert.deepEqual(readScreenFromGLTF(parsed.scene), DEFAULT_TRISOTRON_SCREEN)
+
+  const gltfJson = parseGlbJson(glb)
+  const shapes = gltfJson.extensions?.KHR_implicit_shapes?.shapes ?? []
+  const cabinetBox = shapes.find((s) => s.type === 'box')
+  assert.ok(cabinetBox, 'expected cabinet KHR_implicit_shapes box collider')
+  assert.deepEqual(cabinetBox.box.size, [0.88, 0.68, 0.56])
+  const colObj = parsed.scene.getObjectByName('Trisotron_Body_BoxCol')
+  assert.ok(colObj, 'expected Trisotron_Body_BoxCol node in reloaded GLB')
+  assert.deepEqual(
+    colObj.position.toArray().map((n) => Number(n.toFixed(3))),
+    [0.01, 0.34, 0.06],
+  )
+})

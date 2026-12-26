@@ -103,31 +103,39 @@ export async function normalizeUploadedDisplayGlb(
   return { scene: baked.bundle.scene, embeddedScreen }
 }
 
-/**
- * Exports a `KHR_physics_rigid_bodies` + `KHR_implicit_shapes` + `Socket_Screen` (`extras.render_screen`)
- * binary `.glb` using `@khr3/core`'s `exportKhrGlb`.
- */
-export async function exportAnnotatedKhrDisplayGlb(
+export async function buildAnnotatedKhrDisplayGlbBytes(
   sourceScene: THREE.Object3D,
   placement: ScreenPlacement | null,
-  filename = 'Display_KHR.glb',
-): Promise<void> {
+): Promise<ArrayBuffer> {
   const clone = sourceScene.clone(true)
   clone.name = (clone.name || 'Display_Body').replace(/[^a-zA-Z0-9_.-]/g, '_')
 
   const prevSocket = clone.getObjectByName('Socket_Screen')
   if (prevSocket?.parent) prevSocket.parent.remove(prevSocket)
 
-  const box = new THREE.Box3().setFromObject(clone)
+  const box = new THREE.Box3()
+  const nodeBox = new THREE.Box3()
+  clone.updateWorldMatrix(true, true)
+  clone.traverse((node) => {
+    if (node instanceof THREE.Mesh && node.name !== 'PowerCord') {
+      box.union(nodeBox.setFromObject(node))
+    }
+  })
+  if (box.isEmpty()) box.setFromObject(clone)
   const size = box.isEmpty() ? new THREE.Vector3(0.89, 0.68, 0.58) : box.getSize(new THREE.Vector3())
+  const center = box.isEmpty() ? new THREE.Vector3(0, 0.34, 0) : box.getCenter(new THREE.Vector3())
   const sx = Math.max(0.05, Number(size.x.toFixed(3)))
   const sy = Math.max(0.05, Number(size.y.toFixed(3)))
   const sz = Math.max(0.05, Number(size.z.toFixed(3)))
+  const cx = Number(center.x.toFixed(3))
+  const cy = Number(center.y.toFixed(3))
+  const cz = Number(center.z.toFixed(3))
+  const comY = Number(((box.isEmpty() ? 0 : box.min.y) + sy * 0.45).toFixed(3))
   const massKg = Math.max(2, Math.round(sx * sy * sz * 180))
 
   const colNode = new THREE.Object3D()
   colNode.name = `${clone.name}_BoxCol`
-  colNode.position.set(0, sy * 0.5, 0)
+  colNode.position.set(cx, cy, cz)
   clone.add(colNode)
 
   const specs: KhrExportNodeSpec[] = [
@@ -135,7 +143,7 @@ export async function exportAnnotatedKhrDisplayGlb(
       nodeName: clone.name,
       motion: {
         mass: massKg,
-        centerOfMass: [0, Number((sy * 0.45).toFixed(3)), 0],
+        centerOfMass: [cx, comY, cz],
         inertiaDiagonal: computeShapeInertia({ type: 'box', size: [sx, sy, sz] }, massKg),
         inertiaOrientation: [0, 0, 0, 1],
       },
@@ -167,7 +175,19 @@ export async function exportAnnotatedKhrDisplayGlb(
     })
   }
 
-  const arrayBuffer = await exportKhrGlb(clone, specs)
+  return await exportKhrGlb(clone, specs)
+}
+
+/**
+ * Exports a `KHR_physics_rigid_bodies` + `KHR_implicit_shapes` + `Socket_Screen` (`extras.render_screen`)
+ * binary `.glb` using `@khr3/core`'s `exportKhrGlb`.
+ */
+export async function exportAnnotatedKhrDisplayGlb(
+  sourceScene: THREE.Object3D,
+  placement: ScreenPlacement | null,
+  filename = 'Display_KHR.glb',
+): Promise<void> {
+  const arrayBuffer = await buildAnnotatedKhrDisplayGlbBytes(sourceScene, placement)
   const blob = new Blob([arrayBuffer], { type: 'model/gltf-binary' })
   const url = URL.createObjectURL(blob)
   const a = document.createElement('a')

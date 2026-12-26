@@ -100,9 +100,12 @@ export interface Show {
   format: typeof SHOW_FORMAT | typeof MOVIE_FORMAT
   title: string
   episode?: string
+  rating?: 'G' | 'PG'
   seed: number
   channel: number
   set: SetName
+  /** Movies only. Ordered distinct scene list preserved across validateMovie -> validate-movie.mjs. */
+  sets?: SetName[]
   /** Movies only. Who is on stage before the first `set` cue. */
   opening?: string[]
   cast: Record<string, CastMember>
@@ -195,7 +198,7 @@ export function randomVoice(seed: number): VoiceSpec {
   return {
     voice: pick(SCRIPT_VOICES),
     style,
-    speed: +(0.9 + rnd() * 0.2).toFixed(2),
+    speed: +(0.95 + rnd() * 0.11).toFixed(2),
     pitch: +((rnd() - 0.5) * 8).toFixed(1),
     range: +(0.4 + rnd() * 1.4).toFixed(2),
   }
@@ -298,15 +301,23 @@ function validate(raw: unknown, movie: boolean): Show {
   }
   if (!cues.some((c) => c.do === 'say')) bad('no say cues')
   const opening = movie ? castScenes(cues, Object.keys(cast)) : undefined
+  const movieSets = movie
+    ? [...new Set([
+        ...(Array.isArray(r.sets) ? r.sets.filter((s): s is SetName => SETS.includes(s as SetName)) : []),
+        ...cues.filter((c): c is Extract<Cue, { do: 'set' }> => c.do === 'set').map((c) => c.name),
+      ])]
+    : undefined
   return {
     format,
     ...(Array.isArray(r.food) && { food: r.food.filter(isSnack).slice(0, 2) }),
     ...(typeof r.prop === 'string' && r.prop.length <= 8192 && { prop: r.prop }),
     title: cleanText(r.title).toUpperCase().slice(0, 32) || 'UNTITLED',
     episode: cleanText(r.episode).slice(0, 48) || undefined,
+    ...(movie && (r.rating === 'G' || r.rating === 'PG') && { rating: r.rating }),
     seed: Number(r.seed) >>> 0,
     channel: movie ? 35 : stations[cleanText(r.title).toUpperCase()] ?? SHOW_CHANNELS.find((n) => n === r.channel) ?? 45,
     set: opening ? opening.set : SETS.includes(r.set as SetName) ? (r.set as SetName) : 'desk',
+    ...(movieSets?.length ? { sets: movieSets } : {}),
     opening: opening?.cast,
     cast,
     cues: movie ? cues : cues.slice(0, 120),

@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict'
 import test from 'node:test'
 import { buildCatalog, readScripts } from './build-catalog.mjs'
+import { gateMovie } from './movie-gate.mjs'
 import { readTvManifest } from './tv-manifest.mjs'
 import { parseScript, toScript } from '../src/engine/screenplay.ts'
 import { stations, validateMovie, validateShow } from '../src/engine/showScript.ts'
@@ -125,4 +126,19 @@ test('flat .script episodes load natively and custom title cards round-trip loss
       `${slug}: title cards lost headline or subtitle on toScript -> parseScript`,
     )
   }
+})
+
+test('all checked-in movies and validateMovie exports pass the production movie gate', () => {
+  for (const { slug, movie, json } of readScripts()) {
+    if (!movie) continue
+    assert.deepEqual(gateMovie(json).gateErrors, [], `${slug}: checked-in movie failed gateMovie`)
+    assert.deepEqual(gateMovie(validateMovie(json)).gateErrors, [], `${slug}: validateMovie stripped sets or broke gateMovie`)
+  }
+  const draft = parseScript('TITLE: TEST FILM\nRATING: PG\nSEED: 2\nCAST: a=fox, b=owl\n\n[set radio]\na (smug): Hello.\n[set bridge]\nb (giddy): Bye.\n')
+  assert.deepEqual(draft.problems, [])
+  const exported = validateMovie(draft.show)
+  assert.equal(exported.rating, 'PG')
+  assert.deepEqual(exported.sets, ['radio', 'bridge'])
+  assert.deepEqual(gateMovie(exported).gateErrors, [])
+  assert.deepEqual(gateMovie(exported).warnings, [])
 })

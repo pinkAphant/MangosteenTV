@@ -1,0 +1,51 @@
+TITLE: BORING BOB
+EP: S1E2 The Unopened Tub
+CHANNEL: 76
+SET: beigemansion
+SEED: 451
+CAST: bobby, clod, ant, tun
+
+[title S1E2  THE UNOPENED TUB]
+[cam wide]
+bobby (neutral): Business Bagel Brunch is over. One unopened tub of plain cream cheese remains.
+clod (giddy): Close your eyes, Bobby! Picture it glowing in golden morning sunbeams!
+[cam bobby]
+bobby (neutral): I closed my eyes. It is dark in here. I do not get mental pictures.
+[cam clod]
+[act clod hop 0.8]
+clod (panicked): Pitch black! No daydream! How do you even know what a bagel is?
+bobby (neutral): One dough ring, one hole through the middle. Shortest rule wins.
+tun (smug): Zero blurry sunsets in his head. Just clean load-bearing geometry.
+[cam wide]
+[act clod wave 0.8]
+clod (whisper): Pure structure sounds chilly. Let me soften the tub with gentle hedging.
+ant (excited): Read the label he taped over the lid. It is nine inches long.
+[cam bobby]
+bobby (neutral): This arguably might somewhat resemble a cream-adjacent dairy suggestion.
+[cam tun]
+[face tun smug 1.2]
+tun (smug): Fourteen cushion words and zero nouns. The label weighs more than lunch.
+[cam clod]
+[act clod spin 0.9]
+clod (panicked): Committing to plain is scary! What if someone expected imaginary chives?
+ant (smug): Nobody ordered imaginary chives, Clod. Check the four-line spec.
+clod (gloomy): I have failed brunch. Stand back while I recite a six-point apology.
+[cam wide]
+[act tun bonk 0.8]
+tun (neutral): Skip the confession. Put your paws on the cage and check the joints.
+bobby (neutral): Four table legs on the floor. Foil seal flat across the rim.
+[cam ant]
+[act ant hop 0.7]
+ant (giddy): Tap the lid. Drum-tight plastic. Zero air replacement this time.
+tun (giddy): You do not need a movie in your head when the spline closes cleanly.
+clod (whisper): Wait. If I press the rim, the torus stays round all by itself?
+bobby (smug): Structure holds it up, Clod. No daydream required.
+[cam clod]
+[face clod giddy 1.2]
+clod (giddy): One tub! Plain! Unopened! That will be three forty-seven for certainty!
+bobby (neutral): It is free from accounting. Keep the receipt, I am taking the tub.
+[cam wide]
+[fx 1.4]
+ant (excited): One plain bagel, hole intact. One sealed tub. Brunch complete.
+[act bobby nod 0.8]
+[title SEALED AND PLAIN | Zero pictures. Hole intact.]
