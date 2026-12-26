@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mangosteen · CAD workbench</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#17151f;color:#f6f3ff;font:16px/1.5 system-ui,sans-serif}
+main{margin:0 auto;padding:4vw;max-width:1260px}
+h1{font-size:clamp(30px,4.5vw,62px);line-height:1;letter-spacing:-.05em;margin:18px 0}
+h2{margin:0 0 12px;font-size:19px}
+header{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+p{color:#c6c2d6;max-width:76ch;margin:6px 0 20px}
+small{font-size:14px;color:#bfb5d7}
+b{color:#bef5bc}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+section{padding:19px;background:#262332;border:1px solid #3c384a;border-radius:19px;min-width:0}
+.frame{display:block;width:100%;aspect-ratio:16/7;background:#e6e7ec;border-radius:11px;overflow:hidden;margin-bottom:15px}
+#source{height:auto}#scene canvas{display:block;width:100%;height:100%}
+button,label.file,input,textarea,select{font:inherit;color:inherit;background:#39344a;border:1px solid #564f6c;border-radius:10px;padding:9px 14px}
+button,label.file,select{cursor:pointer}
+button:hover,label.file:hover{background:#504867}
+button.primary{background:#b4f2b3;color:#163627;font-weight:700;border:0}
+button:disabled{opacity:.5;cursor:default}
+textarea{font:15px/1.6 ui-monospace,monospace;background:#181620;width:100%;height:96px;resize:vertical;display:block;margin:8px 0}
+input[type=number]{width:92px;padding:8px}
+.controls{display:flex;align-items:center;flex-wrap:wrap;gap:9px;margin:10px 0}
+#message{color:#ffd5aa;min-height:1.5em}
+details{background:#211f2b;border-radius:12px;margin-top:16px;padding:15px}
+summary{cursor:pointer}
+pre{white-space:pre-wrap}
+@media(max-width:800px){.grid{grid-template-columns:1fr}}
+</style>
+<main>
+<header><b>Mangosteen TV / @khr3/cad</b><small>Local model · 62,744 parameters</small></header>
+<h1>Two views to a physics prop</h1>
+<p>Try a held-out render or load a pair of views. The model reads the pixels and estimates an editable stack of solids. Drag the result to inspect it.</p>
+<div class="grid">
+<section>
+<h2>Source views</h2>
+<canvas id="source" width="320" height="140" class="frame"></canvas>
+<div class="controls">
+<select id="sample" aria-label="Test object"></select>
+<button id="random">Random test</button>
+<label class="file">Open image<input id="file" hidden type="file" accept="image/*"></label>
+</div>
+<div class="controls"><label>Base width <input type="number" id="width" min="10" max="700" step="1" value="100"> mm</label><button id="predict" class="primary">Infer recipe</button></div>
+<small>Trained on synthetic pairs with a pale gray background, four colors, fixed cameras and one or two layers. Use the same framing for uploaded images.</small>
+<details id="truth"><summary>Show original recipe</summary><pre id="answer"></pre></details>
+</section>
+<section>
+<h2>Reconstruction</h2>
+<div id="scene" class="frame"></div>
+<small id="stats"></small>
+<textarea id="recipe" aria-label="Editable CAD recipe" spellcheck="false"></textarea>
+<div class="controls">
+<button id="rebuild">Rebuild</button>
+<button id="download" class="primary">Save GLB</button>
+<button id="reset">Reset view</button>
+</div>
+<div id="message" role="status"></div>
+</section>
+</div>
+<details><summary>Recipe syntax and physics</summary>
+<pre>box #367ac2 width height depth
+drum #ebae31 diameter height
+ball #de3030 diameter
+washer #398b57 diameter height bore</pre>
+<p>Enter positive integer millimeters. Layers build upward. Boxes, cylinders and spheres use implicit colliders on one dynamic body. A standalone washer uses a static triangle mesh to keep its hole open. Dynamic mass uses a density of 500 kg/m³.</p>
+</details>
+</main>
+<script>/*BUNDLE*/</script>
+</html>

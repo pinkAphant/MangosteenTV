@@ -1,0 +1,44 @@
+{
+  "prompt": "🐝🍰 Make a Mangosteen TV Parts Lab JSON recipe with a puppet/1 host. Cast Bumble the bee in a chef hat for Berry Break. Layer sponge, cream and red jam for a shortcake. Put three strawberries on top. Display it on a table with village scenery and flowers. Use a daytime sky, a tree on the left and a mushroom on the right.",
+  "recipe": {
+    "host": {
+      "version": "puppet/1",
+      "species": "bee",
+      "name": "Bumble",
+      "wear": "chefhat"
+    },
+    "set": {
+      "sign": "Berry Break",
+      "sky": "day",
+      "left": "tree",
+      "right": "mushroom",
+      "ground": "#9bbd59",
+      "hills": "#598a65",
+      "backdrop": "village",
+      "trim": "flowers",
+      "pedestal": "table",
+      "signInk": "#fff1b4",
+      "signBack": "#31234c",
+      "signEdge": "#f88549"
+    },
+    "prop": {
+      "name": "Shortcake",
+      "parts": [
+        {"id": "layer0", "color": "#ffdc8e", "x": 0, "y": 50, "z": 0, "w": 530, "h": 100, "d": 406, "shape": "box"},
+        {"id": "layer1", "color": "#fff2cd", "x": 0, "y": 130, "z": 0, "w": 530, "h": 60, "d": 406, "shape": "box"},
+        {"id": "layer2", "color": "#e94755", "x": 0, "y": 180, "z": 0, "w": 530, "h": 40, "d": 406, "shape": "box"},
+        {"id": "layer3", "color": "#ffdc8e", "x": 0, "y": 250, "z": 0, "w": 530, "h": 100, "d": 406, "shape": "box"},
+        {"id": "layer4", "color": "#fff2cd", "x": 0, "y": 337, "z": 0, "w": 530, "h": 74, "d": 406, "shape": "box"},
+        {"id": "cream0", "color": "#fff2cd", "x": -170, "y": 394, "z": 0, "w": 138, "h": 40, "d": 138, "shape": "post"},
+        {"id": "berry0", "color": "#e94755", "x": -170, "y": 455, "z": 0, "w": 115, "h": 115, "d": 98, "shape": "disc"},
+        {"id": "leaf0", "color": "#70a940", "x": -170, "y": 513, "z": 0, "w": 60, "h": 18, "d": 60, "shape": "post"},
+        {"id": "cream170", "color": "#fff2cd", "x": 0, "y": 394, "z": 0, "w": 138, "h": 40, "d": 138, "shape": "post"},
+        {"id": "berry170", "color": "#e94755", "x": 0, "y": 455, "z": 0, "w": 115, "h": 115, "d": 98, "shape": "disc"},
+        {"id": "leaf170", "color": "#70a940", "x": 0, "y": 513, "z": 0, "w": 60, "h": 18, "d": 60, "shape": "post"},
+        {"id": "cream340", "color": "#fff2cd", "x": 170, "y": 394, "z": 0, "w": 138, "h": 40, "d": 138, "shape": "post"},
+        {"id": "berry340", "color": "#e94755", "x": 170, "y": 455, "z": 0, "w": 115, "h": 115, "d": 98, "shape": "disc"},
+        {"id": "leaf340", "color": "#70a940", "x": 170, "y": 513, "z": 0, "w": 60, "h": 18, "d": 60, "shape": "post"}
+      ]
+    }
+  }
+}

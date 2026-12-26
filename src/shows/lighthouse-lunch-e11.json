@@ -1,0 +1,410 @@
+{
+  "format": "mangosteen-show/1",
+  "title": "THE TINY LIGHTHOUSE",
+  "episode": "S1E11 The Missing Lamp",
+  "seed": 111,
+  "channel": 60,
+  "set": "harbor",
+  "cast": {
+    "wick": {
+      "name": "Wick",
+      "look": "owl",
+      "color": "#8b6a4a",
+      "accent": "#f2e2c0",
+      "scale": 0.9,
+      "wear": [
+        "bowtie"
+      ],
+      "voice": {
+        "voice": "EN_F2",
+        "style": {
+          "excited": 0.6,
+          "soft": 0.4
+        },
+        "pitch": 4,
+        "speed": 1.04,
+        "range": 1.6
+      }
+    },
+    "marina": {
+      "name": "Marina",
+      "look": "seal",
+      "color": "#8e9aa8",
+      "accent": "#e9eef2",
+      "scale": 1.05,
+      "wear": [
+        "bow"
+      ],
+      "voice": {
+        "voice": "EN_F1",
+        "style": {
+          "tender": 0.7,
+          "happy": 0.4
+        },
+        "pitch": -2,
+        "speed": 0.98,
+        "range": 1.3
+      }
+    },
+    "ledger": {
+      "name": "Ledger",
+      "look": "raccoon",
+      "color": "#868a93",
+      "accent": "#e1e3e8",
+      "scale": 0.95,
+      "wear": [
+        "scarf"
+      ],
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "tired": 0.35,
+          "soft": 0.3
+        },
+        "pitch": -3,
+        "speed": 0.99,
+        "range": 0.7
+      }
+    }
+  },
+  "cues": [
+    {
+      "do": "title",
+      "text": "THE TINY LIGHTHOUSE",
+      "sub": "S1E11  THE MISSING LAMP",
+      "hold": 3
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "The lamp is gone! It must have eloped overnight.",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "It was stolen. Only a thief with excellent taste could take it.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "ledger"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "It did not elope. There is no note, no luggage, and no tiny suitcase.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "cam",
+      "shot": "wick"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "Love needs no suitcase.",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "wick",
+      "anim": "shrug",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "It did leave glowing crumbs along the pier.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "marina"
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "Evidence! The thief has a signature.",
+      "emote": "shout"
+    },
+    {
+      "do": "act",
+      "who": "marina",
+      "anim": "wiggle",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "wick"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "The lamp has a signature too. It is called light.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "ledger"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "I tasted one crumb. It is wax, salt, and lemon polish.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "act",
+      "who": "ledger",
+      "anim": "bonk",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "marina"
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "Then the thief is clean, handsome, and employed.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "The green ship! It is wearing our light!",
+      "emote": "panicked"
+    },
+    {
+      "do": "act",
+      "who": "wick",
+      "anim": "hop",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "The captain stole our lamp to improve his complexion.",
+      "emote": "furious"
+    },
+    {
+      "do": "cam",
+      "shot": "ledger"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "The trail ends at the green ship, beside the captain's bucket.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "wick"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "A bucket? The lamp has married a bucket!",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "wick",
+      "anim": "spin",
+      "hold": 0.9
+    },
+    {
+      "do": "cam",
+      "shot": "marina"
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "A scandal, but the bucket does have lovely lines.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "ledger"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "I will ask the captain. Nobody panic.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "wick"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "I am calm. I am simply arranging a wedding.",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "marina"
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "And I am composing a sternly worded compliment.",
+      "emote": "whisper"
+    },
+    {
+      "do": "act",
+      "who": "marina",
+      "anim": "nod",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "The captain admits it. He took the lamp aboard the green ship.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "marina"
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "A confession from a man with nautical shoulders.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "marina",
+      "anim": "dance",
+      "hold": 1
+    },
+    {
+      "do": "cam",
+      "shot": "wick"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "Why did he take our light?",
+      "emote": "panicked"
+    },
+    {
+      "do": "cam",
+      "shot": "ledger"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "He said the lens was filthy. He only wanted to clean it.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "cam",
+      "shot": "wick"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "Then he borrowed our lamp without asking.",
+      "emote": "furious"
+    },
+    {
+      "do": "cam",
+      "shot": "marina"
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "Like the duck boat, but with considerably more romance.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "ledger"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "He polished it all night. It refused to return until it was shiny.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "wick"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "The lamp has standards. We should respect them.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "wick",
+      "anim": "nod",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "The lamp is back! Now the whole harbor can see my good side.",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "marina",
+      "anim": "spin",
+      "hold": 0.9
+    },
+    {
+      "do": "cam",
+      "shot": "ledger"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "Your good side faces the sea. We moved the lighthouse six inches left.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "cam",
+      "shot": "wick"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "Then turn the lamp! The sea has seen enough.",
+      "emote": "shout"
+    },
+    {
+      "do": "act",
+      "who": "wick",
+      "anim": "bonk",
+      "hold": 0.8
+    }
+  ]
+}

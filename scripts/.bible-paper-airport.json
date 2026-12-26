@@ -1,0 +1,132 @@
+{
+  "title": "PAPER WINGS AIRPORT",
+  "channel": 54,
+  "set": "rooftop",
+  "cast": {
+    "trio": {
+      "name": "Three Penguins",
+      "look": "penguin",
+      "color": "#3f4a5c",
+      "accent": "#f4f4ee",
+      "scale": 1,
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "excited": 0.5,
+          "sad": 0.3
+        },
+        "pitch": 2,
+        "speed": 1.02,
+        "range": 1.3
+      }
+    },
+    "waddle": {
+      "name": "Waddle",
+      "look": "duck",
+      "color": "#f5d24a",
+      "accent": "#fff4c4",
+      "scale": 0.95,
+      "voice": {
+        "voice": "EN_F2",
+        "style": {
+          "happy": 0.7,
+          "loud": 0.3
+        },
+        "pitch": 3,
+        "speed": 1.03,
+        "range": 1.5
+      }
+    },
+    "russet": {
+      "name": "Russet",
+      "look": "fox",
+      "color": "#d9682f",
+      "accent": "#fff1dc",
+      "scale": 1.05,
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "soft": 0.5,
+          "happy": 0.4
+        },
+        "pitch": 0,
+        "speed": 1.01,
+        "range": 1.4
+      }
+    }
+  },
+  "episodes": [
+    {
+      "episode": "S1E1 The Runway Is a Ruler",
+      "logline": "Three Penguins, Waddle and Russet open a rooftop airport where every flight is a paper airplane. Their first plane returns stamped TOMORROW, even though nobody remembers sending it."
+    },
+    {
+      "episode": "S1E2 Gate Number Maybe",
+      "logline": "Russet invents boarding passes while Waddle insists the puddle beside the ruler is Gate Number Maybe. The mysterious tomorrow plane lands again, carrying one blank seat and no passenger."
+    },
+    {
+      "episode": "S1E3 Lost Luggage",
+      "logline": "A folded napkin is mistaken for luggage and unfolds into a map of the airport that was not there yesterday. The map points beneath the water tower, where the tomorrow stamp is waiting."
+    },
+    {
+      "episode": "S1E4 Flight Tomorrow",
+      "logline": "The crew follows the map and discovers that tomorrow has been hiding in the lost-and-found box all along. They launch one enormous paper plane, accidentally scheduling the airport for next week."
+    },
+    {
+      "episode": "S1E5 The Cloud Has a Ticket",
+      "logline": "A cloud drifts into the airport and presents a boarding pass stamped TOMORROW, so the crew assumes it is a very late passenger. When the cloud begins raining on the ruler runway, Waddle declares it the first aircraft with a built-in cancellation policy."
+    },
+    {
+      "episode": "S1E6 Security Checks the Shadows",
+      "logline": "Russet opens a security desk and demands that every shadow show identification, including the one beneath the water tower. The Three Penguins confiscate a suspicious napkin, which unfolds into a map leading to Gate Number Maybe."
+    },
+    {
+      "episode": "S1E7 Delay Is a Destination",
+      "logline": "A paper plane is delayed so long that its passengers become landmarks and the runway ruler stretches all the way to next week. Waddle helpfully announces that the delayed flight has arrived, just not from anywhere."
+    },
+    {
+      "episode": "S1E8 Customs for Lost Things",
+      "logline": "The crew builds customs at the edge of the roof and discovers a queue of lost umbrellas waiting to declare themselves. One umbrella carries the tomorrow stamp, while Russet insists the lost-and-found box has been operating as an illegal country."
+    },
+    {
+      "episode": "S1E9 Pilot School",
+      "logline": "The Three Penguins enroll in pilot school, but their teacher is a paper airplane that refuses to fly without a nap. Waddle graduates first by folding himself into a hat, and the hat immediately lands in the water tower."
+    },
+    {
+      "episode": "S1E10 The Control Tower Is a Spoon",
+      "logline": "A spoon is installed as the control tower because it can point at planes and soup with equal authority. The spoon orders every flight to turn left, sending the napkin map, the tomorrow stamp, and Russet toward Gate Number Maybe."
+    },
+    {
+      "episode": "S1E11 Night Flight to the Moon",
+      "logline": "The crew launches a nighttime paper flight after deciding the moon is the only runway large enough for next week. The plane returns carrying a tiny suitcase labeled WATER TOWER, which opens into a staircase that points downward."
+    },
+    {
+      "episode": "S1E12 Storm Warning",
+      "logline": "A storm arrives, and the airport crew tries to cancel it by stamping the clouds with TOMORROW. Instead, the rain folds itself into a paper airplane and carries the ruler runway away, leaving the penguins to land a puddle."
+    },
+    {
+      "episode": "S1E13 The Time Zone Desk",
+      "logline": "Russet opens a time zone desk and accidentally puts the lost-and-found box in next Thursday. The Three Penguins must fly through the ruler to retrieve it, while Waddle insists that Thursday is just Wednesday wearing a hat."
+    },
+    {
+      "episode": "S1E14 The Airport Folded Away",
+      "logline": "The entire rooftop airport folds itself into a paper airplane, taking the water tower, Gate Number Maybe, and the tomorrow stamp along with it. The crew follows the napkin map to the sky, where they must land the airport before next week notices it is missing."
+    },
+    {
+      "episode": "S1E15 The Puddle Gets a Passport",
+      "logline": "Gate Number Maybe applies for a passport so it can travel, but the customs umbrellas insist a puddle cannot leave the roof without draining itself. Waddle volunteers to carry the puddle through the ruler runway one drop at a time, accidentally reuniting it with the lost-and-found box."
+    },
+    {
+      "episode": "S1E16 Baggage Claim Is a Bird",
+      "logline": "A pigeon lands on the spoon control tower and is declared a baggage carousel because it carries things and coos authoritatively. The pigeon returns the napkin map to the tomorrow plane, which files a complaint stating it has been arriving for weeks and would like a stamp that says TODAY."
+    },
+    {
+      "episode": "S1E17 The Suitcase Goes to School",
+      "logline": "The tiny suitcase labeled WATER TOWER enrolls in pilot school to learn where it has been going all these years. The paper airplane teacher naps through the entire term, so the suitcase graduates by pointing at the moon, which Russet insists makes it the new control tower."
+    },
+    {
+      "episode": "S1E18 Next Week Files a Complaint",
+      "logline": "The airport scheduled for next week finally shows up and demands its gate, its stamp, and its ruler back from the crew. The Three Penguins negotiate by handing over the spoon, the cloud, and one blank seat, while Waddle folds the entire dispute into a paper airplane marked ARRIVED YESTERDAY."
+    }
+  ]
+}

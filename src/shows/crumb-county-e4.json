@@ -1,0 +1,390 @@
+{
+  "format": "mangosteen-show/1",
+  "title": "THE TINY CRUMB",
+  "episode": "S1E4 The Great Flour Emergency",
+  "seed": 204,
+  "channel": 64,
+  "set": "bakery",
+  "cast": {
+    "nib": {
+      "name": "Nib",
+      "look": "goat",
+      "color": "#b9a27c",
+      "accent": "#f1e2c4",
+      "scale": 0.95,
+      "wear": [
+        "chefhat"
+      ],
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "happy": 0.5,
+          "loud": 0.3
+        },
+        "pitch": -2,
+        "speed": 1.01,
+        "range": 1.3
+      }
+    },
+    "fluff": {
+      "name": "Fluff",
+      "look": "sheep",
+      "color": "#f3ead8",
+      "accent": "#d9c7b0",
+      "scale": 1,
+      "wear": [
+        "scarf"
+      ],
+      "voice": {
+        "voice": "EN_F2",
+        "style": {
+          "tender": 0.6,
+          "happy": 0.3
+        },
+        "pitch": 3,
+        "speed": 1.02,
+        "range": 1.5
+      }
+    },
+    "daisy": {
+      "name": "Daisy",
+      "look": "cow",
+      "color": "#f1e7d2",
+      "accent": "#6f5646",
+      "scale": 1.2,
+      "wear": [
+        "bowtie"
+      ],
+      "voice": {
+        "voice": "EN_F1",
+        "style": {
+          "happy": 0.5,
+          "tender": 0.4
+        },
+        "pitch": -1,
+        "speed": 0.99,
+        "range": 1.1
+      }
+    }
+  },
+  "cues": [
+    {
+      "do": "title",
+      "text": "THE TINY CRUMB",
+      "sub": "S1E4  THE GREAT FLOUR EMERGENCY",
+      "hold": 3
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "nib",
+      "text": "We have no flour. This is a bakery. What do we bake?",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "fluff"
+    },
+    {
+      "do": "say",
+      "who": "fluff",
+      "text": "I made a snowman. He was very quiet.",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "daisy"
+    },
+    {
+      "do": "say",
+      "who": "daisy",
+      "text": "He is our best employee.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "daisy",
+      "anim": "nod",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "nib"
+    },
+    {
+      "do": "say",
+      "who": "nib",
+      "text": "Fluff, did you use the flour?",
+      "emote": "furious"
+    },
+    {
+      "do": "cam",
+      "shot": "fluff"
+    },
+    {
+      "do": "say",
+      "who": "fluff",
+      "text": "Only the white part.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "daisy"
+    },
+    {
+      "do": "say",
+      "who": "daisy",
+      "text": "Fluff asked for extra flour. So I brought the entire sack.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "nib"
+    },
+    {
+      "do": "say",
+      "who": "nib",
+      "text": "That was not what anyone meant!",
+      "emote": "shout"
+    },
+    {
+      "do": "cam",
+      "shot": "daisy"
+    },
+    {
+      "do": "say",
+      "who": "daisy",
+      "text": "It was the smallest sack we had. It was also the only sack.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "act",
+      "who": "daisy",
+      "anim": "shrug",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "nib",
+      "text": "This is officially a bakery emergency!",
+      "emote": "panicked"
+    },
+    {
+      "do": "act",
+      "who": "nib",
+      "anim": "hop",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "fluff",
+      "text": "I am panicking politely.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "daisy",
+      "text": "Should I put emergency on the menu?",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "nib"
+    },
+    {
+      "do": "say",
+      "who": "nib",
+      "text": "No. Fetch the tiny ledger. We must account for every crumb.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "daisy"
+    },
+    {
+      "do": "say",
+      "who": "daisy",
+      "text": "Found it. It says Tuesday owns the missing crumb.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "fluff"
+    },
+    {
+      "do": "say",
+      "who": "fluff",
+      "text": "Tuesday came back? Is he still waiting outside?",
+      "emote": "panicked"
+    },
+    {
+      "do": "cam",
+      "shot": "nib"
+    },
+    {
+      "do": "say",
+      "who": "nib",
+      "text": "The ledger says paid. Tuesday owns one crumb and one mystery.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "fluff"
+    },
+    {
+      "do": "say",
+      "who": "fluff",
+      "text": "The crumb is on my snowman. He was the nose.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "act",
+      "who": "fluff",
+      "anim": "wiggle",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "daisy"
+    },
+    {
+      "do": "say",
+      "who": "daisy",
+      "text": "Then Tuesday owns a snowman nose. That is a lease.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "nib"
+    },
+    {
+      "do": "say",
+      "who": "nib",
+      "text": "We cannot serve leased flour. We need a solution.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "cam",
+      "shot": "daisy"
+    },
+    {
+      "do": "say",
+      "who": "daisy",
+      "text": "I could ask the snowman for his recipe.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "fluff"
+    },
+    {
+      "do": "say",
+      "who": "fluff",
+      "text": "He says flour, water, and a little courage.",
+      "emote": "whisper"
+    },
+    {
+      "do": "cam",
+      "shot": "nib"
+    },
+    {
+      "do": "say",
+      "who": "nib",
+      "text": "That is bread. Bake the snowman at once!",
+      "emote": "shout"
+    },
+    {
+      "do": "cam",
+      "shot": "daisy"
+    },
+    {
+      "do": "say",
+      "who": "daisy",
+      "text": "What about Tuesday's crumb?",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "nib",
+      "text": "It is leased. Bake around it.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "fx",
+      "hold": 2
+    },
+    {
+      "do": "cam",
+      "shot": "daisy"
+    },
+    {
+      "do": "say",
+      "who": "daisy",
+      "text": "It is called Emergency Bread.",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "nib"
+    },
+    {
+      "do": "say",
+      "who": "nib",
+      "text": "We cannot sell panic by the loaf.",
+      "emote": "furious"
+    },
+    {
+      "do": "cam",
+      "shot": "fluff"
+    },
+    {
+      "do": "say",
+      "who": "fluff",
+      "text": "Tuesday ordered forty. It is our most popular order.",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "fluff",
+      "anim": "dance",
+      "hold": 1.1
+    },
+    {
+      "do": "cam",
+      "shot": "nib"
+    },
+    {
+      "do": "say",
+      "who": "nib",
+      "text": "Then flour emergency is now a daily special.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "daisy",
+      "text": "I already sold tomorrow's water.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "nib",
+      "anim": "bonk",
+      "hold": 0.8
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "prompt": "🐓⏰ Make a Mangosteen TV Parts Lab JSON recipe with a puppet/1 host. Cast Reveille the rooster in a bowtie for Early Call. Set a red twin bell alarm clock to nine. Give it a cream dial and gold bells. Display it on a table with village scenery and a fence. Use a dusk sky, a lamp on the left and a crate on the right.",
+  "recipe": {
+    "host": {
+      "version": "puppet/1",
+      "species": "rooster",
+      "name": "Reveille",
+      "wear": "bowtie"
+    },
+    "set": {
+      "sign": "Early Call",
+      "sky": "dusk",
+      "left": "lamp",
+      "right": "crate",
+      "ground": "#9b6881",
+      "hills": "#5e4570",
+      "backdrop": "village",
+      "trim": "fence",
+      "pedestal": "table",
+      "signInk": "#fff1b4",
+      "signBack": "#31234c",
+      "signEdge": "#ff9266"
+    },
+    "prop": {
+      "name": "Clock",
+      "parts": [
+        {"id": "case", "color": "#e94755", "x": 0, "y": 277, "z": 0, "w": 480, "h": 480, "d": 200, "shape": "disc"},
+        {"id": "dial", "color": "#fff2cd", "x": 0, "y": 277, "z": 105, "w": 416, "h": 416, "d": 20, "shape": "disc"},
+        {"id": "hour", "color": "#292447", "x": -43, "y": 277, "z": 126, "w": 110, "h": 24, "d": 22, "shape": "box"},
+        {"id": "minute", "color": "#292447", "x": 0, "y": 346, "z": 126, "w": 20, "h": 158, "d": 22, "shape": "box"},
+        {"id": "pin", "color": "#ffbd36", "x": 0, "y": 277, "z": 146, "w": 50, "h": 50, "d": 20, "shape": "disc"},
+        {"id": "footL", "color": "#292447", "x": -136, "y": 58, "z": 0, "w": 66, "h": 116, "d": 104, "shape": "box"},
+        {"id": "bellL", "color": "#ffbd36", "x": -154, "y": 473, "z": 0, "w": 150, "h": 150, "d": 126, "shape": "disc"},
+        {"id": "footR", "color": "#292447", "x": 136, "y": 58, "z": 0, "w": 66, "h": 116, "d": 104, "shape": "box"},
+        {"id": "bellR", "color": "#ffbd36", "x": 154, "y": 473, "z": 0, "w": 150, "h": 150, "d": 126, "shape": "disc"}
+      ]
+    }
+  }
+}

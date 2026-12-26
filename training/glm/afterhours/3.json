@@ -1,0 +1,110 @@
+{
+  "theme": "municipal services inside a giant sleeping animal",
+  "cast": [
+    "28",
+    "29",
+    "30",
+    "31",
+    "32",
+    "33",
+    "34",
+    "35"
+  ],
+  "request": {
+    "model": "accounts/fireworks/models/glm-5p3-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Pitch eight different original MangosteenTV puppet shows on this theme: municipal services inside a giant sleeping animal. One per species in order: 28, 29, 30, 31, 32, 33, 34, 35. title is the TV sign (ASCII letters and spaces only, max 16 characters). host is a short name. Write a one sentence premise with real stakes, a machine description (a surprising physical tabletop prop with silhouette, parts, colors, buildable out of boxes and cylinders), coldOpen (one brutally funny spoken line in character), reveal (a silent visual punchline that changes what we just saw). Make it deranged, oddly specific, tactile, affectionate. No existing IP, no puns as substitutes for jokes. Each field under 28 words."
+      }
+    ],
+    "temperature": 0.94,
+    "max_tokens": 6000,
+    "reasoning_effort": "low",
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "pitches",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "shows": {
+              "type": "array",
+              "minItems": 8,
+              "maxItems": 8,
+              "items": {
+                "type": "object",
+                "properties": {
+                  "title": {
+                    "type": "string"
+                  },
+                  "host": {
+                    "type": "string"
+                  },
+                  "premise": {
+                    "type": "string"
+                  },
+                  "machine": {
+                    "type": "string"
+                  },
+                  "coldOpen": {
+                    "type": "string"
+                  },
+                  "reveal": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "title",
+                  "host",
+                  "premise",
+                  "machine",
+                  "coldOpen",
+                  "reveal"
+                ],
+                "additionalProperties": false
+              }
+            }
+          },
+          "required": [
+            "shows"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  },
+  "response": {
+    "id": "chatcmpl-b0ba97cd",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "content": "\n{\"shows\":[\n{\"title\":\"GIANT WAKE-UP\",\"host\":\"Mimsy\",\"premise\":\"Every dawn, a dozing elephant's snores flood the city's water towers; if she wakes grouchy, the reservoir drains before coffee hour.\",\"machine\":\"A cardboard elephant head with tissue-paper ears, a real hand-cranked snot-green fog machine in the trunk, and bucket-and-string lungs that visibly inflate.\",\"coldOpen\":\"\\\"People, I have inhaled a pigeon and I am NOT apologizing.\\\"\",\"reveal\":\"Mimsy wipes her brow; the 'sky' backdrop is slowly lowered by a child in plain sight, revealing it was her own nightcap all along.\"},\n{\"title\":\"DEEP MAIL\",\"host\":\"Bort\",\"premise\":\"A blue whale's belly is the regional sorting hub; tonight's mail must reach the throat district before she swallows, or it's postage-paid to the ocean.\",\"machine\":\"A tilted washing-machine drum painted barnacle-gray, with a mouth hatch, conveyor belts made of ribbon, and marbles as the mail.\",\"coldOpen\":\"\\\"Weather report: humid, salty, and someone shipped themselves. Again.\\\"\",\"reveal\":\"The 'ocean' flooding the window is slowly revealed as one neighbor's aquarium, tilted by Bort, who shrugs and keeps sorting.\"},\n{\"title\":\"HIGH BRANCHES\",\"host\":\"Pel\",\"premise\":\"Municipal gardeners work the treetops along a sleeping giraffe's neck; if anyone drops a trowel into a nostril, spring planting is cancelled.\",\"machine\":\"A ladder of taped cylinders rising through a spotted cardboard giraffe silhouette; leaves are green sponges, and a fan on a dimmer is the breath.\",\"coldOpen\":\"\\\"Remember: prune politely. She dreamt she was a hedge once and cried.\\\"\",\"reveal\":\"Pel dusts off her hands; the 'treetops' turn out to be moss growing on the giraffe's own spine, gently steaming.\"},\n{\"title\":\"MUD WORKS\",\"host\":\"Greta\",\"premise\":\"A hippo's open jaw is the city's public pool, but she's drooling upstream; staff have until lunch to reroute the dribble or cancel swim lessons.\",\"machine\":\"A cardboard hippo head with a working jaw hinge made of binder clips, a plastic gutter tongue, and pudding as the mud.\",\"coldOpen\":\"\\\"The pool is closed. The pool is the tongue. Please stop licking the pool.\\\"\",\"reveal\":\"Greta unplugs a small pump; the 'flood' stops, revealing a mop, a bucket, and one deeply committed toddler audience member in goggles.\"},\n{\"title\":\"SMALL MOUNTAIN\",\"host\":\"Dunno\",\"premise\":\"A capybara is the city's hot spring resort; today's steam is failing and the mayor's mother booked the 3 o'clock soak.\",\"machine\":\"A shoebox spa built on a sock-shaped plush capybara, with a kettle hidden inside, cotton-ball steam, and matchstick towel racks.\",\"coldOpen\":\"\\\"Relaxation is mandatory. Sign here. Initial the towel.\\\"\",\"reveal\":\"The 'volcano' erupting beside the spa is a cutaway showing it's the capybara's heartbeat, drawn in marker, ticking slower, and everyone whispers.\"},\n{\"title\":\"SLOW SNOW\",\"host\":\"Wembly\",\"premise\":\"A sloth's fur is the mountain's only snowpack; it's melting early, and the ski town's economy hangs on one extremely reluctant mammal.\",\"machine\":\"A yarn-and-felt green arm hanging from a cardboard branch, dusted with baking-soda snow, with a bicycle-bell avalanche alarm and a tiny hand fan.\",\"coldOpen\":\"\\\"Good news: nothing moved. Bad news: also me.\\\"\",\"reveal\":\"Wembly turns the fan off; the 'melting' stops, revealing the drip was the town's kettle, boiling, that no one turned off since episode one.\"},\n{\"title\":\"TUNNEL DEPT\",\"host\":\"Nab\",\"premise\":\"A mole's burrow doubles as the subway; tonight a tunnel collapsed near the heart station and 400 commuters of thumb-size are stranded.\",\"machine\":\"A long cardboard tube diorama cut open like a dollhouse, dirt-brown, with pebble passengers on a string elevator and a flickering headlamp on a clothespin.\",\"coldOpen\":\"\\\"This stop is: Sorry. Next stop is: Also Sorry.\\\"\",\"reveal\":\"Nab pulls the diorama's back panel; the 'collapse' is a sleeping kitten's paw resting across the tunnel, and no one dares move it.\"},\n{\"title\":\"PINK SECURITY\",\"host\":\"Ada\",\"premise\":\"A flamingo's leg is the city's watchtower; the night shift must keep her standing until sunrise or the lighthouse behind her goes unlit.\",\"machine\":\"A pink pipe-cleaner tower on a wooden cylinder leg, a tea-light lighthouse with a spinning foil mirror, and a tiny hammock for the guard.\",\"coldOpen\":\"\\\"I've been up all night. She's been up all night. Nobody's up, is what I'm saying.\\\"\",\"reveal\":\"Ada salutes the tower; the camera pulls back showing the lighthouse beam was her headlamp the whole time, strapped to her forehead, still on.\"}\n]}",
+          "role": "assistant"
+        },
+        "finish_reason": "stop",
+        "logprobs": null,
+        "raw_output": null
+      }
+    ],
+    "created": 1798070552,
+    "model": "accounts/fireworks/models/glm-5p3-flash",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "object": "chat.completion",
+    "usage": {
+      "prompt_tokens": 177,
+      "completion_tokens": 1148,
+      "total_tokens": 1325,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "reasoning_tokens": 49,
+        "rejected_prediction_tokens": null
+      }
+    }
+  }
+}

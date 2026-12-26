@@ -1,0 +1,91 @@
+.boot-screen,
+#boot {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  display: grid;
+  place-items: center;
+  background:
+    radial-gradient(120% 80% at 50% 0%, #5a3d8f 0%, #2a1b4d 46%, #140e28 100%);
+  color: #fff8dd;
+  font: bold 15px/1.3 "Avenir Next", "Trebuchet MS", sans-serif;
+}
+
+.boot-screen.is-done,
+#boot.is-done {
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 280ms ease-out;
+}
+
+.boot-card,
+#boot .boot-card {
+  width: min(360px, calc(100% - 40px));
+  text-align: center;
+}
+
+.boot-logo,
+#boot .boot-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  color: #fff8dd;
+  font: italic 1000 32px/1 "Arial Black", sans-serif;
+  letter-spacing: -1.6px;
+  text-shadow: 0 3px #261746;
+}
+
+.boot-logo svg,
+#boot .boot-logo svg {
+  width: 48px;
+}
+
+.boot-logo b,
+#boot .boot-logo b {
+  margin-left: 4px;
+  color: #ffd35e;
+  display: inline-block;
+  transform: rotate(-6deg);
+}
+
+.boot-status,
+#boot .boot-status {
+  margin: 28px 0 12px;
+  color: #ffe7b0;
+  font-size: 16px;
+}
+
+.boot-track,
+#boot .boot-track {
+  height: 10px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: #1b1631;
+  box-shadow: inset 0 1px 2px #0b0718;
+}
+
+.boot-track i,
+#boot .boot-track i {
+  display: block;
+  height: 100%;
+  width: 0;
+  background: #ffd35e;
+  transition: width 120ms linear;
+}
+
+.boot-bytes,
+#boot .boot-bytes {
+  margin-top: 10px;
+  color: #f3d7ff;
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .boot-screen.is-done,
+  #boot.is-done,
+  .boot-track i,
+  #boot .boot-track i {
+    transition: none;
+  }
+}

@@ -1,0 +1,300 @@
+{
+  "format": "mangosteen-show/1",
+  "title": "TECHNICALLY BEARS",
+  "episode": "S1E8 The Hibernate App",
+  "seed": 61,
+  "channel": 48,
+  "set": "camp",
+  "cast": {
+    "hank": {
+      "name": "Hank",
+      "look": "bear",
+      "color": "#9a5b32",
+      "scale": 1.12,
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "loud": 0.4,
+          "tender": 0.5
+        },
+        "pitch": -6,
+        "speed": 0.98,
+        "range": 1
+      },
+      "wear": [
+        "partyhat"
+      ]
+    },
+    "domino": {
+      "name": "Domino",
+      "look": "panda",
+      "color": "#f7f3ea",
+      "scale": 1.05,
+      "voice": {
+        "voice": "EN_F2",
+        "style": {
+          "tender": 0.6,
+          "sad": 0.4
+        },
+        "pitch": -2,
+        "speed": 0.99,
+        "range": 1.2
+      }
+    },
+    "kevin": {
+      "name": "Kevin",
+      "look": "koala",
+      "color": "#93a1b5",
+      "scale": 0.9,
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "excited": 0.8
+        },
+        "pitch": 4,
+        "speed": 1.03,
+        "range": 1.5
+      }
+    }
+  },
+  "cues": [
+    {
+      "do": "title",
+      "text": "TECHNICALLY BEARS",
+      "sub": "S1E8  THE HIBERNATE APP",
+      "hold": 3
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "kevin",
+      "text": "Order! As acting president of bears, I have made a spreadsheet.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "kevin",
+      "anim": "wave",
+      "hold": 0.9
+    },
+    {
+      "do": "cam",
+      "shot": "hank"
+    },
+    {
+      "do": "say",
+      "who": "hank",
+      "text": "Why is it just a green rectangle that says nap?",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "kevin"
+    },
+    {
+      "do": "say",
+      "who": "kevin",
+      "text": "It is called optimization, Hank. You are thirty-two hours behind on lying down.",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "kevin",
+      "anim": "hop",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "domino"
+    },
+    {
+      "do": "say",
+      "who": "domino",
+      "text": "I tried to open the spreadsheet. It tasted like a clipboard.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "hank",
+      "text": "I do not need an app to tell me how to be tired. I am a natural.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "hank",
+      "anim": "shrug",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "kevin",
+      "text": "Then show me your streak! Zero days of horizontal commitment!",
+      "emote": "shout"
+    },
+    {
+      "do": "cam",
+      "shot": "hank"
+    },
+    {
+      "do": "say",
+      "who": "hank",
+      "text": "I sat on a log for six minutes on Tuesday!",
+      "emote": "panicked"
+    },
+    {
+      "do": "cam",
+      "shot": "domino"
+    },
+    {
+      "do": "say",
+      "who": "domino",
+      "text": "That log was actually a sleeping badger. He was very polite about it.",
+      "emote": "whisper"
+    },
+    {
+      "do": "act",
+      "who": "domino",
+      "anim": "nod",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "kevin",
+      "text": "Fine. I upgraded us to a premium plan. Unlimited snoring, zero meetings.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "hank",
+      "text": "Kevin, how are we paying for a premium plan? We are unemployed.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "cam",
+      "shot": "kevin"
+    },
+    {
+      "do": "say",
+      "who": "kevin",
+      "text": "With pinecones! I told the cloud it was artisanal currency!",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "hank",
+      "anim": "bonk",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "domino",
+      "text": "Wait. If the cloud takes pinecones, does it also take bamboo?",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "kevin",
+      "text": "No, bamboo slows down the server. Too crunchy.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "hank"
+    },
+    {
+      "do": "say",
+      "who": "hank",
+      "text": "Okay, let us test this app. Start the timer. I am closing one eye.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "kevin",
+      "text": "Wait. It says you have a notification from the camp ranger.",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "hank",
+      "text": "What does it say? Do not read it out loud.",
+      "emote": "furious"
+    },
+    {
+      "do": "cam",
+      "shot": "domino"
+    },
+    {
+      "do": "say",
+      "who": "domino",
+      "text": "It says our snoring just triggered a small avalanche near the bins.",
+      "emote": "neutral"
+    },
+    {
+      "do": "act",
+      "who": "kevin",
+      "anim": "dance",
+      "hold": 1.0
+    },
+    {
+      "do": "cam",
+      "shot": "kevin"
+    },
+    {
+      "do": "say",
+      "who": "kevin",
+      "text": "A badge! We unlocked a badge! Acoustic excellence!",
+      "emote": "shout"
+    },
+    {
+      "do": "cam",
+      "shot": "hank"
+    },
+    {
+      "do": "say",
+      "who": "hank",
+      "text": "My party hat fell over. I think I am actually a bear again.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "domino",
+      "text": "Good. Because I just ate the charger. We are offline forever.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "act",
+      "who": "hank",
+      "anim": "nod",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "kevin",
+      "text": "Best update ever. Five stars. Goodnight.",
+      "emote": "whisper"
+    }
+  ]
+}

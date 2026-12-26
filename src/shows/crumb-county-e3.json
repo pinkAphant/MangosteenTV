@@ -1,0 +1,478 @@
+{
+  "format": "mangosteen-show/1",
+  "title": "THE TINY CRUMB",
+  "episode": "S1E3 The Customer Named Tuesday",
+  "seed": 523,
+  "channel": 64,
+  "set": "bakery",
+  "cast": {
+    "nib": {
+      "name": "Nib",
+      "look": "goat",
+      "color": "#b9a27c",
+      "accent": "#f1e2c4",
+      "scale": 0.95,
+      "wear": [
+        "chefhat"
+      ],
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "happy": 0.5,
+          "loud": 0.3
+        },
+        "pitch": -2,
+        "speed": 1.01,
+        "range": 1.3
+      }
+    },
+    "fluff": {
+      "name": "Fluff",
+      "look": "sheep",
+      "color": "#f3ead8",
+      "accent": "#d9c7b0",
+      "scale": 1,
+      "wear": [
+        "scarf"
+      ],
+      "voice": {
+        "voice": "EN_F2",
+        "style": {
+          "tender": 0.6,
+          "happy": 0.3
+        },
+        "pitch": 3,
+        "speed": 1.02,
+        "range": 1.5
+      }
+    },
+    "daisy": {
+      "name": "Daisy",
+      "look": "cow",
+      "color": "#f1e7d2",
+      "accent": "#6f5646",
+      "scale": 1.2,
+      "wear": [
+        "bowtie"
+      ],
+      "voice": {
+        "voice": "EN_F1",
+        "style": {
+          "happy": 0.5,
+          "tender": 0.4
+        },
+        "pitch": -1,
+        "speed": 0.99,
+        "range": 1.1
+      }
+    }
+  },
+  "cues": [
+    {
+      "do": "title",
+      "text": "THE TINY CRUMB",
+      "sub": "S1E3  THE CUSTOMER NAMED TUESDAY",
+      "hold": 3
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "nib",
+      "text": "There is a letter here. It is addressed to Tuesday.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "daisy"
+    },
+    {
+      "do": "say",
+      "who": "daisy",
+      "text": "Tuesday must be a person. A very punctual person.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "daisy",
+      "anim": "nod",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "fluff"
+    },
+    {
+      "do": "say",
+      "who": "fluff",
+      "text": "No. Tuesday is a loaf. It always arrives on time.",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "fluff",
+      "anim": "hop",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "nib"
+    },
+    {
+      "do": "say",
+      "who": "nib",
+      "text": "Nobody gets served without an order form. Not even a day.",
+      "emote": "shout"
+    },
+    {
+      "do": "act",
+      "who": "nib",
+      "anim": "shrug",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "daisy",
+      "text": "The ledger says Tuesday. Tuesday must be our customer.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "fluff"
+    },
+    {
+      "do": "say",
+      "who": "fluff",
+      "text": "Our customer is a loaf. It has been waiting since yesterday.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "cam",
+      "shot": "nib"
+    },
+    {
+      "do": "say",
+      "who": "nib",
+      "text": "Yesterday's bread is resting. It is not a customer.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "nib",
+      "anim": "nod",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "daisy",
+      "text": "You gave tomorrow's bread away yesterday. Tuesday may be confused.",
+      "emote": "whisper"
+    },
+    {
+      "do": "cam",
+      "shot": "fluff"
+    },
+    {
+      "do": "say",
+      "who": "fluff",
+      "text": "I once dreamed I was a cloud. Nobody asked for my order form.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "act",
+      "who": "fluff",
+      "anim": "wiggle",
+      "hold": 0.9
+    },
+    {
+      "do": "cam",
+      "shot": "nib"
+    },
+    {
+      "do": "say",
+      "who": "nib",
+      "text": "Clouds need forms too. Two clouds, one form.",
+      "emote": "neutral"
+    },
+    {
+      "do": "act",
+      "who": "nib",
+      "anim": "bonk",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "daisy"
+    },
+    {
+      "do": "say",
+      "who": "daisy",
+      "text": "Then we should open the letter. It may be an order form.",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "nib"
+    },
+    {
+      "do": "say",
+      "who": "nib",
+      "text": "We cannot open a customer's letter without an order form.",
+      "emote": "furious"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "fx",
+      "hold": 1.6
+    },
+    {
+      "do": "cam",
+      "shot": "fluff"
+    },
+    {
+      "do": "say",
+      "who": "fluff",
+      "text": "The missing crumb is back. It is carrying a tiny order form.",
+      "emote": "panicked"
+    },
+    {
+      "do": "cam",
+      "shot": "daisy"
+    },
+    {
+      "do": "say",
+      "who": "daisy",
+      "text": "It came back! It has been seeking a better life.",
+      "emote": "shout"
+    },
+    {
+      "do": "act",
+      "who": "daisy",
+      "anim": "hop",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "nib"
+    },
+    {
+      "do": "say",
+      "who": "nib",
+      "text": "Now I can open the letter. It says one loaf, ready tomorrow, for Tuesday.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "fluff"
+    },
+    {
+      "do": "say",
+      "who": "fluff",
+      "text": "The crumb is the messenger. It is a very loyal loaf.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "fluff",
+      "anim": "nod",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "daisy"
+    },
+    {
+      "do": "say",
+      "who": "daisy",
+      "text": "No. The crumb was outside. Tuesday sent it in.",
+      "emote": "whisper"
+    },
+    {
+      "do": "cam",
+      "shot": "nib"
+    },
+    {
+      "do": "say",
+      "who": "nib",
+      "text": "Then Tuesday has an order form and has been waiting outside all along.",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "nib",
+      "anim": "hop",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "fluff",
+      "text": "All along? That is a very long time to be a loaf.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "cam",
+      "shot": "daisy"
+    },
+    {
+      "do": "say",
+      "who": "daisy",
+      "text": "It is a person, Fluff. It has a name and a waiting problem.",
+      "emote": "furious"
+    },
+    {
+      "do": "act",
+      "who": "daisy",
+      "anim": "bonk",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "nib"
+    },
+    {
+      "do": "say",
+      "who": "nib",
+      "text": "I will not serve a person without a form. We have a form.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "fluff",
+      "text": "So the crumb was a tiny customer service officer.",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "daisy"
+    },
+    {
+      "do": "say",
+      "who": "daisy",
+      "text": "It was evidence. The crumb was carrying the order.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "nib"
+    },
+    {
+      "do": "say",
+      "who": "nib",
+      "text": "Then the order is valid. Daisy, open the door for Tuesday.",
+      "emote": "shout"
+    },
+    {
+      "do": "act",
+      "who": "nib",
+      "anim": "wave",
+      "hold": 0.9
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "daisy",
+      "text": "The door is open. Tuesday, your loaf is resting.",
+      "emote": "neutral"
+    },
+    {
+      "do": "act",
+      "who": "daisy",
+      "anim": "wave",
+      "hold": 0.9
+    },
+    {
+      "do": "cam",
+      "shot": "fluff"
+    },
+    {
+      "do": "say",
+      "who": "fluff",
+      "text": "Tuesday is here. It is much smaller than a loaf.",
+      "emote": "panicked"
+    },
+    {
+      "do": "act",
+      "who": "fluff",
+      "anim": "hop",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "nib"
+    },
+    {
+      "do": "say",
+      "who": "nib",
+      "text": "No. That is the crumb. Tuesday is still outside.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "nib",
+      "anim": "shrug",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "daisy",
+      "text": "Then Tuesday has been waiting beside the crumb all along.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "fluff",
+      "text": "Tuesday is a person. The crumb was its tiny witness.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "act",
+      "who": "fluff",
+      "anim": "nod",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "nib"
+    },
+    {
+      "do": "say",
+      "who": "nib",
+      "text": "Fine. One loaf for Tuesday. Wednesday will need a form.",
+      "emote": "neutral"
+    },
+    {
+      "do": "act",
+      "who": "nib",
+      "anim": "nod",
+      "hold": 0.8
+    }
+  ]
+}

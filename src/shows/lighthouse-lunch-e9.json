@@ -1,0 +1,430 @@
+{
+  "format": "mangosteen-show/1",
+  "title": "THE TINY LIGHTHOUSE",
+  "episode": "S1E9 The Borrowed Boat",
+  "seed": 109,
+  "channel": 60,
+  "set": "harbor",
+  "cast": {
+    "wick": {
+      "name": "Wick",
+      "look": "owl",
+      "color": "#8b6a4a",
+      "accent": "#f2e2c0",
+      "scale": 0.9,
+      "wear": [
+        "bowtie"
+      ],
+      "voice": {
+        "voice": "EN_F2",
+        "style": {
+          "excited": 0.6,
+          "soft": 0.4
+        },
+        "pitch": 4,
+        "speed": 1.04,
+        "range": 1.6
+      }
+    },
+    "marina": {
+      "name": "Marina",
+      "look": "seal",
+      "color": "#8e9aa8",
+      "accent": "#e9eef2",
+      "scale": 1.05,
+      "wear": [
+        "bow"
+      ],
+      "voice": {
+        "voice": "EN_F1",
+        "style": {
+          "tender": 0.7,
+          "happy": 0.4
+        },
+        "pitch": -2,
+        "speed": 0.98,
+        "range": 1.3
+      }
+    },
+    "ledger": {
+      "name": "Ledger",
+      "look": "raccoon",
+      "color": "#868a93",
+      "accent": "#e1e3e8",
+      "scale": 0.95,
+      "wear": [
+        "scarf"
+      ],
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "tired": 0.35,
+          "soft": 0.3
+        },
+        "pitch": -3,
+        "speed": 0.99,
+        "range": 0.7
+      }
+    }
+  },
+  "cues": [
+    {
+      "do": "title",
+      "text": "THE TINY LIGHTHOUSE",
+      "sub": "S1E9  THE BORROWED BOAT",
+      "hold": 3
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "I borrowed the green ship's rowboat. It is a surprise.",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "marina"
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "Borrowed means you asked. Did you ask the ship?",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "wick"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "I asked the sea. The sea said yes.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "wick",
+      "anim": "hop",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "ledger"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "The sea is not a lending library. I am itemizing the damages.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "cam",
+      "shot": "marina"
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "There are no damages. There is a bold new artistic choice.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "ledger"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "The bold new choice is yellow paint. Also, the boat has a beak.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "wick"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "It was green. Green is only halfway to duck.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "marina"
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "Exactly. The beak completes its emotional journey.",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "marina",
+      "anim": "nod",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "ledger"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "Oars, two. Paint, one bucket. Duck, one unauthorized.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "ledger",
+      "anim": "shrug",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "The harbor needs whimsy. It has been very serious lately.",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "marina"
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "The lighthouse has flirted since the new lamp came. This is a compliment.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "ledger"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "The ship did not ask for a duck. It asked for its boat back.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "The captain is here to collect it. He says the duck has his oars.",
+      "emote": "panicked"
+    },
+    {
+      "do": "fx",
+      "hold": 2
+    },
+    {
+      "do": "cam",
+      "shot": "ledger"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "Complaint, one. Boat, green. Returned yellow, with opinions.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "marina"
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "The beak is a portrait of the ship's confidence.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "wick"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "The captain says his boat has never had confidence.",
+      "emote": "whisper"
+    },
+    {
+      "do": "act",
+      "who": "wick",
+      "anim": "bonk",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "ledger"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "Repainting fee, twelve shells. Emotional damage, one duck.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "marina"
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "Sunset is the best time to admire a duck.",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "wick"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "I can remove the beak. Then it will be a potato.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "cam",
+      "shot": "ledger"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "A potato is not on the invoice. I checked twice.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "cam",
+      "shot": "marina"
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "No. A potato is a separate commission.",
+      "emote": "furious"
+    },
+    {
+      "do": "act",
+      "who": "marina",
+      "anim": "bonk",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "wick"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "The captain has collected his duck. He is leaving, deeply offended.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "marina"
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "Because we painted his boat like a duck?",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "ledger"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "No. Because nobody borrowed his anchor.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "wick"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "It was right there. Very shiny. Practically asking.",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "wick",
+      "anim": "hop",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "marina"
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "We can borrow it now.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "ledger"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "Too late. The captain has already taken it aboard.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "cam",
+      "shot": "wick"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "He says next time, borrow the anchor. It wants to be included.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "marina"
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "Then the next duck can wear it as a hat.",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "marina",
+      "anim": "dance",
+      "hold": 1.1
+    },
+    {
+      "do": "cam",
+      "shot": "ledger"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "Add one hat, emotionally anchored.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "ledger",
+      "anim": "nod",
+      "hold": 0.8
+    }
+  ]
+}

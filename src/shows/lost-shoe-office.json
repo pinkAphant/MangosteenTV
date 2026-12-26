@@ -1,0 +1,119 @@
+{
+  "format": "mangosteen-show/1",
+  "title": "DOGS AND BUGS",
+  "episode": "S1E3 The Lost Shoe Office",
+  "seed": 86,
+  "channel": 45,
+  "set": "yard",
+  "cast": {
+    "biscuit": {
+      "name": "Biscuit",
+      "look": "dog",
+      "color": "#d9a24a",
+      "accent": "#f6e3b4",
+      "scale": 1.15,
+      "voice": {
+        "voice": "EN_M1",
+        "style": { "happy": 0.8, "loud": 0.5 },
+        "pitch": -1,
+        "speed": 1.02,
+        "range": 1.5
+      }
+    },
+    "mortimer": {
+      "name": "Mortimer",
+      "look": "dog",
+      "color": "#8a8f98",
+      "accent": "#d7d9de",
+      "scale": 1.0,
+      "voice": {
+        "voice": "EN_M1",
+        "style": { "tired": 0.45, "sad": 0.3 },
+        "pitch": -5,
+        "speed": 0.98,
+        "range": 0.6
+      }
+    },
+    "pip": {
+      "name": "Pip",
+      "look": "bug",
+      "color": "#d6322f",
+      "accent": "#f4f0e6",
+      "scale": 0.8,
+      "voice": {
+        "voice": "EN_F2",
+        "style": { "excited": 0.9, "happy": 0.3 },
+        "pitch": 6,
+        "speed": 1.04,
+        "range": 1.7
+      }
+    },
+    "beatrice": {
+      "name": "Lady Beatrice",
+      "look": "bug",
+      "color": "#2f6f4e",
+      "accent": "#bfe6a8",
+      "scale": 1.0,
+      "voice": {
+        "voice": "EN_F1",
+        "style": { "tender": 0.7, "angry": 0.3 },
+        "pitch": -1.5,
+        "speed": 0.97,
+        "range": 1.1
+      }
+    }
+  },
+  "cues": [
+    { "do": "title", "text": "DOGS AND BUGS", "sub": "S1E3  THE LOST SHOE OFFICE", "hold": 3 },
+    { "do": "cam", "shot": "wide" },
+    { "do": "say", "who": "biscuit", "text": "Good morning! I found a shoe, and I love it already!", "emote": "giddy" },
+    { "do": "act", "who": "biscuit", "anim": "hop", "hold": 0.8 },
+    { "do": "cam", "shot": "mortimer" },
+    { "do": "say", "who": "mortimer", "text": "That is one shoe. One shoe is not a pair. It is a rumor.", "emote": "sleepy" },
+    { "do": "cam", "shot": "pip" },
+    { "do": "say", "who": "pip", "text": "A rumor with laces! What if the other shoe is hiding?", "emote": "panicked" },
+    { "do": "act", "who": "pip", "anim": "wiggle", "hold": 0.8 },
+    { "do": "cam", "shot": "beatrice" },
+    { "do": "say", "who": "beatrice", "text": "Lost property must be labeled, darling, or it becomes folklore.", "emote": "smug" },
+    { "do": "cam", "shot": "wide" },
+    { "do": "say", "who": "biscuit", "text": "Then I am the Lost Shoe Office! I have a very official tail!", "emote": "shout" },
+    { "do": "act", "who": "biscuit", "anim": "spin", "hold": 1.0 },
+    { "do": "say", "who": "mortimer", "text": "Offices need desks. We have a doghouse and a damp Tuesday.", "emote": "gloomy" },
+    { "do": "cam", "shot": "pip" },
+    { "do": "say", "who": "pip", "text": "Tuesday lost the shoe! Tuesday is always losing something!", "emote": "giddy" },
+    { "do": "say", "who": "beatrice", "text": "If Tuesday lost it, Tuesday must claim it in writing.", "emote": "furious" },
+    { "do": "cam", "shot": "biscuit" },
+    { "do": "say", "who": "biscuit", "text": "Tuesday cannot write. Tuesday is a day, and days have no thumbs!", "emote": "panicked" },
+    { "do": "act", "who": "biscuit", "anim": "shrug", "hold": 0.8 },
+    { "do": "cam", "shot": "mortimer" },
+    { "do": "say", "who": "mortimer", "text": "Then the shoe can claim Tuesday. Lost things get lonely.", "emote": "neutral" },
+    { "do": "cam", "shot": "pip" },
+    { "do": "say", "who": "pip", "text": "The shoe wrote a note! It says please return my foot!", "emote": "shout" },
+    { "do": "act", "who": "pip", "anim": "hop", "hold": 0.8 },
+    { "do": "cam", "shot": "beatrice" },
+    { "do": "say", "who": "beatrice", "text": "A shoe with a foot is just a person who sat down.", "emote": "smug" },
+    { "do": "cam", "shot": "wide" },
+    { "do": "say", "who": "biscuit", "text": "I will try the shoe on and become a very small Tuesday!", "emote": "giddy" },
+    { "do": "act", "who": "biscuit", "anim": "bonk", "hold": 0.9 },
+    { "do": "say", "who": "mortimer", "text": "Your paw is not a foot. Your paw is a committee.", "emote": "sleepy" },
+    { "do": "cam", "shot": "pip" },
+    { "do": "say", "who": "pip", "text": "Wait! If we return the shoe, the yard will be uneven!", "emote": "panicked" },
+    { "do": "say", "who": "beatrice", "text": "Uneven yards are how gossip starts, and I will not have it.", "emote": "furious" },
+    { "do": "cam", "shot": "wide" },
+    { "do": "say", "who": "biscuit", "text": "Then we keep the shoe and invent a second shoe out of hope!", "emote": "shout" },
+    { "do": "act", "who": "mortimer", "anim": "shrug", "hold": 0.8 },
+    { "do": "cam", "shot": "mortimer" },
+    { "do": "say", "who": "mortimer", "text": "Hope is not footwear. I checked the doghouse twice.", "emote": "gloomy" },
+    { "do": "cam", "shot": "pip" },
+    { "do": "say", "who": "pip", "text": "The hose is wearing a puddle! Maybe the puddle is the other shoe!", "emote": "giddy" },
+    { "do": "say", "who": "beatrice", "text": "A puddle is a shoe that gave up on walking.", "emote": "whisper" },
+    { "do": "cam", "shot": "wide" },
+    { "do": "say", "who": "biscuit", "text": "Case closed! We will put the shoe on the fence for Tuesday!", "emote": "shout" },
+    { "do": "act", "who": "biscuit", "anim": "wave", "hold": 0.9 },
+    { "do": "say", "who": "mortimer", "text": "If Tuesday comes back, tell it the office is closed for snacks.", "emote": "neutral" },
+    { "do": "cam", "shot": "pip" },
+    { "do": "say", "who": "pip", "text": "Tune in next time, when the other shoe files a complaint!", "emote": "whisper" },
+    { "do": "cam", "shot": "beatrice" },
+    { "do": "say", "who": "beatrice", "text": "And label the complaint, or it will wander off again.", "emote": "smug" }
+  ]
+}

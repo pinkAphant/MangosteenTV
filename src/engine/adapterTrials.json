@@ -1,0 +1,50 @@
+[
+  {
+    "label": "base",
+    "task": "movie",
+    "clean": 0,
+    "exact": 0,
+    "n": 3,
+    "usd": 0.0003863133333333333
+  },
+  {
+    "label": "base",
+    "task": "episode",
+    "clean": 1,
+    "exact": 0,
+    "n": 3,
+    "usd": 0.0003330833333333334
+  },
+  {
+    "label": "base",
+    "task": "cad",
+    "clean": 6,
+    "exact": 2,
+    "n": 6,
+    "usd": 0.00013959333333333332
+  },
+  {
+    "label": "tuned",
+    "task": "movie",
+    "clean": 0,
+    "exact": 0,
+    "n": 3,
+    "usd": 0.00027643333333333335
+  },
+  {
+    "label": "tuned",
+    "task": "episode",
+    "clean": 3,
+    "exact": 2,
+    "n": 3,
+    "usd": 0.0002715833333333333
+  },
+  {
+    "label": "tuned",
+    "task": "cad",
+    "clean": 5,
+    "exact": 1,
+    "n": 6,
+    "usd": 0.00009141666666666666
+  }
+]

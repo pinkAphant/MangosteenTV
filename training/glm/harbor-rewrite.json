@@ -1,0 +1,44 @@
+{
+  "settings": {
+    "model": "accounts/fireworks/models/glm-5p3-flash",
+    "temperature": 0.65,
+    "reasoning_effort": "low",
+    "max_tokens": 3500
+  },
+  "prompt": "Write a read-aloud mystery for ages 7-9, set in a harbor where a bell rings underwater and a boat is waiting for a signal. Character bible: {\"name\":\"Maren Quill\",\"heightM\":1.72,\"colors\":[\"#2E5E4E\",\"#D9A441\",\"#E8E1D3\"],\"anchors\":[\"Cape-like oilskin coat cut in a sawtooth hem (like a tide chart's jagged coastline)\",\"Brass diving helmet worn pushed back on the head like a hood, never removed\",\"One leg wrapped in measuring tape from knee to boot\"],\"habit\":\"Taps a knuckle twice against her helmet before speaking — a leftover from counting wave intervals\",\"flaw\":\"Compulsively corrects maps that are already accurate, redrawing coastlines that shifted by millimeters; her obsession with precision makes her miss the obvious (like the boat waiting for a signal) until it's nearly too late\",\"tool\":\"The Leadline Ledger — a weighted chain that maps the seafloor by feel, but only works while she's touching water with bare skin, forcing her to shed gloves and expose herself to the cold harbor spray\",\"silhouette\":\"Tall, angular figure; sawtooth coat hem flares at the hip, helmet's round dome breaks the head line, one arm hangs slightly bent from habitually gripping the chain\",\"limit\":\"Chain reads only 30 meters deep, and only in still water — the harbor bell's source lies well past both limits\"}. Body exactly 160-200 words, 4 paragraphs separated by blank lines. Open with a green mitten and bring it back to solve the puzzle. Show the habit and at least two anchors. The flaw causes a setback. Respect the tool limit. End with a funny spoken line. No moral or explanation outside the story.\nFirst draft: {\"body\":\"The green mitten floated past the dock, spinning slowly in the gray harbor water. Maren Quill tapped her knuckle twice against her brass helmet and watched it drift. \\\"Two taps,\\\" she murmured. \\\"Wave interval's changing.\\\" Her sawtooth coat hem flared in the wind like a jagged tide chart, and the measuring tape wound around one leg unspooled a few centimeters.\\n\\nThe old ferry *Peapod* sat waiting at anchor, silent. Everyone knew it only sailed when the underwater bell rang its signal. But the bell had gone quiet, and Maren was too busy crouched at the dock's edge, redrawing the harbor map for the third time. \\\"This coastline shifted,\\\" she muttered, correcting a millimeter. She missed the mitten entirely.\\n\\nHer Leadline Ledger could only read thirty meters, and only in still water—and the choppy harbor refused both. The bell lay far deeper, beyond her chain's reach. Then the mitten bobbed back, snagging on a rope that tugged *down*, then *up*, down, then up—rhythmic. Two taps. Pause. Two taps.\\n\\nMaren's eyes went wide. \\\"The bell isn't broken,\\\" she announced, tapping her helmet twice. \\\"Someone's ringing it by hand. With a mitten. Because bronze is *freezing*!\\\"\",\"title\":\"The Bell Beneath the Peapod\"}\nEditorial feedback: She watches the mitten and then misses it entirely. The rope is moving but we never learn why the bell is silent or how the ferry receives a signal. Give a visible cause, a feasible action and a result. Keep everyone safely on land. Aim for 175 words. Keep vocabulary simple. Return the full revised story.",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "title": {
+        "type": "string"
+      },
+      "body": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "title",
+      "body"
+    ],
+    "additionalProperties": false
+  },
+  "returnedModel": "accounts/fireworks/models/glm-5p3-flash",
+  "ms": 4151,
+  "usage": {
+    "prompt_tokens": 763,
+    "completion_tokens": 375,
+    "total_tokens": 1138,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "reasoning_tokens": 70,
+      "rejected_prediction_tokens": null
+    }
+  },
+  "answer": {
+    "body": "The green mitten bobbed past the dock, tied to a rope that stretched down into the gray harbor water. Maren Quill tapped her knuckle twice against her brass helmet. \"Two taps,\" she murmured. \"That's a pattern.\" Her sawtooth coat hem flared like a jagged tide chart, and the measuring tape on her leg unspooled in the wind.\n\nThe old ferry *Peapod* sat waiting at anchor. It only sailed when the underwater bell rang its signal. But the bell had gone quiet, and Maren was busy redrawing her harbor map for the third time. \"This coastline shifted a millimeter,\" she muttered—so she missed it when the rope tugged *down*, then *up*, down, then *up*. Rhythmic. Two pulls. Pause. Two pulls.\n\nHer Leadline Ledger could read only thirty meters, and only in still water—the harbor was choppy and the bell lay far deeper. Her chain was useless here. But the rope wasn't. Maren grabbed the green mitten and pulled the rope the same way: two tugs, pause, two tugs.\n\nDeep below, the bell clanged twice. The *Peapod* raised its sail. \"Turns out,\" Maren said, tapping her helmet twice, \"the best map down there is a mitten on a string.\"",
+    "title": "The Bell Beneath the Peapod"
+  }
+}

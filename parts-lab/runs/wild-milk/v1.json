@@ -1,0 +1,37 @@
+{
+  "prompt": "🐀🥛 Make a Mangosteen TV Parts Lab JSON recipe with a puppet/1 host. Cast Noodle the rat in a chef hat for Midnight Milk. Design a white milk carton with a folded blue roof and a moon seal. Display it on a table with village scenery and a fence. Use a night sky, a crate on the left and a lamp on the right.",
+  "recipe": {
+    "host": {
+      "version": "puppet/1",
+      "species": "rat",
+      "name": "Noodle",
+      "wear": "chefhat"
+    },
+    "set": {
+      "sign": "Midnight Milk",
+      "sky": "night",
+      "left": "crate",
+      "right": "lamp",
+      "ground": "#51628c",
+      "hills": "#363666",
+      "backdrop": "village",
+      "trim": "fence",
+      "pedestal": "table",
+      "signInk": "#fff1b4",
+      "signBack": "#31234c",
+      "signEdge": "#6eddd5"
+    },
+    "prop": {
+      "name": "Milk",
+      "parts": [
+        {"id": "carton", "color": "#eff9ff", "x": 0, "y": 210, "z": 0, "w": 302, "h": 420, "d": 268, "shape": "box"},
+        {"id": "stripe", "color": "#316399", "x": 0, "y": 85, "z": 0, "w": 310, "h": 93, "d": 274, "shape": "box"},
+        {"id": "roof", "color": "#316399", "x": 0, "y": 454, "z": 0, "w": 302, "h": 68, "d": 192, "shape": "box"},
+        {"id": "fold", "color": "#316399", "x": 0, "y": 514, "z": 0, "w": 302, "h": 52, "d": 90, "shape": "box"},
+        {"id": "seam", "color": "#fff2cd", "x": 0, "y": 564, "z": 0, "w": 302, "h": 48, "d": 24, "shape": "box"},
+        {"id": "seal", "color": "#316399", "x": 0, "y": 275, "z": 140, "w": 167, "h": 167, "d": 16, "shape": "disc"},
+        {"id": "moon", "color": "#fff2cd", "x": 0, "y": 275, "z": 151, "w": 103, "h": 103, "d": 12, "shape": "disc"}
+      ]
+    }
+  }
+}

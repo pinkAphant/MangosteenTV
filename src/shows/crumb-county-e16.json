@@ -1,0 +1,330 @@
+{
+  "format": "mangosteen-show/1",
+  "title": "THE TINY CRUMB",
+  "episode": "S1E16 The Second Crumb",
+  "seed": 116,
+  "channel": 64,
+  "set": "bakery",
+  "cast": {
+    "nib": {
+      "name": "Nib",
+      "look": "goat",
+      "color": "#b9a27c",
+      "accent": "#f1e2c4",
+      "scale": 0.95,
+      "wear": [
+        "chefhat"
+      ],
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "happy": 0.5,
+          "loud": 0.3
+        },
+        "pitch": -2,
+        "speed": 1.01,
+        "range": 1.3
+      }
+    },
+    "fluff": {
+      "name": "Fluff",
+      "look": "sheep",
+      "color": "#f3ead8",
+      "accent": "#d9c7b0",
+      "scale": 1,
+      "wear": [
+        "scarf"
+      ],
+      "voice": {
+        "voice": "EN_F2",
+        "style": {
+          "tender": 0.6,
+          "happy": 0.3
+        },
+        "pitch": 3,
+        "speed": 1.02,
+        "range": 1.5
+      }
+    },
+    "daisy": {
+      "name": "Daisy",
+      "look": "cow",
+      "color": "#f1e7d2",
+      "accent": "#6f5646",
+      "scale": 1.2,
+      "wear": [
+        "bowtie"
+      ],
+      "voice": {
+        "voice": "EN_F1",
+        "style": {
+          "happy": 0.5,
+          "tender": 0.4
+        },
+        "pitch": -1,
+        "speed": 0.99,
+        "range": 1.1
+      }
+    }
+  },
+  "cues": [
+    {
+      "do": "title",
+      "text": "THE TINY CRUMB",
+      "sub": "S1E16  THE SECOND CRUMB",
+      "hold": 3
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "nib",
+      "text": "Freeze the display case. There are two crumbs. We only employ one.",
+      "emote": "shout"
+    },
+    {
+      "do": "act",
+      "who": "nib",
+      "anim": "bonk",
+      "hold": 0.9
+    },
+    {
+      "do": "cam",
+      "shot": "fluff"
+    },
+    {
+      "do": "say",
+      "who": "fluff",
+      "text": "Oh, Nib. That is clearly the original crumb's wife. Look at the matching crusts.",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "nib"
+    },
+    {
+      "do": "say",
+      "who": "nib",
+      "text": "Crusts are not a marriage certificate, Fluff. I checked. It is not a form.",
+      "emote": "furious"
+    },
+    {
+      "do": "cam",
+      "shot": "daisy"
+    },
+    {
+      "do": "say",
+      "who": "daisy",
+      "text": "I can make it a form. I made the butter form. I made the ghost form.",
+      "emote": "neutral"
+    },
+    {
+      "do": "act",
+      "who": "daisy",
+      "anim": "nod",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "nib",
+      "text": "Unauthorized staff is a bakery emergency. Ask the first crumb if it hired a spouse.",
+      "emote": "shout"
+    },
+    {
+      "do": "cam",
+      "shot": "fluff"
+    },
+    {
+      "do": "say",
+      "who": "fluff",
+      "text": "He cannot answer, he is on vacation. We guarded a photograph of him instead.",
+      "emote": "happy"
+    },
+    {
+      "do": "act",
+      "who": "fluff",
+      "anim": "wave",
+      "hold": 0.9
+    },
+    {
+      "do": "cam",
+      "shot": "daisy"
+    },
+    {
+      "do": "say",
+      "who": "daisy",
+      "text": "The photograph is still guarding itself. I gave it a tiny clipboard.",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "nib",
+      "text": "Fine. Daisy, file the second crumb as staff. Name, position, and one sad backstory.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "daisy",
+      "text": "Name: Mrs. Crumb. Position: wife. Backstory: she married a crumb.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "daisy",
+      "anim": "spin",
+      "hold": 1
+    },
+    {
+      "do": "cam",
+      "shot": "nib"
+    },
+    {
+      "do": "say",
+      "who": "nib",
+      "text": "That is the same form as the marriage. Daisy, which ledger did you write in?",
+      "emote": "panicked"
+    },
+    {
+      "do": "cam",
+      "shot": "daisy"
+    },
+    {
+      "do": "say",
+      "who": "daisy",
+      "text": "The tiny ledger. Then the marriage registry. Then I merged them, for tidiness.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "nib",
+      "anim": "bonk",
+      "hold": 0.9
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "nib",
+      "text": "Merged! So legally the bakery is married to its own employee of the month.",
+      "emote": "furious"
+    },
+    {
+      "do": "cam",
+      "shot": "fluff"
+    },
+    {
+      "do": "say",
+      "who": "fluff",
+      "text": "That is so romantic. Do you think they will have tiny toast children?",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "nib"
+    },
+    {
+      "do": "say",
+      "who": "nib",
+      "text": "Do not say toast children. The registry is listening now. It has opinions.",
+      "emote": "whisper"
+    },
+    {
+      "do": "act",
+      "who": "fluff",
+      "anim": "wiggle",
+      "hold": 0.9
+    },
+    {
+      "do": "cam",
+      "shot": "daisy"
+    },
+    {
+      "do": "say",
+      "who": "daisy",
+      "text": "Good news. The merge says the second crumb has worked here since Tuesday.",
+      "emote": "happy"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "nib",
+      "text": "Tuesday again. That cow has been carrying this bakery since Tuesday. Legally.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "act",
+      "who": "daisy",
+      "anim": "dance",
+      "hold": 1.1
+    },
+    {
+      "do": "cam",
+      "shot": "fluff"
+    },
+    {
+      "do": "say",
+      "who": "fluff",
+      "text": "Then the wedding is settled. I will bake a cloud. Daisy, put it in the ledger.",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "nib"
+    },
+    {
+      "do": "say",
+      "who": "nib",
+      "text": "Fine. The second crumb may stay. But she fills out a form like everyone else.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "nib",
+      "anim": "nod",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "daisy",
+      "text": "Filed. She is now also the assistant manager and a kind of soup.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "fluff",
+      "text": "A soup of love, Nib. Next week we hire the crumbs' first toast child.",
+      "emote": "happy"
+    },
+    {
+      "do": "act",
+      "who": "nib",
+      "anim": "shrug",
+      "hold": 0.9
+    },
+    {
+      "do": "say",
+      "who": "nib",
+      "text": "I will get the tiny paperwork. I already regret the tiny pen.",
+      "emote": "sleepy"
+    }
+  ]
+}

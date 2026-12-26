@@ -1,0 +1,404 @@
+{
+  "format": "mangosteen-show/1",
+  "title": "THE TINY CRUMB",
+  "episode": "S1E9 The Crumb's Birthday",
+  "seed": 109,
+  "channel": 64,
+  "set": "bakery",
+  "cast": {
+    "nib": {
+      "name": "Nib",
+      "look": "goat",
+      "color": "#b9a27c",
+      "accent": "#f1e2c4",
+      "scale": 0.95,
+      "wear": [
+        "chefhat"
+      ],
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "happy": 0.5,
+          "loud": 0.3
+        },
+        "pitch": -2,
+        "speed": 1.01,
+        "range": 1.3
+      }
+    },
+    "fluff": {
+      "name": "Fluff",
+      "look": "sheep",
+      "color": "#f3ead8",
+      "accent": "#d9c7b0",
+      "scale": 1,
+      "wear": [
+        "scarf"
+      ],
+      "voice": {
+        "voice": "EN_F2",
+        "style": {
+          "tender": 0.6,
+          "happy": 0.3
+        },
+        "pitch": 3,
+        "speed": 1.02,
+        "range": 1.5
+      }
+    },
+    "daisy": {
+      "name": "Daisy",
+      "look": "cow",
+      "color": "#f1e7d2",
+      "accent": "#6f5646",
+      "scale": 1.2,
+      "wear": [
+        "bowtie"
+      ],
+      "voice": {
+        "voice": "EN_F1",
+        "style": {
+          "happy": 0.5,
+          "tender": 0.4
+        },
+        "pitch": -1,
+        "speed": 0.99,
+        "range": 1.1
+      }
+    }
+  },
+  "cues": [
+    {
+      "do": "title",
+      "text": "THE TINY CRUMB",
+      "sub": "S1E9  THE CRUMB'S BIRTHDAY",
+      "hold": 3
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "fluff",
+      "text": "Attention, bakery! The crumb is one year old today!",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "nib"
+    },
+    {
+      "do": "say",
+      "who": "nib",
+      "text": "Crumbs do not keep birthdays. They keep on floors.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "nib",
+      "anim": "shrug",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "daisy"
+    },
+    {
+      "do": "say",
+      "who": "daisy",
+      "text": "A birthday needs one year of cake. I am baking it now.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "nib",
+      "text": "One year is not a cake size, Daisy.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "daisy",
+      "text": "It is if you measure in ovens.",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "daisy",
+      "anim": "nod",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "fluff"
+    },
+    {
+      "do": "say",
+      "who": "fluff",
+      "text": "I invited Tuesday's letter. It RSVP'd by arriving.",
+      "emote": "neutral"
+    },
+    {
+      "do": "act",
+      "who": "fluff",
+      "anim": "wave",
+      "hold": 0.9
+    },
+    {
+      "do": "cam",
+      "shot": "nib"
+    },
+    {
+      "do": "say",
+      "who": "nib",
+      "text": "Fine. One candle, and absolutely no employees.",
+      "emote": "furious"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "daisy",
+      "text": "Good news. The cake is larger than the door.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "nib",
+      "text": "Is it larger than the bakery?",
+      "emote": "panicked"
+    },
+    {
+      "do": "cam",
+      "shot": "daisy"
+    },
+    {
+      "do": "say",
+      "who": "daisy",
+      "text": "Not yet. It is still rising.",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "daisy",
+      "anim": "hop",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "fluff"
+    },
+    {
+      "do": "say",
+      "who": "fluff",
+      "text": "The ceiling is frosting now. That is normal.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "cam",
+      "shot": "nib"
+    },
+    {
+      "do": "say",
+      "who": "nib",
+      "text": "Get one candle before this becomes a building.",
+      "emote": "shout"
+    },
+    {
+      "do": "cam",
+      "shot": "daisy"
+    },
+    {
+      "do": "say",
+      "who": "daisy",
+      "text": "I got one. The tiny ledger has hired it.",
+      "emote": "neutral"
+    },
+    {
+      "do": "act",
+      "who": "nib",
+      "anim": "bonk",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "nib"
+    },
+    {
+      "do": "say",
+      "who": "nib",
+      "text": "Why would a ledger hire a candle?",
+      "emote": "furious"
+    },
+    {
+      "do": "cam",
+      "shot": "daisy"
+    },
+    {
+      "do": "say",
+      "who": "daisy",
+      "text": "It brings light to the accounts. Very qualified.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "fluff"
+    },
+    {
+      "do": "say",
+      "who": "fluff",
+      "text": "Does it earn one loaf per day, like security?",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "nib",
+      "text": "The crumb is security. The candle is equipment.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "fluff",
+      "text": "The crumb says equipment can be promoted.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "daisy"
+    },
+    {
+      "do": "say",
+      "who": "daisy",
+      "text": "Too late. The candle is assistant birthday manager.",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "daisy",
+      "anim": "dance",
+      "hold": 1.1
+    },
+    {
+      "do": "cam",
+      "shot": "nib"
+    },
+    {
+      "do": "say",
+      "who": "nib",
+      "text": "Put the candle on the cake before the cake reaches the roof.",
+      "emote": "panicked"
+    },
+    {
+      "do": "cam",
+      "shot": "daisy"
+    },
+    {
+      "do": "say",
+      "who": "daisy",
+      "text": "I cannot. The cake has become load-bearing.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "act",
+      "who": "nib",
+      "anim": "bonk",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "fluff",
+      "text": "The crumb wants a small party.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "nib",
+      "text": "The crumb is under the cake.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "fluff",
+      "text": "Exactly. It is being celebrated aggressively.",
+      "emote": "whisper"
+    },
+    {
+      "do": "act",
+      "who": "fluff",
+      "anim": "shrug",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "daisy"
+    },
+    {
+      "do": "say",
+      "who": "daisy",
+      "text": "I lit the candle. The cake is a souffle now. It has sunk into the floor.",
+      "emote": "neutral"
+    },
+    {
+      "do": "act",
+      "who": "daisy",
+      "anim": "shrug",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "nib"
+    },
+    {
+      "do": "say",
+      "who": "nib",
+      "text": "Good. The bakery is saved.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "act",
+      "who": "nib",
+      "anim": "nod",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "fluff",
+      "text": "Happy birthday, crumb. You are one, and you employ a candle.",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "daisy"
+    },
+    {
+      "do": "say",
+      "who": "daisy",
+      "text": "The ledger says the oven turns one next week.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "daisy",
+      "anim": "shrug",
+      "hold": 0.9
+    }
+  ]
+}

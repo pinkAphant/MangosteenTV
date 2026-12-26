@@ -1,0 +1,113 @@
+{
+  "format": "mangosteen-show/1",
+  "title": "TECHNICALLY BEARS",
+  "episode": "S1E3 The Tent Committee",
+  "seed": 114,
+  "channel": 48,
+  "set": "camp",
+  "cast": {
+    "hank": {
+      "name": "Hank",
+      "look": "bear",
+      "color": "#9a5b32",
+      "scale": 1.12,
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "loud": 0.4,
+          "tender": 0.5
+        },
+        "pitch": -6,
+        "speed": 0.98,
+        "range": 1
+      },
+      "wear": [
+        "partyhat"
+      ]
+    },
+    "domino": {
+      "name": "Domino",
+      "look": "panda",
+      "color": "#f7f3ea",
+      "scale": 1.05,
+      "voice": {
+        "voice": "EN_F2",
+        "style": {
+          "tender": 0.6,
+          "sad": 0.4
+        },
+        "pitch": -2,
+        "speed": 0.99,
+        "range": 1.2
+      }
+    },
+    "kevin": {
+      "name": "Kevin",
+      "look": "koala",
+      "color": "#93a1b5",
+      "scale": 0.9,
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "excited": 0.8
+        },
+        "pitch": 4,
+        "speed": 1.03,
+        "range": 1.5
+      }
+    }
+  },
+  "cues": [
+    { "do": "title", "text": "TECHNICALLY BEARS", "sub": "S1E3  THE TENT COMMITTEE", "hold": 3 },
+    { "do": "cam", "shot": "wide" },
+    { "do": "say", "who": "hank", "text": "Committee is in session. Tonight we vote on sleep physics.", "emote": "neutral" },
+    { "do": "act", "who": "hank", "anim": "nod", "hold": 0.8 },
+    { "do": "cam", "shot": "kevin" },
+    { "do": "say", "who": "kevin", "text": "I vote we all sleep in the middle, together, forever, warm!", "emote": "giddy" },
+    { "do": "cam", "shot": "domino" },
+    { "do": "say", "who": "domino", "text": "The middle is where the snoring lives. I know that middle.", "emote": "gloomy" },
+    { "do": "cam", "shot": "hank" },
+    { "do": "say", "who": "hank", "text": "I do not snore. I hum in bear, and bear is a low language.", "emote": "sleepy" },
+    { "do": "cam", "shot": "kevin" },
+    { "do": "say", "who": "kevin", "text": "Hank, your hum moves the tent. The pegs filed a complaint.", "emote": "smug" },
+    { "do": "act", "who": "kevin", "anim": "wiggle", "hold": 0.8 },
+    { "do": "cam", "shot": "domino" },
+    { "do": "say", "who": "domino", "text": "The pegs complain every night. I quiet them with apologies.", "emote": "sleepy" },
+    { "do": "cam", "shot": "domino" },
+    { "do": "say", "who": "domino", "text": "I want to sleep where the snoring is kindest. Is there a map?", "emote": "whisper" },
+    { "do": "cam", "shot": "hank" },
+    { "do": "say", "who": "hank", "text": "A map of kindness! I am too big to be anybody's middle!", "emote": "furious" },
+    { "do": "act", "who": "hank", "anim": "bonk", "hold": 0.8 },
+    { "do": "cam", "shot": "kevin" },
+    { "do": "say", "who": "kevin", "text": "Then who is the middle! A tent without a middle is two tents!", "emote": "panicked" },
+    { "do": "cam", "shot": "domino" },
+    { "do": "say", "who": "domino", "text": "Two tents means two middles. I support this math deeply.", "emote": "neutral" },
+    { "do": "cam", "shot": "hank" },
+    { "do": "say", "who": "hank", "text": "Two middles! This committee was not built for geometry!", "emote": "panicked" },
+    { "do": "cam", "shot": "kevin" },
+    { "do": "say", "who": "kevin", "text": "I can be the middle! I am small, round, and famously squishy!", "emote": "giddy" },
+    { "do": "act", "who": "kevin", "anim": "hop", "hold": 0.8 },
+    { "do": "cam", "shot": "hank" },
+    { "do": "say", "who": "hank", "text": "Kevin, you would be a middle with a curfew. The tent voted.", "emote": "smug" },
+    { "do": "cam", "shot": "domino" },
+    { "do": "say", "who": "domino", "text": "Order! The committee demands a softer snoring proposal!", "emote": "shout" },
+    { "do": "cam", "shot": "kevin" },
+    { "do": "say", "who": "kevin", "text": "Fine! Motion two: Hank becomes a wall, walls are load bearing!", "emote": "neutral" },
+    { "do": "act", "who": "kevin", "anim": "bonk", "hold": 0.8 },
+    { "do": "cam", "shot": "hank" },
+    { "do": "say", "who": "hank", "text": "A wall. I am a wall. Walls get no blanket and no blanket talk.", "emote": "gloomy" },
+    { "do": "cam", "shot": "kevin" },
+    { "do": "say", "who": "kevin", "text": "Cheer up, walls get to hear every secret the tent thinks!", "emote": "giddy" },
+    { "do": "cam", "shot": "domino" },
+    { "do": "say", "who": "domino", "text": "Walls are the kindest snorers. They hum straight into bricks.", "emote": "giddy" },
+    { "do": "cam", "shot": "kevin" },
+    { "do": "say", "who": "kevin", "text": "Motion passes! Hank is a wall, and I am the middle, technically.", "emote": "smug" },
+    { "do": "act", "who": "kevin", "anim": "dance", "hold": 1.1 },
+    { "do": "cam", "shot": "hank" },
+    { "do": "say", "who": "hank", "text": "Fine, I will hold up the roof, but nobody hangs hats on me.", "emote": "sleepy" },
+    { "do": "cam", "shot": "domino" },
+    { "do": "say", "who": "domino", "text": "I will hang one tiny hat on you, as a load bearing friendship.", "emote": "whisper" },
+    { "do": "cam", "shot": "kevin" },
+    { "do": "say", "who": "kevin", "text": "Meeting adjourned. The wall votes present, technically asleep.", "emote": "whisper" }
+  ]
+}

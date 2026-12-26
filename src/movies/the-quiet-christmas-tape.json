@@ -1,0 +1,1972 @@
+{
+  "format": "mangosteen-movie/1",
+  "title": "THE QUIET CHRISTMAS TAPE",
+  "rating": "G",
+  "seed": 19991224,
+  "sets": [
+    "fireside",
+    "snowtown",
+    "square",
+    "northpole",
+    "workshop",
+    "office"
+  ],
+  "cast": {
+    "cal": {
+      "name": "Cal",
+      "look": "guy",
+      "voice": {
+        "voice": "af_nicole",
+        "style": {
+          "angry": 0.82,
+          "excited": 1.12,
+          "tired": 0.74
+        },
+        "speed": 1.02,
+        "pitch": 2.7,
+        "range": 1.3
+      }
+    },
+    "nick": {
+      "name": "NICK",
+      "look": "guy",
+      "color": "#c8283a",
+      "hair": "#f4f0ea",
+      "glasses": true,
+      "wear": [
+        "santahat"
+      ],
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "tender": 0.5,
+          "tired": 0.35
+        },
+        "pitch": -4,
+        "speed": 0.98,
+        "range": 1
+      }
+    },
+    "twinkle": {
+      "name": "TWINKLE",
+      "look": "elf",
+      "color": "#ffd2b0",
+      "scale": 0.82,
+      "voice": {
+        "voice": "EN_F1",
+        "style": {
+          "happy": 0.7,
+          "excited": 0.4
+        },
+        "pitch": 3,
+        "speed": 1.03,
+        "range": 1.5
+      }
+    },
+    "blitz": {
+      "name": "BLITZ",
+      "look": "reindeer",
+      "color": "#8a5a3a",
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "excited": 0.6,
+          "loud": 0.3
+        },
+        "pitch": 1,
+        "speed": 1.03,
+        "range": 1.4
+      }
+    },
+    "ginger": {
+      "name": "GINGER",
+      "look": "gingerbread",
+      "color": "#c2773a",
+      "scale": 0.86,
+      "voice": {
+        "voice": "EN_F2",
+        "style": {
+          "excited": 0.7,
+          "angry": 0.2
+        },
+        "pitch": 4,
+        "speed": 1.04,
+        "range": 1.6
+      }
+    }
+  },
+  "cues": [
+    {
+      "do": "title",
+      "text": "THE QUIET CHRISTMAS TAPE",
+      "sub": "ONE SMALL MOVIE BEFORE THE YEAR TWO THOUSAND",
+      "hold": 3
+    },
+    {
+      "do": "set",
+      "name": "fireside"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "It is seven on Christmas Eve, nineteen ninety nine.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "At eight, I will watch A Quiet Christmas.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "The cocoa is plain and the tape is rewound.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "The cordless phone is off the hook.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "It is ringing anyway.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "cal"
+    },
+    {
+      "do": "face",
+      "who": "cal",
+      "emote": "neutral",
+      "hold": 1.5
+    },
+    {
+      "do": "cam",
+      "shot": "nick"
+    },
+    {
+      "do": "say",
+      "who": "nick",
+      "text": "Is this the home with the beige video recorder?",
+      "emote": "sleepy"
+    },
+    {
+      "do": "cam",
+      "shot": "cal"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "It came with the beige television.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "nick"
+    },
+    {
+      "do": "say",
+      "who": "nick",
+      "text": "This is Santa and I need my tape back.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "cal"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "You sound like a man at a mall.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "nick"
+    },
+    {
+      "do": "say",
+      "who": "nick",
+      "text": "I am between malls.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "twinkle",
+      "text": "State your tape custody status.",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "I am holding a tape.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "twinkle",
+      "text": "Do not play it because it contains the entire nice list.",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "The label says A Quiet Christmas.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "nick",
+      "text": "That was my second choice.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "I wanted my first choice.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "nick",
+      "text": "Bring it to Santa photos by the fountain.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "I have cocoa.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "twinkle",
+      "text": "Cocoa is not an approved chain of custody beverage.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "It is cooling and that is my chain of custody.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "nick"
+    },
+    {
+      "do": "say",
+      "who": "nick",
+      "text": "The computer thinks Christmas is in nineteen hundred.",
+      "emote": "panicked"
+    },
+    {
+      "do": "cam",
+      "shot": "cal"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "That is before tapes so you should be safe.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "I will come when the cocoa is finished.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "nick"
+    },
+    {
+      "do": "say",
+      "who": "nick",
+      "text": "Christmas depends on your tape.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "cam",
+      "shot": "cal"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "Then Christmas has six minutes.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "My movie still starts at eight.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "nick"
+    },
+    {
+      "do": "say",
+      "who": "nick",
+      "text": "You will be home by eight.",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "cal"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "That was a large sentence.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "nick"
+    },
+    {
+      "do": "face",
+      "who": "nick",
+      "emote": "panicked",
+      "hold": 1.8
+    },
+    {
+      "do": "hold",
+      "hold": 2
+    },
+    {
+      "do": "set",
+      "name": "snowtown"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "Tape bearer, over here, and do not eat me!",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "I was looking at the street sign.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "You are a cookie in a scarf.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "I am acting deputy of seasonal media.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "blitz",
+      "text": "I am Blitz and please do not make my nose a thing.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "I was going to ask about the sleigh.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "Can we go because my movie starts at eight?",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "No sudden normal plans because normal plans upset the schedule.",
+      "emote": "furious"
+    },
+    {
+      "do": "act",
+      "who": "blitz",
+      "anim": "wiggle",
+      "hold": 0.9
+    },
+    {
+      "do": "say",
+      "who": "blitz",
+      "text": "Brrr ksssh dee doo.",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "Your nose is dialing the internet.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "blitz",
+      "text": "It does that when I feel overlooked.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "Feel overlooked later because we have a tape incident.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "You brought the master tape through snow?",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "It has a sleeve that says be kind, rewind.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "blitz",
+      "text": "Kindness and a chore, that is my favorite rule.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "Rule one is no snacks in the archive.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "You keep telling me about snacks.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "ginger"
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "I have had a difficult December.",
+      "emote": "whisper"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "blitz",
+      "text": "I can carry you both if nobody says rooftop.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "Why would I say rooftop?",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "blitz",
+      "text": "Then I think about chimneys and get emotional.",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "We will walk.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "The mall is closer and Santa is doing photos.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "I only wanted to watch a tape.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "blitz",
+      "text": "Now you get to meet middle management.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "I have changed my mind about walking.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "blitz"
+    },
+    {
+      "do": "face",
+      "who": "blitz",
+      "emote": "panicked",
+      "hold": 1.5
+    },
+    {
+      "do": "hold",
+      "hold": 2
+    },
+    {
+      "do": "set",
+      "name": "square"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "nick",
+      "text": "Ho ho ho, welcome to our seasonal listening center.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "You are sitting beside a fountain.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "nick",
+      "text": "The mall has a generous definition of North Pole.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "say",
+      "who": "twinkle",
+      "text": "Photo ticket, tape receipt, emergency transfer form.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "I have a tape.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "twinkle",
+      "text": "Then you are one third ready.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "nick",
+      "text": "Twinkle, we can swap the tapes.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "twinkle",
+      "text": "Not during photo operations because we have a queue of believers.",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "The queue is a man returning a pretzel.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "My tape, please.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "nick",
+      "text": "Your movie is in the sleigh media pouch.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "twinkle",
+      "text": "The sleigh media pouch requires a media pouch key.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "Where is the key?",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "nick",
+      "text": "In the office media pouch.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "act",
+      "who": "ginger",
+      "anim": "spin",
+      "hold": 0.9
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "We have discussed pouches until I am crumbs.",
+      "emote": "furious"
+    },
+    {
+      "do": "say",
+      "who": "twinkle",
+      "text": "The tape borrower must accompany media to the archive.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "There is a rule for this?",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "twinkle",
+      "text": "There is a rule for rules about this.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "nick",
+      "text": "Come to the North Pole and I will have you home by eight.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "It is seven nineteen.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "nick",
+      "text": "That is almost seven in management time.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "It is not.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "I like him because he says no with his whole face.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "I have not said no.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "Your face is ahead of you.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "nick",
+      "text": "Ho ho ho?",
+      "emote": "giddy"
+    },
+    {
+      "do": "fx",
+      "hold": 2
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "You do not have to do that for me.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "nick",
+      "text": "Thank goodness because my cheeks are hourly.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "cam",
+      "shot": "ginger"
+    },
+    {
+      "do": "face",
+      "who": "ginger",
+      "emote": "giddy",
+      "hold": 1.5
+    },
+    {
+      "do": "hold",
+      "hold": 2
+    },
+    {
+      "do": "set",
+      "name": "northpole"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "blitz",
+      "text": "Welcome to the North Pole and please do not applaud because I will cry.",
+      "emote": "giddy"
+    },
+    {
+      "do": "fx",
+      "hold": 2
+    },
+    {
+      "do": "say",
+      "who": "nick",
+      "text": "Status report.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "say",
+      "who": "twinkle",
+      "text": "The list computer thinks it is January first, nineteen hundred.",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "It is early for its mistake.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "nick",
+      "text": "We migrated everything to computers for the year two thousand.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "You migrated from a tape.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "nick",
+      "text": "The tape could not produce charts.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "twinkle",
+      "text": "The charts show zero gifts and one hundred percent concern.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "nick",
+      "text": "Yes, dear, the cookies are fine and one is in management.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "Was that Mrs Claus?",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "nick",
+      "text": "That was my boss.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "I thought you were Santa.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "nick",
+      "text": "Santa is a role with several supervisors.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "cal"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "Can the tape play here?",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "twinkle"
+    },
+    {
+      "do": "say",
+      "who": "twinkle",
+      "text": "The workshop has the approved playback unit.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "cal"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "I have forty minutes.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "nick"
+    },
+    {
+      "do": "say",
+      "who": "nick",
+      "text": "You will be home by eight.",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "cal"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "You said that at the mall.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "nick"
+    },
+    {
+      "do": "say",
+      "who": "nick",
+      "text": "It has become my catchphrase.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "twinkle",
+      "text": "Before playback, we need incident tags and a tape oath.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "I do not swear at tapes.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "twinkle",
+      "text": "Promise not to rewind while mounted.",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "I will follow that rule.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "twinkle",
+      "text": "Finally, a stakeholder who listens.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "nick",
+      "text": "To the workshop for a planned nostalgia exercise.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "What is it?",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "nick",
+      "text": "A panic with a lanyard.",
+      "emote": "whisper"
+    },
+    {
+      "do": "cam",
+      "shot": "nick"
+    },
+    {
+      "do": "face",
+      "who": "nick",
+      "emote": "sleepy",
+      "hold": 1.8
+    },
+    {
+      "do": "hold",
+      "hold": 2
+    },
+    {
+      "do": "set",
+      "name": "workshop"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "Places, people, the tape is here and I am not a snack.",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "I remember.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "twinkle",
+      "text": "Step one, power on the playback unit.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "It is on.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "twinkle",
+      "text": "Step two, confirm step one with a supervisor.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "blitz"
+    },
+    {
+      "do": "say",
+      "who": "blitz",
+      "text": "Button, you are doing so well.",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "May I press play now?",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "twinkle",
+      "text": "Step three is label orientation.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "The label is facing up and I am facing down emotionally.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "It is playing.",
+      "emote": "neutral"
+    },
+    {
+      "do": "act",
+      "who": "blitz",
+      "anim": "wiggle",
+      "hold": 0.9
+    },
+    {
+      "do": "say",
+      "who": "blitz",
+      "text": "Brrr ksssh dee doo.",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "Your nose is dialing the internet again.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "blitz",
+      "text": "It does that when I am nervous and it keeps asking for a password.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "What is the password?",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "blitz",
+      "text": "Reindeer feelings, all lowercase.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "That is a good password.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "blitz"
+    },
+    {
+      "do": "face",
+      "who": "blitz",
+      "emote": "giddy",
+      "hold": 1.5
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "twinkle",
+      "text": "The list is rolling and we must upload it before midnight.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "Why not read it from the television?",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "twinkle",
+      "text": "Because the computer is the system of record.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "The system of record has recorded my name as Biscuit.",
+      "emote": "furious"
+    },
+    {
+      "do": "say",
+      "who": "twinkle",
+      "text": "Upload is at one percent.",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "When will it finish?",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "twinkle",
+      "text": "At approximately Easter.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "I am one inconvenience from becoming a ginger snap.",
+      "emote": "furious"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "Take a breath.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "Cookies do not breathe.",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "Then take a small pause.",
+      "emote": "neutral"
+    },
+    {
+      "do": "hold",
+      "hold": 2
+    },
+    {
+      "do": "cam",
+      "shot": "ginger"
+    },
+    {
+      "do": "face",
+      "who": "ginger",
+      "emote": "neutral",
+      "hold": 1.8
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "That worked and I hate how reasonable that was.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "The tape is working so let the tape work.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "twinkle",
+      "text": "Without a procedure?",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "Press play was the procedure.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "twinkle",
+      "text": "The computer has gone to sleep for the century.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "blitz",
+      "text": "I can wake it with a song.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "No, we can use the television.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "He said no to a song and yes to a television, promote him.",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "fx",
+      "hold": 2
+    },
+    {
+      "do": "hold",
+      "hold": 2
+    },
+    {
+      "do": "set",
+      "name": "office"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "nick",
+      "text": "Good news, we have scheduled a meeting about the meeting.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "fx",
+      "hold": 2
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "The tape is playing.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "nick",
+      "text": "We have no chart for that.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "twinkle",
+      "text": "We can read the names directly and prepare the route.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "nick",
+      "text": "Direct reading is not best practice.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "The computer is asleep, the tape is fine, and I am losing frosting.",
+      "emote": "furious"
+    },
+    {
+      "do": "say",
+      "who": "nick",
+      "text": "I promised three penguins and a consultant a digital Christmas.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "twinkle",
+      "text": "Regulation twelve says no delivery without digital confirmation.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "What did you do before computers?",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "nick",
+      "text": "We read the list and checked it twice.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "That sounds like a procedure.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "Then read it, check it, and stop naming things.",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "nick",
+      "text": "If this goes wrong, it is my name on Christmas.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "Your name is already on a lot of wrapping paper.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "nick",
+      "text": "That is the problem.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "You are tired.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "nick",
+      "text": "I am Santa and I have a brand of tired.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "Have some cocoa.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "nick",
+      "text": "Will cocoa fix the year two thousand?",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "No, it is cocoa.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "nick"
+    },
+    {
+      "do": "face",
+      "who": "nick",
+      "emote": "neutral",
+      "hold": 1.8
+    },
+    {
+      "do": "say",
+      "who": "nick",
+      "text": "That is the clearest briefing I have had all night.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "nick",
+      "text": "We read from the tape, Twinkle checks, and Blitz flies.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "And I go home.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "nick",
+      "text": "And you go home by eight.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "It is seven fifty.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "nick",
+      "text": "Then we will need a small amount of magic.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "Please keep it away from my tape.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "ginger"
+    },
+    {
+      "do": "face",
+      "who": "ginger",
+      "emote": "giddy",
+      "hold": 1.5
+    },
+    {
+      "do": "hold",
+      "hold": 2
+    },
+    {
+      "do": "set",
+      "name": "workshop"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "twinkle",
+      "text": "Playback is ready and the emergency forms are closed.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "The picture is wobbly.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "It needs tracking.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "nick",
+      "text": "Is that a department?",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "It is a button on the machine.",
+      "emote": "neutral"
+    },
+    {
+      "do": "act",
+      "who": "cal",
+      "anim": "nod",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "There, the names are clear.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "nick",
+      "text": "First up is Mina Alvarez and her red bicycle without training wheels.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "twinkle",
+      "text": "Checked once, checked twice, cocoa still warm.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "blitz",
+      "text": "Mina shares her sandwiches with everybody.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "You know the children?",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "blitz",
+      "text": "The list knows gifts and we know the good stuff.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "nick",
+      "text": "Next is Theo Brooks and one dinosaur, not the loud one.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "blitz",
+      "text": "Theo says the loud one is just excited.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "nick",
+      "text": "Then the loud one, with batteries.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "That is a management decision.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "nick",
+      "text": "I am back.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "twinkle",
+      "text": "The lights are blinking and the year two thousand is early.",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "nick",
+      "text": "Of course it read my schedule.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "say",
+      "who": "blitz",
+      "text": "I can light the workshop.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "Your nose is bright enough.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "blitz",
+      "text": "It only works when I feel needed.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "Then we need you to light the tape.",
+      "emote": "neutral"
+    },
+    {
+      "do": "act",
+      "who": "blitz",
+      "anim": "hop",
+      "hold": 0.9
+    },
+    {
+      "do": "say",
+      "who": "blitz",
+      "text": "That was direct and I am glowing.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "twinkle",
+      "text": "We can read and the route is clear.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "nick",
+      "text": "Blitz, prepare the sleigh and we will finish on the roof.",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "fx",
+      "hold": 2
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "What about my movie?",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "twinkle",
+      "text": "Your movie is found, rewound, and labeled.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "nick",
+      "text": "We will drop you home on the first pass.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "blitz",
+      "text": "No chimney talk because I am doing important feelings.",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "I will use the door.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "nick",
+      "text": "He gets me.",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "blitz"
+    },
+    {
+      "do": "face",
+      "who": "blitz",
+      "emote": "giddy",
+      "hold": 1.5
+    },
+    {
+      "do": "hold",
+      "hold": 2
+    },
+    {
+      "do": "set",
+      "name": "snowtown"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "blitz",
+      "text": "The sleigh is parked and no rooftops were discussed.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "My house has a roof.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "blitz",
+      "text": "I can do this because I am a professional.",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "nick",
+      "text": "Seven fifty nine, home by eight as promised.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "Your seasonal media escort has certified the tape, the cocoa, and you.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "nick",
+      "text": "We have a very long route.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "You can watch the first minute.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "nick",
+      "text": "Is the first minute any good?",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "A man hangs one ornament and then he sits down.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "nick",
+      "text": "That is the finest film I have ever heard of.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "blitz",
+      "text": "Does anybody learn a lesson?",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "No, the ornament stays on.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "blitz",
+      "text": "I love a confident ornament.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "There is cocoa.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "No dipping.",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "I would not dip a coworker.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "ginger"
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "That is the nicest thing anyone has said to me all year.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "nick",
+      "text": "One minute and then Christmas.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "The door is this way.",
+      "emote": "neutral"
+    },
+    {
+      "do": "act",
+      "who": "ginger",
+      "anim": "wave",
+      "hold": 0.9
+    },
+    {
+      "do": "hold",
+      "hold": 2
+    },
+    {
+      "do": "set",
+      "name": "fireside"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "The tape is rewound and the cocoa is warm.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "blitz",
+      "text": "I can sit on the floor and feel included from down there.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "You can fit on the sofa.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "nick",
+      "text": "We have eight minutes before the sleigh becomes a search party.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "say",
+      "who": "blitz",
+      "text": "He is hanging the ornament.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "blitz",
+      "text": "It stayed on.",
+      "emote": "excited"
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "I am crying.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "You are getting soft.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "Take that back.",
+      "emote": "furious"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "There he is.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "nick"
+    },
+    {
+      "do": "say",
+      "who": "nick",
+      "text": "I have not sat through a whole minute since November.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "cam",
+      "shot": "cal"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "You can stay for the quiet part.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "blitz",
+      "text": "Is this the small Christmas you wanted?",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "It is now.",
+      "emote": "neutral"
+    },
+    {
+      "do": "fx",
+      "hold": 2
+    },
+    {
+      "do": "hold",
+      "hold": 2
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "The cordless phone is ringing.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "Let it ring.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "nick",
+      "text": "What if it is the year two thousand?",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "My video recorder has been flashing noon for ten years.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "cal",
+      "text": "So far, nothing has happened.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "cal"
+    },
+    {
+      "do": "face",
+      "who": "cal",
+      "emote": "neutral",
+      "hold": 1.8
+    },
+    {
+      "do": "hold",
+      "hold": 2
+    }
+  ]
+}

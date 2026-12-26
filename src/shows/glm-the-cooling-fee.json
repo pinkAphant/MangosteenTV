@@ -1,0 +1,172 @@
+{
+  "format": "mangosteen-show/1",
+  "title": "THE COOLING FEE",
+  "episode": "S1E1 The Cooling Fee",
+  "seed": 2,
+  "channel": 72,
+  "set": "diner",
+  "cast": {
+    "penguin": {
+      "name": "PENGUIN",
+      "look": "penguin",
+      "color": "#2f4270",
+      "scale": 1,
+      "glasses": false,
+      "voice": {
+        "voice": "af_nicole",
+        "style": {
+          "whisper": 0.63,
+          "loud": 0.74
+        },
+        "speed": 0.95,
+        "pitch": -3.1,
+        "range": 0.68
+      }
+    },
+    "turtle": {
+      "name": "TURTLE",
+      "look": "turtle",
+      "color": "#5aaa4a",
+      "scale": 1,
+      "glasses": false,
+      "voice": {
+        "voice": "bm_lewis",
+        "style": {
+          "angry": 0.83,
+          "excited": 1.74,
+          "whisper": 1.79
+        },
+        "speed": 1.07,
+        "pitch": -1.7,
+        "range": 0.7
+      }
+    }
+  },
+  "cues": [
+    {
+      "do": "title",
+      "text": "THE COOLING FEE",
+      "sub": "diner",
+      "hold": 3
+    },
+    {
+      "do": "cam",
+      "shot": "auto"
+    },
+    {
+      "do": "say",
+      "who": "penguin",
+      "text": "Welcome to the diner where the fries are hot and the clock is hotter!",
+      "emote": "shout"
+    },
+    {
+      "do": "fx",
+      "hold": 2
+    },
+    {
+      "do": "say",
+      "who": "turtle",
+      "text": "New policy. Cooling time is billed at one shell coin per minute.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "penguin",
+      "text": "You are charging the fries for existing at a reasonable temperature?",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "turtle",
+      "text": "The fries are not paying. You are paying for their leisure.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "penguin",
+      "text": "They are potatoes! Leisure is their whole personality!",
+      "emote": "furious"
+    },
+    {
+      "do": "say",
+      "who": "turtle",
+      "text": "I have a spreadsheet. It is laminated. It is very sad.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "penguin",
+      "text": "What happens if the fries cool before I even sit down?",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "turtle",
+      "text": "Then you are billed for anticipation. It is our most popular fee.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "penguin",
+      "text": "I am being invoiced by a vegetable's mood!",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "turtle",
+      "text": "The mood is room temperature. That is the premium tier.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "penguin",
+      "text": "My wallet is now a napkin holder with anxiety.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "turtle",
+      "text": "There is also a fee for sighing near the salt.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "say",
+      "who": "penguin",
+      "text": "Then bill me for this sigh! It is a masterpiece!",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "turtle",
+      "text": "Noted. That one had structure. I am charging extra for craft.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "penguin",
+      "text": "Fine. I will eat the fries at the speed of panic.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "turtle",
+      "text": "Panic is free! It is the only thing here that is free!",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "penguin",
+      "text": "Then I will panic so hard the fries stay hot out of fear!",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "turtle",
+      "text": "The fries have filed a complaint. They say you are intense.",
+      "emote": "whisper"
+    }
+  ],
+  "food": [
+    "fries"
+  ]
+}

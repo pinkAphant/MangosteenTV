@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kolmo · Scene inspector</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#123836;font:16px/1.5 system-ui;display:grid;grid-template-columns:330px 1fr;background:#d9e7e2}
+aside{padding:25px;background:#fffef6;height:100dvh;overflow:auto}
+small{color:#2c7266;letter-spacing:2px;font:700 12px monospace}h1{margin:6px 0 18px;font:700 36px/1.15 Georgia}
+label{display:block;font-size:14px;margin-top:14px;font-weight:650}
+select,button{font:inherit;border:1px solid #acc2b9;padding:9px 12px;border-radius:9px;color:inherit;background:white}
+select{display:block;width:100%;margin-top:4px}button{cursor:pointer}
+nav{display:flex;gap:8px;margin:14px 0}nav button{flex:1}button:hover,button:focus-visible{background:#eff6d8}
+#note{padding:12px;border-radius:10px;background:#eff3e5;font-size:15px}#focus{background:#193e39;color:#fff;width:100%;margin:5px 0}
+main{height:100dvh;min-width:0;position:relative}canvas{display:block}
+#legend{position:absolute;left:16px;right:16px;bottom:18px;text-align:center;pointer-events:none;font-size:14px}
+#legend span{display:inline-block;background:#fffef6ee;border-radius:15px;padding:6px 13px;margin:3px}
+b{color:#126e60}em{font-style:normal;color:#9c400a;font-weight:700}
+@media(max-width:740px){body{display:flex;flex-direction:column}main{height:48dvh;order:-1;position:sticky;top:0;z-index:1}aside{height:auto}#legend{bottom:0;font-size:12px}#legend span{padding:3px 6px}}
+</style>
+<aside><small>KOLMO / GLM-5.3-FLASH</small><h1>Scene inspector</h1>
+<label>Dataset<select id="set"><option value="holdout">16 unseen scenes</option><option value="train">64 training scenes</option></select></label>
+<label>Site<select id="site"></select></label>
+<nav><button id="prev">← Previous</button><button id="next">Next →</button></nav>
+<label>Show<select id="view"></select></label>
+<label id="drawlabel">Attempt<select id="draw"><option>1</option><option>2</option><option>3</option><option>4</option></select></label>
+<p id="note" role="status"></p>
+<button id="focus">Zoom to movable asset</button>
+<nav><button id="home">Reset</button><button id="top">Top view</button></nav>
+<p>Drag to orbit, scroll to zoom. The amber outline marks the movable object. The dark green frame shows its closest legal position.</p>
+<small id="metric"></small></aside>
+<main><div id="legend"><span>🟦 Aisle</span><span>🟧 Selected asset</span><span>🟩 Target</span></div></main>
+<script>/* DATA */</script></html>

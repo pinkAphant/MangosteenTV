@@ -1,0 +1,141 @@
+:root {
+  color-scheme: dark;
+  font:
+    16px/1.5 system-ui,
+    sans-serif;
+  color: #fff5dd;
+  background: #16132b;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: auto;
+  max-width: 1220px;
+  padding: clamp(14px, 4vw, 52px);
+  background: radial-gradient(ellipse at 28% 40%, #302049, transparent 70%);
+}
+header,
+.tools,
+nav,
+footer {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+header {
+  margin-bottom: 22px;
+  font-weight: 900;
+  font-size: 20px;
+  letter-spacing: -0.7px;
+}
+header span {
+  margin-left: auto;
+  color: #b6abcf;
+  font: 700 12px monospace;
+  letter-spacing: 1px;
+}
+main {
+  display: grid;
+  grid-template-columns: minmax(0, 2.15fr) minmax(240px, 1fr);
+  gap: clamp(20px, 3vw, 38px);
+}
+canvas {
+  width: 100%;
+  aspect-ratio: 4/3;
+  display: block;
+  border-radius: 13px;
+  background: #241e39;
+  box-shadow: 0 10px 34px #0005;
+}
+.tools {
+  margin: 14px 0;
+}
+button,
+select {
+  background: #302748;
+  color: #fff5dd;
+  font: inherit;
+  font-weight: 650;
+  font-size: 14px;
+  border: 1px solid #ffffff18;
+  border-radius: 9px;
+  padding: 10px 14px;
+  cursor: pointer;
+  min-height: 42px;
+}
+button:hover,
+select:hover {
+  background: #483765;
+}
+button[aria-pressed='true'] {
+  color: #231737;
+  background: #ffe079;
+}
+#motion {
+  margin-left: auto;
+  color: #94f1dc;
+}
+select {
+  max-width: 100%;
+  width: 100%;
+  margin: 0 0 14px;
+}
+h1 {
+  font-size: clamp(28px, 3.2vw, 48px);
+  line-height: 1.02;
+  letter-spacing: -1.6px;
+  margin: 10px 0;
+}
+h2 {
+  font-size: 16px;
+  margin: 20px 0 4px;
+  color: #ffe079;
+}
+p,
+h1 {
+  overflow-wrap: anywhere;
+}
+p {
+  margin: 4px 0 10px;
+  color: #d8d1e9;
+  font-size: 15px;
+}
+small,
+footer {
+  color: #95edda;
+  font: 600 13px/1.5 monospace;
+}
+details {
+  margin-top: 18px;
+  border-top: 1px solid #ffffff22;
+  padding-top: 14px;
+}
+summary {
+  cursor: pointer;
+}
+pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  color: #b6efde;
+  font-size: 13px;
+}
+#error {
+  color: #ffae93;
+}
+@media (max-width: 780px) {
+  main {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+  button {
+    padding: 8px 10px;
+  }
+  header {
+    margin-bottom: 12px;
+  }
+  body {
+    max-width: 650px;
+  }
+}

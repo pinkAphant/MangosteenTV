@@ -1,0 +1,376 @@
+{
+  "format": "mangosteen-show/1",
+  "title": "THE TINY CRUMB",
+  "episode": "S1E7 The Leaky Ledger",
+  "seed": 707,
+  "channel": 64,
+  "set": "bakery",
+  "cast": {
+    "nib": {
+      "name": "Nib",
+      "look": "goat",
+      "color": "#b9a27c",
+      "accent": "#f1e2c4",
+      "scale": 0.95,
+      "wear": [
+        "chefhat"
+      ],
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "happy": 0.5,
+          "loud": 0.3
+        },
+        "pitch": -2,
+        "speed": 1.01,
+        "range": 1.3
+      }
+    },
+    "fluff": {
+      "name": "Fluff",
+      "look": "sheep",
+      "color": "#f3ead8",
+      "accent": "#d9c7b0",
+      "scale": 1,
+      "wear": [
+        "scarf"
+      ],
+      "voice": {
+        "voice": "EN_F2",
+        "style": {
+          "tender": 0.6,
+          "happy": 0.3
+        },
+        "pitch": 3,
+        "speed": 1.02,
+        "range": 1.5
+      }
+    },
+    "daisy": {
+      "name": "Daisy",
+      "look": "cow",
+      "color": "#f1e7d2",
+      "accent": "#6f5646",
+      "scale": 1.2,
+      "wear": [
+        "bowtie"
+      ],
+      "voice": {
+        "voice": "EN_F1",
+        "style": {
+          "happy": 0.5,
+          "tender": 0.4
+        },
+        "pitch": -1,
+        "speed": 0.99,
+        "range": 1.1
+      }
+    }
+  },
+  "cues": [
+    {
+      "do": "title",
+      "text": "THE TINY CRUMB",
+      "sub": "S1E7  THE LEAKY LEDGER",
+      "hold": 3
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "nib",
+      "text": "The ledger is leaking ink. Tiny ledger, enormous puddle.",
+      "emote": "panicked"
+    },
+    {
+      "do": "act",
+      "who": "nib",
+      "anim": "hop",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "fluff"
+    },
+    {
+      "do": "say",
+      "who": "fluff",
+      "text": "The pages are crying because somebody never paid for bread.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "cam",
+      "shot": "daisy"
+    },
+    {
+      "do": "say",
+      "who": "daisy",
+      "text": "Which bread? The ledger has three hundred years of bread.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "nib"
+    },
+    {
+      "do": "say",
+      "who": "nib",
+      "text": "It is not a crying page. It is a loose spine.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "fluff",
+      "anim": "shrug",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "fluff",
+      "text": "A loose spine is what sadness calls a symptom.",
+      "emote": "whisper"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "daisy",
+      "text": "I can fix it. I will read the repair order.",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "nib"
+    },
+    {
+      "do": "say",
+      "who": "nib",
+      "text": "That is my order. It says, seal the leak.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "daisy"
+    },
+    {
+      "do": "say",
+      "who": "daisy",
+      "text": "Seal the leak? I only know one seal, and it belongs on a pie.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "daisy",
+      "anim": "nod",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "fluff"
+    },
+    {
+      "do": "say",
+      "who": "fluff",
+      "text": "A pie is a warm bath for paperwork.",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "nib"
+    },
+    {
+      "do": "say",
+      "who": "nib",
+      "text": "Fine. Put the ledger in one pie, but do not bake the accounts.",
+      "emote": "shout"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "daisy",
+      "text": "Understood. I will bake only the parts with names.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "nib"
+    },
+    {
+      "do": "say",
+      "who": "nib",
+      "text": "That is every part.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "cam",
+      "shot": "daisy"
+    },
+    {
+      "do": "say",
+      "who": "daisy",
+      "text": "Then the oven is the right size for history.",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "fx",
+      "hold": 2
+    },
+    {
+      "do": "say",
+      "who": "fluff",
+      "text": "Wait. Tuesday is in the old accounts. He may become filling.",
+      "emote": "panicked"
+    },
+    {
+      "do": "act",
+      "who": "fluff",
+      "anim": "wiggle",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "nib"
+    },
+    {
+      "do": "say",
+      "who": "nib",
+      "text": "Tuesday is a customer, not a raisin.",
+      "emote": "furious"
+    },
+    {
+      "do": "cam",
+      "shot": "daisy"
+    },
+    {
+      "do": "say",
+      "who": "daisy",
+      "text": "The ledger says Tuesday owes one crumb.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "fluff"
+    },
+    {
+      "do": "say",
+      "who": "fluff",
+      "text": "The crumb has wages now. It can pay in bread.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "nib"
+    },
+    {
+      "do": "say",
+      "who": "nib",
+      "text": "The crumb is assistant manager. It cannot fund its own debt.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "cam",
+      "shot": "daisy"
+    },
+    {
+      "do": "say",
+      "who": "daisy",
+      "text": "Then I will enter the debt under Tuesday's pie.",
+      "emote": "whisper"
+    },
+    {
+      "do": "act",
+      "who": "nib",
+      "anim": "bonk",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "fluff",
+      "text": "The ink has stopped. The pie is listening.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "nib"
+    },
+    {
+      "do": "say",
+      "who": "nib",
+      "text": "It stopped because you put the cover on upside down.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "daisy"
+    },
+    {
+      "do": "say",
+      "who": "daisy",
+      "text": "That is how pies keep secrets.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "daisy",
+      "anim": "spin",
+      "hold": 0.9
+    },
+    {
+      "do": "cam",
+      "shot": "fluff"
+    },
+    {
+      "do": "say",
+      "who": "fluff",
+      "text": "The pages are dry, but now they smell like Tuesday.",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "nib",
+      "text": "Good. The next order is one honest slice.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "daisy",
+      "text": "I will bake the whole truth, with extra crust.",
+      "emote": "shout"
+    },
+    {
+      "do": "act",
+      "who": "nib",
+      "anim": "shrug",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "fluff"
+    },
+    {
+      "do": "say",
+      "who": "fluff",
+      "text": "The receipt has requested a birthday.",
+      "emote": "whisper"
+    }
+  ]
+}

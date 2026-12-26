@@ -1,0 +1,260 @@
+{
+  "format": "mangosteen-show/1",
+  "food": [
+    "boba"
+  ],
+  "title": "NIGHT SHIFT AT THE BOBA CAFE",
+  "episode": "THE LAST CUP",
+  "seed": 2,
+  "channel": 75,
+  "set": "nightcafe",
+  "cast": {
+    "a": {
+      "name": "WOLF",
+      "look": "wolf",
+      "color": "#7a8494",
+      "scale": 1,
+      "glasses": false,
+      "voice": {
+        "voice": "af_nicole",
+        "style": {
+          "whisper": 0.63,
+          "loud": 0.74
+        },
+        "speed": 0.95,
+        "pitch": -3.1,
+        "range": 0.68
+      }
+    },
+    "b": {
+      "name": "FROG",
+      "look": "frog",
+      "color": "#4fbf4a",
+      "scale": 1,
+      "glasses": false,
+      "voice": {
+        "voice": "bm_lewis",
+        "style": {
+          "angry": 0.83,
+          "excited": 1.74,
+          "whisper": 1.79
+        },
+        "speed": 1.07,
+        "pitch": -1.7,
+        "range": 0.7
+      }
+    }
+  },
+  "cues": [
+    {
+      "do": "title",
+      "text": "NIGHT SHIFT AT THE BOBA CAFE",
+      "sub": "NIGHT SHIFT AT THE BOBA CAFE",
+      "hold": 3
+    },
+    {
+      "do": "title",
+      "text": "NIGHT SHIFT AT THE BOBA CAFE",
+      "sub": "EPISODE 7 THE LAST CUP",
+      "hold": 3
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "a",
+      "text": "Closing time. One cup left and I promised it to nobody.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "cam",
+      "shot": "a"
+    },
+    {
+      "do": "cam",
+      "shot": "b"
+    },
+    {
+      "do": "say",
+      "who": "b",
+      "text": "I never promised anyone a cup. I promised a lie.",
+      "emote": "whisper"
+    },
+    {
+      "do": "cam",
+      "shot": "b"
+    },
+    {
+      "do": "cam",
+      "shot": "a"
+    },
+    {
+      "do": "say",
+      "who": "a",
+      "text": "Then we agree. The lie is the last honest thing we own.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "a"
+    },
+    {
+      "do": "cam",
+      "shot": "b"
+    },
+    {
+      "do": "say",
+      "who": "b",
+      "text": "A customer! Act like the cup was always theirs.",
+      "emote": "panicked"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "a",
+      "text": "Welcome. The cup is yours. It has been for years.",
+      "emote": "shout"
+    },
+    {
+      "do": "cam",
+      "shot": "b"
+    },
+    {
+      "do": "say",
+      "who": "b",
+      "text": "Yes. You drank it in a dream and left it here.",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "a"
+    },
+    {
+      "do": "say",
+      "who": "a",
+      "text": "I am lying so hard my tail believes it.",
+      "emote": "whisper"
+    },
+    {
+      "do": "cam",
+      "shot": "b"
+    },
+    {
+      "do": "say",
+      "who": "b",
+      "text": "My lie has pearls. Yours only has a lid.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "a",
+      "text": "The customer is gone. The cup still glows.",
+      "emote": "furious"
+    },
+    {
+      "do": "cam",
+      "shot": "b"
+    },
+    {
+      "do": "say",
+      "who": "b",
+      "text": "Then we split it. You take the tea. I take the lie.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "cam",
+      "shot": "a"
+    },
+    {
+      "do": "say",
+      "who": "a",
+      "text": "I take the straw. You keep the story.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "b"
+    },
+    {
+      "do": "say",
+      "who": "b",
+      "text": "The story is the sweetest part. I always lose it.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "a",
+      "text": "To the last cup. May it never be empty.",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "b"
+    },
+    {
+      "do": "say",
+      "who": "b",
+      "text": "To the last lie. May it always be full.",
+      "emote": "shout"
+    },
+    {
+      "do": "cam",
+      "shot": "a"
+    },
+    {
+      "do": "say",
+      "who": "a",
+      "text": "One last toast. Here is to the closing time.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "b"
+    },
+    {
+      "do": "say",
+      "who": "b",
+      "text": "To closing time. May it open again tomorrow.",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "act",
+      "who": "a",
+      "anim": "nod",
+      "hold": 1
+    },
+    {
+      "do": "act",
+      "who": "b",
+      "anim": "hop",
+      "hold": 0.9
+    },
+    {
+      "do": "fx",
+      "hold": 1.7
+    },
+    {
+      "do": "say",
+      "who": "a",
+      "text": "The cup is empty. The night is finally full.",
+      "emote": "whisper"
+    }
+  ]
+}

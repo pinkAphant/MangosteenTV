@@ -1,0 +1,386 @@
+{
+  "format": "mangosteen-show/1",
+  "title": "THE TINY LIGHTHOUSE",
+  "episode": "S1E15 The Captain's Chair",
+  "seed": 715,
+  "channel": 60,
+  "set": "harbor",
+  "cast": {
+    "wick": {
+      "name": "Wick",
+      "look": "owl",
+      "color": "#8b6a4a",
+      "accent": "#f2e2c0",
+      "scale": 0.9,
+      "wear": [
+        "bowtie"
+      ],
+      "voice": {
+        "voice": "EN_F2",
+        "style": {
+          "excited": 0.6,
+          "soft": 0.4
+        },
+        "pitch": 4,
+        "speed": 1.04,
+        "range": 1.6
+      }
+    },
+    "marina": {
+      "name": "Marina",
+      "look": "seal",
+      "color": "#8e9aa8",
+      "accent": "#e9eef2",
+      "scale": 1.05,
+      "wear": [
+        "bow"
+      ],
+      "voice": {
+        "voice": "EN_F1",
+        "style": {
+          "tender": 0.7,
+          "happy": 0.4
+        },
+        "pitch": -2,
+        "speed": 0.98,
+        "range": 1.3
+      }
+    },
+    "ledger": {
+      "name": "Ledger",
+      "look": "raccoon",
+      "color": "#868a93",
+      "accent": "#e1e3e8",
+      "scale": 0.95,
+      "wear": [
+        "scarf"
+      ],
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "tired": 0.35,
+          "soft": 0.3
+        },
+        "pitch": -3,
+        "speed": 0.99,
+        "range": 0.7
+      }
+    }
+  },
+  "cues": [
+    {
+      "do": "title",
+      "text": "THE TINY LIGHTHOUSE",
+      "sub": "S1E15  THE CAPTAIN'S CHAIR",
+      "hold": 3
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "A chair has arrived! The harbor has finally sent us a seat.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "It has royal posture. I am preparing to be seated as queen.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "marina",
+      "anim": "wiggle",
+      "hold": 0.9
+    },
+    {
+      "do": "cam",
+      "shot": "ledger"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "The tag says property of the green ship. It also says do not sit.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "cam",
+      "shot": "wick"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "Then it is the new lighthouse. We lost the lamp, but we gained a chair.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "marina"
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "A queen needs a throne, and this one matches my bow.",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "marina",
+      "anim": "wave",
+      "hold": 0.9
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "The chair is not a lighthouse. It does not even have a lens.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "It has four legs. That is four beams of light.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "wick",
+      "anim": "hop",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "marina"
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "Excellent. I will govern from the cushion.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "ledger"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "The captain's portrait frame was lamp-shaped. This chair is lamp furniture.",
+      "emote": "whisper"
+    },
+    {
+      "do": "act",
+      "who": "ledger",
+      "anim": "shrug",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "wick"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "The lamp had furniture? No wonder it left. It was tired of standing.",
+      "emote": "panicked"
+    },
+    {
+      "do": "cam",
+      "shot": "marina"
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "Then the chair belongs to the lamp, and the lamp is my subject.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "ledger"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "The brass plate says captain's chair. The captain sits beside the lamp.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "So he stole our lamp and sent us the seat he used to watch it.",
+      "emote": "furious"
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "That is not theft. That is a very thoughtful kidnapping.",
+      "emote": "shout"
+    },
+    {
+      "do": "act",
+      "who": "marina",
+      "anim": "shrug",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "ledger"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "The chair has a slot in the back. It held the lamp's spare lens.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "wick"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "Then the chair is evidence. Arrest the chair!",
+      "emote": "shout"
+    },
+    {
+      "do": "cam",
+      "shot": "marina"
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "You cannot arrest furniture. It has not been elected.",
+      "emote": "furious"
+    },
+    {
+      "do": "act",
+      "who": "marina",
+      "anim": "bonk",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "ledger"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "There is an envelope under the cushion. It is the captain's bill.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "wick"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "For the chair? We did not order a chair!",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "marina"
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "Read it gently. Bills are only polite when they are flattering.",
+      "emote": "whisper"
+    },
+    {
+      "do": "cam",
+      "shot": "ledger"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "It says one missing light, plus chair rental, plus fog interest.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "act",
+      "who": "ledger",
+      "anim": "nod",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "How do we pay a light? We only have one chair.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "We light the bill and call it a lamp.",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "marina",
+      "anim": "dance",
+      "hold": 1
+    },
+    {
+      "do": "cam",
+      "shot": "ledger"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "That is fraud.",
+      "emote": "furious"
+    },
+    {
+      "do": "cam",
+      "shot": "wick"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "No. It is a tiny lighthouse.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "marina"
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "Then I abdicate. The chair can be queen.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "cam",
+      "shot": "ledger"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "The chair has already added a pillow tax.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "ledger",
+      "anim": "shrug",
+      "hold": 0.9
+    }
+  ]
+}

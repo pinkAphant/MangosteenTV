@@ -1,0 +1,442 @@
+{
+  "format": "mangosteen-show/1",
+  "title": "THE TINY LIGHTHOUSE",
+  "episode": "S1E14 The Very Large Message",
+  "seed": 1414,
+  "channel": 60,
+  "set": "harbor",
+  "cast": {
+    "wick": {
+      "name": "Wick",
+      "look": "owl",
+      "color": "#8b6a4a",
+      "accent": "#f2e2c0",
+      "scale": 0.9,
+      "wear": [
+        "bowtie"
+      ],
+      "voice": {
+        "voice": "EN_F2",
+        "style": {
+          "excited": 0.6,
+          "soft": 0.4
+        },
+        "pitch": 4,
+        "speed": 1.04,
+        "range": 1.6
+      }
+    },
+    "marina": {
+      "name": "Marina",
+      "look": "seal",
+      "color": "#8e9aa8",
+      "accent": "#e9eef2",
+      "scale": 1.05,
+      "wear": [
+        "bow"
+      ],
+      "voice": {
+        "voice": "EN_F1",
+        "style": {
+          "tender": 0.7,
+          "happy": 0.4
+        },
+        "pitch": -2,
+        "speed": 0.98,
+        "range": 1.3
+      }
+    },
+    "ledger": {
+      "name": "Ledger",
+      "look": "raccoon",
+      "color": "#868a93",
+      "accent": "#e1e3e8",
+      "scale": 0.95,
+      "wear": [
+        "scarf"
+      ],
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "tired": 0.35,
+          "soft": 0.3
+        },
+        "pitch": -3,
+        "speed": 0.99,
+        "range": 0.7
+      }
+    }
+  },
+  "cues": [
+    {
+      "do": "title",
+      "text": "THE TINY LIGHTHOUSE",
+      "sub": "S1E14  THE VERY LARGE MESSAGE",
+      "hold": 3
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "The green ship has sent us a message. It says hello in letters as big as the dock.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "How thoughtful. Nobody has ever written to the harbor at this size.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "It will not fit through the window. I have asked it politely.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "act",
+      "who": "ledger",
+      "anim": "shrug",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "wick"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "We must unfold it outside. The harbor has excellent table manners.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "marina"
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "Careful! That corner says my name. I did not agree to be folded.",
+      "emote": "panicked"
+    },
+    {
+      "do": "act",
+      "who": "marina",
+      "anim": "hop",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "ledger"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "This is not a letter. It is a parade with pages.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "First page. The captain was born at sea, right beside a disappointed pelican.",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "marina"
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "A childhood of salt air and glamour. Naturally, he attended finishing school on a barge.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "ledger"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "It says his first word was port. His second word was also port.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "act",
+      "who": "ledger",
+      "anim": "bonk",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "wick"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "Perhaps he was trying to return a bottle.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "marina"
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "He once rescued a treasure chest. Then he returned it because it was too shiny.",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "ledger"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "The chest later became a soup tureen. The captain remains haunted.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "act",
+      "who": "ledger",
+      "anim": "shrug",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "wick"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "Page three. He became captain after the previous captain became a hat.",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "marina"
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "A perfectly normal promotion. The navy loves a dramatic accessory.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "marina",
+      "anim": "nod",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "ledger"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "He still mourns a rowboat painted like a duck. The damages were extensive.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "cam",
+      "shot": "wick"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "That was my finest duck. It had a little sailor hat.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "wick",
+      "anim": "dance",
+      "hold": 1.1
+    },
+    {
+      "do": "cam",
+      "shot": "marina"
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "Page four. He met the lighthouse. He says it stole his heart.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "ledger"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "He also says the lighthouse stole his lamp.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "act",
+      "who": "ledger",
+      "anim": "bonk",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "The lamp? Our lamp? The one currently being leader?",
+      "emote": "panicked"
+    },
+    {
+      "do": "cam",
+      "shot": "marina"
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "The captain cleaned it once. We thought that made us family.",
+      "emote": "whisper"
+    },
+    {
+      "do": "cam",
+      "shot": "ledger"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "The final page is very small. It says, please give the lamp back.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "cam",
+      "shot": "wick"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "How rude! He sends his whole life, then asks for furniture.",
+      "emote": "shout"
+    },
+    {
+      "do": "act",
+      "who": "wick",
+      "anim": "spin",
+      "hold": 0.9
+    },
+    {
+      "do": "cam",
+      "shot": "marina"
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "The portrait frame was the exact shape of the lamp. It may be his.",
+      "emote": "furious"
+    },
+    {
+      "do": "act",
+      "who": "marina",
+      "anim": "shrug",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "ledger"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "Then the election was rigged by furniture. I shall recount the blinks.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "wick"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "We cannot give it back. It governs the fog and has excellent posture.",
+      "emote": "panicked"
+    },
+    {
+      "do": "act",
+      "who": "wick",
+      "anim": "hop",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "marina"
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "We could return the beam. It is the part that travels.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "ledger"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "The beam is attached to the lamp. I checked.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "act",
+      "who": "ledger",
+      "anim": "nod",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "wick"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "Excellent. Shine it at the ship until he catches it.",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "wick",
+      "anim": "wave",
+      "hold": 1
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "He is waving. He looks furious and beautifully illuminated.",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "ledger"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "The ship has replied. It says, that is not the lamp.",
+      "emote": "smug"
+    }
+  ]
+}

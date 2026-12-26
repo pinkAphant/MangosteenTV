@@ -1,0 +1,38 @@
+{
+  "prompt": "🫍🍦 Make a Mangosteen TV Parts Lab JSON recipe with a puppet/1 host. Cast Dominoes the orca in a bowtie for Soft Serve. Swirl vanilla ice cream in four tiers above a pink striped cup. Finish with a cherry. Display it on a table with cloud scenery and stones. Use a daytime sky, a palm on the left and a rock on the right.",
+  "recipe": {
+    "host": {
+      "version": "puppet/1",
+      "species": "orca",
+      "name": "Dominoes",
+      "wear": "bowtie"
+    },
+    "set": {
+      "sign": "Soft Serve",
+      "sky": "day",
+      "left": "palm",
+      "right": "rock",
+      "ground": "#9bbd59",
+      "hills": "#598a65",
+      "backdrop": "clouds",
+      "trim": "stones",
+      "pedestal": "table",
+      "signInk": "#fff1b4",
+      "signBack": "#31234c",
+      "signEdge": "#f88549"
+    },
+    "prop": {
+      "name": "Icecream",
+      "parts": [
+        {"id": "cup", "color": "#ff86a3", "x": 0, "y": 127, "z": 0, "w": 356, "h": 254, "d": 356, "shape": "post"},
+        {"id": "band", "color": "#fff2cd", "x": 0, "y": 126, "z": 0, "w": 360, "h": 56, "d": 360, "shape": "post"},
+        {"id": "lip", "color": "#e94755", "x": 0, "y": 255, "z": 0, "w": 381, "h": 26, "d": 381, "shape": "post"},
+        {"id": "swirl0", "color": "#fff2cd", "x": 0, "y": 296, "z": 0, "w": 374, "h": 72, "d": 374, "shape": "post"},
+        {"id": "swirl1", "color": "#fff2cd", "x": 0, "y": 364, "z": 0, "w": 314, "h": 72, "d": 314, "shape": "post"},
+        {"id": "swirl2", "color": "#fff2cd", "x": 0, "y": 430, "z": 0, "w": 240, "h": 72, "d": 240, "shape": "post"},
+        {"id": "swirl3", "color": "#fff2cd", "x": 0, "y": 495, "z": 0, "w": 154, "h": 72, "d": 154, "shape": "post"},
+        {"id": "cherry", "color": "#e94755", "x": 0, "y": 553, "z": 0, "w": 94, "h": 94, "d": 84, "shape": "disc"}
+      ]
+    }
+  }
+}

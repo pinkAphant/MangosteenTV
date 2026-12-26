@@ -1,0 +1,40 @@
+{
+  "prompt": "🪿🥯 Make a Mangosteen TV Parts Lab JSON recipe with a puppet/1 host. Cast Honk the goose in a bow for Bread Pond. Stack a golden cream cheese bagel on a mint plate. Add sesame seeds. Display it on a table with forest scenery and mushrooms. Use a dusk sky, a pine on the left and a lamp on the right.",
+  "recipe": {
+    "host": {
+      "version": "puppet/1",
+      "species": "goose",
+      "name": "Honk",
+      "wear": "bow"
+    },
+    "set": {
+      "sign": "Bread Pond",
+      "sky": "dusk",
+      "left": "pine",
+      "right": "lamp",
+      "ground": "#9b6881",
+      "hills": "#5e4570",
+      "backdrop": "forest",
+      "trim": "mushrooms",
+      "pedestal": "table",
+      "signInk": "#fff1b4",
+      "signBack": "#31234c",
+      "signEdge": "#ff9266"
+    },
+    "prop": {
+      "name": "Bagel",
+      "parts": [
+        {"id": "plate", "color": "#45cfbe", "x": 0, "y": 22, "z": 0, "w": 590, "h": 44, "d": 590, "shape": "post"},
+        {"id": "bottom", "color": "#88432f", "x": 0, "y": 102, "z": 0, "w": 498, "h": 116, "d": 498, "shape": "post"},
+        {"id": "filling", "color": "#fff2cd", "x": 0, "y": 188, "z": 0, "w": 508, "h": 56, "d": 508, "shape": "post"},
+        {"id": "top", "color": "#ffbd36", "x": 0, "y": 278, "z": 0, "w": 510, "h": 124, "d": 510, "shape": "post"},
+        {"id": "hole", "color": "#88432f", "x": 0, "y": 341, "z": 0, "w": 133, "h": 12, "d": 133, "shape": "post"},
+        {"id": "seed0", "color": "#fff2cd", "x": 113, "y": 347, "z": 98, "w": 32, "h": 14, "d": 32, "shape": "post"},
+        {"id": "seed1", "color": "#fff2cd", "x": 0, "y": 347, "z": 181, "w": 32, "h": 14, "d": 32, "shape": "post"},
+        {"id": "seed2", "color": "#fff2cd", "x": -160, "y": 347, "z": 60, "w": 32, "h": 14, "d": 32, "shape": "post"},
+        {"id": "seed3", "color": "#fff2cd", "x": 143, "y": 347, "z": -50, "w": 32, "h": 14, "d": 32, "shape": "post"},
+        {"id": "seed4", "color": "#fff2cd", "x": -97, "y": 347, "z": -132, "w": 32, "h": 14, "d": 32, "shape": "post"}
+      ]
+    }
+  }
+}

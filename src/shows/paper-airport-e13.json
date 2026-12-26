@@ -1,0 +1,377 @@
+{
+  "format": "mangosteen-show/1",
+  "title": "PAPER WINGS AIRPORT",
+  "episode": "S1E13 The Time Zone Desk",
+  "seed": 1313,
+  "channel": 68,
+  "set": "rooftop",
+  "cast": {
+    "trio": {
+      "name": "Three Penguins",
+      "look": "penguin",
+      "color": "#3f4a5c",
+      "accent": "#f4f4ee",
+      "scale": 1,
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "excited": 0.5,
+          "sad": 0.3
+        },
+        "pitch": 2,
+        "speed": 1.02,
+        "range": 1.3
+      }
+    },
+    "waddle": {
+      "name": "Waddle",
+      "look": "duck",
+      "color": "#f5d24a",
+      "accent": "#fff4c4",
+      "scale": 0.95,
+      "voice": {
+        "voice": "EN_F2",
+        "style": {
+          "happy": 0.7,
+          "loud": 0.3
+        },
+        "pitch": 3,
+        "speed": 1.03,
+        "range": 1.5
+      }
+    },
+    "russet": {
+      "name": "Russet",
+      "look": "fox",
+      "color": "#d9682f",
+      "accent": "#fff1dc",
+      "scale": 1.05,
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "soft": 0.5,
+          "happy": 0.4
+        },
+        "pitch": 0,
+        "speed": 1.01,
+        "range": 1.4
+      }
+    }
+  },
+  "cues": [
+    {
+      "do": "title",
+      "text": "PAPER WINGS AIRPORT",
+      "sub": "S1E13  THE TIME ZONE DESK",
+      "hold": 3
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "trio",
+      "text": "Russet, why is the lost-and-found box behind a ruler?",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "russet"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "I opened a time zone desk. This ruler is the border between now and Thursday.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "waddle"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Thursday is Wednesday wearing a hat.",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "waddle",
+      "anim": "hop",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "trio"
+    },
+    {
+      "do": "say",
+      "who": "trio",
+      "text": "That hat is the water tower. We lost it in pilot school.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "cam",
+      "shot": "russet"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "Then Wednesday is trespassing on airport property.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "waddle"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Put the box on the desk and I will stamp it NOW.",
+      "emote": "shout"
+    },
+    {
+      "do": "cam",
+      "shot": "russet"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "The stamp says TOMORROW. It has done that since customs.",
+      "emote": "panicked"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "trio",
+      "text": "You stamped the lost-and-found box into next Thursday!",
+      "emote": "furious"
+    },
+    {
+      "do": "act",
+      "who": "russet",
+      "anim": "shrug",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "russet"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "I thought that was express delivery.",
+      "emote": "whisper"
+    },
+    {
+      "do": "cam",
+      "shot": "waddle"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "It is! The box left before it arrived.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "waddle",
+      "anim": "wiggle",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "trio"
+    },
+    {
+      "do": "say",
+      "who": "trio",
+      "text": "We must fly through the ruler and bring the box back.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "russet"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "The ruler is also our runway. Mind the inches.",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "trio"
+    },
+    {
+      "do": "say",
+      "who": "trio",
+      "text": "Penguins cannot fly. We can fall with excellent posture.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "trio",
+      "anim": "nod",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "waddle"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "I will be your plane. I am already shaped like a hat.",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "trio"
+    },
+    {
+      "do": "say",
+      "who": "trio",
+      "text": "You are shaped like a duck.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "cam",
+      "shot": "waddle"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Every plane starts with an important fold.",
+      "emote": "whisper"
+    },
+    {
+      "do": "act",
+      "who": "waddle",
+      "anim": "spin",
+      "hold": 0.9
+    },
+    {
+      "do": "cam",
+      "shot": "russet"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "The spoon says the Thursday flight is boarding at Gate Number Maybe.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "trio"
+    },
+    {
+      "do": "say",
+      "who": "trio",
+      "text": "The spoon is not in charge. It is soup equipment.",
+      "emote": "shout"
+    },
+    {
+      "do": "cam",
+      "shot": "russet"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "It has pointed at every flight since the storm.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "cam",
+      "shot": "waddle"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Fold me through the ruler. I will meet you on Wednesday's hat.",
+      "emote": "panicked"
+    },
+    {
+      "do": "act",
+      "who": "trio",
+      "anim": "dance",
+      "hold": 1.1
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "trio",
+      "text": "We are through! The box is here, and it is full of lost umbrellas.",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "russet"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "Did any of them declare themselves?",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "waddle"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "They all declared Thursday. Then they declared themselves hats.",
+      "emote": "whisper"
+    },
+    {
+      "do": "act",
+      "who": "russet",
+      "anim": "bonk",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "trio"
+    },
+    {
+      "do": "say",
+      "who": "trio",
+      "text": "We brought the box back, but the ruler came with it.",
+      "emote": "panicked"
+    },
+    {
+      "do": "cam",
+      "shot": "russet"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "Good. Now the time zone desk is open on time.",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "waddle"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Tomorrow, we close yesterday.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "waddle",
+      "anim": "wave",
+      "hold": 1
+    }
+  ]
+}

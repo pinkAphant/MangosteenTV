@@ -1,0 +1,213 @@
+{
+  "format": "mangosteen-movie/1",
+  "title": "BOBBY AND THE BEIGE BUGATTI",
+  "rating": "G",
+  "seed": 347,
+  "sets": [
+    "beigecar",
+    "beigemansion",
+    "car"
+  ],
+  "cast": {
+    "bobby": {
+      "name": "Bobby",
+      "look": "guy",
+      "color": "#b9ab8f",
+      "hair": "#6b5137",
+      "voice": {
+        "voice": "EN_M1",
+        "style": {},
+        "pitch": -1,
+        "speed": 1,
+        "range": 0.5
+      }
+    },
+    "ant": {
+      "name": "Ant",
+      "look": "bug",
+      "color": "#2b2b33",
+      "accent": "#e9a23b",
+      "scale": 0.8,
+      "voice": {
+        "voice": "EN_F1",
+        "style": {
+          "happy": 0.5
+        },
+        "pitch": 5,
+        "speed": 1.04,
+        "range": 1.4
+      }
+    },
+    "clod": {
+      "name": "Clod",
+      "look": "panda",
+      "color": "#f7f3ea",
+      "wear": [
+        "bowtie"
+      ],
+      "voice": {
+        "voice": "EN_F2",
+        "style": {
+          "tender": 0.8,
+          "soft": 0.4
+        },
+        "pitch": -1,
+        "speed": 0.97,
+        "range": 1.3
+      }
+    }
+  },
+  "cues": [
+    {
+      "do": "title",
+      "text": "BOBBY AND THE BEIGE BUGATTI",
+      "sub": "A Daydream in Ecru",
+      "hold": 3
+    },
+    {
+      "do": "set",
+      "name": "beigecar"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "bobby",
+      "text": "Watch the road? No. I am looking at my dream.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "ant",
+      "text": "You are driving a beige Bugatti to Business Bagel Brunch.",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "bobby"
+    },
+    {
+      "do": "say",
+      "who": "bobby",
+      "text": "Unopened leftovers. Plain bagel. Plain cream cheese.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "fx",
+      "hold": 1.4
+    },
+    {
+      "do": "say",
+      "who": "ant",
+      "text": "We just hit a beige speed bump. Look out the back.",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "bobby",
+      "text": "The parcel shelf bagel held. That is engineering.",
+      "emote": "neutral"
+    },
+    {
+      "do": "set",
+      "name": "beigemansion"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "bobby",
+      "text": "Home at last. Four beige columns and three unopened boxes.",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "clod"
+    },
+    {
+      "do": "face",
+      "who": "clod",
+      "emote": "panicked",
+      "hold": 1.2
+    },
+    {
+      "do": "say",
+      "who": "clod",
+      "text": "I heard cream cheese can feel intense. I replaced it with air.",
+      "emote": "whisper"
+    },
+    {
+      "do": "cam",
+      "shot": "bobby"
+    },
+    {
+      "do": "say",
+      "who": "bobby",
+      "text": "I wanted the plain cream cheese.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "cam",
+      "shot": "ant"
+    },
+    {
+      "do": "say",
+      "who": "ant",
+      "text": "Ignore him. Here is the unopened box. Every bagel has a hole.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "act",
+      "who": "bobby",
+      "anim": "nod"
+    },
+    {
+      "do": "fx",
+      "hold": 1.6
+    },
+    {
+      "do": "set",
+      "name": "car",
+      "color": "#3c8ce0"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "ant",
+      "text": "Wait. Why is the car blue now?",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "bobby",
+      "text": "Same car. Different hex code. Minimal complexity.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "ant",
+      "anim": "hop"
+    },
+    {
+      "do": "title",
+      "text": "PLAIN. UNOPENED.",
+      "sub": "Beige Mansion & Driving Car",
+      "hold": 3.2
+    }
+  ]
+}

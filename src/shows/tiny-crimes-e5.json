@@ -1,0 +1,421 @@
+{
+  "format": "mangosteen-show/1",
+  "title": "TINY FOREST DETECTIVES",
+  "episode": "S1E5 The Case of the Missing Shadow",
+  "seed": 505,
+  "channel": 66,
+  "set": "forest",
+  "cast": {
+    "truffle": {
+      "name": "Truffle",
+      "look": "pig",
+      "color": "#f2a6b3",
+      "accent": "#ffd9df",
+      "scale": 1,
+      "wear": [
+        "bowtie"
+      ],
+      "voice": {
+        "voice": "EN_F1",
+        "style": {
+          "happy": 0.6,
+          "excited": 0.3
+        },
+        "pitch": 1,
+        "speed": 1.01,
+        "range": 1.3
+      }
+    },
+    "squeak": {
+      "name": "Squeak",
+      "look": "mouse",
+      "color": "#b9b4ad",
+      "accent": "#f3d6cf",
+      "scale": 0.82,
+      "voice": {
+        "voice": "EN_F2",
+        "style": {
+          "excited": 0.8,
+          "soft": 0.3
+        },
+        "pitch": 6,
+        "speed": 1.04,
+        "range": 1.7
+      }
+    },
+    "prickle": {
+      "name": "Prickle",
+      "look": "hedgehog",
+      "color": "#8a6a4a",
+      "accent": "#e8d2a8",
+      "scale": 0.86,
+      "wear": [
+        "shades"
+      ],
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "soft": 0.5,
+          "sad": 0.3
+        },
+        "pitch": 1,
+        "speed": 0.98,
+        "range": 0.9
+      }
+    }
+  },
+  "cues": [
+    {
+      "do": "title",
+      "text": "TINY FOREST DETECTIVES",
+      "sub": "S1E5  THE CASE OF THE MISSING SHADOW",
+      "hold": 3
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "truffle",
+      "text": "The forest has woken up without its shadow. This is a crime.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "squeak"
+    },
+    {
+      "do": "say",
+      "who": "squeak",
+      "text": "A crime? The trees are still standing. Everything is merely very bright.",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "prickle"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "Brightness is how a shadow gets caught. I am already suspicious.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "truffle",
+      "text": "I arrest that lantern. It is glowing without a permit.",
+      "emote": "shout"
+    },
+    {
+      "do": "act",
+      "who": "truffle",
+      "anim": "bonk",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "squeak"
+    },
+    {
+      "do": "say",
+      "who": "squeak",
+      "text": "A lantern cannot steal a shadow. It has no pockets.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "prickle"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "No pockets is exactly what a clever lantern would say.",
+      "emote": "whisper"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "truffle",
+      "text": "Lantern, where were you when the shadow went missing?",
+      "emote": "furious"
+    },
+    {
+      "do": "act",
+      "who": "truffle",
+      "anim": "wave",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "squeak"
+    },
+    {
+      "do": "say",
+      "who": "squeak",
+      "text": "It says it was on the ground. That is where shadows are usually kept.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "cam",
+      "shot": "prickle"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "Then the lantern is innocent. Unless the ground is lying.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "truffle",
+      "text": "The ground has refused to answer. I respect its legal rights.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "truffle",
+      "anim": "shrug",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "squeak"
+    },
+    {
+      "do": "say",
+      "who": "squeak",
+      "text": "I found a footprint beside the oldest tree. It is very large.",
+      "emote": "panicked"
+    },
+    {
+      "do": "act",
+      "who": "squeak",
+      "anim": "hop",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "prickle"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "Large? Let me see. Hmm. It is shaped exactly like a tiny acorn's luggage.",
+      "emote": "neutral"
+    },
+    {
+      "do": "act",
+      "who": "prickle",
+      "anim": "nod",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "truffle",
+      "text": "An acorn with luggage? That is the most suspicious kind of acorn.",
+      "emote": "shout"
+    },
+    {
+      "do": "cam",
+      "shot": "squeak"
+    },
+    {
+      "do": "say",
+      "who": "squeak",
+      "text": "The acorn case! The echo case! The moon case! They are all connected!",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "squeak",
+      "anim": "spin",
+      "hold": 0.9
+    },
+    {
+      "do": "cam",
+      "shot": "prickle"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "And the luggage has a tag. It says PROPERTY OF THE TINY MASTERMIND.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "truffle"
+    },
+    {
+      "do": "say",
+      "who": "truffle",
+      "text": "The tiny mastermind has struck again. I shall interrogate the tree.",
+      "emote": "furious"
+    },
+    {
+      "do": "act",
+      "who": "truffle",
+      "anim": "bonk",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "squeak"
+    },
+    {
+      "do": "say",
+      "who": "squeak",
+      "text": "The tree says the luggage arrived before the shadow disappeared.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "prickle"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "Then the shadow was not stolen. It was packed for a journey.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "truffle",
+      "text": "Packed? With what? A shadow needs socks and a passport.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "squeak"
+    },
+    {
+      "do": "say",
+      "who": "squeak",
+      "text": "It was packed with the echo, the moonlight, and one very important acorn.",
+      "emote": "whisper"
+    },
+    {
+      "do": "cam",
+      "shot": "prickle"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "I found the suitcase. It is under the oldest tree, and it is humming.",
+      "emote": "neutral"
+    },
+    {
+      "do": "act",
+      "who": "prickle",
+      "anim": "shrug",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "truffle",
+      "text": "Open it. I am ready for justice. Also, I am ready for snacks.",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "truffle",
+      "anim": "hop",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "squeak"
+    },
+    {
+      "do": "say",
+      "who": "squeak",
+      "text": "The shadow is inside! It is folded very neatly around the acorn.",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "squeak",
+      "anim": "hop",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "prickle"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "The acorn was not the thief. It was the luggage.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "truffle",
+      "text": "Then who packed the acorn? The forest has many small suspects.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "cam",
+      "shot": "squeak"
+    },
+    {
+      "do": "say",
+      "who": "squeak",
+      "text": "The suitcase has a tiny label. It says RETURN TO SENDER.",
+      "emote": "panicked"
+    },
+    {
+      "do": "cam",
+      "shot": "prickle"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "No. The suitcase is the mastermind. It has been collecting the forest.",
+      "emote": "furious"
+    },
+    {
+      "do": "cam",
+      "shot": "truffle"
+    },
+    {
+      "do": "say",
+      "who": "truffle",
+      "text": "Then I arrest the suitcase. It is the only suspect with a handle.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "truffle",
+      "anim": "bonk",
+      "hold": 0.8
+    }
+  ]
+}

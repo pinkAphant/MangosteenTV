@@ -1,0 +1,123 @@
+{
+  "format": "mangosteen-show/1",
+  "title": "OPEN MIC AT THE DRY HAM",
+  "episode": "S1E3 Guest Night",
+  "seed": 146,
+  "channel": 51,
+  "set": "club",
+  "cast": {
+    "wallace": {
+      "name": "Wallace",
+      "look": "penguin",
+      "color": "#2f4270",
+      "wear": [
+        "bowtie",
+        "tophat"
+      ],
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "excited": 0.5,
+          "sad": 0.3
+        },
+        "pitch": 2,
+        "speed": 1.02,
+        "range": 1.3
+      }
+    },
+    "pickles": {
+      "name": "Pickles",
+      "look": "cat",
+      "color": "#f28c38",
+      "voice": {
+        "voice": "EN_F1",
+        "style": {
+          "tired": 0.35,
+          "happy": 0.4
+        },
+        "pitch": -3,
+        "speed": 0.98,
+        "range": 0.9
+      }
+    },
+    "marge": {
+      "name": "Marge",
+      "look": "toad",
+      "color": "#a98a4b",
+      "wear": [
+        "bow"
+      ],
+      "voice": {
+        "voice": "EN_F1",
+        "style": {
+          "tired": 0.45,
+          "angry": 0.3
+        },
+        "pitch": -5,
+        "speed": 0.98,
+        "range": 0.7
+      }
+    }
+  },
+  "cues": [
+    { "do": "title", "text": "OPEN MIC AT THE DRY HAM", "sub": "S1E3  GUEST NIGHT", "hold": 3 },
+    { "do": "cam", "shot": "wide" },
+    { "do": "say", "who": "wallace", "text": "Dry Ham! Guest night! Tonight my guest needs no introduction!", "emote": "shout" },
+    { "do": "cam", "shot": "pickles" },
+    { "do": "say", "who": "pickles", "text": "There is a stool on the stage. The stool is the guest.", "emote": "sleepy" },
+    { "do": "cam", "shot": "wallace" },
+    { "do": "say", "who": "wallace", "text": "Please welcome him anyway! He has sat through everything!", "emote": "giddy" },
+    { "do": "cam", "shot": "wide" },
+    { "do": "fx", "hold": 1.6 },
+    { "do": "cam", "shot": "marge" },
+    { "do": "say", "who": "marge", "text": "An empty stool is the most honest booking this club has made.", "emote": "neutral" },
+    { "do": "cam", "shot": "wallace" },
+    { "do": "say", "who": "wallace", "text": "Sir, how does it feel to be the quietest man in comedy?", "emote": "neutral" },
+    { "do": "cam", "shot": "pickles" },
+    { "do": "say", "who": "pickles", "text": "He is not answering. Classic diva move. Respect it.", "emote": "smug" },
+    { "do": "cam", "shot": "wallace" },
+    { "do": "say", "who": "wallace", "text": "See? He listens! I have never listened once in my life!", "emote": "gloomy" },
+    { "do": "act", "who": "wallace", "anim": "bonk", "hold": 0.8 },
+    { "do": "cam", "shot": "marge" },
+    { "do": "say", "who": "marge", "text": "The stool has better presence. I rate the stool four stars.", "emote": "furious" },
+    { "do": "cam", "shot": "wallace" },
+    { "do": "say", "who": "wallace", "text": "And I get three? That is generous! Thank you, madam!", "emote": "giddy" },
+    { "do": "cam", "shot": "marge" },
+    { "do": "say", "who": "marge", "text": "Two. I was rounding up for the hat. The hat did the work.", "emote": "smug" },
+    { "do": "cam", "shot": "wide" },
+    { "do": "fx", "hold": 1.6 },
+    { "do": "cam", "shot": "pickles" },
+    { "do": "say", "who": "pickles", "text": "I want to meet the stool's agent. Is the agent also furniture?", "emote": "whisper" },
+    { "do": "cam", "shot": "wallace" },
+    { "do": "say", "who": "wallace", "text": "His agent is the floor. They have been together for years.", "emote": "whisper" },
+    { "do": "cam", "shot": "pickles" },
+    { "do": "say", "who": "pickles", "text": "The floor! Of course! Everything funny stands on it!", "emote": "giddy" },
+    { "do": "act", "who": "pickles", "anim": "wiggle", "hold": 0.8 },
+    { "do": "cam", "shot": "wallace" },
+    { "do": "say", "who": "wallace", "text": "I asked him about his childhood. He kept it all in.", "emote": "neutral" },
+    { "do": "cam", "shot": "marge" },
+    { "do": "say", "who": "marge", "text": "Deep. Rounded. Four legs and no scandals. I am moved.", "emote": "sleepy" },
+    { "do": "act", "who": "marge", "anim": "nod", "hold": 0.8 },
+    { "do": "cam", "shot": "wallace" },
+    { "do": "say", "who": "wallace", "text": "He is hired! Guest night, every week, forever and ever!", "emote": "shout" },
+    { "do": "cam", "shot": "wide" },
+    { "do": "fx", "hold": 1.6 },
+    { "do": "cam", "shot": "pickles" },
+    { "do": "say", "who": "pickles", "text": "Booked! And I am his opener now. I open for furniture.", "emote": "smug" },
+    { "do": "cam", "shot": "wallace" },
+    { "do": "say", "who": "wallace", "text": "What an interview. I barely spoke. My best set ever!", "emote": "giddy" },
+    { "do": "act", "who": "wallace", "anim": "spin", "hold": 0.8 },
+    { "do": "cam", "shot": "marge" },
+    { "do": "say", "who": "marge", "text": "Correct. It was your best set. Keep not speaking, please.", "emote": "neutral" },
+    { "do": "cam", "shot": "pickles" },
+    { "do": "say", "who": "pickles", "text": "The stool demands a water bottle. It is tradition now.", "emote": "sleepy" },
+    { "do": "cam", "shot": "wallace" },
+    { "do": "say", "who": "wallace", "text": "One water for my guest! I will drink it and describe it!", "emote": "shout" },
+    { "do": "act", "who": "wallace", "anim": "hop", "hold": 0.8 },
+    { "do": "cam", "shot": "marge" },
+    { "do": "say", "who": "marge", "text": "He accepted it by not moving. That is show business.", "emote": "whisper" },
+    { "do": "cam", "shot": "pickles" },
+    { "do": "say", "who": "pickles", "text": "Good night from the Dry Ham! Tip the stool, not Wallace!", "emote": "smug" },
+    { "do": "act", "who": "pickles", "anim": "wave", "hold": 0.8 }
+  ]
+}

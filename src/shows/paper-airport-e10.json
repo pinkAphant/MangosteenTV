@@ -1,0 +1,427 @@
+{
+  "format": "mangosteen-show/1",
+  "title": "PAPER WINGS AIRPORT",
+  "episode": "S1E10 The Control Tower Is a Spoon",
+  "seed": 410,
+  "channel": 68,
+  "set": "rooftop",
+  "cast": {
+    "trio": {
+      "name": "Three Penguins",
+      "look": "penguin",
+      "color": "#3f4a5c",
+      "accent": "#f4f4ee",
+      "scale": 1,
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "excited": 0.5,
+          "sad": 0.3
+        },
+        "pitch": 2,
+        "speed": 1.02,
+        "range": 1.3
+      }
+    },
+    "waddle": {
+      "name": "Waddle",
+      "look": "duck",
+      "color": "#f5d24a",
+      "accent": "#fff4c4",
+      "scale": 0.95,
+      "voice": {
+        "voice": "EN_F2",
+        "style": {
+          "happy": 0.7,
+          "loud": 0.3
+        },
+        "pitch": 3,
+        "speed": 1.03,
+        "range": 1.5
+      }
+    },
+    "russet": {
+      "name": "Russet",
+      "look": "fox",
+      "color": "#d9682f",
+      "accent": "#fff1dc",
+      "scale": 1.05,
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "soft": 0.5,
+          "happy": 0.4
+        },
+        "pitch": 0,
+        "speed": 1.01,
+        "range": 1.4
+      }
+    }
+  },
+  "cues": [
+    {
+      "do": "title",
+      "text": "PAPER WINGS AIRPORT",
+      "sub": "S1E10  THE CONTROL TOWER IS A SPOON",
+      "hold": 3
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "trio",
+      "text": "We have a control tower. It is a spoon.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "waddle"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "It points at planes and soup with equal authority.",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "waddle",
+      "anim": "nod",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "russet"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "That spoon has more authority than our last three maps.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "trio"
+    },
+    {
+      "do": "say",
+      "who": "trio",
+      "text": "Attention, all flights. Spoon says turn left.",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "trio",
+      "anim": "wave",
+      "hold": 0.9
+    },
+    {
+      "do": "cam",
+      "shot": "waddle"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Left is my favorite direction. It is where right keeps its spare.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "russet"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "The napkin map is turning left.",
+      "emote": "panicked"
+    },
+    {
+      "do": "act",
+      "who": "russet",
+      "anim": "spin",
+      "hold": 0.9
+    },
+    {
+      "do": "cam",
+      "shot": "trio"
+    },
+    {
+      "do": "say",
+      "who": "trio",
+      "text": "Good. Maps should exercise.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "waddle"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "The tomorrow stamp is turning left too.",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "russet"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "Stamps cannot turn. They have corners.",
+      "emote": "furious"
+    },
+    {
+      "do": "cam",
+      "shot": "trio"
+    },
+    {
+      "do": "say",
+      "who": "trio",
+      "text": "The corners are doing their best.",
+      "emote": "neutral"
+    },
+    {
+      "do": "act",
+      "who": "trio",
+      "anim": "shrug",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "Where is this spoon sending us?",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Gate Number Maybe.",
+      "emote": "shout"
+    },
+    {
+      "do": "act",
+      "who": "waddle",
+      "anim": "hop",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "trio"
+    },
+    {
+      "do": "say",
+      "who": "trio",
+      "text": "Excellent. Maybe has no line, so we are first.",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "russet"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "I am holding the map. Why am I turning left?",
+      "emote": "shout"
+    },
+    {
+      "do": "cam",
+      "shot": "waddle"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Because the spoon pointed at you.",
+      "emote": "neutral"
+    },
+    {
+      "do": "act",
+      "who": "waddle",
+      "anim": "wiggle",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "trio"
+    },
+    {
+      "do": "say",
+      "who": "trio",
+      "text": "It also pointed at the soup.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "russet"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "That is not soup. That is the water tower.",
+      "emote": "neutral"
+    },
+    {
+      "do": "act",
+      "who": "russet",
+      "anim": "bonk",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "waddle"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Then the water tower is soup that needs a ladder.",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "trio"
+    },
+    {
+      "do": "say",
+      "who": "trio",
+      "text": "Soup is boarding. Please keep your ladles upright.",
+      "emote": "shout"
+    },
+    {
+      "do": "act",
+      "who": "trio",
+      "anim": "dance",
+      "hold": 1
+    },
+    {
+      "do": "cam",
+      "shot": "russet"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "This is absurd. A spoon cannot command an airport.",
+      "emote": "furious"
+    },
+    {
+      "do": "cam",
+      "shot": "trio"
+    },
+    {
+      "do": "say",
+      "who": "trio",
+      "text": "It can. It has a handle, a bowl, and no baggage.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "trio",
+      "anim": "nod",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "waddle"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Look, the napkin map has reached Gate Number Maybe.",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "russet"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "And the tomorrow stamp is right behind it.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "waddle"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "And I am right behind the stamp.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "waddle",
+      "anim": "wave",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "trio"
+    },
+    {
+      "do": "say",
+      "who": "trio",
+      "text": "You are all right behind Russet.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "russet"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "Why am I suddenly leading this flight?",
+      "emote": "panicked"
+    },
+    {
+      "do": "cam",
+      "shot": "trio"
+    },
+    {
+      "do": "say",
+      "who": "trio",
+      "text": "The spoon says you are the pilot.",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "russet",
+      "anim": "shrug",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "waddle"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Spoon is rarely wrong. It does not even have a wrong side.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "Fine. All aboard. Destination: maybe.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "trio",
+      "anim": "hop",
+      "hold": 0.8
+    }
+  ]
+}

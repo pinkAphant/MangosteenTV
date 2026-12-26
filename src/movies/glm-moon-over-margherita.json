@@ -1,0 +1,268 @@
+{
+  "format": "mangosteen-movie/1",
+  "title": "MOON OVER MARGHERITA",
+  "seed": 2,
+  "channel": 35,
+  "set": "pizzeria",
+  "opening": [],
+  "cast": {
+    "raccoon": {
+      "name": "RACCOON",
+      "look": "raccoon",
+      "color": "#8b8f99",
+      "scale": 1,
+      "glasses": false,
+      "voice": {
+        "voice": "af_nicole",
+        "style": {
+          "whisper": 0.63,
+          "loud": 0.74
+        },
+        "speed": 0.95,
+        "pitch": -3.1,
+        "range": 0.68
+      }
+    },
+    "frog": {
+      "name": "FROG",
+      "look": "frog",
+      "color": "#4fbf4a",
+      "scale": 1,
+      "glasses": false,
+      "voice": {
+        "voice": "bm_lewis",
+        "style": {
+          "angry": 0.83,
+          "excited": 1.74,
+          "whisper": 1.79
+        },
+        "speed": 1.07,
+        "pitch": -1.7,
+        "range": 0.7
+      }
+    }
+  },
+  "cues": [
+    {
+      "do": "title",
+      "text": "MOON OVER MARGHERITA",
+      "sub": "pizzeria - spaceship - moon",
+      "hold": 3
+    },
+    {
+      "do": "cam",
+      "shot": "auto"
+    },
+    {
+      "do": "set",
+      "name": "pizzeria",
+      "cast": [
+        "raccoon",
+        "frog"
+      ]
+    },
+    {
+      "do": "hold",
+      "hold": 0.6
+    },
+    {
+      "do": "say",
+      "who": "raccoon",
+      "text": "One large moon pie for the moon, and it is late!",
+      "emote": "shout"
+    },
+    {
+      "do": "act",
+      "who": "raccoon",
+      "anim": "wave",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "frog",
+      "text": "The moon ordered yesterday, so we are a day late.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "act",
+      "who": "frog",
+      "anim": "bonk",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "raccoon",
+      "text": "Then we deliver it yesterday, which is my specialty.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "raccoon",
+      "anim": "nod",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "frog",
+      "text": "The oven is a rocket, and the rocket is on fire.",
+      "emote": "panicked"
+    },
+    {
+      "do": "act",
+      "who": "frog",
+      "anim": "wiggle",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "raccoon",
+      "text": "Fire is just oven enthusiasm, so buckle the cheese.",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "raccoon",
+      "anim": "hop",
+      "hold": 0.8
+    },
+    {
+      "do": "set",
+      "name": "spaceship",
+      "cast": [
+        "raccoon",
+        "frog"
+      ]
+    },
+    {
+      "do": "hold",
+      "hold": 0.6
+    },
+    {
+      "do": "say",
+      "who": "raccoon",
+      "text": "Ignition, mozzarella, and please hold the crust!",
+      "emote": "shout"
+    },
+    {
+      "do": "act",
+      "who": "raccoon",
+      "anim": "spin",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "frog",
+      "text": "I am holding the crust, and the crust is holding me.",
+      "emote": "whisper"
+    },
+    {
+      "do": "act",
+      "who": "frog",
+      "anim": "nod",
+      "hold": 0.8
+    },
+    {
+      "do": "set",
+      "name": "moon",
+      "cast": [
+        "raccoon",
+        "frog"
+      ]
+    },
+    {
+      "do": "hold",
+      "hold": 0.6
+    },
+    {
+      "do": "say",
+      "who": "raccoon",
+      "text": "Delivery for the moon, one large pie, extra glow.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "raccoon",
+      "anim": "wave",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "frog",
+      "text": "The moon is not answering, which is very moon of it.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "act",
+      "who": "frog",
+      "anim": "shrug",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "raccoon",
+      "text": "If the moon does not tip, we bounce home broke.",
+      "emote": "panicked"
+    },
+    {
+      "do": "act",
+      "who": "raccoon",
+      "anim": "bonk",
+      "hold": 0.8
+    },
+    {
+      "do": "fx",
+      "hold": 2
+    },
+    {
+      "do": "say",
+      "who": "frog",
+      "text": "The moon tipped, and the tip is a whole new crater.",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "frog",
+      "anim": "hop",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "raccoon",
+      "text": "Then we open a pizzeria with the best view in town.",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "raccoon",
+      "anim": "dance",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "frog",
+      "text": "The moon says the pizza was worth the wait, and the wait.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "frog",
+      "anim": "wiggle",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "raccoon",
+      "text": "Tomorrow we deliver breakfast to the sun, extra toast.",
+      "emote": "whisper"
+    },
+    {
+      "do": "act",
+      "who": "raccoon",
+      "anim": "nod",
+      "hold": 0.8
+    }
+  ],
+  "food": [
+    "pizza"
+  ]
+}

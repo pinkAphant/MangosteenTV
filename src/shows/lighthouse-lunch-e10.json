@@ -1,0 +1,404 @@
+{
+  "format": "mangosteen-show/1",
+  "title": "THE TINY LIGHTHOUSE",
+  "episode": "S1E10 The Storm Schedule",
+  "seed": 110,
+  "channel": 60,
+  "set": "harbor",
+  "cast": {
+    "wick": {
+      "name": "Wick",
+      "look": "owl",
+      "color": "#8b6a4a",
+      "accent": "#f2e2c0",
+      "scale": 0.9,
+      "wear": [
+        "bowtie"
+      ],
+      "voice": {
+        "voice": "EN_F2",
+        "style": {
+          "excited": 0.6,
+          "soft": 0.4
+        },
+        "pitch": 4,
+        "speed": 1.04,
+        "range": 1.6
+      }
+    },
+    "marina": {
+      "name": "Marina",
+      "look": "seal",
+      "color": "#8e9aa8",
+      "accent": "#e9eef2",
+      "scale": 1.05,
+      "wear": [
+        "bow"
+      ],
+      "voice": {
+        "voice": "EN_F1",
+        "style": {
+          "tender": 0.7,
+          "happy": 0.4
+        },
+        "pitch": -2,
+        "speed": 0.98,
+        "range": 1.3
+      }
+    },
+    "ledger": {
+      "name": "Ledger",
+      "look": "raccoon",
+      "color": "#868a93",
+      "accent": "#e1e3e8",
+      "scale": 0.95,
+      "wear": [
+        "scarf"
+      ],
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "tired": 0.35,
+          "soft": 0.3
+        },
+        "pitch": -3,
+        "speed": 0.99,
+        "range": 0.7
+      }
+    }
+  },
+  "cues": [
+    {
+      "do": "title",
+      "text": "THE TINY LIGHTHOUSE",
+      "sub": "S1E10  THE STORM SCHEDULE",
+      "hold": 3
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "A storm warning has arrived. It is a list of times, so it must be a dance invitation.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "marina"
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "Read it aloud, darling. I need to plan a glamorous evacuation.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "ledger"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "At two, secure the boats. At three, move the lighthouse. At four, the wave arrives.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "wick"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "At four, we waltz! I knew the weather wanted us.",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "wick",
+      "anim": "hop",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "marina"
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "A storm does not invite. It arrives. I shall evacuate in pearls.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "ledger"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "The schedule says sensible shoes. It does not mention pearls.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "cam",
+      "shot": "wick"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "There is a box at the bottom. Formal dress requested.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "marina"
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "Then the storm has taste. Finally, somebody with standards.",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "marina",
+      "anim": "nod",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "ledger"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "That box says, move the lighthouse six inches left. It is not a dress code.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "cam",
+      "shot": "wick"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "Six inches is a very small waltz.",
+      "emote": "neutral"
+    },
+    {
+      "do": "act",
+      "who": "wick",
+      "anim": "dance",
+      "hold": 1.1
+    },
+    {
+      "do": "cam",
+      "shot": "marina"
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "And a very large evacuation. Who is moving a lighthouse?",
+      "emote": "shout"
+    },
+    {
+      "do": "cam",
+      "shot": "ledger"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "We are, at three exactly. Buildings dislike improvisation.",
+      "emote": "neutral"
+    },
+    {
+      "do": "act",
+      "who": "ledger",
+      "anim": "shrug",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "The green ship sent this! The captain wants another dance!",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "ledger"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "The green ship is anchored. This warning came from the harbor office.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "cam",
+      "shot": "marina"
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "Then tie the duck boat down. It has more charm than the captain's anchor.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "marina",
+      "anim": "wiggle",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "ledger"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "I will secure the boats, including the duck. The rope is labeled twice.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "wick"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "I will tie the duck boat to the lamp. The lamp enjoys attention.",
+      "emote": "shout"
+    },
+    {
+      "do": "cam",
+      "shot": "ledger"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "The inspector wrote us up for showing off. Use the pier.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "cam",
+      "shot": "marina"
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "It is two. I have chosen my evacuation tiara. It is this bow.",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "marina",
+      "anim": "spin",
+      "hold": 1
+    },
+    {
+      "do": "cam",
+      "shot": "wick"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "I practiced six inches of dancing. It is mostly leaning.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "wick",
+      "anim": "wiggle",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "ledger"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "It is three. Everyone push the lighthouse to the left.",
+      "emote": "shout"
+    },
+    {
+      "do": "cam",
+      "shot": "marina"
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "With dignity, please. I am still a public figure.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "wick"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "Left is toward the duck! This is the best storm ever!",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "wick",
+      "anim": "hop",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "fx",
+      "hold": 2
+    },
+    {
+      "do": "cam",
+      "shot": "ledger"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "It moved six inches. At four, the wave missed us. Everyone is safe.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "marina"
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "Good. It saw my bow and lost confidence.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "ledger"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "The lighthouse is six inches left. The paperwork is six inches wrong.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "wick"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "Next storm, we move the harbor.",
+      "emote": "smug"
+    }
+  ]
+}

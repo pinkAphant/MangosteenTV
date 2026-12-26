@@ -1,0 +1,229 @@
+.emoji-maker {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  padding: 6px 12px 12px;
+  gap: 8px;
+}
+.story-strip,
+.story-categories,
+.story-actions {
+  display: flex;
+  flex: none;
+  gap: 5px;
+}
+.story-strip {
+  align-items: center;
+  justify-content: center;
+  height: 56px;
+  gap: 0;
+  border-radius: 14px;
+  background: #100e22;
+  color: #d1c5e7;
+}
+.tuner .emoji-maker button {
+  background: #322952;
+  font-size: 26px;
+  border-radius: 12px;
+}
+.tuner .story-strip button {
+  background: transparent;
+  min-width: 0;
+  padding: 0;
+  width: 16.5%;
+  font-size: clamp(22px, 7vw, 28px);
+}
+.tuner .story-categories button {
+  flex: 1;
+  height: 55px;
+  flex-direction: column;
+  gap: 0;
+  font-size: 12px;
+}
+.story-categories span {
+  font-size: 21px;
+}
+.tuner .story-categories button[aria-pressed='true'] {
+  background: #ffda68;
+  color: #221b3d;
+}
+.story-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(46px, 1fr));
+  grid-auto-rows: 51px;
+  gap: 6px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  height: 222px;
+  scrollbar-width: thin;
+  align-content: start;
+}
+.tuner .story-grid button {
+  height: 100%;
+  font-size: 30px;
+  padding: 0;
+}
+.tuner .story-grid button[aria-pressed='true'] {
+  box-shadow: inset 0 0 0 2px #86efda;
+}
+.tuner .story-strip .premiere {
+  width: 100%;
+  font-size: 24px;
+  gap: 9px;
+}
+.tuner .premiere span {
+  color: #ffda68;
+  font-size: 14px;
+}
+.story-hint {
+  font-size: 12px;
+  text-align: center;
+  color: #d1c5e7;
+}
+.tuner .story-actions .play-short,
+.tuner .story-actions .play-movie {
+  flex: 1;
+  color: #1b1631;
+  background: #86efda;
+  font-size: clamp(13px, 4vw, 16px);
+  white-space: nowrap;
+  padding: 0 3px;
+}
+.tuner .story-actions .play-movie {
+  background: #ffda68;
+}
+.tuner .story-actions button:disabled {
+  opacity: 0.45;
+}
+@media (max-width: 450px) {
+  .tuner .tabs button {
+    padding: 0 6px;
+    white-space: nowrap;
+    font-size: 14px;
+  }
+  .tuner .tabs svg {
+    display: none;
+  }
+}
+@media (max-height: 440px) {
+  .story-hint {
+    display: none;
+  }
+  .emoji-maker {
+    gap: 4px;
+    padding-block: 0 5px;
+  }
+  .tuner .story-categories button,
+  .story-strip {
+    height: 44px;
+  }
+  .tuner .story-categories button {
+    flex-direction: row;
+  }
+  .story-grid {
+    grid-auto-rows: 44px;
+  }
+}
+.maker-tools {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.maker-tools a {
+  font-size: 13px;
+  color: #ffda68;
+  text-decoration: none;
+}
+.tuner .emoji-maker .price-toggle {
+  flex: 1;
+  height: 32px;
+  font-size: 13px;
+  background: #272042;
+  color: #86efda;
+}
+.episode-meter {
+  overflow: auto;
+  font-size: 13px;
+  padding: 6px 0;
+  color: #fdf9ef;
+}
+.episode-meter > div {
+  display: flex;
+  gap: 6px;
+  margin-block: 10px;
+}
+.tuner .episode-meter button {
+  height: 40px;
+  font-size: 14px;
+  flex: 1;
+}
+.tuner .episode-meter button[aria-pressed='true'] {
+  background: #86efda;
+  color: #201838;
+}
+.episode-meter table {
+  width: 100%;
+  font-size: 12px;
+  text-align: right;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+.episode-meter caption {
+  text-align: left;
+  color: #ffda68;
+  margin: 6px 0;
+}
+.episode-meter th:first-child {
+  text-align: left;
+}
+.episode-meter td,
+.episode-meter th {
+  padding: 6px 2px;
+  border-bottom: 1px solid #ffffff26;
+}
+.episode-meter small {
+  display: block;
+  margin-top: 8px;
+  line-height: 1.4;
+  color: #e0d8ef;
+}
+@media (max-height: 370px) {
+  .tuner .emoji-maker .price-toggle {
+    height: 24px;
+  }
+  .story-categories button {
+    font-size: 0 !important;
+  }
+}
+.glm-shelf {
+  overflow-y: auto;
+  display: grid;
+  gap: 6px;
+  padding-bottom: 4px;
+  color: #bfb5dd;
+  font-size: 13px;
+}
+.glm-shelf a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px;
+  text-decoration: none;
+  background: #30254d;
+  color: #fff5eb;
+  border-radius: 10px;
+  font-size: 15px;
+}
+.glm-shelf a:hover,
+.glm-shelf a:focus-visible {
+  background: #504275;
+}
+.glm-shelf span:first-child {
+  font-size: 20px;
+  white-space: nowrap;
+}
+.glm-shelf small {
+  display: block;
+  color: #86efda;
+  font-size: 11px;
+}

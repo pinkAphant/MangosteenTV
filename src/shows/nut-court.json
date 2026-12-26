@@ -1,0 +1,66 @@
+{
+  "format": "mangosteen-show/1",
+  "title": "NUT COURT",
+  "episode": "S1E1 The Acorn Has Counsel",
+  "seed": 82,
+  "channel": 53,
+  "set": "camp",
+  "cast": {
+    "nutmeg": {
+      "name": "Nutmeg",
+      "look": "squirrel",
+      "color": "#c4783a",
+      "accent": "#f3d7b0",
+      "scale": 0.84,
+      "voice": { "voice": "EN_F2", "style": { "excited": 0.8, "happy": 0.3 }, "pitch": 5, "speed": 1.04, "range": 1.6 }
+    },
+    "fern": {
+      "name": "Fern",
+      "look": "deer",
+      "color": "#c48a52",
+      "accent": "#f0d8b0",
+      "voice": { "voice": "EN_F1", "style": { "tender": 0.6, "sad": 0.3 }, "pitch": 0, "speed": 0.99, "range": 1.2 }
+    },
+    "howl": {
+      "name": "Howl",
+      "look": "wolf",
+      "color": "#7a8494",
+      "accent": "#e8edf2",
+      "wear": ["scarf"],
+      "voice": { "voice": "EN_M1", "style": { "tired": 0.35, "soft": 0.3 }, "pitch": -4, "speed": 0.98, "range": 0.8 }
+    },
+    "puff": {
+      "name": "Puff",
+      "look": "hamster",
+      "color": "#e8b56a",
+      "accent": "#fff1d4",
+      "scale": 0.8,
+      "voice": { "voice": "EN_F2", "style": { "excited": 0.7, "happy": 0.4 }, "pitch": 6, "speed": 1.04, "range": 1.7 }
+    }
+  },
+  "cues": [
+    { "do": "title", "text": "NUT COURT", "sub": "S1E1  THE ACORN HAS COUNSEL", "hold": 3 },
+    { "do": "cam", "shot": "wide" },
+    { "do": "say", "who": "nutmeg", "text": "Court is in session! The acorn has hired a lawyer!", "emote": "shout" },
+    { "do": "act", "who": "nutmeg", "anim": "hop", "hold": 0.8 },
+    { "do": "cam", "shot": "fern" },
+    { "do": "say", "who": "fern", "text": "I am the lawyer, and I have antlers and a very small briefcase.", "emote": "neutral" },
+    { "do": "say", "who": "howl", "text": "The woods already decided the acorn is guilty of being round.", "emote": "sleepy" },
+    { "do": "cam", "shot": "puff" },
+    { "do": "say", "who": "puff", "text": "Round is not a crime! I am round and I have cheeks!", "emote": "panicked" },
+    { "do": "act", "who": "puff", "anim": "wiggle", "hold": 0.8 },
+    { "do": "cam", "shot": "wide" },
+    { "do": "say", "who": "nutmeg", "text": "Objection! The moon hid the acorn in my cheek last night!", "emote": "furious" },
+    { "do": "say", "who": "fern", "text": "Then the cheek is a vault, and the vault wants a snack.", "emote": "smug" },
+    { "do": "act", "who": "fern", "anim": "nod", "hold": 0.8 },
+    { "do": "cam", "shot": "howl" },
+    { "do": "say", "who": "howl", "text": "I will howl the verdict. The verdict is nap.", "emote": "gloomy" },
+    { "do": "say", "who": "puff", "text": "If the verdict is nap, then I am the judge of pillows.", "emote": "giddy" },
+    { "do": "cam", "shot": "nutmeg" },
+    { "do": "say", "who": "nutmeg", "text": "Fine. The acorn is free, and my cheek is the courthouse.", "emote": "smug" },
+    { "do": "act", "who": "nutmeg", "anim": "spin", "hold": 0.9 },
+    { "do": "cam", "shot": "wide" },
+    { "do": "say", "who": "fern", "text": "Court adjourned. Please do not feed the briefcase.", "emote": "whisper" },
+    { "do": "say", "who": "howl", "text": "Tune in next time, when the tent files an appeal.", "emote": "neutral" }
+  ]
+}

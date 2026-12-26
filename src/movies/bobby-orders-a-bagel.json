@@ -1,0 +1,321 @@
+{
+  "format": "mangosteen-movie/1",
+  "title": "BOBBY ORDERS A BAGEL",
+  "rating": "G",
+  "seed": 1147,
+  "sets": [
+    "counter",
+    "street"
+  ],
+  "cast": {
+    "clod": {
+      "name": "Clod",
+      "look": "panda",
+      "color": "#f7f3ea",
+      "wear": [
+        "bowtie"
+      ],
+      "voice": {
+        "voice": "EN_F2",
+        "style": {
+          "tender": 0.8,
+          "soft": 0.4
+        },
+        "pitch": -1,
+        "speed": 0.97,
+        "range": 1.3
+      }
+    },
+    "bobby": {
+      "name": "Bobby",
+      "look": "guy",
+      "color": "#b9ab8f",
+      "hair": "#6b5137",
+      "voice": {
+        "voice": "EN_M1",
+        "style": {},
+        "pitch": -1,
+        "speed": 1,
+        "range": 0.5
+      }
+    },
+    "ant": {
+      "name": "Ant",
+      "look": "bug",
+      "color": "#2b2b33",
+      "accent": "#e9a23b",
+      "scale": 0.8,
+      "voice": {
+        "voice": "EN_F1",
+        "style": {
+          "happy": 0.5
+        },
+        "pitch": 5,
+        "speed": 1.04,
+        "range": 1.4
+      }
+    }
+  },
+  "cues": [
+    {
+      "do": "title",
+      "text": "BOBBY ORDERS A BAGEL",
+      "sub": "It is 11:47 AM",
+      "hold": 3
+    },
+    {
+      "do": "set",
+      "name": "counter"
+    },
+    {
+      "do": "say",
+      "who": "bobby",
+      "text": "One plain bagel, please.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "clod",
+      "text": "One plain bagel! Coming right up!",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "bobby",
+      "text": "Thanks. It is for my niece.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "clod"
+    },
+    {
+      "do": "face",
+      "who": "clod",
+      "emote": "panicked",
+      "hold": 1.6
+    },
+    {
+      "do": "say",
+      "who": "clod",
+      "text": "Oh. Is she near the bagel?",
+      "emote": "whisper"
+    },
+    {
+      "do": "cam",
+      "shot": "bobby"
+    },
+    {
+      "do": "say",
+      "who": "bobby",
+      "text": "She is at soccer.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "clod"
+    },
+    {
+      "do": "say",
+      "who": "clod",
+      "text": "Soccer. I see. Say no more.",
+      "emote": "whisper"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "act",
+      "who": "clod",
+      "anim": "spin"
+    },
+    {
+      "do": "say",
+      "who": "clod",
+      "text": "I have removed the hole. Holes can be a lot.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "bobby"
+    },
+    {
+      "do": "face",
+      "who": "bobby",
+      "emote": "neutral",
+      "hold": 1.4
+    },
+    {
+      "do": "say",
+      "who": "bobby",
+      "text": "I wanted the hole.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "clod"
+    },
+    {
+      "do": "say",
+      "who": "clod",
+      "text": "You are so brave.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "bobby",
+      "text": "I am just hungry.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "clod",
+      "text": "I also made the bagel quieter.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "bobby",
+      "text": "Was it loud?",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "clod",
+      "text": "We will never know.",
+      "emote": "smug"
+    },
+    {
+      "do": "fx",
+      "hold": 2.4
+    },
+    {
+      "do": "say",
+      "who": "clod",
+      "text": "That is three forty seven, plus twenty four percent.",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "bobby"
+    },
+    {
+      "do": "say",
+      "who": "bobby",
+      "text": "What is the twenty four percent?",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "clod"
+    },
+    {
+      "do": "say",
+      "who": "clod",
+      "text": "Gentleness.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "bobby"
+    },
+    {
+      "do": "face",
+      "who": "bobby",
+      "emote": "gloomy",
+      "hold": 1.8
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "ant",
+      "text": "Hi! One plain bagel for the soccer kid?",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "bobby",
+      "text": "With a hole?",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "ant"
+    },
+    {
+      "do": "say",
+      "who": "ant",
+      "text": "It is a bagel. That is how you can tell.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "bobby"
+    },
+    {
+      "do": "face",
+      "who": "bobby",
+      "emote": "giddy",
+      "hold": 1.6
+    },
+    {
+      "do": "set",
+      "name": "street"
+    },
+    {
+      "do": "say",
+      "who": "bobby",
+      "text": "You did not ask me anything about her.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "ant",
+      "text": "You told me what she wanted.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "ant"
+    },
+    {
+      "do": "say",
+      "who": "ant",
+      "text": "So what position does she play?",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "bobby"
+    },
+    {
+      "do": "say",
+      "who": "bobby",
+      "text": "Goalie. Nothing gets past her.",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "act",
+      "who": "ant",
+      "anim": "hop"
+    },
+    {
+      "do": "title",
+      "text": "THE HOLE THING",
+      "sub": "Plain. As ordered.",
+      "hold": 3.5
+    }
+  ]
+}

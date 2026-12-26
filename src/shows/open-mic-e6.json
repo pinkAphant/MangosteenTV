@@ -1,0 +1,336 @@
+{
+  "format": "mangosteen-show/1",
+  "title": "OPEN MIC AT THE DRY HAM",
+  "episode": "S1E6 The Third Joke",
+  "seed": 149,
+  "channel": 51,
+  "set": "club",
+  "cast": {
+    "wallace": {
+      "name": "Wallace",
+      "look": "penguin",
+      "color": "#2f4270",
+      "wear": [
+        "bowtie",
+        "tophat"
+      ],
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "excited": 0.5,
+          "sad": 0.3
+        },
+        "pitch": 2,
+        "speed": 1.02,
+        "range": 1.3
+      }
+    },
+    "pickles": {
+      "name": "Pickles",
+      "look": "cat",
+      "color": "#f28c38",
+      "voice": {
+        "voice": "EN_F1",
+        "style": {
+          "tired": 0.35,
+          "happy": 0.4
+        },
+        "pitch": -3,
+        "speed": 0.98,
+        "range": 0.9
+      }
+    },
+    "marge": {
+      "name": "Marge",
+      "look": "toad",
+      "color": "#a98a4b",
+      "wear": [
+        "bow"
+      ],
+      "voice": {
+        "voice": "EN_F1",
+        "style": {
+          "tired": 0.45,
+          "angry": 0.3
+        },
+        "pitch": -5,
+        "speed": 0.98,
+        "range": 0.7
+      }
+    }
+  },
+  "cues": [
+    {
+      "do": "title",
+      "text": "OPEN MIC AT THE DRY HAM",
+      "sub": "S1E6  THE THIRD JOKE",
+      "hold": 3
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "Dry Ham! Tonight is history! Tonight is joke number three!",
+      "emote": "shout"
+    },
+    {
+      "do": "act",
+      "who": "wallace",
+      "anim": "hop",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "marge"
+    },
+    {
+      "do": "say",
+      "who": "marge",
+      "text": "Wait. I am still doing the club taxes. Keep it deductible.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "cam",
+      "shot": "pickles"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "I never left last week. The door is still stuck, by the way.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "cam",
+      "shot": "wallace"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "I wrote joke three on a napkin! A very damp napkin!",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "Let me just read the setup. Why did the crab...",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "marge"
+    },
+    {
+      "do": "say",
+      "who": "marge",
+      "text": "Did you say crab, or did the ink bleed into a puddle?",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "wallace"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "It bled! The crab is now a smudge with opinions!",
+      "emote": "panicked"
+    },
+    {
+      "do": "act",
+      "who": "wallace",
+      "anim": "wiggle",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "fx",
+      "hold": 1.6
+    },
+    {
+      "do": "cam",
+      "shot": "pickles"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "Wait. Smudge with opinions is actually better than the crab.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "wallace"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "So the smudge walks into a hat shop and asks for soup!",
+      "emote": "shout"
+    },
+    {
+      "do": "cam",
+      "shot": "marge"
+    },
+    {
+      "do": "say",
+      "who": "marge",
+      "text": "Is the hat shop licensed to serve soup? That is a tax form.",
+      "emote": "furious"
+    },
+    {
+      "do": "act",
+      "who": "marge",
+      "anim": "nod",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "wallace"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "It is not a real shop, Marge! It is a metaphor for hats!",
+      "emote": "furious"
+    },
+    {
+      "do": "cam",
+      "shot": "pickles"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "I want soup now. Is the kitchen open, or is it stuck too?",
+      "emote": "sleepy"
+    },
+    {
+      "do": "cam",
+      "shot": "wallace"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "Quiet! Here comes the punchline! Look at my top hat!",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "The hatter says, we only sell lids, not bowls!",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "wallace",
+      "anim": "spin",
+      "hold": 0.9
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "fx",
+      "hold": 1.6
+    },
+    {
+      "do": "cam",
+      "shot": "marge"
+    },
+    {
+      "do": "say",
+      "who": "marge",
+      "text": "That is not a punchline. That is a shelf inventory.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "cam",
+      "shot": "pickles"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "I waited seven days in this chair for a lid joke.",
+      "emote": "furious"
+    },
+    {
+      "do": "act",
+      "who": "pickles",
+      "anim": "shrug",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "wallace"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "The crowd loved it! Listen to those three lightbulbs!",
+      "emote": "panicked"
+    },
+    {
+      "do": "cam",
+      "shot": "marge"
+    },
+    {
+      "do": "say",
+      "who": "marge",
+      "text": "I wrote off the whole set as a business loss. Zero tax owed.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "pickles"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "Great. Now can somebody kick the door so I can go home?",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "wallace"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "Only if you come back next week for joke three, part two!",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "wallace",
+      "anim": "wave",
+      "hold": 1.0
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "marge",
+      "text": "The door is a fire exit. You have been pulling a push door.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "I refuse to admit that. Good night, Dry Ham.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "act",
+      "who": "pickles",
+      "anim": "bonk",
+      "hold": 0.9
+    }
+  ]
+}

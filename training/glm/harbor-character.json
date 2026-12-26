@@ -1,0 +1,93 @@
+{
+  "settings": {
+    "model": "accounts/fireworks/models/glm-5p3-flash",
+    "temperature": 0.65,
+    "reasoning_effort": "low",
+    "max_tokens": 3500
+  },
+  "prompt": "Design an original adult protagonist for an illustrated adventure in a harbor where a bell rings underwater and a boat is waiting for a signal. Job: a tide cartographer. No existing characters. Make a practical, drawable design recognizable in silhouette. Give 3 distinctive visual anchors, one physical habit, a flaw that creates plot, and a useful tool with a strict limitation. Specify height in meters (1.4 to 2.0) and three #RRGGBB colors. Keep concise.",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "name": {
+        "type": "string"
+      },
+      "heightM": {
+        "type": "number"
+      },
+      "silhouette": {
+        "type": "string"
+      },
+      "anchors": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "colors": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "habit": {
+        "type": "string"
+      },
+      "flaw": {
+        "type": "string"
+      },
+      "tool": {
+        "type": "string"
+      },
+      "limit": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "name",
+      "heightM",
+      "silhouette",
+      "anchors",
+      "colors",
+      "habit",
+      "flaw",
+      "tool",
+      "limit"
+    ],
+    "additionalProperties": false
+  },
+  "returnedModel": "accounts/fireworks/models/glm-5p3-flash",
+  "ms": 3665,
+  "usage": {
+    "prompt_tokens": 111,
+    "completion_tokens": 301,
+    "total_tokens": 412,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    }
+  },
+  "answer": {
+    "name": "Maren Quill",
+    "heightM": 1.72,
+    "colors": [
+      "#2E5E4E",
+      "#D9A441",
+      "#E8E1D3"
+    ],
+    "anchors": [
+      "Cape-like oilskin coat cut in a sawtooth hem (like a tide chart's jagged coastline)",
+      "Brass diving helmet worn pushed back on the head like a hood, never removed",
+      "One leg wrapped in measuring tape from knee to boot"
+    ],
+    "habit": "Taps a knuckle twice against her helmet before speaking — a leftover from counting wave intervals",
+    "flaw": "Compulsively corrects maps that are already accurate, redrawing coastlines that shifted by millimeters; her obsession with precision makes her miss the obvious (like the boat waiting for a signal) until it's nearly too late",
+    "tool": "The Leadline Ledger — a weighted chain that maps the seafloor by feel, but only works while she's touching water with bare skin, forcing her to shed gloves and expose herself to the cold harbor spray",
+    "silhouette": "Tall, angular figure; sawtooth coat hem flares at the hip, helmet's round dome breaks the head line, one arm hangs slightly bent from habitually gripping the chain",
+    "limit": "Chain reads only 30 meters deep, and only in still water — the harbor bell's source lies well past both limits"
+  }
+}

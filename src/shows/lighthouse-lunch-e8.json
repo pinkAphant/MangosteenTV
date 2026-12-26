@@ -1,0 +1,370 @@
+{
+  "format": "mangosteen-show/1",
+  "title": "THE TINY LIGHTHOUSE",
+  "episode": "S1E8 Marina's Map",
+  "seed": 808,
+  "channel": 60,
+  "set": "harbor",
+  "cast": {
+    "wick": {
+      "name": "Wick",
+      "look": "owl",
+      "color": "#8b6a4a",
+      "accent": "#f2e2c0",
+      "scale": 0.9,
+      "wear": [
+        "bowtie"
+      ],
+      "voice": {
+        "voice": "EN_F2",
+        "style": {
+          "excited": 0.6,
+          "soft": 0.4
+        },
+        "pitch": 4,
+        "speed": 1.04,
+        "range": 1.6
+      }
+    },
+    "marina": {
+      "name": "Marina",
+      "look": "seal",
+      "color": "#8e9aa8",
+      "accent": "#e9eef2",
+      "scale": 1.05,
+      "wear": [
+        "bow"
+      ],
+      "voice": {
+        "voice": "EN_F1",
+        "style": {
+          "tender": 0.7,
+          "happy": 0.4
+        },
+        "pitch": -2,
+        "speed": 0.98,
+        "range": 1.3
+      }
+    },
+    "ledger": {
+      "name": "Ledger",
+      "look": "raccoon",
+      "color": "#868a93",
+      "accent": "#e1e3e8",
+      "scale": 0.95,
+      "wear": [
+        "scarf"
+      ],
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "tired": 0.35,
+          "soft": 0.3
+        },
+        "pitch": -3,
+        "speed": 0.99,
+        "range": 0.7
+      }
+    }
+  },
+  "cues": [
+    {
+      "do": "title",
+      "text": "THE TINY LIGHTHOUSE",
+      "sub": "S1E8  MARINA'S MAP",
+      "hold": 3
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "I have drawn a map to the green ship. It is finally going somewhere.",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "marina",
+      "anim": "wave",
+      "hold": 0.9
+    },
+    {
+      "do": "cam",
+      "shot": "wick"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "Wonderful! I shall navigate by smell. The sea smells like everything.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "ledger"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "The paper is fourteen thumbs long. I have measured it twice.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "act",
+      "who": "ledger",
+      "anim": "nod",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "marina"
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "This rock is called Abandonment. We must go around its feelings.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "wick"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "I smell a shortcut. It is mostly fish and poor decisions.",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "wick",
+      "anim": "hop",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "We have moved zero thumbs. The map says we are making excellent progress.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "marina"
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "That is the Rock of Being Misunderstood. It is very close to my family.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "act",
+      "who": "marina",
+      "anim": "shrug",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "wick"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "I smell the green ship! Turn left toward the delicious fog.",
+      "emote": "shout"
+    },
+    {
+      "do": "cam",
+      "shot": "ledger"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "That is the sandwich buoy. It still smells like a treaty.",
+      "emote": "neutral"
+    },
+    {
+      "do": "act",
+      "who": "ledger",
+      "anim": "bonk",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "Left is wrong. The map says the ship is beyond the Reef of Mixed Signals.",
+      "emote": "furious"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "The reef is sending two longs and one short. That means it loves us.",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "ledger"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "No. That is the old signal. The ship was delivering a lamp, not a proposal.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "cam",
+      "shot": "marina"
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "A lamp can be romantic. It waits in the dark and asks for nothing.",
+      "emote": "whisper"
+    },
+    {
+      "do": "act",
+      "who": "marina",
+      "anim": "spin",
+      "hold": 1
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "I smell a bell. The bell is near. The bell is also extremely loud.",
+      "emote": "panicked"
+    },
+    {
+      "do": "act",
+      "who": "wick",
+      "anim": "wiggle",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "That is our bell. We have walked in a circle and annoyed ourselves.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "cam",
+      "shot": "marina"
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "Impossible. This is a new rock. It is the Rock of Knowing Better.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "ledger"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "It has our lunch stain on it. We are standing beside the lighthouse.",
+      "emote": "neutral"
+    },
+    {
+      "do": "act",
+      "who": "ledger",
+      "anim": "nod",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "fx",
+      "hold": 2.4
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "Look! The green ship is here. It has been waiting at the lighthouse.",
+      "emote": "shout"
+    },
+    {
+      "do": "cam",
+      "shot": "marina"
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "At the lighthouse? But my map says it is lost beyond emotional rocks.",
+      "emote": "panicked"
+    },
+    {
+      "do": "cam",
+      "shot": "ledger"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "The ship has sent a note. It says, quote, which way is the harbor?",
+      "emote": "sleepy"
+    },
+    {
+      "do": "act",
+      "who": "wick",
+      "anim": "bonk",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "wick"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "We cannot answer. My nose has run out of qualifications.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "cam",
+      "shot": "marina"
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "I know. We shall draw a new map with one rock: the Rock of Asking Directions.",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "The paper is six thumbs long. It is the captain's lunch order.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "marina",
+      "anim": "dance",
+      "hold": 1.1
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "Then the green ship is finally going somewhere. It is going to lunch.",
+      "emote": "neutral"
+    }
+  ]
+}

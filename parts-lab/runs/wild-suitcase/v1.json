@@ -1,0 +1,39 @@
+{
+  "prompt": "🦘🧳 Make a Mangosteen TV Parts Lab JSON recipe with a puppet/1 host. Cast Pogo the kangaroo in shades for Long Weekend. Pack a brown suitcase with two buckled straps, a dark handle and a round turquoise sticker. Display it on a crate with cloud scenery and flowers. Use a dusk sky, a palm on the left and a crate on the right.",
+  "recipe": {
+    "host": {
+      "version": "puppet/1",
+      "species": "kangaroo",
+      "name": "Pogo",
+      "wear": "shades"
+    },
+    "set": {
+      "sign": "Long Weekend",
+      "sky": "dusk",
+      "left": "palm",
+      "right": "crate",
+      "ground": "#9b6881",
+      "hills": "#5e4570",
+      "backdrop": "clouds",
+      "trim": "flowers",
+      "pedestal": "crate",
+      "signInk": "#fff1b4",
+      "signBack": "#31234c",
+      "signEdge": "#ff9266"
+    },
+    "prop": {
+      "name": "Suitcase",
+      "parts": [
+        {"id": "case", "color": "#88432f", "x": 0, "y": 200, "z": 0, "w": 588, "h": 400, "d": 230, "shape": "box"},
+        {"id": "strapL", "color": "#ffdc8e", "x": -168, "y": 200, "z": 0, "w": 49, "h": 400, "d": 242, "shape": "box"},
+        {"id": "buckleL", "color": "#ffbd36", "x": -168, "y": 218, "z": 127, "w": 77, "h": 64, "d": 22, "shape": "box"},
+        {"id": "postL", "color": "#292447", "x": -80, "y": 434, "z": 0, "w": 32, "h": 68, "d": 46, "shape": "box"},
+        {"id": "strapR", "color": "#ffdc8e", "x": 168, "y": 200, "z": 0, "w": 49, "h": 400, "d": 242, "shape": "box"},
+        {"id": "buckleR", "color": "#ffbd36", "x": 168, "y": 218, "z": 127, "w": 77, "h": 64, "d": 22, "shape": "box"},
+        {"id": "postR", "color": "#292447", "x": 80, "y": 434, "z": 0, "w": 32, "h": 68, "d": 46, "shape": "box"},
+        {"id": "grip", "color": "#292447", "x": 0, "y": 474, "z": 0, "w": 192, "h": 32, "d": 46, "shape": "box"},
+        {"id": "sticker", "color": "#45cfbe", "x": 12, "y": 139, "z": 119, "w": 124, "h": 124, "d": 14, "shape": "disc"}
+      ]
+    }
+  }
+}

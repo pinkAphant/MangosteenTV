@@ -1,0 +1,98 @@
+{
+  "format": "mangosteen-show/1",
+  "title": "ALLEY CATS",
+  "episode": "S1E2 The Fish License",
+  "seed": 133,
+  "channel": 49,
+  "set": "alley",
+  "cast": {
+    "pickles": {
+      "name": "Pickles",
+      "look": "cat",
+      "color": "#f28c38",
+      "voice": {
+        "voice": "EN_F1",
+        "style": {
+          "tired": 0.35,
+          "happy": 0.4
+        },
+        "pitch": -3,
+        "speed": 0.98,
+        "range": 0.9
+      }
+    },
+    "russet": {
+      "name": "Russet",
+      "look": "fox",
+      "color": "#e2572b",
+      "wear": [
+        "scarf",
+        "shades"
+      ],
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "soft": 0.5,
+          "happy": 0.4
+        },
+        "pitch": 0,
+        "speed": 1.01,
+        "range": 1.4
+      }
+    }
+  },
+  "cues": [
+    { "do": "title", "text": "ALLEY CATS", "sub": "S1E2  THE FISH LICENSE", "hold": 3 },
+    { "do": "cam", "shot": "wide" },
+    { "do": "say", "who": "russet", "text": "Keep walking, Pickles. The fish is not going to license itself.", "emote": "whisper" },
+    { "do": "say", "who": "pickles", "text": "There is no fish, Russet. We have never once had a fish.", "emote": "neutral" },
+    { "do": "act", "who": "russet", "anim": "bonk", "hold": 0.8 },
+    { "do": "cam", "shot": "russet" },
+    { "do": "say", "who": "russet", "text": "An invisible fish is a business expense. I know a guy.", "emote": "smug" },
+    { "do": "cam", "shot": "pickles" },
+    { "do": "say", "who": "pickles", "text": "I trust you the way I trust wet stairs, Russet. Slowly.", "emote": "gloomy" },
+    { "do": "cam", "shot": "wide" },
+    { "do": "say", "who": "russet", "text": "The permit says every aquatic asset must be declared tonight!", "emote": "panicked" },
+    { "do": "cam", "shot": "pickles" },
+    { "do": "say", "who": "pickles", "text": "Who wrote this permit? It smells faintly of herring, Russet.", "emote": "furious" },
+    { "do": "cam", "shot": "russet" },
+    { "do": "say", "who": "russet", "text": "A guy I know wrote it. Very official. He is also a wall.", "emote": "smug" },
+    { "do": "act", "who": "russet", "anim": "nod", "hold": 0.7 },
+    { "do": "cam", "shot": "pickles" },
+    { "do": "say", "who": "pickles", "text": "So the wall writes fish law now, and the wall cannot talk.", "emote": "sleepy" },
+    { "do": "cam", "shot": "russet" },
+    { "do": "say", "who": "russet", "text": "The fish is the idea of a fish, and the idea is swimming.", "emote": "giddy" },
+    { "do": "cam", "shot": "pickles" },
+    { "do": "say", "who": "pickles", "text": "Ideas are wet, Russet! This one will die in my paws!", "emote": "panicked" },
+    { "do": "act", "who": "pickles", "anim": "wiggle", "hold": 0.9 },
+    { "do": "cam", "shot": "russet" },
+    { "do": "say", "who": "russet", "text": "That is why we handle it with paperwork. Paper soaks it up.", "emote": "whisper" },
+    { "do": "cam", "shot": "wide" },
+    { "do": "say", "who": "pickles", "text": "So the paperwork is the fish now. The form became a pet.", "emote": "neutral" },
+    { "do": "cam", "shot": "russet" },
+    { "do": "say", "who": "russet", "text": "The form was always the thing. Welcome to the big city.", "emote": "smug" },
+    { "do": "act", "who": "russet", "anim": "spin", "hold": 0.9 },
+    { "do": "cam", "shot": "pickles" },
+    { "do": "say", "who": "pickles", "text": "How do I sign for a fish I cannot lift without a bucket?", "emote": "sleepy" },
+    { "do": "cam", "shot": "russet" },
+    { "do": "say", "who": "russet", "text": "You nap on the form. A sleep signature holds up in court.", "emote": "giddy" },
+    { "do": "cam", "shot": "pickles" },
+    { "do": "say", "who": "pickles", "text": "Napping is the one duty I am overqualified for. Move over.", "emote": "neutral" },
+    { "do": "act", "who": "pickles", "anim": "bonk", "hold": 0.8 },
+    { "do": "cam", "shot": "russet" },
+    { "do": "say", "who": "russet", "text": "Careful. Press your dreams into the small box marked gills.", "emote": "whisper" },
+    { "do": "cam", "shot": "pickles" },
+    { "do": "say", "who": "pickles", "text": "Done. I dreamed of nothing, which is exactly what a fish is.", "emote": "sleepy" },
+    { "do": "cam", "shot": "russet" },
+    { "do": "say", "who": "russet", "text": "The wall has reviewed your nap and is leaning yes, kid.", "emote": "smug" },
+    { "do": "act", "who": "russet", "anim": "nod", "hold": 0.8 },
+    { "do": "say", "who": "russet", "text": "License granted by silence! Nobody objected, so it is legal.", "emote": "giddy" },
+    { "do": "cam", "shot": "pickles" },
+    { "do": "say", "who": "pickles", "text": "Silence granted it. Silence can revoke it at any volume.", "emote": "gloomy" },
+    { "do": "cam", "shot": "russet" },
+    { "do": "say", "who": "russet", "text": "Next time, we take the fish to its new office. It is a roof.", "emote": "whisper" },
+    { "do": "cam", "shot": "pickles" },
+    { "do": "say", "who": "pickles", "text": "Good night, fish. Do not grow fins without filing first.", "emote": "sleepy" },
+    { "do": "act", "who": "pickles", "anim": "wave", "hold": 1.0 }
+  ]
+}

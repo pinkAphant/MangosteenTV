@@ -1,0 +1,141 @@
+{
+  "title": "THE TINY CRUMB",
+  "channel": 52,
+  "set": "bakery",
+  "cast": {
+    "nib": {
+      "name": "Nib",
+      "look": "goat",
+      "color": "#b9a27c",
+      "accent": "#f1e2c4",
+      "scale": 0.95,
+      "wear": [
+        "chefhat"
+      ],
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "happy": 0.5,
+          "loud": 0.3
+        },
+        "pitch": -2,
+        "speed": 1.01,
+        "range": 1.3
+      }
+    },
+    "fluff": {
+      "name": "Fluff",
+      "look": "sheep",
+      "color": "#f3ead8",
+      "accent": "#d9c7b0",
+      "scale": 1,
+      "wear": [
+        "scarf"
+      ],
+      "voice": {
+        "voice": "EN_F2",
+        "style": {
+          "tender": 0.6,
+          "happy": 0.3
+        },
+        "pitch": 3,
+        "speed": 1.02,
+        "range": 1.5
+      }
+    },
+    "daisy": {
+      "name": "Daisy",
+      "look": "cow",
+      "color": "#f1e7d2",
+      "accent": "#6f5646",
+      "scale": 1.2,
+      "wear": [
+        "bowtie"
+      ],
+      "voice": {
+        "voice": "EN_F1",
+        "style": {
+          "happy": 0.5,
+          "tender": 0.4
+        },
+        "pitch": -1,
+        "speed": 0.99,
+        "range": 1.1
+      }
+    }
+  },
+  "episodes": [
+    {
+      "episode": "S1E1 The Missing Crumb",
+      "logline": "Nib opens the bakery to find one crumb missing from the display, while Fluff is certain it has wandered off to seek a better life. Daisy takes the order for one crumb literally, and the resulting investigation puts the bakery's tiny ledger one page closer to a mysterious customer."
+    },
+    {
+      "episode": "S1E2 Bread With a Schedule",
+      "logline": "A customer asks for bread that is ready tomorrow, so Daisy delivers tomorrow's bread today and insists it is only resting. Fluff dreams of becoming a cloud, Nib tries to impose a baking timetable, and the ledger records the strange order under the name Tuesday."
+    },
+    {
+      "episode": "S1E3 The Customer Named Tuesday",
+      "logline": "The bakery receives a letter addressed to Tuesday, which Daisy assumes must be a person and Fluff assumes must be a very punctual loaf. Nib refuses to serve anyone without an order form, but the missing crumb returns just in time to reveal that Tuesday has been waiting outside all along."
+    },
+    {
+      "episode": "S1E4 The Great Flour Emergency",
+      "logline": "The flour runs out because Fluff used it to make a snowman and Daisy interpreted a request for extra flour as a demand for the entire sack. Nib declares a bakery emergency, the ledger finally identifies Tuesday as the crumb's owner, and one last absurd mistake turns the emergency into their most popular order."
+    },
+    {
+      "episode": "S1E5 The Crumb Gets a Job",
+      "logline": "Nib hires the missing crumb as bakery security, but Fluff trains it to guard the door by leaving the door unguarded. Daisy records the crumb's wages as one loaf per day, so the tiny ledger promotes it to assistant manager."
+    },
+    {
+      "episode": "S1E6 Bread With a Passport",
+      "logline": "A customer asks for a loaf that has traveled, and Daisy stamps a baguette with three imaginary countries. Fluff insists the baguette is homesick, while Nib demands a passport form before it can cross the counter."
+    },
+    {
+      "episode": "S1E7 The Leaky Ledger",
+      "logline": "The tiny ledger begins leaking ink, which Fluff diagnoses as the pages crying over unpaid bread. Nib seals the ledger in a pie, but Daisy interprets the repair order as a request to bake the entire account history."
+    },
+    {
+      "episode": "S1E8 Tuesday's Table",
+      "logline": "Tuesday sends a letter reserving a table, although the bakery has never had one. Fluff builds a table from bread, Daisy seats the letter, and Nib refuses to take its order until it fills out a form in a legible loaf."
+    },
+    {
+      "episode": "S1E9 The Crumb's Birthday",
+      "logline": "Fluff announces that the crumb is one year old, despite Nib's insistence that crumbs do not keep birthdays. Daisy takes the celebration literally and bakes a cake large enough to crush the bakery, while the ledger records the candle as a new employee."
+    },
+    {
+      "episode": "S1E10 The Bakery Is Moving",
+      "logline": "The bakery receives a notice that it must move one inch to the left, so Nib orders everyone to relocate with proper paperwork. Fluff tries to move the building by becoming a cloud, and Daisy carries the counter away one crumb at a time."
+    },
+    {
+      "episode": "S1E11 The Loaf That Wasn't There",
+      "logline": "A customer complains about a loaf that is missing, but the loaf is visibly sitting on the counter. Nib investigates the invisible loaf as fraud, Fluff calls it a ghost, and Daisy files a report about the bread's suspicious absence."
+    },
+    {
+      "episode": "S1E12 The Great Butter Dispute",
+      "logline": "Nib declares that butter belongs on bread, while Fluff insists it belongs on clouds and Daisy believes it belongs in the ledger. Their argument produces a butter sculpture of Tuesday, which the crumb immediately claims as its long-lost cousin."
+    },
+    {
+      "episode": "S1E13 The Customer With No Name",
+      "logline": "A customer arrives without a name, causing Nib to invent a form that requires one and Fluff to offer the customer a choice of clouds. Daisy puts the name Tuesday on the receipt anyway, and the crumb returns wearing a tiny hat to testify."
+    },
+    {
+      "episode": "S1E14 The Last Page",
+      "logline": "The tiny ledger reaches its final page just as Nib discovers that every customer has been ordering the same crumb. Fluff says the crumb is preparing to leave, Daisy bakes a farewell banquet, and Tuesday opens the ledger to reveal the bakery has been a customer all along."
+    },
+    {
+      "episode": "S1E15 The Crumb's Vacation",
+      "logline": "The crumb requests a day off, so Nib demands a holiday form while Fluff packs a tiny suitcase made of crust. Daisy covers security by guarding a photograph of the crumb, and the ledger logs the absence as the bakery's first paid loaf of nothing."
+    },
+    {
+      "episode": "S1E16 The Second Crumb",
+      "logline": "A second crumb appears on the display, and Nib suspects the original of hiring unauthorized staff. Fluff declares the two crumbs are clearly a married couple, and Daisy's attempt to file their paperwork merges the tiny ledger with the marriage registry."
+    },
+    {
+      "episode": "S1E17 The Form That Ate Bread",
+      "logline": "Nib invents one perfect form that can replace all other forms, but the form requires a bread sample, which requires a form. Fluff warns the paperwork is becoming self-aware, and Daisy's literal solution feeds the ledger its own pages, revealing Tuesday's handwriting inside."
+    },
+    {
+      "episode": "S1E18 The Bakery's Birthday",
+      "logline": "Fluff announces the bakery itself is turning one year old, though Nib insists the building predates calendars and possibly bread. Daisy bakes a cake shaped like the bakery, the crumbs all request the day off, and Tuesday finally buys the building by signing one last form in flour."
+    }
+  ]
+}

@@ -1,0 +1,316 @@
+{
+  "format": "mangosteen-show/1",
+  "title": "ALLEY CATS",
+  "episode": "S1E1 The Quiet Job",
+  "seed": 62,
+  "channel": 49,
+  "set": "alley",
+  "cast": {
+    "pickles": {
+      "name": "Pickles",
+      "look": "cat",
+      "color": "#f28c38",
+      "voice": {
+        "voice": "EN_F1",
+        "style": {
+          "tired": 0.35,
+          "happy": 0.4
+        },
+        "pitch": -3,
+        "speed": 0.98,
+        "range": 0.9
+      }
+    },
+    "russet": {
+      "name": "Russet",
+      "look": "fox",
+      "color": "#e2572b",
+      "wear": [
+        "scarf",
+        "shades"
+      ],
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "soft": 0.5,
+          "happy": 0.4
+        },
+        "pitch": 0,
+        "speed": 1.01,
+        "range": 1.4
+      }
+    }
+  },
+  "cues": [
+    {
+      "do": "title",
+      "text": "ALLEY CATS",
+      "sub": "S1E1  THE QUIET JOB",
+      "hold": 3
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "Keep walking. Act natural. Nobody can know about the job.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "Russet, I put the job on my calendar. It is a shared calendar.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "russet"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "Shared with who?",
+      "emote": "panicked"
+    },
+    {
+      "do": "cam",
+      "shot": "pickles"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "My dentist. Your mother. The bank.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "We are robbing the bank, Pickles.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "Yes, and they have a conflict at four. They asked about Friday.",
+      "emote": "neutral"
+    },
+    {
+      "do": "act",
+      "who": "russet",
+      "anim": "bonk",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "russet"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "You do not schedule a robbery with the bank!",
+      "emote": "furious"
+    },
+    {
+      "do": "cam",
+      "shot": "pickles"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "They were very nice about it. They are putting out a cheese plate.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "Fine. What kind of cheese?",
+      "emote": "whisper"
+    },
+    {
+      "do": "act",
+      "who": "pickles",
+      "anim": "shrug",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "Have we passed that dumpster before?",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "It is an alley. They only make the one dumpster.",
+      "emote": "smug"
+    },
+    {
+      "do": "fx",
+      "hold": 1.0
+    },
+    {
+      "do": "cam",
+      "shot": "pickles"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "We have been walking for an hour. The moon has not moved.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "cam",
+      "shot": "russet"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "That is a professional moon. Do not look at it.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "What do we even do with a million dollars?",
+      "emote": "sleepy"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "I will buy a door! A real one! With an inside!",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "russet",
+      "anim": "hop",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "pickles"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "I would push it off a table. Slowly. While it watched.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "The whole million?",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "One dollar at a time, Russet. I am not an animal.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "russet",
+      "anim": "nod",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "russet"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "Hold on. If the bank knows we are coming, is it still a robbery?",
+      "emote": "whisper"
+    },
+    {
+      "do": "cam",
+      "shot": "pickles"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "I asked. They said technically it is a withdrawal.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "I am a criminal! I will not be given my own money!",
+      "emote": "furious"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "You have eleven dollars, Russet. They wanted you to know that.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "act",
+      "who": "russet",
+      "anim": "bonk",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "russet"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "Does it at least come in a bag?",
+      "emote": "gloomy"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "I told them you would want the bag.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "pickles",
+      "anim": "wave",
+      "hold": 1.1
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "Best heist ever. Which way is the bank?",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "No idea. I have been following you.",
+      "emote": "whisper"
+    }
+  ]
+}

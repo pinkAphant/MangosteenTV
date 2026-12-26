@@ -1,0 +1,118 @@
+{
+  "format": "mangosteen-show/1",
+  "title": "BREAD WEATHER",
+  "episode": "S1E1 A Low Pressure Sandwich",
+  "seed": 2371,
+  "channel": 71,
+  "set": "rooftop",
+  "cast": {
+    "echo": {
+      "name": "ECHO",
+      "look": "bat",
+      "color": "#4e3c72",
+      "scale": 0.88,
+      "voice": {
+        "voice": "EN_F2",
+        "style": {
+          "soft": 0.6,
+          "excited": 0.4
+        },
+        "pitch": 4,
+        "speed": 1.02,
+        "range": 1.45
+      }
+    },
+    "crumb": {
+      "name": "CRUMB",
+      "look": "pigeon",
+      "color": "#8896ab",
+      "scale": 0.9,
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "tired": 0.4,
+          "excited": 0.4
+        },
+        "pitch": 3,
+        "speed": 1.03,
+        "range": 1.3
+      },
+      "wear": [
+        "bowtie"
+      ]
+    },
+    "pickles": {
+      "name": "PICKLES",
+      "look": "cat",
+      "color": "#f28c38",
+      "voice": {
+        "voice": "EN_F1",
+        "style": {
+          "tired": 0.35,
+          "happy": 0.4
+        },
+        "pitch": -3,
+        "speed": 0.98,
+        "range": 0.9
+      }
+    }
+  },
+  "cues": [
+    {"do":"title","text":"BREAD WEATHER","sub":"S1E1  A LOW PRESSURE SANDWICH","hold":2.6},
+    {"do":"cam","shot":"wide"},
+    {"do":"say","who":"crumb","text":"Good evening. A warm front is moving in from the bakery.","emote":"neutral"},
+    {"do":"cam","shot":"pickles"},
+    {"do":"say","who":"pickles","text":"How warm?","emote":"sleepy"},
+    {"do":"cam","shot":"crumb"},
+    {"do":"say","who":"crumb","text":"Butter is sliding uphill.","emote":"excited"},
+    {"do":"cam","shot":"wide"},
+    {"do":"say","who":"echo","text":"I'm hearing a low rumble over the water tower.","emote":"whisper"},
+    {"do":"act","who":"echo","anim":"nod","hold":0.6},
+    {"do":"cam","shot":"crumb"},
+    {"do":"say","who":"crumb","text":"That's my stomach. We use it for thunder on quiet nights.","emote":"neutral"},
+    {"do":"cam","shot":"pickles"},
+    {"do":"say","who":"pickles","text":"Crumb. The city wants to know if it's safe to hang out the washing.","emote":"neutral"},
+    {"do":"cam","shot":"crumb"},
+    {"do":"say","who":"crumb","text":"Absolutely. Light crumbs until midnight. Then clear skies.","emote":"smug"},
+    {"do":"cam","shot":"wide"},
+    {"do":"fx","hold":0.9},
+    {"do":"act","who":"pickles","anim":"hop","hold":0.7},
+    {"do":"say","who":"pickles","text":"A bagel just went through my pillowcase!","emote":"furious"},
+    {"do":"cam","shot":"echo"},
+    {"do":"say","who":"echo","text":"There's a whole flock of them. They're flying in a ring.","emote":"panicked"},
+    {"do":"cam","shot":"crumb"},
+    {"do":"say","who":"crumb","text":"That's one bagel, Echo. You're hearing it go around.","emote":"whisper"},
+    {"do":"cam","shot":"wide"},
+    {"do":"act","who":"echo","anim":"spin","hold":1},
+    {"do":"say","who":"echo","text":"Oh! He's looking for somewhere to land.","emote":"excited"},
+    {"do":"cam","shot":"pickles"},
+    {"do":"say","who":"pickles","text":"Put the little red light on!","emote":"shout"},
+    {"do":"cam","shot":"crumb"},
+    {"do":"say","who":"crumb","text":"We ate the little red light.","emote":"gloomy"},
+    {"do":"cam","shot":"pickles"},
+    {"do":"face","who":"pickles","emote":"furious","hold":0.7},
+    {"do":"cam","shot":"crumb"},
+    {"do":"say","who":"crumb","text":"It was a cherry tomato. We all agreed it was getting soft.","emote":"neutral"},
+    {"do":"cam","shot":"echo"},
+    {"do":"say","who":"echo","text":"I can talk him down. Give me the microphone.","emote":"whisper"},
+    {"do":"cam","shot":"wide"},
+    {"do":"act","who":"crumb","anim":"wave","hold":0.6},
+    {"do":"cam","shot":"echo"},
+    {"do":"say","who":"echo","text":"Bagel One, lower your sesame seeds. Aim for the square of butter.","emote":"neutral"},
+    {"do":"cam","shot":"wide"},
+    {"do":"fx","hold":0.8},
+    {"do":"face","who":"crumb","emote":"panicked","hold":0.8},
+    {"do":"say","who":"pickles","text":"Did he make it?","emote":"whisper"},
+    {"do":"cam","shot":"crumb"},
+    {"do":"say","who":"crumb","text":"Right around my neck.","emote":"gloomy"},
+    {"do":"cam","shot":"pickles"},
+    {"do":"say","who":"pickles","text":"Oh, that's a lovely collar.","emote":"giddy"},
+    {"do":"cam","shot":"wide"},
+    {"do":"say","who":"echo","text":"Crumb? There's another sound.","emote":"panicked"},
+    {"do":"say","who":"crumb","text":"Please be a croissant.","emote":"whisper"},
+    {"do":"cam","shot":"echo"},
+    {"do":"say","who":"echo","text":"It's the washing. Your pillowcase is coming back.","emote":"neutral"},
+    {"do":"cam","shot":"crumb"},
+    {"do":"say","who":"crumb","text":"Everybody inside! It's full of forks!","emote":"shout"}
+  ]
+}

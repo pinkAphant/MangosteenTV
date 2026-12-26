@@ -1,0 +1,43 @@
+{
+  "prompt": "🐻‍❄️🧸 Make a Mangosteen TV Parts Lab JSON recipe with a puppet/1 host. Cast Floe the polar bear in a scarf for Cub Club. Make a seated chocolate teddy with cream feet, bib and muzzle. Display it on a crate with mountain scenery and stones. Use a night sky, a pine on the left and a lamp on the right.",
+  "recipe": {
+    "host": {
+      "version": "puppet/1",
+      "species": "polarbear",
+      "name": "Floe",
+      "wear": "scarf"
+    },
+    "set": {
+      "sign": "Cub Club",
+      "sky": "night",
+      "left": "pine",
+      "right": "lamp",
+      "ground": "#51628c",
+      "hills": "#363666",
+      "backdrop": "mountains",
+      "trim": "stones",
+      "pedestal": "crate",
+      "signInk": "#fff1b4",
+      "signBack": "#31234c",
+      "signEdge": "#6eddd5"
+    },
+    "prop": {
+      "name": "Teddy",
+      "parts": [
+        {"id": "belly", "color": "#88432f", "x": 0, "y": 207, "z": 0, "w": 322, "h": 322, "d": 210, "shape": "disc"},
+        {"id": "bib", "color": "#ffdc8e", "x": 0, "y": 207, "z": 108, "w": 226, "h": 226, "d": 18, "shape": "disc"},
+        {"id": "head", "color": "#88432f", "x": 0, "y": 421, "z": 0, "w": 329, "h": 329, "d": 226, "shape": "disc"},
+        {"id": "muzzle", "color": "#ffdc8e", "x": 0, "y": 378, "z": 120, "w": 126, "h": 126, "d": 20, "shape": "disc"},
+        {"id": "nose", "color": "#292447", "x": 0, "y": 395, "z": 135, "w": 44, "h": 44, "d": 16, "shape": "disc"},
+        {"id": "earL", "color": "#88432f", "x": -139, "y": 535, "z": 0, "w": 126, "h": 126, "d": 122, "shape": "disc"},
+        {"id": "eyeL", "color": "#292447", "x": -68, "y": 454, "z": 117, "w": 34, "h": 34, "d": 16, "shape": "disc"},
+        {"id": "armL", "color": "#88432f", "x": -154, "y": 254, "z": 0, "w": 138, "h": 138, "d": 136, "shape": "disc"},
+        {"id": "pawL", "color": "#ffdc8e", "x": -114, "y": 78, "z": 68, "w": 156, "h": 156, "d": 156, "shape": "disc"},
+        {"id": "earR", "color": "#88432f", "x": 139, "y": 535, "z": 0, "w": 126, "h": 126, "d": 122, "shape": "disc"},
+        {"id": "eyeR", "color": "#292447", "x": 68, "y": 454, "z": 117, "w": 34, "h": 34, "d": 16, "shape": "disc"},
+        {"id": "armR", "color": "#88432f", "x": 154, "y": 254, "z": 0, "w": 138, "h": 138, "d": 136, "shape": "disc"},
+        {"id": "pawR", "color": "#ffdc8e", "x": 114, "y": 78, "z": 68, "w": 156, "h": 156, "d": 156, "shape": "disc"}
+      ]
+    }
+  }
+}

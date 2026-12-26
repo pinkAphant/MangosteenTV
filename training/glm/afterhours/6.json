@@ -1,0 +1,110 @@
+{
+  "theme": "after-hours repair shops for impossible musical instruments",
+  "cast": [
+    "52",
+    "53",
+    "54",
+    "55",
+    "56",
+    "57",
+    "0",
+    "1"
+  ],
+  "request": {
+    "model": "accounts/fireworks/models/glm-5p3-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Pitch eight different original MangosteenTV puppet shows on this theme: after-hours repair shops for impossible musical instruments. One per species in order: 52, 53, 54, 55, 56, 57, 0, 1. title is the TV sign (ASCII letters and spaces only, max 16 characters). host is a short name. Write a one sentence premise with real stakes, a machine description (a surprising physical tabletop prop with silhouette, parts, colors, buildable out of boxes and cylinders), coldOpen (one brutally funny spoken line in character), reveal (a silent visual punchline that changes what we just saw). Make it deranged, oddly specific, tactile, affectionate. No existing IP, no puns as substitutes for jokes. Each field under 28 words."
+      }
+    ],
+    "temperature": 0.94,
+    "max_tokens": 6000,
+    "reasoning_effort": "low",
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "pitches",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "shows": {
+              "type": "array",
+              "minItems": 8,
+              "maxItems": 8,
+              "items": {
+                "type": "object",
+                "properties": {
+                  "title": {
+                    "type": "string"
+                  },
+                  "host": {
+                    "type": "string"
+                  },
+                  "premise": {
+                    "type": "string"
+                  },
+                  "machine": {
+                    "type": "string"
+                  },
+                  "coldOpen": {
+                    "type": "string"
+                  },
+                  "reveal": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "title",
+                  "host",
+                  "premise",
+                  "machine",
+                  "coldOpen",
+                  "reveal"
+                ],
+                "additionalProperties": false
+              }
+            }
+          },
+          "required": [
+            "shows"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  },
+  "response": {
+    "id": "chatcmpl-8fbe251f",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "content": "{ \"shows\": [ { \"title\": \"THE LAST REED\", \"host\": \"Bramble\", \"premise\": \"If Bramble can't reed-replace a clarinet that only plays whale grief before the tide comes in, the harbor pilot loses her license forever.\", \"machine\": \"A shoebox lighthouse with a drinking-straw reed forest on the roof; cylinders of teal felt slide out as 'tide drawers,' casting moving wave shadows across a brass comb.\", \"coldOpen\": \"Do NOT sneeze near the grief clarinet. Last intern sneezed. We lost Nantucket.\", \"reveal\": \"The whale-grief notes were the tide all along; the drawers have been empty since minute one.\" }, { \"title\": \"OPEN ALL SORES\", \"host\": \"Widgin\", \"premise\": \"Widgin must restring a violin strung with her own molted feathers by sunrise, or the orchestra's standing ovation\u2014already in escrow\u2014expires.\", \"machine\": \"A cardboard apothecary cabinet opening like a ribcage; red velvet drawers hold quill-spools, and a plexiglass 'chest window' silhouettes a tiny beating tuning fork.\", \"coldOpen\": \"You broke a G string? Kid, I grew mine. Yours is in the sprout tray. Say goodbye.\", \"reveal\": \"The escrow ovation is three pigeons holding tiny scorecards; they've been voting 'present' since 1987.\" }, { \"title\": \"GEARS FOR THE SHY\", \"host\": \"Moistened Hal\", \"premise\": \"Hal must rebuild a hurdy-gurdy so quiet only the player's doubts can hear it, before the doubts unionize and walk out at noon.\", \"machine\": \"A butter-box crank organ wearing a knitted balaclava; its crank is a rolling pin wrapped in velvet, and felt gears peek through buttonhole 'eyelids' that blink when played.\", \"coldOpen\": \"Sign says CLOSED. Doubt says OPEN. I trust the doubt. Come in quietly, it's molting season.\", \"reveal\": \"The doubts are the cranked felt gears; the balaclava was muffling them, not the music.\" }, { \"title\": \"TUNE THE UNBORN\", \"host\": \"Cinder Nell\", \"premise\": \"Nell has one night to tune a theremin for a ghost who hasn't been born yet, or the ghost's future mother never buys it at the flea market.\", \"machine\": \"A cylinder incubator of warm amber plexiglass with two antennae like coat-hanger whiskers; inside, a foam egg on a needle swings toward whichever hand you wave, projecting a shadow 'due date' dial.\", \"coldOpen\": \"I don't tune instruments. I tune arrivals. And you, sir, are three decades early. Sit down.\", \"reveal\": \"The egg's shadow dial was pointing at Nell the whole time; she IS the flea market.\" }, { \"title\": \"DRUMS OF THE DROWNING\", \"host\": \"Anselm Nine\", \"premise\": \"Anselm must rehead a drum that fills with water when lied to, tonight, while its owner waits in the shop admitting increasingly large things.\", \"machine\": \"A fish-tank drum: a glass cylinder on a biscuit-tin stand, waterline marked in brass beads; a silhouette of a tiny diver inside rises with each fib, hand-painted wave felt around the rim.\", \"coldOpen\": \"Level's at your chin, friend. Let's try 'I'm fine' again and watch you drown honestly.\", \"reveal\": \"The diver silhouette is the owner's reflection painted on the glass from the other side.\" }, { \"title\": \"THE HUM FACTORY\", \"host\": \"Grist\", \"premise\": \"Grist must fix a refrigerator-sized mouth harp that hums the building's memories before the landlord, who cannot remember why he's angry, evicts everyone anyway.\", \"machine\": \"A fridge box lying on its side, door as a giant twanging tongue of ruler-strip steel; paint-can 'memory jars' plug into drilled sockets, each glowing a different dusty color when the jaw hums.\", \"coldOpen\": \"Don't touch the tongue. The tongue remembers hands. Especially yours. Especially Tuesdays.\", \"reveal\": \"The landlord's anger is a missing jar, humming empty on the top shelf, labeled with Grist's name.\" }, { \"title\": \"ZERO LEFT TO TUNE\", \"host\": \"Petunia Vex\", \"premise\": \"Petunia services an instrument that plays silence, and if her repair makes it play even one note, the silence-collectors' guild claims her shop as inventory.\", \"machine\": \"A black velvet-lined cigar box with no strings, keys, or hole\u2014just a felt 'quiet gauge' needle and eight numbered felt plugs on wire levers, each a different shade of nearly-black.\", \"coldOpen\": \"It's out of tune. Can't you hear it? Exactly. Disgusting. Hand me the nothing wrench.\", \"reveal\": \"The needle's been pinned at 'perfect' since the cold open; the wrench she keeps requesting doesn't exist.\" }, { \"title\": \"ONE NIGHT ONE BELL\", \"host\": \"Old Thrum\", \"premise\": \"Thrum must repad a bagpipe that only breathes on behalf of its owner, who has forgotten how, before the owner's baby wakes up and asks a question.\", \"machine\": \"A hot-water-bottle bagpipe wearing a quilted waistcoat; its drones are paper-towel tubes in peeling green, and a diaphragm of stretched balloon inside a porthole lid visibly breathes, fogging a tiny glass window.\", \"coldOpen\": \"The pipe breathes for you, I breathe for the pipe, and the baby breathes for us all. Bank closes at dawn.\", \"reveal\": \"The baby has been awake the whole time, asleep in the waistcoat's pocket, breathing in sync with the porthole.\" } ] }",
+          "role": "assistant"
+        },
+        "finish_reason": "stop",
+        "logprobs": null,
+        "raw_output": null
+      }
+    ],
+    "created": 1798070564,
+    "model": "accounts/fireworks/models/glm-5p3-flash",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "object": "chat.completion",
+    "usage": {
+      "prompt_tokens": 178,
+      "completion_tokens": 1322,
+      "total_tokens": 1500,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "reasoning_tokens": 31,
+        "rejected_prediction_tokens": null
+      }
+    }
+  }
+}

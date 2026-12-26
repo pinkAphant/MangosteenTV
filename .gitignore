@@ -1,0 +1,22 @@
+node_modules
+dist
+.DS_Store
+models/
+.cloudflare
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
+.env*
+!.env.example
+
+# Agent run logs
+.zwork/
+
+# TypeScript incremental build cache
+*.tsbuildinfo
+
+# Local training environment, private exports and adapters
+.venv/
+.training/

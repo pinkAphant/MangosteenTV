@@ -1,0 +1,60 @@
+{
+  "format": "mangosteen-show/1",
+  "title": "NIGHT SHIFT",
+  "episode": "A short alley hello",
+  "seed": 72,
+  "channel": 62,
+  "set": "alley",
+  "cast": {
+    "bandit": {
+      "name": "Bandit",
+      "look": "raccoon",
+      "color": "#8b8f99",
+      "accent": "#f2efe8",
+      "wear": ["shades"],
+      "voice": { "voice": "EN_M1", "style": { "tired": 0.35, "soft": 0.3 }, "pitch": -2, "speed": 0.99, "range": 1.1 }
+    },
+    "prickle": {
+      "name": "Prickle",
+      "look": "hedgehog",
+      "color": "#c4a07a",
+      "accent": "#f0dcc4",
+      "scale": 0.88,
+      "voice": { "voice": "EN_M1", "style": { "soft": 0.5, "sad": 0.3 }, "pitch": 1, "speed": 0.98, "range": 0.9 }
+    },
+    "slip": {
+      "name": "Slip",
+      "look": "seal",
+      "color": "#7f93a8",
+      "accent": "#eef3f7",
+      "voice": { "voice": "EN_F1", "style": { "happy": 0.5, "tender": 0.4 }, "pitch": -1, "speed": 1, "range": 1.2 }
+    },
+    "otis": {
+      "name": "Otis",
+      "look": "otter",
+      "color": "#8a5a3a",
+      "accent": "#f0d2a8",
+      "wear": ["scarf"],
+      "voice": { "voice": "EN_M1", "style": { "excited": 0.5, "happy": 0.4 }, "pitch": 0, "speed": 1.02, "range": 1.4 }
+    }
+  },
+  "cues": [
+    { "do": "title", "text": "NIGHT SHIFT", "sub": "A SHORT ALLEY HELLO", "hold": 2.4 },
+    { "do": "cam", "shot": "wide" },
+    { "do": "say", "who": "bandit", "text": "Night shift is open, and the moon still owes me rent.", "emote": "smug" },
+    { "do": "act", "who": "bandit", "anim": "shrug", "hold": 0.8 },
+    { "do": "say", "who": "prickle", "text": "I brought my spines in case the rent gets loud.", "emote": "whisper" },
+    { "do": "cam", "shot": "slip" },
+    { "do": "say", "who": "slip", "text": "I cannot climb the dumpster, so I applaud the dumpster.", "emote": "giddy" },
+    { "do": "act", "who": "slip", "anim": "wave", "hold": 0.8 },
+    { "do": "say", "who": "otis", "text": "I slid here on purpose, and the alley slid back.", "emote": "shout" },
+    { "do": "act", "who": "otis", "anim": "spin", "hold": 0.9 },
+    { "do": "cam", "shot": "wide" },
+    { "do": "say", "who": "bandit", "text": "Then the dumpster is management, and we are the night.", "emote": "sleepy" },
+    { "do": "act", "who": "prickle", "anim": "nod", "hold": 0.7 },
+    { "do": "say", "who": "prickle", "text": "I will nap beside management and call it security.", "emote": "neutral" },
+    { "do": "say", "who": "slip", "text": "Please clap softly, the moon is trying to hide.", "emote": "whisper" },
+    { "do": "act", "who": "otis", "anim": "wave", "hold": 0.8 },
+    { "do": "say", "who": "otis", "text": "Night shift adjourned, and nobody paid the moon.", "emote": "smug" }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "format": "mangosteen-show/1",
+  "title": "TIDE CLUB",
+  "episode": "S1E1 The Shell Wants A Mic",
+  "seed": 84,
+  "channel": 67,
+  "set": "pond",
+  "cast": {
+    "shelly": {
+      "name": "Shelly",
+      "look": "turtle",
+      "color": "#5aaa4a",
+      "accent": "#d4e88a",
+      "voice": { "voice": "EN_M1", "style": { "tired": 0.4, "tender": 0.3 }, "pitch": -3, "speed": 0.98, "range": 0.7 }
+    },
+    "rio": {
+      "name": "Rio",
+      "look": "parrot",
+      "color": "#3cb86a",
+      "accent": "#ffe14d",
+      "wear": ["partyhat"],
+      "voice": { "voice": "EN_M1", "style": { "loud": 0.5, "excited": 0.4 }, "pitch": 3, "speed": 1.03, "range": 1.5 }
+    },
+    "slip": {
+      "name": "Slip",
+      "look": "seal",
+      "color": "#7f93a8",
+      "accent": "#eef3f7",
+      "voice": { "voice": "EN_F1", "style": { "happy": 0.5, "tender": 0.4 }, "pitch": -1, "speed": 1, "range": 1.2 }
+    }
+  },
+  "cues": [
+    { "do": "title", "text": "TIDE CLUB", "sub": "S1E1  THE SHELL WANTS A MIC", "hold": 3 },
+    { "do": "cam", "shot": "wide" },
+    { "do": "say", "who": "rio", "text": "Welcome to Tide Club! The pond has a talent show!", "emote": "shout" },
+    { "do": "act", "who": "rio", "anim": "wave", "hold": 0.9 },
+    { "do": "cam", "shot": "shelly" },
+    { "do": "say", "who": "shelly", "text": "I brought my house. My house would like to sing.", "emote": "sleepy" },
+    { "do": "say", "who": "slip", "text": "Houses cannot sing. Houses can only be damp.", "emote": "smug" },
+    { "do": "cam", "shot": "rio" },
+    { "do": "say", "who": "rio", "text": "Damp is a genre! I invented it on a Tuesday!", "emote": "giddy" },
+    { "do": "act", "who": "rio", "anim": "dance", "hold": 1 },
+    { "do": "cam", "shot": "wide" },
+    { "do": "say", "who": "shelly", "text": "Then I will hum very slowly and call it a ballad.", "emote": "whisper" },
+    { "do": "say", "who": "slip", "text": "I clapped, and the clap slipped into the water, sorry.", "emote": "panicked" },
+    { "do": "act", "who": "slip", "anim": "wiggle", "hold": 0.8 },
+    { "do": "cam", "shot": "rio" },
+    { "do": "say", "who": "rio", "text": "A lost clap is still applause if the lily pad heard it.", "emote": "smug" },
+    { "do": "say", "who": "shelly", "text": "The lily pad is my manager. It takes ten percent of naps.", "emote": "neutral" },
+    { "do": "cam", "shot": "slip" },
+    { "do": "say", "who": "slip", "text": "I will pay the nap tax in bubbles. Bubbles are shiny money.", "emote": "giddy" },
+    { "do": "cam", "shot": "wide" },
+    { "do": "say", "who": "rio", "text": "Tide Club is closed. Please return your borrowed puddles.", "emote": "shout" },
+    { "do": "act", "who": "shelly", "anim": "nod", "hold": 0.8 },
+    { "do": "say", "who": "shelly", "text": "Tune in next time, when the shell asks for an encore.", "emote": "sleepy" }
+  ]
+}

@@ -1,0 +1,1418 @@
+[
+  {
+    "kind": "aisle",
+    "specs": {
+      "starter-pad": {
+        "variant": 2,
+        "yaw": 0
+      },
+      "canoe": {
+        "variant": 1,
+        "yaw": 90
+      },
+      "cash-register": {
+        "variant": 0,
+        "yaw": 90
+      },
+      "jumbotron": {
+        "variant": 0,
+        "yaw": 270
+      },
+      "kayak": {
+        "variant": 1,
+        "yaw": 0
+      }
+    },
+    "scene": {
+      "width": 48,
+      "depth": 34,
+      "aisle": {
+        "axis": "X",
+        "center": -3,
+        "width": 4
+      },
+      "move": "starter-pad",
+      "axis": "X",
+      "rows": [
+        [
+          "starter-pad",
+          -3,
+          13.5,
+          3.36,
+          3.36
+        ],
+        [
+          "canoe",
+          17.5,
+          6,
+          4.61,
+          1.68
+        ],
+        [
+          "cash-register",
+          12.5,
+          -11,
+          0.43,
+          0.35
+        ],
+        [
+          "jumbotron",
+          4.5,
+          4.5,
+          2.31,
+          10.87
+        ],
+        [
+          "kayak",
+          15,
+          -9,
+          2.37,
+          4.22
+        ]
+      ]
+    },
+    "messages": [
+      {
+        "role": "user",
+        "content": "Repair this Kolmo site plan. All units meters. Each row is [asset,centerX,centerZ,widthX,depthZ]. Sizes already include rotation. Only the named asset may move, along the named axis only, in 0.5 m increments. All footprints must stay inside the site and completely outside the full-length aisle. Each pair must have at least 0.5 m edge clearance along X OR Z. Touching a site or aisle boundary is allowed. Use the closest legal position, choosing the smaller coordinate on ties. If already legal leave unchanged. Return only JSON {\"rows\":[...]} with all rows in original order and all other values identical.\n{\"width\":48,\"depth\":34,\"aisle\":{\"axis\":\"X\",\"center\":-3,\"width\":4},\"move\":\"starter-pad\",\"axis\":\"X\",\"rows\":[[\"starter-pad\",-3,13.5,3.36,3.36],[\"canoe\",17.5,6,4.61,1.68],[\"cash-register\",12.5,-11,0.43,0.35],[\"jumbotron\",4.5,4.5,2.31,10.87],[\"kayak\",15,-9,2.37,4.22]]}"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"rows\":[[\"starter-pad\",-7,13.5,3.36,3.36],[\"canoe\",17.5,6,4.61,1.68],[\"cash-register\",12.5,-11,0.43,0.35],[\"jumbotron\",4.5,4.5,2.31,10.87],[\"kayak\",15,-9,2.37,4.22]]}"
+      }
+    ]
+  },
+  {
+    "kind": "clearance",
+    "specs": {
+      "fishing": {
+        "variant": 1,
+        "yaw": 0
+      },
+      "surfboard": {
+        "variant": 0,
+        "yaw": 180
+      },
+      "arcade-cabinet": {
+        "variant": 0,
+        "yaw": 180
+      },
+      "jumbotron": {
+        "variant": 1,
+        "yaw": 0
+      },
+      "hex-lodge": {
+        "variant": 2,
+        "yaw": 270
+      },
+      "sailboat": {
+        "variant": 0,
+        "yaw": 270
+      }
+    },
+    "scene": {
+      "width": 36,
+      "depth": 34,
+      "aisle": {
+        "axis": "X",
+        "center": 2,
+        "width": 4.5
+      },
+      "move": "fishing",
+      "axis": "X",
+      "rows": [
+        [
+          "surfboard",
+          -8.5,
+          -1,
+          0.57,
+          1.88
+        ],
+        [
+          "arcade-cabinet",
+          -12.5,
+          2.5,
+          0.61,
+          0.83
+        ],
+        [
+          "fishing",
+          11,
+          -5.5,
+          2.08,
+          5.71
+        ],
+        [
+          "jumbotron",
+          10.5,
+          -5.5,
+          12.11,
+          2.31
+        ],
+        [
+          "hex-lodge",
+          10.5,
+          13.5,
+          9.35,
+          6.79
+        ],
+        [
+          "sailboat",
+          14.5,
+          5.5,
+          6.14,
+          2.51
+        ]
+      ]
+    },
+    "messages": [
+      {
+        "role": "user",
+        "content": "Repair this Kolmo site plan. All units meters. Each row is [asset,centerX,centerZ,widthX,depthZ]. Sizes already include rotation. Only the named asset may move, along the named axis only, in 0.5 m increments. All footprints must stay inside the site and completely outside the full-length aisle. Each pair must have at least 0.5 m edge clearance along X OR Z. Touching a site or aisle boundary is allowed. Use the closest legal position, choosing the smaller coordinate on ties. If already legal leave unchanged. Return only JSON {\"rows\":[...]} with all rows in original order and all other values identical.\n{\"width\":36,\"depth\":34,\"aisle\":{\"axis\":\"X\",\"center\":2,\"width\":4.5},\"move\":\"fishing\",\"axis\":\"X\",\"rows\":[[\"surfboard\",-8.5,-1,0.57,1.88],[\"arcade-cabinet\",-12.5,2.5,0.61,0.83],[\"fishing\",11,-5.5,2.08,5.71],[\"jumbotron\",10.5,-5.5,12.11,2.31],[\"hex-lodge\",10.5,13.5,9.35,6.79],[\"sailboat\",14.5,5.5,6.14,2.51]]}"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"rows\":[[\"surfboard\",-8.5,-1,0.57,1.88],[\"arcade-cabinet\",-12.5,2.5,0.61,0.83],[\"fishing\",-1.5,-5.5,2.08,5.71],[\"jumbotron\",10.5,-5.5,12.11,2.31],[\"hex-lodge\",10.5,13.5,9.35,6.79],[\"sailboat\",14.5,5.5,6.14,2.51]]}"
+      }
+    ]
+  },
+  {
+    "kind": "boundary",
+    "specs": {
+      "fuel-totem": {
+        "variant": 2,
+        "yaw": 90
+      },
+      "diner-loft": {
+        "variant": 2,
+        "yaw": 180
+      },
+      "canoe": {
+        "variant": 1,
+        "yaw": 180
+      },
+      "arcade-cabinet": {
+        "variant": 0,
+        "yaw": 180
+      },
+      "cash-register": {
+        "variant": 2,
+        "yaw": 90
+      }
+    },
+    "scene": {
+      "width": 48,
+      "depth": 36,
+      "aisle": {
+        "axis": "X",
+        "center": -2,
+        "width": 4
+      },
+      "move": "fuel-totem",
+      "axis": "X",
+      "rows": [
+        [
+          "diner-loft",
+          14,
+          -3,
+          9.71,
+          10.13
+        ],
+        [
+          "canoe",
+          -12.5,
+          0,
+          1.68,
+          4.61
+        ],
+        [
+          "arcade-cabinet",
+          19,
+          -15.5,
+          0.61,
+          0.83
+        ],
+        [
+          "fuel-totem",
+          25,
+          8.5,
+          0.7,
+          1.99
+        ],
+        [
+          "cash-register",
+          -15,
+          -15,
+          0.43,
+          0.45
+        ]
+      ]
+    },
+    "messages": [
+      {
+        "role": "user",
+        "content": "Repair this Kolmo site plan. All units meters. Each row is [asset,centerX,centerZ,widthX,depthZ]. Sizes already include rotation. Only the named asset may move, along the named axis only, in 0.5 m increments. All footprints must stay inside the site and completely outside the full-length aisle. Each pair must have at least 0.5 m edge clearance along X OR Z. Touching a site or aisle boundary is allowed. Use the closest legal position, choosing the smaller coordinate on ties. If already legal leave unchanged. Return only JSON {\"rows\":[...]} with all rows in original order and all other values identical.\n{\"width\":48,\"depth\":36,\"aisle\":{\"axis\":\"X\",\"center\":-2,\"width\":4},\"move\":\"fuel-totem\",\"axis\":\"X\",\"rows\":[[\"diner-loft\",14,-3,9.71,10.13],[\"canoe\",-12.5,0,1.68,4.61],[\"arcade-cabinet\",19,-15.5,0.61,0.83],[\"fuel-totem\",25,8.5,0.7,1.99],[\"cash-register\",-15,-15,0.43,0.45]]}"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"rows\":[[\"diner-loft\",14,-3,9.71,10.13],[\"canoe\",-12.5,0,1.68,4.61],[\"arcade-cabinet\",19,-15.5,0.61,0.83],[\"fuel-totem\",23.5,8.5,0.7,1.99],[\"cash-register\",-15,-15,0.43,0.45]]}"
+      }
+    ]
+  },
+  {
+    "kind": "unchanged",
+    "specs": {
+      "flat-monitor": {
+        "variant": 0,
+        "yaw": 270
+      },
+      "cash-register": {
+        "variant": 1,
+        "yaw": 0
+      },
+      "kayak": {
+        "variant": 1,
+        "yaw": 90
+      },
+      "sailboat": {
+        "variant": 2,
+        "yaw": 0
+      },
+      "hex-lodge": {
+        "variant": 1,
+        "yaw": 270
+      },
+      "arcade-cabinet": {
+        "variant": 2,
+        "yaw": 0
+      }
+    },
+    "scene": {
+      "width": 50,
+      "depth": 32,
+      "aisle": {
+        "axis": "X",
+        "center": 1,
+        "width": 4
+      },
+      "move": "flat-monitor",
+      "axis": "X",
+      "rows": [
+        [
+          "flat-monitor",
+          11,
+          -15,
+          0.18,
+          0.55
+        ],
+        [
+          "cash-register",
+          15.5,
+          3,
+          0.4,
+          0.43
+        ],
+        [
+          "kayak",
+          -10,
+          -5.5,
+          4.22,
+          2.37
+        ],
+        [
+          "sailboat",
+          -14,
+          8,
+          2.51,
+          7.86
+        ],
+        [
+          "hex-lodge",
+          12.5,
+          9.5,
+          8.36,
+          6.07
+        ],
+        [
+          "arcade-cabinet",
+          4.5,
+          -3,
+          0.78,
+          0.83
+        ]
+      ]
+    },
+    "messages": [
+      {
+        "role": "user",
+        "content": "Repair this Kolmo site plan. All units meters. Each row is [asset,centerX,centerZ,widthX,depthZ]. Sizes already include rotation. Only the named asset may move, along the named axis only, in 0.5 m increments. All footprints must stay inside the site and completely outside the full-length aisle. Each pair must have at least 0.5 m edge clearance along X OR Z. Touching a site or aisle boundary is allowed. Use the closest legal position, choosing the smaller coordinate on ties. If already legal leave unchanged. Return only JSON {\"rows\":[...]} with all rows in original order and all other values identical.\n{\"width\":50,\"depth\":32,\"aisle\":{\"axis\":\"X\",\"center\":1,\"width\":4},\"move\":\"flat-monitor\",\"axis\":\"X\",\"rows\":[[\"flat-monitor\",11,-15,0.18,0.55],[\"cash-register\",15.5,3,0.4,0.43],[\"kayak\",-10,-5.5,4.22,2.37],[\"sailboat\",-14,8,2.51,7.86],[\"hex-lodge\",12.5,9.5,8.36,6.07],[\"arcade-cabinet\",4.5,-3,0.78,0.83]]}"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"rows\":[[\"flat-monitor\",11,-15,0.18,0.55],[\"cash-register\",15.5,3,0.4,0.43],[\"kayak\",-10,-5.5,4.22,2.37],[\"sailboat\",-14,8,2.51,7.86],[\"hex-lodge\",12.5,9.5,8.36,6.07],[\"arcade-cabinet\",4.5,-3,0.78,0.83]]}"
+      }
+    ]
+  },
+  {
+    "kind": "aisle",
+    "specs": {
+      "fishing": {
+        "variant": 0,
+        "yaw": 0
+      },
+      "canoe": {
+        "variant": 2,
+        "yaw": 90
+      },
+      "cash-register": {
+        "variant": 0,
+        "yaw": 90
+      },
+      "sailboat": {
+        "variant": 1,
+        "yaw": 180
+      },
+      "arcade-cabinet": {
+        "variant": 0,
+        "yaw": 270
+      }
+    },
+    "scene": {
+      "width": 40,
+      "depth": 32,
+      "aisle": {
+        "axis": "X",
+        "center": 3,
+        "width": 3
+      },
+      "move": "fishing",
+      "axis": "X",
+      "rows": [
+        [
+          "canoe",
+          16,
+          5.5,
+          5.17,
+          1.68
+        ],
+        [
+          "cash-register",
+          -6,
+          -14.5,
+          0.43,
+          0.35
+        ],
+        [
+          "sailboat",
+          -5.5,
+          11.5,
+          2.51,
+          7.02
+        ],
+        [
+          "arcade-cabinet",
+          -8.5,
+          7,
+          0.83,
+          0.61
+        ],
+        [
+          "fishing",
+          3,
+          -10,
+          2.08,
+          5
+        ]
+      ]
+    },
+    "messages": [
+      {
+        "role": "user",
+        "content": "Repair this Kolmo site plan. All units meters. Each row is [asset,centerX,centerZ,widthX,depthZ]. Sizes already include rotation. Only the named asset may move, along the named axis only, in 0.5 m increments. All footprints must stay inside the site and completely outside the full-length aisle. Each pair must have at least 0.5 m edge clearance along X OR Z. Touching a site or aisle boundary is allowed. Use the closest legal position, choosing the smaller coordinate on ties. If already legal leave unchanged. Return only JSON {\"rows\":[...]} with all rows in original order and all other values identical.\n{\"width\":40,\"depth\":32,\"aisle\":{\"axis\":\"X\",\"center\":3,\"width\":3},\"move\":\"fishing\",\"axis\":\"X\",\"rows\":[[\"canoe\",16,5.5,5.17,1.68],[\"cash-register\",-6,-14.5,0.43,0.35],[\"sailboat\",-5.5,11.5,2.51,7.02],[\"arcade-cabinet\",-8.5,7,0.83,0.61],[\"fishing\",3,-10,2.08,5]]}"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"rows\":[[\"canoe\",16,5.5,5.17,1.68],[\"cash-register\",-6,-14.5,0.43,0.35],[\"sailboat\",-5.5,11.5,2.51,7.02],[\"arcade-cabinet\",-8.5,7,0.83,0.61],[\"fishing\",0,-10,2.08,5]]}"
+      }
+    ]
+  },
+  {
+    "kind": "clearance",
+    "specs": {
+      "fuel-totem": {
+        "variant": 1,
+        "yaw": 180
+      },
+      "surfboard": {
+        "variant": 0,
+        "yaw": 180
+      },
+      "bay-cottage": {
+        "variant": 2,
+        "yaw": 0
+      },
+      "hex-lodge": {
+        "variant": 0,
+        "yaw": 180
+      },
+      "kayak": {
+        "variant": 2,
+        "yaw": 0
+      },
+      "arcade-cabinet": {
+        "variant": 0,
+        "yaw": 0
+      }
+    },
+    "scene": {
+      "width": 50,
+      "depth": 34,
+      "aisle": {
+        "axis": "X",
+        "center": 1,
+        "width": 2.5
+      },
+      "move": "fuel-totem",
+      "axis": "X",
+      "rows": [
+        [
+          "surfboard",
+          -3.5,
+          7.5,
+          0.57,
+          1.88
+        ],
+        [
+          "bay-cottage",
+          -16,
+          0.5,
+          12.62,
+          3.59
+        ],
+        [
+          "hex-lodge",
+          -4.5,
+          -9,
+          5.29,
+          7.3
+        ],
+        [
+          "kayak",
+          -4.5,
+          -2,
+          2.37,
+          4.71
+        ],
+        [
+          "arcade-cabinet",
+          13.5,
+          -11.5,
+          0.61,
+          0.83
+        ],
+        [
+          "fuel-totem",
+          -4,
+          7.5,
+          1.8,
+          0.7
+        ]
+      ]
+    },
+    "messages": [
+      {
+        "role": "user",
+        "content": "Repair this Kolmo site plan. All units meters. Each row is [asset,centerX,centerZ,widthX,depthZ]. Sizes already include rotation. Only the named asset may move, along the named axis only, in 0.5 m increments. All footprints must stay inside the site and completely outside the full-length aisle. Each pair must have at least 0.5 m edge clearance along X OR Z. Touching a site or aisle boundary is allowed. Use the closest legal position, choosing the smaller coordinate on ties. If already legal leave unchanged. Return only JSON {\"rows\":[...]} with all rows in original order and all other values identical.\n{\"width\":50,\"depth\":34,\"aisle\":{\"axis\":\"X\",\"center\":1,\"width\":2.5},\"move\":\"fuel-totem\",\"axis\":\"X\",\"rows\":[[\"surfboard\",-3.5,7.5,0.57,1.88],[\"bay-cottage\",-16,0.5,12.62,3.59],[\"hex-lodge\",-4.5,-9,5.29,7.3],[\"kayak\",-4.5,-2,2.37,4.71],[\"arcade-cabinet\",13.5,-11.5,0.61,0.83],[\"fuel-totem\",-4,7.5,1.8,0.7]]}"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"rows\":[[\"surfboard\",-3.5,7.5,0.57,1.88],[\"bay-cottage\",-16,0.5,12.62,3.59],[\"hex-lodge\",-4.5,-9,5.29,7.3],[\"kayak\",-4.5,-2,2.37,4.71],[\"arcade-cabinet\",13.5,-11.5,0.61,0.83],[\"fuel-totem\",-5.5,7.5,1.8,0.7]]}"
+      }
+    ]
+  },
+  {
+    "kind": "boundary",
+    "specs": {
+      "flat-monitor": {
+        "variant": 1,
+        "yaw": 0
+      },
+      "canoe": {
+        "variant": 1,
+        "yaw": 90
+      },
+      "led-marquee": {
+        "variant": 2,
+        "yaw": 180
+      },
+      "bay-cottage": {
+        "variant": 2,
+        "yaw": 270
+      },
+      "hex-lodge": {
+        "variant": 0,
+        "yaw": 270
+      }
+    },
+    "scene": {
+      "width": 44,
+      "depth": 34,
+      "aisle": {
+        "axis": "X",
+        "center": 0,
+        "width": 2.5
+      },
+      "move": "flat-monitor",
+      "axis": "X",
+      "rows": [
+        [
+          "canoe",
+          -10.5,
+          -13.5,
+          4.61,
+          1.68
+        ],
+        [
+          "flat-monitor",
+          22.5,
+          -10.5,
+          0.63,
+          0.18
+        ],
+        [
+          "led-marquee",
+          -15,
+          -7.5,
+          2.36,
+          0.24
+        ],
+        [
+          "bay-cottage",
+          4.5,
+          -1,
+          3.59,
+          12.62
+        ],
+        [
+          "hex-lodge",
+          14.5,
+          4.5,
+          7.3,
+          5.29
+        ]
+      ]
+    },
+    "messages": [
+      {
+        "role": "user",
+        "content": "Repair this Kolmo site plan. All units meters. Each row is [asset,centerX,centerZ,widthX,depthZ]. Sizes already include rotation. Only the named asset may move, along the named axis only, in 0.5 m increments. All footprints must stay inside the site and completely outside the full-length aisle. Each pair must have at least 0.5 m edge clearance along X OR Z. Touching a site or aisle boundary is allowed. Use the closest legal position, choosing the smaller coordinate on ties. If already legal leave unchanged. Return only JSON {\"rows\":[...]} with all rows in original order and all other values identical.\n{\"width\":44,\"depth\":34,\"aisle\":{\"axis\":\"X\",\"center\":0,\"width\":2.5},\"move\":\"flat-monitor\",\"axis\":\"X\",\"rows\":[[\"canoe\",-10.5,-13.5,4.61,1.68],[\"flat-monitor\",22.5,-10.5,0.63,0.18],[\"led-marquee\",-15,-7.5,2.36,0.24],[\"bay-cottage\",4.5,-1,3.59,12.62],[\"hex-lodge\",14.5,4.5,7.3,5.29]]}"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"rows\":[[\"canoe\",-10.5,-13.5,4.61,1.68],[\"flat-monitor\",21.5,-10.5,0.63,0.18],[\"led-marquee\",-15,-7.5,2.36,0.24],[\"bay-cottage\",4.5,-1,3.59,12.62],[\"hex-lodge\",14.5,4.5,7.3,5.29]]}"
+      }
+    ]
+  },
+  {
+    "kind": "clearance",
+    "specs": {
+      "starter-pad": {
+        "variant": 1,
+        "yaw": 270
+      },
+      "hex-lodge": {
+        "variant": 2,
+        "yaw": 0
+      },
+      "diner-loft": {
+        "variant": 2,
+        "yaw": 180
+      },
+      "canoe": {
+        "variant": 2,
+        "yaw": 0
+      },
+      "jumbotron": {
+        "variant": 2,
+        "yaw": 90
+      },
+      "kayak": {
+        "variant": 2,
+        "yaw": 0
+      }
+    },
+    "scene": {
+      "width": 38,
+      "depth": 32,
+      "aisle": {
+        "axis": "X",
+        "center": -1,
+        "width": 2.5
+      },
+      "move": "starter-pad",
+      "axis": "X",
+      "rows": [
+        [
+          "hex-lodge",
+          -13.5,
+          1.5,
+          6.79,
+          9.35
+        ],
+        [
+          "diner-loft",
+          10.5,
+          -9.5,
+          9.71,
+          10.13
+        ],
+        [
+          "canoe",
+          11.5,
+          7.5,
+          1.68,
+          5.17
+        ],
+        [
+          "jumbotron",
+          15.5,
+          9,
+          2.31,
+          13.27
+        ],
+        [
+          "kayak",
+          -17,
+          -12.5,
+          2.37,
+          4.71
+        ],
+        [
+          "starter-pad",
+          11,
+          7.5,
+          3,
+          3
+        ]
+      ]
+    },
+    "messages": [
+      {
+        "role": "user",
+        "content": "Repair this Kolmo site plan. All units meters. Each row is [asset,centerX,centerZ,widthX,depthZ]. Sizes already include rotation. Only the named asset may move, along the named axis only, in 0.5 m increments. All footprints must stay inside the site and completely outside the full-length aisle. Each pair must have at least 0.5 m edge clearance along X OR Z. Touching a site or aisle boundary is allowed. Use the closest legal position, choosing the smaller coordinate on ties. If already legal leave unchanged. Return only JSON {\"rows\":[...]} with all rows in original order and all other values identical.\n{\"width\":38,\"depth\":32,\"aisle\":{\"axis\":\"X\",\"center\":-1,\"width\":2.5},\"move\":\"starter-pad\",\"axis\":\"X\",\"rows\":[[\"hex-lodge\",-13.5,1.5,6.79,9.35],[\"diner-loft\",10.5,-9.5,9.71,10.13],[\"canoe\",11.5,7.5,1.68,5.17],[\"jumbotron\",15.5,9,2.31,13.27],[\"kayak\",-17,-12.5,2.37,4.71],[\"starter-pad\",11,7.5,3,3]]}"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"rows\":[[\"hex-lodge\",-13.5,1.5,6.79,9.35],[\"diner-loft\",10.5,-9.5,9.71,10.13],[\"canoe\",11.5,7.5,1.68,5.17],[\"jumbotron\",15.5,9,2.31,13.27],[\"kayak\",-17,-12.5,2.37,4.71],[\"starter-pad\",8.5,7.5,3,3]]}"
+      }
+    ]
+  },
+  {
+    "kind": "aisle",
+    "specs": {
+      "fuel-totem": {
+        "variant": 2,
+        "yaw": 90
+      },
+      "surfboard": {
+        "variant": 1,
+        "yaw": 270
+      },
+      "diner-loft": {
+        "variant": 1,
+        "yaw": 0
+      },
+      "arcade-cabinet": {
+        "variant": 1,
+        "yaw": 90
+      },
+      "sailboat": {
+        "variant": 2,
+        "yaw": 270
+      }
+    },
+    "scene": {
+      "width": 36,
+      "depth": 42,
+      "aisle": {
+        "axis": "Z",
+        "center": 1,
+        "width": 2.5
+      },
+      "move": "fuel-totem",
+      "axis": "Z",
+      "rows": [
+        [
+          "surfboard",
+          10.5,
+          13,
+          2.16,
+          0.57
+        ],
+        [
+          "diner-loft",
+          -11.5,
+          9.5,
+          8.68,
+          9.05
+        ],
+        [
+          "fuel-totem",
+          3,
+          0,
+          0.7,
+          1.99
+        ],
+        [
+          "arcade-cabinet",
+          3,
+          -12,
+          0.83,
+          0.7
+        ],
+        [
+          "sailboat",
+          -4.5,
+          -6,
+          7.86,
+          2.51
+        ]
+      ]
+    },
+    "messages": [
+      {
+        "role": "user",
+        "content": "Repair this Kolmo site plan. All units meters. Each row is [asset,centerX,centerZ,widthX,depthZ]. Sizes already include rotation. Only the named asset may move, along the named axis only, in 0.5 m increments. All footprints must stay inside the site and completely outside the full-length aisle. Each pair must have at least 0.5 m edge clearance along X OR Z. Touching a site or aisle boundary is allowed. Use the closest legal position, choosing the smaller coordinate on ties. If already legal leave unchanged. Return only JSON {\"rows\":[...]} with all rows in original order and all other values identical.\n{\"width\":36,\"depth\":42,\"aisle\":{\"axis\":\"Z\",\"center\":1,\"width\":2.5},\"move\":\"fuel-totem\",\"axis\":\"Z\",\"rows\":[[\"surfboard\",10.5,13,2.16,0.57],[\"diner-loft\",-11.5,9.5,8.68,9.05],[\"fuel-totem\",3,0,0.7,1.99],[\"arcade-cabinet\",3,-12,0.83,0.7],[\"sailboat\",-4.5,-6,7.86,2.51]]}"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"rows\":[[\"surfboard\",10.5,13,2.16,0.57],[\"diner-loft\",-11.5,9.5,8.68,9.05],[\"fuel-totem\",3,-1.5,0.7,1.99],[\"arcade-cabinet\",3,-12,0.83,0.7],[\"sailboat\",-4.5,-6,7.86,2.51]]}"
+      }
+    ]
+  },
+  {
+    "kind": "clearance",
+    "specs": {
+      "flat-monitor": {
+        "variant": 2,
+        "yaw": 270
+      },
+      "bay-cottage": {
+        "variant": 2,
+        "yaw": 0
+      },
+      "canoe": {
+        "variant": 2,
+        "yaw": 90
+      },
+      "cash-register": {
+        "variant": 0,
+        "yaw": 270
+      },
+      "led-marquee": {
+        "variant": 0,
+        "yaw": 90
+      },
+      "sailboat": {
+        "variant": 0,
+        "yaw": 180
+      }
+    },
+    "scene": {
+      "width": 46,
+      "depth": 40,
+      "aisle": {
+        "axis": "Z",
+        "center": 4,
+        "width": 2.5
+      },
+      "move": "flat-monitor",
+      "axis": "Z",
+      "rows": [
+        [
+          "bay-cottage",
+          -14,
+          -4,
+          12.62,
+          3.59
+        ],
+        [
+          "flat-monitor",
+          -1,
+          -13.5,
+          0.18,
+          0.71
+        ],
+        [
+          "canoe",
+          -12.5,
+          19,
+          5.17,
+          1.68
+        ],
+        [
+          "cash-register",
+          -1,
+          -13,
+          0.43,
+          0.35
+        ],
+        [
+          "led-marquee",
+          19,
+          12,
+          0.24,
+          1.87
+        ],
+        [
+          "sailboat",
+          7,
+          14.5,
+          2.51,
+          6.14
+        ]
+      ]
+    },
+    "messages": [
+      {
+        "role": "user",
+        "content": "Repair this Kolmo site plan. All units meters. Each row is [asset,centerX,centerZ,widthX,depthZ]. Sizes already include rotation. Only the named asset may move, along the named axis only, in 0.5 m increments. All footprints must stay inside the site and completely outside the full-length aisle. Each pair must have at least 0.5 m edge clearance along X OR Z. Touching a site or aisle boundary is allowed. Use the closest legal position, choosing the smaller coordinate on ties. If already legal leave unchanged. Return only JSON {\"rows\":[...]} with all rows in original order and all other values identical.\n{\"width\":46,\"depth\":40,\"aisle\":{\"axis\":\"Z\",\"center\":4,\"width\":2.5},\"move\":\"flat-monitor\",\"axis\":\"Z\",\"rows\":[[\"bay-cottage\",-14,-4,12.62,3.59],[\"flat-monitor\",-1,-13.5,0.18,0.71],[\"canoe\",-12.5,19,5.17,1.68],[\"cash-register\",-1,-13,0.43,0.35],[\"led-marquee\",19,12,0.24,1.87],[\"sailboat\",7,14.5,2.51,6.14]]}"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"rows\":[[\"bay-cottage\",-14,-4,12.62,3.59],[\"flat-monitor\",-1,-14.5,0.18,0.71],[\"canoe\",-12.5,19,5.17,1.68],[\"cash-register\",-1,-13,0.43,0.35],[\"led-marquee\",19,12,0.24,1.87],[\"sailboat\",7,14.5,2.51,6.14]]}"
+      }
+    ]
+  },
+  {
+    "kind": "boundary",
+    "specs": {
+      "starter-pad": {
+        "variant": 2,
+        "yaw": 90
+      },
+      "diner-loft": {
+        "variant": 0,
+        "yaw": 270
+      },
+      "surfboard": {
+        "variant": 2,
+        "yaw": 90
+      },
+      "canoe": {
+        "variant": 0,
+        "yaw": 90
+      },
+      "bay-cottage": {
+        "variant": 2,
+        "yaw": 270
+      }
+    },
+    "scene": {
+      "width": 48,
+      "depth": 34,
+      "aisle": {
+        "axis": "Z",
+        "center": -2,
+        "width": 2
+      },
+      "move": "starter-pad",
+      "axis": "Z",
+      "rows": [
+        [
+          "diner-loft",
+          -18,
+          -10.5,
+          7.9,
+          7.56
+        ],
+        [
+          "surfboard",
+          18.5,
+          9,
+          2.41,
+          0.57
+        ],
+        [
+          "canoe",
+          -6.5,
+          11.5,
+          4.02,
+          1.68
+        ],
+        [
+          "starter-pad",
+          7.5,
+          18,
+          3.36,
+          3.36
+        ],
+        [
+          "bay-cottage",
+          -21.5,
+          10,
+          3.59,
+          12.62
+        ]
+      ]
+    },
+    "messages": [
+      {
+        "role": "user",
+        "content": "Repair this Kolmo site plan. All units meters. Each row is [asset,centerX,centerZ,widthX,depthZ]. Sizes already include rotation. Only the named asset may move, along the named axis only, in 0.5 m increments. All footprints must stay inside the site and completely outside the full-length aisle. Each pair must have at least 0.5 m edge clearance along X OR Z. Touching a site or aisle boundary is allowed. Use the closest legal position, choosing the smaller coordinate on ties. If already legal leave unchanged. Return only JSON {\"rows\":[...]} with all rows in original order and all other values identical.\n{\"width\":48,\"depth\":34,\"aisle\":{\"axis\":\"Z\",\"center\":-2,\"width\":2},\"move\":\"starter-pad\",\"axis\":\"Z\",\"rows\":[[\"diner-loft\",-18,-10.5,7.9,7.56],[\"surfboard\",18.5,9,2.41,0.57],[\"canoe\",-6.5,11.5,4.02,1.68],[\"starter-pad\",7.5,18,3.36,3.36],[\"bay-cottage\",-21.5,10,3.59,12.62]]}"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"rows\":[[\"diner-loft\",-18,-10.5,7.9,7.56],[\"surfboard\",18.5,9,2.41,0.57],[\"canoe\",-6.5,11.5,4.02,1.68],[\"starter-pad\",7.5,15,3.36,3.36],[\"bay-cottage\",-21.5,10,3.59,12.62]]}"
+      }
+    ]
+  },
+  {
+    "kind": "unchanged",
+    "specs": {
+      "fishing": {
+        "variant": 2,
+        "yaw": 90
+      },
+      "hex-lodge": {
+        "variant": 1,
+        "yaw": 270
+      },
+      "bay-cottage": {
+        "variant": 2,
+        "yaw": 90
+      },
+      "diner-loft": {
+        "variant": 1,
+        "yaw": 90
+      },
+      "led-marquee": {
+        "variant": 2,
+        "yaw": 90
+      },
+      "jumbotron": {
+        "variant": 2,
+        "yaw": 0
+      }
+    },
+    "scene": {
+      "width": 42,
+      "depth": 36,
+      "aisle": {
+        "axis": "Z",
+        "center": 3,
+        "width": 2.5
+      },
+      "move": "fishing",
+      "axis": "Z",
+      "rows": [
+        [
+          "hex-lodge",
+          -5.5,
+          12.5,
+          8.36,
+          6.07
+        ],
+        [
+          "bay-cottage",
+          1,
+          -9,
+          3.59,
+          12.62
+        ],
+        [
+          "diner-loft",
+          13,
+          -12,
+          9.05,
+          8.68
+        ],
+        [
+          "led-marquee",
+          17.5,
+          9.5,
+          0.24,
+          2.36
+        ],
+        [
+          "jumbotron",
+          -14,
+          -0.5,
+          13.27,
+          2.31
+        ],
+        [
+          "fishing",
+          6.5,
+          10,
+          6.35,
+          2.08
+        ]
+      ]
+    },
+    "messages": [
+      {
+        "role": "user",
+        "content": "Repair this Kolmo site plan. All units meters. Each row is [asset,centerX,centerZ,widthX,depthZ]. Sizes already include rotation. Only the named asset may move, along the named axis only, in 0.5 m increments. All footprints must stay inside the site and completely outside the full-length aisle. Each pair must have at least 0.5 m edge clearance along X OR Z. Touching a site or aisle boundary is allowed. Use the closest legal position, choosing the smaller coordinate on ties. If already legal leave unchanged. Return only JSON {\"rows\":[...]} with all rows in original order and all other values identical.\n{\"width\":42,\"depth\":36,\"aisle\":{\"axis\":\"Z\",\"center\":3,\"width\":2.5},\"move\":\"fishing\",\"axis\":\"Z\",\"rows\":[[\"hex-lodge\",-5.5,12.5,8.36,6.07],[\"bay-cottage\",1,-9,3.59,12.62],[\"diner-loft\",13,-12,9.05,8.68],[\"led-marquee\",17.5,9.5,0.24,2.36],[\"jumbotron\",-14,-0.5,13.27,2.31],[\"fishing\",6.5,10,6.35,2.08]]}"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"rows\":[[\"hex-lodge\",-5.5,12.5,8.36,6.07],[\"bay-cottage\",1,-9,3.59,12.62],[\"diner-loft\",13,-12,9.05,8.68],[\"led-marquee\",17.5,9.5,0.24,2.36],[\"jumbotron\",-14,-0.5,13.27,2.31],[\"fishing\",6.5,10,6.35,2.08]]}"
+      }
+    ]
+  },
+  {
+    "kind": "aisle",
+    "specs": {
+      "flat-monitor": {
+        "variant": 0,
+        "yaw": 270
+      },
+      "led-marquee": {
+        "variant": 2,
+        "yaw": 0
+      },
+      "diner-loft": {
+        "variant": 0,
+        "yaw": 180
+      },
+      "sailboat": {
+        "variant": 0,
+        "yaw": 270
+      },
+      "cash-register": {
+        "variant": 2,
+        "yaw": 0
+      }
+    },
+    "scene": {
+      "width": 38,
+      "depth": 42,
+      "aisle": {
+        "axis": "Z",
+        "center": -1,
+        "width": 3.5
+      },
+      "move": "flat-monitor",
+      "axis": "Z",
+      "rows": [
+        [
+          "led-marquee",
+          -9,
+          -19,
+          2.36,
+          0.24
+        ],
+        [
+          "flat-monitor",
+          -7,
+          0,
+          0.18,
+          0.55
+        ],
+        [
+          "diner-loft",
+          -10,
+          8,
+          7.56,
+          7.9
+        ],
+        [
+          "sailboat",
+          6.5,
+          -10.5,
+          6.14,
+          2.51
+        ],
+        [
+          "cash-register",
+          -11,
+          20.5,
+          0.45,
+          0.43
+        ]
+      ]
+    },
+    "messages": [
+      {
+        "role": "user",
+        "content": "Repair this Kolmo site plan. All units meters. Each row is [asset,centerX,centerZ,widthX,depthZ]. Sizes already include rotation. Only the named asset may move, along the named axis only, in 0.5 m increments. All footprints must stay inside the site and completely outside the full-length aisle. Each pair must have at least 0.5 m edge clearance along X OR Z. Touching a site or aisle boundary is allowed. Use the closest legal position, choosing the smaller coordinate on ties. If already legal leave unchanged. Return only JSON {\"rows\":[...]} with all rows in original order and all other values identical.\n{\"width\":38,\"depth\":42,\"aisle\":{\"axis\":\"Z\",\"center\":-1,\"width\":3.5},\"move\":\"flat-monitor\",\"axis\":\"Z\",\"rows\":[[\"led-marquee\",-9,-19,2.36,0.24],[\"flat-monitor\",-7,0,0.18,0.55],[\"diner-loft\",-10,8,7.56,7.9],[\"sailboat\",6.5,-10.5,6.14,2.51],[\"cash-register\",-11,20.5,0.45,0.43]]}"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"rows\":[[\"led-marquee\",-9,-19,2.36,0.24],[\"flat-monitor\",-7,1.5,0.18,0.55],[\"diner-loft\",-10,8,7.56,7.9],[\"sailboat\",6.5,-10.5,6.14,2.51],[\"cash-register\",-11,20.5,0.45,0.43]]}"
+      }
+    ]
+  },
+  {
+    "kind": "clearance",
+    "specs": {
+      "starter-pad": {
+        "variant": 2,
+        "yaw": 180
+      },
+      "sailboat": {
+        "variant": 1,
+        "yaw": 270
+      },
+      "bay-cottage": {
+        "variant": 2,
+        "yaw": 180
+      },
+      "surfboard": {
+        "variant": 1,
+        "yaw": 90
+      },
+      "arcade-cabinet": {
+        "variant": 2,
+        "yaw": 180
+      },
+      "diner-loft": {
+        "variant": 1,
+        "yaw": 180
+      }
+    },
+    "scene": {
+      "width": 44,
+      "depth": 46,
+      "aisle": {
+        "axis": "Z",
+        "center": -2,
+        "width": 2
+      },
+      "move": "starter-pad",
+      "axis": "Z",
+      "rows": [
+        [
+          "sailboat",
+          5,
+          13,
+          7.02,
+          2.51
+        ],
+        [
+          "bay-cottage",
+          14,
+          1,
+          12.62,
+          3.59
+        ],
+        [
+          "surfboard",
+          17,
+          21,
+          2.16,
+          0.57
+        ],
+        [
+          "starter-pad",
+          5,
+          13.5,
+          3.36,
+          3.36
+        ],
+        [
+          "arcade-cabinet",
+          16,
+          -5.5,
+          0.78,
+          0.83
+        ],
+        [
+          "diner-loft",
+          -7.5,
+          10.5,
+          8.68,
+          9.05
+        ]
+      ]
+    },
+    "messages": [
+      {
+        "role": "user",
+        "content": "Repair this Kolmo site plan. All units meters. Each row is [asset,centerX,centerZ,widthX,depthZ]. Sizes already include rotation. Only the named asset may move, along the named axis only, in 0.5 m increments. All footprints must stay inside the site and completely outside the full-length aisle. Each pair must have at least 0.5 m edge clearance along X OR Z. Touching a site or aisle boundary is allowed. Use the closest legal position, choosing the smaller coordinate on ties. If already legal leave unchanged. Return only JSON {\"rows\":[...]} with all rows in original order and all other values identical.\n{\"width\":44,\"depth\":46,\"aisle\":{\"axis\":\"Z\",\"center\":-2,\"width\":2},\"move\":\"starter-pad\",\"axis\":\"Z\",\"rows\":[[\"sailboat\",5,13,7.02,2.51],[\"bay-cottage\",14,1,12.62,3.59],[\"surfboard\",17,21,2.16,0.57],[\"starter-pad\",5,13.5,3.36,3.36],[\"arcade-cabinet\",16,-5.5,0.78,0.83],[\"diner-loft\",-7.5,10.5,8.68,9.05]]}"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"rows\":[[\"sailboat\",5,13,7.02,2.51],[\"bay-cottage\",14,1,12.62,3.59],[\"surfboard\",17,21,2.16,0.57],[\"starter-pad\",5,16.5,3.36,3.36],[\"arcade-cabinet\",16,-5.5,0.78,0.83],[\"diner-loft\",-7.5,10.5,8.68,9.05]]}"
+      }
+    ]
+  },
+  {
+    "kind": "boundary",
+    "specs": {
+      "fishing": {
+        "variant": 1,
+        "yaw": 180
+      },
+      "cash-register": {
+        "variant": 0,
+        "yaw": 0
+      },
+      "surfboard": {
+        "variant": 0,
+        "yaw": 270
+      },
+      "hex-lodge": {
+        "variant": 0,
+        "yaw": 90
+      },
+      "canoe": {
+        "variant": 2,
+        "yaw": 180
+      }
+    },
+    "scene": {
+      "width": 44,
+      "depth": 46,
+      "aisle": {
+        "axis": "Z",
+        "center": 3,
+        "width": 4.5
+      },
+      "move": "fishing",
+      "axis": "Z",
+      "rows": [
+        [
+          "cash-register",
+          4.5,
+          20,
+          0.35,
+          0.43
+        ],
+        [
+          "surfboard",
+          -19,
+          -4,
+          1.88,
+          0.57
+        ],
+        [
+          "hex-lodge",
+          -3,
+          -19.5,
+          7.3,
+          5.29
+        ],
+        [
+          "canoe",
+          19.5,
+          -16.5,
+          1.68,
+          5.17
+        ],
+        [
+          "fishing",
+          6,
+          -23,
+          2.08,
+          5.71
+        ]
+      ]
+    },
+    "messages": [
+      {
+        "role": "user",
+        "content": "Repair this Kolmo site plan. All units meters. Each row is [asset,centerX,centerZ,widthX,depthZ]. Sizes already include rotation. Only the named asset may move, along the named axis only, in 0.5 m increments. All footprints must stay inside the site and completely outside the full-length aisle. Each pair must have at least 0.5 m edge clearance along X OR Z. Touching a site or aisle boundary is allowed. Use the closest legal position, choosing the smaller coordinate on ties. If already legal leave unchanged. Return only JSON {\"rows\":[...]} with all rows in original order and all other values identical.\n{\"width\":44,\"depth\":46,\"aisle\":{\"axis\":\"Z\",\"center\":3,\"width\":4.5},\"move\":\"fishing\",\"axis\":\"Z\",\"rows\":[[\"cash-register\",4.5,20,0.35,0.43],[\"surfboard\",-19,-4,1.88,0.57],[\"hex-lodge\",-3,-19.5,7.3,5.29],[\"canoe\",19.5,-16.5,1.68,5.17],[\"fishing\",6,-23,2.08,5.71]]}"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"rows\":[[\"cash-register\",4.5,20,0.35,0.43],[\"surfboard\",-19,-4,1.88,0.57],[\"hex-lodge\",-3,-19.5,7.3,5.29],[\"canoe\",19.5,-16.5,1.68,5.17],[\"fishing\",6,-20,2.08,5.71]]}"
+      }
+    ]
+  },
+  {
+    "kind": "clearance",
+    "specs": {
+      "fuel-totem": {
+        "variant": 1,
+        "yaw": 0
+      },
+      "jumbotron": {
+        "variant": 2,
+        "yaw": 90
+      },
+      "bay-cottage": {
+        "variant": 2,
+        "yaw": 0
+      },
+      "sailboat": {
+        "variant": 2,
+        "yaw": 180
+      },
+      "cash-register": {
+        "variant": 2,
+        "yaw": 270
+      },
+      "diner-loft": {
+        "variant": 2,
+        "yaw": 90
+      }
+    },
+    "scene": {
+      "width": 36,
+      "depth": 34,
+      "aisle": {
+        "axis": "Z",
+        "center": -3,
+        "width": 3.5
+      },
+      "move": "fuel-totem",
+      "axis": "Z",
+      "rows": [
+        [
+          "jumbotron",
+          5,
+          6,
+          2.31,
+          13.27
+        ],
+        [
+          "bay-cottage",
+          -8,
+          14,
+          12.62,
+          3.59
+        ],
+        [
+          "sailboat",
+          -10.5,
+          3,
+          2.51,
+          7.86
+        ],
+        [
+          "fuel-totem",
+          14,
+          3.5,
+          1.8,
+          0.7
+        ],
+        [
+          "cash-register",
+          14,
+          3,
+          0.43,
+          0.45
+        ],
+        [
+          "diner-loft",
+          11.5,
+          -10.5,
+          10.13,
+          9.71
+        ]
+      ]
+    },
+    "messages": [
+      {
+        "role": "user",
+        "content": "Repair this Kolmo site plan. All units meters. Each row is [asset,centerX,centerZ,widthX,depthZ]. Sizes already include rotation. Only the named asset may move, along the named axis only, in 0.5 m increments. All footprints must stay inside the site and completely outside the full-length aisle. Each pair must have at least 0.5 m edge clearance along X OR Z. Touching a site or aisle boundary is allowed. Use the closest legal position, choosing the smaller coordinate on ties. If already legal leave unchanged. Return only JSON {\"rows\":[...]} with all rows in original order and all other values identical.\n{\"width\":36,\"depth\":34,\"aisle\":{\"axis\":\"Z\",\"center\":-3,\"width\":3.5},\"move\":\"fuel-totem\",\"axis\":\"Z\",\"rows\":[[\"jumbotron\",5,6,2.31,13.27],[\"bay-cottage\",-8,14,12.62,3.59],[\"sailboat\",-10.5,3,2.51,7.86],[\"fuel-totem\",14,3.5,1.8,0.7],[\"cash-register\",14,3,0.43,0.45],[\"diner-loft\",11.5,-10.5,10.13,9.71]]}"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"rows\":[[\"jumbotron\",5,6,2.31,13.27],[\"bay-cottage\",-8,14,12.62,3.59],[\"sailboat\",-10.5,3,2.51,7.86],[\"fuel-totem\",14,4.5,1.8,0.7],[\"cash-register\",14,3,0.43,0.45],[\"diner-loft\",11.5,-10.5,10.13,9.71]]}"
+      }
+    ]
+  }
+]

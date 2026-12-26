@@ -1,0 +1,110 @@
+{
+  "theme": "luxury shopping channel for embarrassingly specific curses",
+  "cast": [
+    "mouse",
+    "raccoon",
+    "hedgehog",
+    "seal",
+    "otter",
+    "goat",
+    "sheep",
+    "cow"
+  ],
+  "request": {
+    "model": "accounts/fireworks/models/glm-5p3-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Pitch eight different original MangosteenTV puppet shows on this theme: luxury shopping channel for embarrassingly specific curses. One per species in order: mouse, raccoon, hedgehog, seal, otter, goat, sheep, cow. title is the TV sign (ASCII letters and spaces only, max 16 characters). host is a short name. Write a one sentence premise with real stakes, a machine description (a surprising physical tabletop prop with silhouette, parts, colors, buildable out of boxes and cylinders), coldOpen (one brutally funny spoken line in character), reveal (a silent visual punchline that changes what we just saw). Make it deranged, oddly specific, tactile, affectionate. No existing IP, no puns as substitutes for jokes. Each field under 28 words."
+      }
+    ],
+    "temperature": 0.94,
+    "max_tokens": 6000,
+    "reasoning_effort": "low",
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "pitches",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "shows": {
+              "type": "array",
+              "minItems": 8,
+              "maxItems": 8,
+              "items": {
+                "type": "object",
+                "properties": {
+                  "title": {
+                    "type": "string"
+                  },
+                  "host": {
+                    "type": "string"
+                  },
+                  "premise": {
+                    "type": "string"
+                  },
+                  "machine": {
+                    "type": "string"
+                  },
+                  "coldOpen": {
+                    "type": "string"
+                  },
+                  "reveal": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "title",
+                  "host",
+                  "premise",
+                  "machine",
+                  "coldOpen",
+                  "reveal"
+                ],
+                "additionalProperties": false
+              }
+            }
+          },
+          "required": [
+            "shows"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  },
+  "response": {
+    "id": "chatcmpl-729dd37c",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "content": "\n{\n\"shows\": [\n{\n\"host\": \"Pib\",\n\"title\": \"MOUSE\",\n\"premise\": \"A mouse sells hand-crocheted amulets that redirect one specific embarrassment per customer, but every sale erases one of her own memories.\",\n\"machine\": \"A shoebox loom with a mitten-shaped silhouette; red yarn spools on pencil axles, a thimble crank, and a felt drawer that breathes slightly when opened.\",\n\"coldOpen\": \"Do NOT touch the red drawer. Last customer touched the red drawer. We do not speak of Gerald anymore. Gerald was the drawer.\",\n\"reveal\": \"The camera pans up: every memory she sold is embroidered on the ceiling above her, and she cannot read them anymore.\"\n},\n{\n\"host\": \"Dorrit\",\n\"title\": \"TRASH ORACLE\",\n\"premise\": \"A raccoon auctions garbage that predicts hyper-specific misfortunes, but whatever lot goes unsold at midnight happens to her instead.\",\n\"machine\": \"A cylinder trash can tipped sideways as a gumball machine; bottle-cap capsules, a coat-hanger lever, blue masking-tape price tags curling at the edges.\",\n\"coldOpen\": \"Lot forty-one: a soggy receipt foretelling your uncle's canoe opinions. Opening bid, one sandwich. I accept sandwiches. I require sandwiches.\",\n\"reveal\": \"Unsold lots stack behind her; each is labeled with a date, and tonight's date is already on one.\"\n},\n{\n\"host\": \"Quill\",\n\"title\": \"PRICK LUCK\",\n\"premise\": \"A hedgehog hosts the only channel selling curses installed like appliances, but each purchase requires her to donate one spine from her own back.\",\n\"machine\": \"A cereal-box showroom with a porch-light silhouette; tiny batteries as customers, a paper-tube chimney that puffs glitter, and a real socket that hums.\",\n\"coldOpen\": \"Tonight's model: the Frowning Faucet. Your bathwater judges you at exactly 7:04 p.m. forever. Installation hurts me, not you. Buy it.\",\n\"reveal\": \"Close on her back: a faint grid of missing spines, and stitched into the bald spots, tiny glowing on-switches.\"\n},\n{\n\"host\": \"Blub\",\n\"title\": \"DEEP DISCOUNT\",\n\"premise\": \"A seal broadcasts from a tide pool, selling bottled sneezes that curse you to always arrive eight minutes early, but unsold bottles melt the ice she lives on.\",\n\"machine\": \"A cylinder aquarium lying in a gift-box 'iceberg'; q-tip noses on bobble springs, a straw periscope, salt-crusted dials, and a hairdryer blizzard setting.\",\n\"coldOpen\": \"Bid fast, my darlings. The berg is thinning. Every unsold sneeze takes a bite. This is not a metaphor. Listen. It crunches.\",\n\"reveal\": \"The camera tilts down: the ice under the studio is a price chart, melting downward as bids rise.\"\n},\n{\n\"host\": \"Splint\",\n\"title\": \"HANDSOME HANDS\",\n\"premise\": \"An otter sells cursed handshakes from a submerged kiosk, but each sale dries out one river, and his paws are the gauge.\",\n\"machine\": \"A tissue-box river with cellophane water; a cylinder sluice, clothespin hands that shake themselves, a paper-towel dam, and a bell that rings underwater somehow.\",\n\"coldOpen\": \"Firm grip. Warm eye contact. Unshakeable regret. River's low tonight, folks, which means everything must go, including, tragically, the river.\",\n\"reveal\": \"His raised paws are cracked like drought mud, and the 'watermark' behind him is his own handprint.\"\n},\n{\n\"host\": \"Bramble\",\n\"title\": \"BAAAA GAIN\",\n\"premise\": \"A goat hosts a midnight clearance for curses on misplaced objects, but every refund must be paid in the buyer's own sense of direction.\",\n\"machine\": \"A pizza-box cliff face with a mountain silhouette; a soup-can ski lift for tiny cursed keys, yarn fog, a bottle-cap gondola full of pebbles.\",\n\"coldOpen\": \"This key makes your car forget where it parked itself. Beautiful. Cruel. Marked down ninety percent because the goat before me quit.\",\n\"reveal\": \"The mountain's pebble passengers are all tiny copies of Bramble, riding the lift back up, forever.\"\n},\n{\n\"host\": \"Winnifred\",\n\"title\": \"WOOL MARKET\",\n\"premise\": \"A sheep knits curses into cardigans live on air, but unraveling one to fix a mistake un-knits a day of her life.\",\n\"machine\": \"A shirt-box boutique with a clothesline silhouette; a rolling-pin loom, pom-pom mannequins on dowels, a felt measuring tape that inches toward the camera.\",\n\"coldOpen\": \"This sweater makes everyone at the party agree with you, which sounds lovely until you are wrong in it. Size medium. Time: irreversible.\",\n\"reveal\": \"Her own cardigan is unraveling from the hem up, one row of wool floating gently into the ceiling light.\"\n},\n{\n\"host\": \"Moozie\",\n\"title\": \"CHEWS WISELY\",\n\"premise\": \"A cow auctions curses that can only be swallowed, so she chews each one first to verify authenticity, absorbing a fraction of every misfortune.\",\n\"machine\": \"A refrigerator-box barn with a silo silhouette; a cardboard conveyor of wrapped hay bales, a hubcap tasting wheel, a slow cylinder cud-grinder with red light.\",\n\"coldOpen\": \"Lot one. I chew, you judge. Mmm. Notes of attic, guilt, and your sister's wedding. That's authentic. Sold, with my sympathies and my jaw.\",\n\"reveal\": \"Her slow, patient cud-chewing pauses; she looks at the camera and swallows one lot whole, untouched.\"\n}\n]\n}",
+          "role": "assistant"
+        },
+        "finish_reason": "stop",
+        "logprobs": null,
+        "raw_output": null
+      }
+    ],
+    "created": 1798070579,
+    "model": "accounts/fireworks/models/glm-5p3-flash",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "object": "chat.completion",
+    "usage": {
+      "prompt_tokens": 173,
+      "completion_tokens": 1302,
+      "total_tokens": 1475,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "reasoning_tokens": 40,
+        "rejected_prediction_tokens": null
+      }
+    }
+  }
+}

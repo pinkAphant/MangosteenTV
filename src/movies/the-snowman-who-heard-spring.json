@@ -1,0 +1,2255 @@
+{
+  "format": "mangosteen-movie/1",
+  "title": "THE SNOWMAN WHO HEARD SPRING",
+  "rating": "G",
+  "seed": 122425,
+  "sets": [
+    "rink",
+    "snowtown",
+    "aurora",
+    "ridge",
+    "northpole",
+    "fireside"
+  ],
+  "cast": {
+    "slush": {
+      "name": "SLUSH",
+      "look": "snowman",
+      "color": "#f4f8ff",
+      "wear": [
+        "tophat",
+        "scarf"
+      ],
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "tender": 0.6,
+          "tired": 0.3
+        },
+        "pitch": -3,
+        "speed": 0.97,
+        "range": 0.85
+      }
+    },
+    "yodel": {
+      "name": "YODEL",
+      "look": "yeti",
+      "color": "#eef4fa",
+      "scale": 1.18,
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "soft": 0.6,
+          "tender": 0.4
+        },
+        "pitch": -6,
+        "speed": 0.96,
+        "range": 0.9
+      }
+    },
+    "ginger": {
+      "name": "GINGER",
+      "look": "gingerbread",
+      "color": "#c2773a",
+      "scale": 0.86,
+      "voice": {
+        "voice": "EN_F2",
+        "style": {
+          "excited": 0.7,
+          "angry": 0.2
+        },
+        "pitch": 4,
+        "speed": 1.04,
+        "range": 1.6
+      }
+    },
+    "wallace": {
+      "name": "WALLACE",
+      "look": "penguin",
+      "color": "#2f4270",
+      "wear": [
+        "bowtie"
+      ],
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "excited": 0.5,
+          "sad": 0.3
+        },
+        "pitch": 2,
+        "speed": 1.02,
+        "range": 1.3
+      }
+    },
+    "puff": {
+      "name": "PUFF",
+      "look": "hamster",
+      "color": "#e8b56a",
+      "scale": 0.8,
+      "voice": {
+        "voice": "EN_F2",
+        "style": {
+          "excited": 0.7,
+          "happy": 0.4
+        },
+        "pitch": 6,
+        "speed": 1.04,
+        "range": 1.7
+      }
+    }
+  },
+  "cues": [
+    {
+      "do": "title",
+      "text": "THE SNOWMAN WHO HEARD SPRING",
+      "sub": "A VERY COLD CHRISTMAS EVE",
+      "hold": 3
+    },
+    {
+      "do": "set",
+      "name": "rink"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "puff",
+      "text": "Christmas Eve at the rink is my favorite kind of cold.",
+      "emote": "giddy"
+    },
+    {
+      "do": "fx",
+      "hold": 2
+    },
+    {
+      "do": "say",
+      "who": "slush",
+      "text": "The lights are on, the ice is hard, and nothing is different.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "Fear not, citizens, the guardian of winter has arrived.",
+      "emote": "shout"
+    },
+    {
+      "do": "act",
+      "who": "yodel",
+      "anim": "bonk",
+      "hold": 0.9
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "You tripped over your own foot.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "yodel"
+    },
+    {
+      "do": "face",
+      "who": "yodel",
+      "emote": "smug",
+      "hold": 1.5
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "A terrifying entrance often begins with a humble foot.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "puff",
+      "text": "Yodel, will you roar for Christmas?",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "Stand back, because my roar has frightened whole icicles straight.",
+      "emote": "neutral"
+    },
+    {
+      "do": "act",
+      "who": "yodel",
+      "anim": "wiggle",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "Achoo.",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "puff",
+      "text": "Bless you.",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "ginger"
+    },
+    {
+      "do": "face",
+      "who": "ginger",
+      "emote": "smug",
+      "hold": 1.5
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "The icicles must be trembling in their little ice beds.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "puff",
+      "text": "After Christmas, we can have snow days until spring.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "slush",
+      "text": "Until what?",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "puff",
+      "text": "Spring is when the snow melts and flowers clock in.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "slush"
+    },
+    {
+      "do": "say",
+      "who": "slush",
+      "text": "Melts?",
+      "emote": "whisper"
+    },
+    {
+      "do": "face",
+      "who": "slush",
+      "emote": "panicked",
+      "hold": 1.5
+    },
+    {
+      "do": "say",
+      "who": "slush",
+      "text": "Nobody told me winter had an afterwards.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "Did you think the snow went on until it got promoted?",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "slush",
+      "text": "I thought Christmas was the top of the calendar.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "Do not worry, because I shall stand at the edge of winter and look huge.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "You look huge everywhere, and it has not stopped Tuesday.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "slush"
+    },
+    {
+      "do": "say",
+      "who": "slush",
+      "text": "What happens to a snowman when his snow melts?",
+      "emote": "whisper"
+    },
+    {
+      "do": "cam",
+      "shot": "puff"
+    },
+    {
+      "do": "say",
+      "who": "puff",
+      "text": "You become water, and water gets to go everywhere.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "ginger"
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "I am supposed to become a snack, so we all have problems.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "puff",
+      "text": "Not you, Ginger, because you are too bossy to dunk.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "Correct, I am a cookie with a future.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "slush",
+      "text": "I would like a future with the same weather.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "puff",
+      "text": "The aurora grants winter wishes, so you could ask for more time.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "A quest, and I shall terrify the sky into giving us extra December.",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "yodel",
+      "anim": "hop",
+      "hold": 0.9
+    },
+    {
+      "do": "say",
+      "who": "slush",
+      "text": "Only until I am ready.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "And how long will that take?",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "slush"
+    },
+    {
+      "do": "say",
+      "who": "slush",
+      "text": "Perhaps four hundred years.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "face",
+      "who": "slush",
+      "emote": "gloomy",
+      "hold": 1.5
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "puff",
+      "text": "I will tell Wallace and guard the cocoa, because he loves maps and hates fun.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "I am coming, because somebody must keep you from wishing on a menu.",
+      "emote": "neutral"
+    },
+    {
+      "do": "act",
+      "who": "ginger",
+      "anim": "hop",
+      "hold": 0.8
+    },
+    {
+      "do": "hold",
+      "hold": 2
+    },
+    {
+      "do": "set",
+      "name": "snowtown"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "Puff said three puppets went looking for forever, and I found them.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "You found us walking in a straight line.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "It was a difficult case.",
+      "emote": "neutral"
+    },
+    {
+      "do": "act",
+      "who": "wallace",
+      "anim": "shrug",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "slush",
+      "text": "We are going to ask the aurora to keep winter here.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "Of course you are, because my evening was going suspiciously well.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "Do not fear the journey, for I shall clear the road with terror.",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "Please clear it with walking, because terror has no insurance.",
+      "emote": "neutral"
+    },
+    {
+      "do": "act",
+      "who": "yodel",
+      "anim": "wiggle",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "Achoo.",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "Bless you.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "It is catching.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "slush",
+      "text": "If winter stays, can Christmas stay too?",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "Christmas is not a rug, so you cannot hold it by one corner.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "slush"
+    },
+    {
+      "do": "say",
+      "who": "slush",
+      "text": "I only want one more cold morning.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "You asked for four hundred years of cold mornings.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "slush",
+      "text": "I was rounding down.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "We visit the lights, ask politely, and come home before cocoa.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "I shall protect the small crunchy one.",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "ginger"
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "I am not crunchy, because I am structurally confident.",
+      "emote": "furious"
+    },
+    {
+      "do": "face",
+      "who": "ginger",
+      "emote": "furious",
+      "hold": 1.5
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "slush",
+      "text": "Did that roof just drip?",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "It is melting snow, not a deadline.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "slush",
+      "text": "It sounded like a deadline.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "Keep strolling, because the aurora does not wait for nervous snowmen.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "slush",
+      "text": "Perhaps I should not ask.",
+      "emote": "whisper"
+    },
+    {
+      "do": "cam",
+      "shot": "ginger"
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "You can turn back, but that is different from making everyone else stop.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "slush"
+    },
+    {
+      "do": "face",
+      "who": "slush",
+      "emote": "gloomy",
+      "hold": 1.5
+    },
+    {
+      "do": "hold",
+      "hold": 2
+    },
+    {
+      "do": "set",
+      "name": "aurora"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "There it is, the sky wearing its good scarf.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "slush",
+      "text": "It is beautiful.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "Make the wish before I become a penguin-shaped ice cube.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "slush"
+    },
+    {
+      "do": "say",
+      "who": "slush",
+      "text": "What if the lights say no?",
+      "emote": "whisper"
+    },
+    {
+      "do": "cam",
+      "shot": "wallace"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "Then we go home and have the same wonderful Christmas Eve.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "slush"
+    },
+    {
+      "do": "say",
+      "who": "slush",
+      "text": "The same one cannot last.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "face",
+      "who": "slush",
+      "emote": "gloomy",
+      "hold": 1.5
+    },
+    {
+      "do": "say",
+      "who": "slush",
+      "text": "I wish winter would stay until I am ready.",
+      "emote": "whisper"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "fx",
+      "hold": 2
+    },
+    {
+      "do": "hold",
+      "hold": 2
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "The sky flinched.",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "My watch says eleven fifty nine.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "Watches do that, because it is their main trick.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "It said eleven fifty nine before the wish.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "slush",
+      "text": "Then it worked, and tomorrow is waiting.",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "wallace"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "Tomorrow is stuck.",
+      "emote": "panicked"
+    },
+    {
+      "do": "face",
+      "who": "wallace",
+      "emote": "panicked",
+      "hold": 1.5
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "Excellent, I have defeated tomorrow.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "You have trapped Christmas morning behind a door.",
+      "emote": "furious"
+    },
+    {
+      "do": "say",
+      "who": "slush",
+      "text": "I did not wish for that.",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "Wishes are very literal and badly supervised.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "I shall roar the door open.",
+      "emote": "neutral"
+    },
+    {
+      "do": "act",
+      "who": "yodel",
+      "anim": "spin",
+      "hold": 0.9
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "Achoo.",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "Bless you.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "We are going to the North Pole, where the star unwinds wishes.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "slush",
+      "text": "Can it unwind only the part I got wrong?",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "It can, but you have to mean it.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "slush"
+    },
+    {
+      "do": "say",
+      "who": "slush",
+      "text": "Oh.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "cam",
+      "shot": "ginger"
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "That oh had luggage.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "Take the ridge path, and nobody improve the weather.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "slush",
+      "text": "I still want winter to stay.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "Wanting is not the same as doing it again.",
+      "emote": "neutral"
+    },
+    {
+      "do": "face",
+      "who": "ginger",
+      "emote": "neutral",
+      "hold": 1.5
+    },
+    {
+      "do": "hold",
+      "hold": 2
+    },
+    {
+      "do": "set",
+      "name": "ridge"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "The ridge is getting steeper and my schedule is getting less religious.",
+      "emote": "panicked"
+    },
+    {
+      "do": "act",
+      "who": "wallace",
+      "anim": "wiggle",
+      "hold": 0.9
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "You scheduled a religion?",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "I scheduled faith in the path, but the path has resigned.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "Fear not, for I shall frighten the snow into lying flat.",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "slush",
+      "text": "Could you frighten it into being less slippery?",
+      "emote": "neutral"
+    },
+    {
+      "do": "act",
+      "who": "yodel",
+      "anim": "bonk",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "Achoo.",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "slush",
+      "text": "Bless you.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "slush"
+    },
+    {
+      "do": "say",
+      "who": "slush",
+      "text": "If we free tomorrow, spring gets one day closer.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "cam",
+      "shot": "wallace"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "Spring gets closer while we stand here too.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "slush",
+      "text": "Then we should stand somewhere else.",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "That is walking, and you invented it.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "I invented carrying cookies.",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "yodel",
+      "anim": "hop",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "Put me down, because I am not hand luggage.",
+      "emote": "shout"
+    },
+    {
+      "do": "act",
+      "who": "ginger",
+      "anim": "bonk",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "You were in a snowdrift.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "ginger"
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "I was investigating it at close range.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "wallace"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "Her investigation had two little legs sticking out.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "slush",
+      "text": "Are you hurt?",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "Only my icing, which has lost some swagger.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "I can be terrifying gently.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "You can be useful quietly, so try that.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "yodel"
+    },
+    {
+      "do": "face",
+      "who": "yodel",
+      "emote": "sleepy",
+      "hold": 1.5
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "Look, the North Star is blinking at us.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "Let us go un-ruin Christmas.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "slush",
+      "text": "I am coming.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "I will carry your fear.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "slush",
+      "text": "It is quite heavy.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "Not to me, because I have enormous emotional pockets.",
+      "emote": "smug"
+    },
+    {
+      "do": "face",
+      "who": "yodel",
+      "emote": "smug",
+      "hold": 1.5
+    },
+    {
+      "do": "hold",
+      "hold": 2
+    },
+    {
+      "do": "set",
+      "name": "northpole"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "North Pole, and please do not lick anything official.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "That rule feels aimed at me.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "slush"
+    },
+    {
+      "do": "say",
+      "who": "slush",
+      "text": "The sleigh is buried.",
+      "emote": "panicked"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "The same minute keeps snowing, so midnight is buried with the sleigh.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "Then unwrap midnight, and I will supervise from behind your ankle.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "Stand aside, for I shall terrify the star into cooperation.",
+      "emote": "shout"
+    },
+    {
+      "do": "act",
+      "who": "yodel",
+      "anim": "wave",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "slush",
+      "text": "What do I say?",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "Say you let tomorrow come, because the tricky part is meaning it.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "slush"
+    },
+    {
+      "do": "say",
+      "who": "slush",
+      "text": "I let tomorrow come.",
+      "emote": "neutral"
+    },
+    {
+      "do": "face",
+      "who": "slush",
+      "emote": "neutral",
+      "hold": 1.5
+    },
+    {
+      "do": "cam",
+      "shot": "ginger"
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "You said that like tomorrow has your wallet.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "slush"
+    },
+    {
+      "do": "say",
+      "who": "slush",
+      "text": "I let tomorrow come if it promises not to keep going.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "That is a meeting invitation, not a wish.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "Tomorrow needs a snowman to stop sitting on it.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "slush",
+      "text": "I am not sitting on it, because I am holding it very carefully.",
+      "emote": "furious"
+    },
+    {
+      "do": "act",
+      "who": "slush",
+      "anim": "bonk",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "wallace"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "That is how I held my last holiday, and it never happened.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "face",
+      "who": "wallace",
+      "emote": "gloomy",
+      "hold": 1.5
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "slush",
+      "text": "I can try again.",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "Not while your voice has its arms crossed.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "There is a fireside room beyond the trees, so we regroup there.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "slush",
+      "text": "A warm room with my two favorite things, fire and decisions.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "I will stand by the window with you.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "slush",
+      "text": "You hate cold.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "I hate being told where to stand more.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "slush",
+      "text": "One quiet minute, and then I will try again.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "yodel"
+    },
+    {
+      "do": "face",
+      "who": "yodel",
+      "emote": "gloomy",
+      "hold": 1.5
+    },
+    {
+      "do": "hold",
+      "hold": 2
+    },
+    {
+      "do": "set",
+      "name": "fireside"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "The fire is small and the window is open, so everyone remain calm-ish.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "Stop circling, all of you, and Slush can say the actual fear.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "slush"
+    },
+    {
+      "do": "say",
+      "who": "slush",
+      "text": "I am afraid of melting.",
+      "emote": "whisper"
+    },
+    {
+      "do": "cam",
+      "shot": "ginger"
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "That was the public fear, so try the basement.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "slush"
+    },
+    {
+      "do": "say",
+      "who": "slush",
+      "text": "I am afraid nobody will know I was here.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "hold",
+      "hold": 2
+    },
+    {
+      "do": "cam",
+      "shot": "yodel"
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "I know you are here.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "slush"
+    },
+    {
+      "do": "say",
+      "who": "slush",
+      "text": "You do now, but spring makes everything sound like a long time ago.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "I keep lists because they make next week look like my idea.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "slush",
+      "text": "Does that work?",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "Next week has never once read my list.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "cam",
+      "shot": "ginger"
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "Everybody called me the best part of Christmas.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "Then they brought out a plate.",
+      "emote": "furious"
+    },
+    {
+      "do": "face",
+      "who": "ginger",
+      "emote": "gloomy",
+      "hold": 1.5
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "I ran before they could decide what I was for.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "slush"
+    },
+    {
+      "do": "say",
+      "who": "slush",
+      "text": "I am trying to stay before anyone decides I am gone.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "ginger"
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "Different running, same silly shoes.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "yodel"
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "I say I am terrifying so nobody asks me to be anything else.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "cam",
+      "shot": "ginger"
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "What else would you be?",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "yodel"
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "Very large, often lonely, and excellent at reaching high shelves.",
+      "emote": "whisper"
+    },
+    {
+      "do": "face",
+      "who": "yodel",
+      "emote": "gloomy",
+      "hold": 1.5
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "You could be useful without being a nightmare.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "slush",
+      "text": "I thought holding still would keep everyone with me.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "It only kept us all waiting in the same minute.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "hold",
+      "hold": 2
+    },
+    {
+      "do": "say",
+      "who": "slush",
+      "text": "I do not want to be brave, because I want one more cold morning.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "Then wish for one cold morning, not all of them.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "When spring comes, I will visit your puddle and complain about the view.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "I will schedule an annual puddle inspection.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "slush",
+      "text": "That is a ridiculous way to remember somebody.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "Most ways are.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "slush"
+    },
+    {
+      "do": "face",
+      "who": "slush",
+      "emote": "giddy",
+      "hold": 1.5
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "I will tell the flowers you were suspicious of them.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "slush",
+      "text": "Please tell them I said good morning first.",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "slush"
+    },
+    {
+      "do": "say",
+      "who": "slush",
+      "text": "I am still afraid.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "cam",
+      "shot": "ginger"
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "You can be afraid and take your hands off midnight.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "slush"
+    },
+    {
+      "do": "say",
+      "who": "slush",
+      "text": "Then let Christmas morning come, because I would like to meet it.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "fx",
+      "hold": 2
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "Back to the star before I become emotionally toasted.",
+      "emote": "neutral"
+    },
+    {
+      "do": "act",
+      "who": "ginger",
+      "anim": "nod",
+      "hold": 0.8
+    },
+    {
+      "do": "hold",
+      "hold": 2
+    },
+    {
+      "do": "set",
+      "name": "northpole"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "Same star, same snow, and a slightly more honest snowman.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "slush"
+    },
+    {
+      "do": "say",
+      "who": "slush",
+      "text": "I am still scared.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "cam",
+      "shot": "ginger"
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "We know, so keep the honest part.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "slush"
+    },
+    {
+      "do": "say",
+      "who": "slush",
+      "text": "I let tomorrow come, even though I cannot keep it cold.",
+      "emote": "whisper"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "fx",
+      "hold": 2
+    },
+    {
+      "do": "hold",
+      "hold": 2
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "The star unclenched.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "Midnight, actual midnight, and I could kiss a clock.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "slush",
+      "text": "Christmas morning is coming.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "The sleigh is still snowed in.",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "At last, a problem with a shape I can shout at.",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "Do not sneeze on Christmas.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "I do not sneeze, because I preview terror.",
+      "emote": "furious"
+    },
+    {
+      "do": "say",
+      "who": "slush",
+      "text": "You do not have to be scary to roar, because it is only snow.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "yodel"
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "I have waited my whole life for somebody to say that.",
+      "emote": "giddy"
+    },
+    {
+      "do": "face",
+      "who": "yodel",
+      "emote": "excited",
+      "hold": 1.5
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "act",
+      "who": "yodel",
+      "anim": "hop",
+      "hold": 1.2
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "AWOOOO.",
+      "emote": "shout"
+    },
+    {
+      "do": "act",
+      "who": "yodel",
+      "anim": "bonk",
+      "hold": 0.9
+    },
+    {
+      "do": "hold",
+      "hold": 2
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "The runway is clear and my eyebrows are in Finland.",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "You scared the snow off the sleigh.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "slush",
+      "text": "Bless you.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "Bless you.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "Bless you, out of habit.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "yodel"
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "That was not a sneeze.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "ginger"
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "We know, and we are being supportive retroactively.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "slush",
+      "text": "You were terrifying.",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "yodel"
+    },
+    {
+      "do": "face",
+      "who": "yodel",
+      "emote": "giddy",
+      "hold": 1.5
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "The sleigh is moving, so we can walk home in the morning.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "I will carry the small crunchy friend.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "I will walk.",
+      "emote": "furious"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "Please carry me literally.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "act",
+      "who": "wallace",
+      "anim": "shrug",
+      "hold": 0.8
+    },
+    {
+      "do": "hold",
+      "hold": 2
+    },
+    {
+      "do": "set",
+      "name": "ridge"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "slush",
+      "text": "The night is over and I am still here.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "That is usually how mornings work.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "slush",
+      "text": "I thought tomorrow would steal today on its way in.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "Tomorrow is rude, but it does not take your seat.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "slush",
+      "text": "I would like one more skate before winter ends.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "Not four hundred years of skating?",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "slush",
+      "text": "One very good skate, and then I will complain about the next thing.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "Growth is annoying when it uses your own voice.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "When spring comes, I shall scare the puddles into shape.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "slush",
+      "text": "Please let the puddles choose their own shape.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "yodel"
+    },
+    {
+      "do": "face",
+      "who": "yodel",
+      "emote": "sleepy",
+      "hold": 1.5
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "Next Christmas Eve, same rink, same first song.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "slush",
+      "text": "If I am smaller, use a shorter song.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "I will pencil in a shorter song.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "And a taller chair for me.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "I will roar at anyone who calls you a snack.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "You may roar at anyone who calls me short.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "slush",
+      "text": "Look, the whole sky is doing morning.",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "wallace"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "It is off schedule and completely beautiful.",
+      "emote": "giddy"
+    },
+    {
+      "do": "face",
+      "who": "wallace",
+      "emote": "giddy",
+      "hold": 1.5
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "I am going to hug tomorrow.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "Gently, because it has only just arrived.",
+      "emote": "panicked"
+    },
+    {
+      "do": "act",
+      "who": "yodel",
+      "anim": "wave",
+      "hold": 0.8
+    },
+    {
+      "do": "hold",
+      "hold": 2
+    },
+    {
+      "do": "set",
+      "name": "rink"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "puff",
+      "text": "You came back, and midnight lasted so long I learned to knit.",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "puff",
+      "anim": "hop",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "You cannot knit.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "puff",
+      "text": "That is why it took so long.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "slush",
+      "text": "Merry Christmas, Puff.",
+      "emote": "giddy"
+    },
+    {
+      "do": "fx",
+      "hold": 2
+    },
+    {
+      "do": "say",
+      "who": "puff",
+      "text": "I saved cocoa, snow, and a plate for Ginger.",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "ginger"
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "Why is there always a plate?",
+      "emote": "furious"
+    },
+    {
+      "do": "cam",
+      "shot": "puff"
+    },
+    {
+      "do": "say",
+      "who": "puff",
+      "text": "It is for standing on, because the table is full.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "ginger"
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "A tiny throne, acceptable.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "ginger",
+      "anim": "hop",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "I have discovered that I am genuinely terrifying.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "puff",
+      "text": "Bless you.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "That was not even the roar.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "puff",
+      "text": "I know, and I am catching up on old blessings.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "slush",
+      "text": "I also discovered something about spring.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "puff",
+      "text": "Great, tomorrow I will teach you about summer.",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "slush"
+    },
+    {
+      "do": "say",
+      "who": "slush",
+      "text": "One impossible season per Christmas, please.",
+      "emote": "panicked"
+    },
+    {
+      "do": "face",
+      "who": "slush",
+      "emote": "panicked",
+      "hold": 1.5
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "Fear not, for I shall roar at July.",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "puff",
+      "text": "Bless you.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "He has not roared yet.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "puff",
+      "text": "I am preparing for the new year.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "slush"
+    },
+    {
+      "do": "say",
+      "who": "slush",
+      "text": "Put me down for January, because January understands me.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "face",
+      "who": "slush",
+      "emote": "smug",
+      "hold": 1.5
+    },
+    {
+      "do": "act",
+      "who": "slush",
+      "anim": "wave",
+      "hold": 0.8
+    },
+    {
+      "do": "title",
+      "text": "THE SNOWMAN WHO HEARD SPRING",
+      "sub": "JANUARY UNDERSTANDS",
+      "hold": 3
+    }
+  ]
+}

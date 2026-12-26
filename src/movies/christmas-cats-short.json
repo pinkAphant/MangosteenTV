@@ -1,0 +1,2121 @@
+{
+  "format": "mangosteen-movie/1",
+  "title": "CHRISTMAS CATS",
+  "rating": "G",
+  "seed": 1225,
+  "sets": [
+    "snowtown",
+    "fireside",
+    "train",
+    "cottage",
+    "rink"
+  ],
+  "cast": {
+    "pickles": {
+      "name": "PICKLES",
+      "look": "cat",
+      "color": "#f28c38",
+      "voice": {
+        "voice": "EN_F1",
+        "style": {
+          "tired": 0.35,
+          "happy": 0.4
+        },
+        "pitch": -3,
+        "speed": 0.98,
+        "range": 0.9
+      },
+      "wear": [
+        "santahat"
+      ]
+    },
+    "tinsel": {
+      "name": "Tinsel",
+      "look": "cat",
+      "voice": {
+        "voice": "af_bella",
+        "style": {
+          "excited": 0.7,
+          "happy": 0.55
+        },
+        "pitch": 3,
+        "speed": 1.06,
+        "range": 1.25
+      },
+      "color": "#fff1db",
+      "accent": "#ffbcc8",
+      "scale": 0.84,
+      "wear": [
+        "bow"
+      ]
+    },
+    "smoke": {
+      "name": "Smoke",
+      "look": "cat",
+      "voice": {
+        "voice": "bm_lewis",
+        "style": {
+          "tired": 0.5,
+          "soft": 0.4
+        },
+        "pitch": -3,
+        "speed": 0.95,
+        "range": 0.75
+      },
+      "color": "#737e96",
+      "accent": "#d4dae4",
+      "scale": 1.05,
+      "wear": [
+        "scarf"
+      ]
+    },
+    "gus": {
+      "name": "GUS",
+      "look": "guy",
+      "color": "#3b7a57",
+      "hair": "#2b1b12",
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "loud": 0.6
+        },
+        "pitch": 0,
+        "speed": 1,
+        "range": 0.9
+      }
+    },
+    "dolly": {
+      "name": "DOLLY",
+      "look": "guy",
+      "color": "#8a4aa8",
+      "hair": "#d9a441",
+      "glasses": true,
+      "voice": {
+        "voice": "bf_emma",
+        "style": {
+          "happy": 0.5
+        },
+        "pitch": 1,
+        "speed": 1.02,
+        "range": 1.3
+      }
+    },
+    "slip": {
+      "name": "SLIP",
+      "look": "seal",
+      "color": "#7f93a8",
+      "voice": {
+        "voice": "af_nicole",
+        "style": {
+          "happy": 0.5,
+          "tender": 0.4
+        },
+        "pitch": -1,
+        "speed": 1,
+        "range": 1.2
+      }
+    }
+  },
+  "cues": [
+    {
+      "do": "title",
+      "text": "CHRISTMAS CATS",
+      "sub": "It is 6:58 PM. The snow is on time.",
+      "hold": 3
+    },
+    {
+      "do": "set",
+      "name": "snowtown"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "The lights are up. The snow is punctual. Excellent form.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "tinsel",
+      "text": "Everything shines! I tied my ribbon to a lamp post.",
+      "emote": "excited"
+    },
+    {
+      "do": "say",
+      "who": "smoke",
+      "text": "I have seen winters with less hurry. Good evening, cats.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "A cat of no fixed address. I am Pickles. I am expected somewhere.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "tinsel",
+      "text": "I am Tinsel! I am also expected! Probably the same somewhere!",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "smoke",
+      "text": "Unlikely. I am Smoke. I am expected at the forty-five.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "The forty-five? That is a time. Times have no addresses.",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "smoke",
+      "text": "Mine does. Keep your evening small. I recommend it.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "tinsel",
+      "text": "I have an appointment too. It is with a lap. The lap.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "The lap is at Dolly's at eight. It is a private lap.",
+      "emote": "furious"
+    },
+    {
+      "do": "say",
+      "who": "tinsel",
+      "text": "The lap is at Nick's at quarter past nine!",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "smoke",
+      "text": "You are both wrong. Continue. The snow is listening.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "You got a rehearsal time. Rehearsals are not promises.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "tinsel",
+      "text": "I was not given a rehearsal. I was given a whole lap.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "smoke",
+      "text": "A quiet lap and no witnesses. Mine cannot be beaten.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "face",
+      "who": "smoke",
+      "emote": "smug",
+      "hold": 1.4
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "Note the confidence. Note the lack of paperwork.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "tinsel",
+      "text": "I have a ribbon. That is my paperwork. Very official.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "smoke",
+      "text": "I have patience. It outlasts ribbon and paper both.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "I have it in writing. Laminate survives snow and doubt.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "tinsel",
+      "text": "This is my first Christmas! I am bringing my whole heart!",
+      "emote": "excited"
+    },
+    {
+      "do": "say",
+      "who": "smoke",
+      "text": "Bring less heart. It slips on the ice.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "We are going to different laps. No need to bond.",
+      "emote": "furious"
+    },
+    {
+      "do": "say",
+      "who": "tinsel",
+      "text": "We are all walking the same way though!",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "smoke",
+      "text": "The night is small. The directions are the same.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "I will walk ahead. I have seniority and a schedule.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "tinsel",
+      "text": "I will take the middle. The middle is the warm part.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "smoke",
+      "text": "I will walk behind. Someone must watch the promises.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "act",
+      "who": "tinsel",
+      "anim": "hop",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "Mine is laminated.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "tinsel",
+      "text": "Mine has a ribbon!",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "smoke",
+      "text": "Mine has never once been late.",
+      "emote": "neutral"
+    },
+    {
+      "do": "hold",
+      "hold": 2
+    },
+    {
+      "do": "set",
+      "name": "fireside"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "dolly",
+      "text": "Cocoa is poured. The fire is polite. Now we wait.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "I waited three hundred and sixty four days for this chair.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "dolly",
+      "text": "It comes with the bus. Like a comet, but with whiskers.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "I rehearsed sitting still in a laundry basket.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "dolly",
+      "text": "Did the rehearsal go well?",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "The basket had opinions.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "gus",
+      "text": "Evening. The bus is outside. The engine likes the carols.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "dolly",
+      "text": "Gus! The lap itself! The chair has been dusted and praised.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "gus",
+      "text": "Policy first. One cat per lap. Two if they are small.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "gus"
+    },
+    {
+      "do": "cam",
+      "shot": "pickles"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "I am one cat of medium size. I am compliant.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "gus"
+    },
+    {
+      "do": "say",
+      "who": "gus",
+      "text": "The lap is in service. Mind the knee. It has seniority.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "pickles"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "Warm. Warm and moving slightly. Everything promised.",
+      "emote": "giddy"
+    },
+    {
+      "do": "face",
+      "who": "pickles",
+      "emote": "giddy",
+      "hold": 1.5
+    },
+    {
+      "do": "fx",
+      "hold": 2
+    },
+    {
+      "do": "cam",
+      "shot": "dolly"
+    },
+    {
+      "do": "say",
+      "who": "dolly",
+      "text": "He told the whole street about tonight. He made a pamphlet.",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "pickles"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "There were complaints about the staple. The staple held.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "gus"
+    },
+    {
+      "do": "say",
+      "who": "gus",
+      "text": "Cocoa, please. The route runs on cocoa and stubbornness.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "dolly"
+    },
+    {
+      "do": "say",
+      "who": "dolly",
+      "text": "One sugar or two? The lap needs its strength.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "gus"
+    },
+    {
+      "do": "say",
+      "who": "gus",
+      "text": "Two. It is Christmas. The bus counts it as fuel.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "pickles"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "I saw your timetable. There were words after eight.",
+      "emote": "whisper"
+    },
+    {
+      "do": "cam",
+      "shot": "gus"
+    },
+    {
+      "do": "say",
+      "who": "gus",
+      "text": "The rest is menus. Drivers eat a lot of paperwork.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "pickles"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "Then I will not fret about the word that looked like Tinsel.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "gus"
+    },
+    {
+      "do": "say",
+      "who": "gus",
+      "text": "Menus have strange ingredients. Sit. Be eight o'clock.",
+      "emote": "panicked"
+    },
+    {
+      "do": "cam",
+      "shot": "pickles"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "I am being eight o'clock so hard right now.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "dolly"
+    },
+    {
+      "do": "say",
+      "who": "dolly",
+      "text": "It is strange, the lap coming once a year. Other laps stay.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "cam",
+      "shot": "gus"
+    },
+    {
+      "do": "say",
+      "who": "gus",
+      "text": "Other laps are furniture. This one commutes.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "dolly"
+    },
+    {
+      "do": "say",
+      "who": "dolly",
+      "text": "The difference is that we wait all year for it.",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "pickles"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "I would wait two years. Do not tell the lap. It gets ideas.",
+      "emote": "whisper"
+    },
+    {
+      "do": "cam",
+      "shot": "gus"
+    },
+    {
+      "do": "say",
+      "who": "gus",
+      "text": "Take the cup for the road. And the lap for the evening.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "pickles"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "I am staying on the lap. Where the lap goes, I go.",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "gus"
+    },
+    {
+      "do": "say",
+      "who": "gus",
+      "text": "Policy allows one cat of medium size to ride with the lap.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "dolly"
+    },
+    {
+      "do": "say",
+      "who": "dolly",
+      "text": "Wave to the bus for me. Tell it that it did well.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "gus"
+    },
+    {
+      "do": "say",
+      "who": "gus",
+      "text": "The bus does not understand compliments. It runs on them.",
+      "emote": "neutral"
+    },
+    {
+      "do": "act",
+      "who": "dolly",
+      "anim": "wave",
+      "hold": 0.8
+    },
+    {
+      "do": "hold",
+      "hold": 2
+    },
+    {
+      "do": "set",
+      "name": "train"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "The bus has train seats. I am noting that in the pamphlet.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "gus",
+      "text": "It works nights. Furniture gets reassigned. Do not tell.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "Noted. The seats are trains now. The lap is still a lap.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "gus",
+      "text": "The lap is always a lap. That is the whole company motto.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "How many stops tonight? I like to know the competition.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "gus",
+      "text": "Three with cocoa. One with quiet.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "Four? The pamphlet said three. The lap has a secret lap.",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "gus",
+      "text": "The fourth is not a lap for talking. It is a lap for being.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "That is the most words you have spent on anything.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "gus",
+      "text": "It is the last stop. The last stop gets the good words.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "I will be at the last stop too. I am with the lap.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "gus",
+      "text": "The lap noticed. It is deciding how it feels about that.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "The lap sounds like my aunt. She also decides slowly.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "gus",
+      "text": "Next stop, Nick's house. One light on. That is the list.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "I will disembark with dignity and reboard with the lap.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "gus",
+      "text": "Policy. The bus does not move while the lap is disputed.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "Disputed? I have it in writing.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "gus",
+      "text": "So does everyone. That is how disputes get started.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "Everyone? Whose everyone? How large is everyone?",
+      "emote": "panicked"
+    },
+    {
+      "do": "face",
+      "who": "pickles",
+      "emote": "panicked",
+      "hold": 1.5
+    },
+    {
+      "do": "say",
+      "who": "gus",
+      "text": "The timetable is a wide book. The night is wider.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "I suddenly need to sit on something and think.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "gus",
+      "text": "The lap is right there. It is a thinking lap tonight.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "Then think, lap. Think warm thoughts about me only.",
+      "emote": "neutral"
+    },
+    {
+      "do": "act",
+      "who": "pickles",
+      "anim": "nod",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "gus",
+      "text": "Approaching Nick's. Mind the snow. It has been drinking.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "I see the house. I see a silhouette of a rival!",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "gus",
+      "text": "Silhouettes are free. The lap will sort out the rest.",
+      "emote": "neutral"
+    },
+    {
+      "do": "hold",
+      "hold": 2
+    },
+    {
+      "do": "set",
+      "name": "cottage"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "tinsel",
+      "text": "The window was a suggestion and I am a cat. Hello, lap!",
+      "emote": "excited"
+    },
+    {
+      "do": "say",
+      "who": "smoke",
+      "text": "I used the chimney. It was on strike, but I insisted.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "Intruders! This lap is occupied by prior arrangement!",
+      "emote": "furious"
+    },
+    {
+      "do": "say",
+      "who": "tinsel",
+      "text": "The lap looks bigger than the pamphlet promised!",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "gus",
+      "text": "Policy check. One cat per lap. Two if they are small.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "There are three of us and nobody is small enough!",
+      "emote": "furious"
+    },
+    {
+      "do": "say",
+      "who": "tinsel",
+      "text": "I am small! I have a ribbon and everything!",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "smoke",
+      "text": "I board here. Read the timetable out loud. End the rumors.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "gus",
+      "text": "Eight, Dolly's, Pickles. Quarter past nine, Nick's, Tinsel.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "gus",
+      "text": "The forty-five, my own house, Smoke. The quiet one.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "A quiet one? There is a quiet one? Nobody pamphleted me!",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "tinsel",
+      "text": "We are not rivals. We are sharers. That word is heavy.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "smoke",
+      "text": "I knew. I sat with it all evening. Knowing is restful.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "gus",
+      "text": "The lap is mine. I drive it. It is the only commuting lap.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "Then the lap lied by timetable! It lied to Dolly!",
+      "emote": "furious"
+    },
+    {
+      "do": "say",
+      "who": "tinsel",
+      "text": "I want the warm middle! I waited a whole first Christmas!",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "smoke",
+      "text": "Take the thigh. The thigh is a decent lap, low expectations.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "Nobody takes the thigh on my watch!",
+      "emote": "shout"
+    },
+    {
+      "do": "act",
+      "who": "pickles",
+      "anim": "bonk",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "gus",
+      "text": "Policy. The bus does not move while the lap is disputed.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "tinsel",
+      "text": "Why is the cocoa shaking? Is the lap trembling?",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "gus",
+      "text": "The lap has never been disputed. It is a gentle lap.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "smoke",
+      "text": "Settle it the old way. Deepest purr takes the middle.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "I have a purr with references.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "tinsel",
+      "text": "My purr is factory fresh! Never been used!",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "pickles",
+      "anim": "wiggle",
+      "hold": 0.8
+    },
+    {
+      "do": "act",
+      "who": "tinsel",
+      "anim": "wiggle",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "gus",
+      "text": "The purring woke the cocoa. The cocoa woke nobody else.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "smoke",
+      "text": "Nick sleeps like a man with no appointments. Respect it.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "Then we settle it quietly. Rock, paper, laminated card.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "tinsel",
+      "text": "My ribbon covers rock and paper both.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "smoke",
+      "text": "I brought the night itself. The night covers everything.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "gus",
+      "text": "It is ten past ten. We are twenty minutes late.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "gus",
+      "text": "When the route runs late, we skip the last run. Policy.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "cam",
+      "shot": "smoke"
+    },
+    {
+      "do": "face",
+      "who": "smoke",
+      "emote": "gloomy",
+      "hold": 1.5
+    },
+    {
+      "do": "cam",
+      "shot": "pickles"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "You cannot skip a promise! Promises are the timetable!",
+      "emote": "panicked"
+    },
+    {
+      "do": "cam",
+      "shot": "gus"
+    },
+    {
+      "do": "say",
+      "who": "gus",
+      "text": "The quiet run never complains. That is why it gets skipped.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "cam",
+      "shot": "tinsel"
+    },
+    {
+      "do": "say",
+      "who": "tinsel",
+      "text": "I did not fight all night to make the night smaller.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "cam",
+      "shot": "pickles"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "I rehearsed a year for a knee and argued away a promise.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "cam",
+      "shot": "gus"
+    },
+    {
+      "do": "say",
+      "who": "gus",
+      "text": "The hill by the rink is the shortcut. The bus must be light.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "smoke"
+    },
+    {
+      "do": "say",
+      "who": "smoke",
+      "text": "Then we are heavy with guilt. Guilt has a slushy stride.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "fx",
+      "hold": 2
+    },
+    {
+      "do": "hold",
+      "hold": 2
+    },
+    {
+      "do": "set",
+      "name": "rink"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "slip",
+      "text": "Evening. Rink toll. One secret each. The ice takes no cash.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "tinsel",
+      "text": "A talking seal! This Christmas keeps upgrading!",
+      "emote": "excited"
+    },
+    {
+      "do": "say",
+      "who": "slip",
+      "text": "I skate as nature intended. Badly, on my belly, fast.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "Very well. I pay first. My secret is procedural.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "I rehearsed sitting still. I am only good at pretending.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "slip",
+      "text": "Accepted. The ice hears worse from the Zamboni.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "tinsel",
+      "text": "This is my first Christmas. I did not want it to shrink.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "slip",
+      "text": "Accepted. First Christmases are ice. They seem smaller later.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "slip",
+      "text": "And you, grey one. You owe the ice a secret.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "smoke"
+    },
+    {
+      "do": "say",
+      "who": "smoke",
+      "text": "My person drove this route for forty years.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "say",
+      "who": "smoke",
+      "text": "The last lap of his night was his own house. The forty-five.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "smoke",
+      "text": "I keep his appointment. Do not spend it.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "slip"
+    },
+    {
+      "do": "say",
+      "who": "slip",
+      "text": "The ice will hold it. It is good with cold things.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "slip",
+      "text": "Toll refund. You are late. Late routes skip the last run.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "pickles"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "We know. We are the reason. We disputed a lap for an hour.",
+      "emote": "panicked"
+    },
+    {
+      "do": "cam",
+      "shot": "slip"
+    },
+    {
+      "do": "say",
+      "who": "slip",
+      "text": "There is a shortcut over the hill. The bus must be light.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "slip",
+      "text": "Light means one cat, one thermos, and no guilt.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "smoke"
+    },
+    {
+      "do": "say",
+      "who": "smoke",
+      "text": "I have carried guilt uphill. It has a slushy stride.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "tinsel"
+    },
+    {
+      "do": "say",
+      "who": "tinsel",
+      "text": "Then we make the bus light! I am great at leaving rooms!",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "pickles"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "Wait. Leaving rooms is my talent and I have trained for it.",
+      "emote": "neutral"
+    },
+    {
+      "do": "face",
+      "who": "pickles",
+      "emote": "gloomy",
+      "hold": 1.4
+    },
+    {
+      "do": "cam",
+      "shot": "slip"
+    },
+    {
+      "do": "say",
+      "who": "slip",
+      "text": "The quiet lap only ever needed one cat. It was never big.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "smoke"
+    },
+    {
+      "do": "say",
+      "who": "smoke",
+      "text": "That is the correct size for a lap. I will tell mine.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "cam",
+      "shot": "slip"
+    },
+    {
+      "do": "say",
+      "who": "slip",
+      "text": "Slide on something. It is Christmas. Even ice gets a wish.",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "pickles"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "I will slide with dignity. Dignity is a kind of sled.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "tinsel"
+    },
+    {
+      "do": "say",
+      "who": "tinsel",
+      "text": "Whee is a word and I am using it!",
+      "emote": "excited"
+    },
+    {
+      "do": "act",
+      "who": "slip",
+      "anim": "spin",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "slip"
+    },
+    {
+      "do": "say",
+      "who": "slip",
+      "text": "The toll is paid. Go be light. The hill is listening.",
+      "emote": "neutral"
+    },
+    {
+      "do": "fx",
+      "hold": 2
+    },
+    {
+      "do": "cam",
+      "shot": "smoke"
+    },
+    {
+      "do": "say",
+      "who": "smoke",
+      "text": "Thank you, seal. When I am an old lap, I will think of you.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "slip"
+    },
+    {
+      "do": "say",
+      "who": "slip",
+      "text": "I will be an older seal. I will pretend not to hear. Goodbye.",
+      "emote": "smug"
+    },
+    {
+      "do": "hold",
+      "hold": 2
+    },
+    {
+      "do": "set",
+      "name": "train"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "gus",
+      "text": "The hill is ahead. The bus makes it light, with one cat.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "gus",
+      "text": "With three cats and the cocoa urn, it is a coin flip.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "Then the math has a solution, and it has whiskers.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "tinsel",
+      "text": "Say it, Pickles. I will hold your ribbon while you do.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "We get off. We walk. The bus runs light and keeps the run.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "gus",
+      "text": "The walk is long. The snow is deep. Think again.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "I have thought. It is my worst idea and my best one.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "tinsel",
+      "text": "I will come too. I will carry the quiet for him.",
+      "emote": "whisper"
+    },
+    {
+      "do": "cam",
+      "shot": "pickles"
+    },
+    {
+      "do": "cam",
+      "shot": "smoke"
+    },
+    {
+      "do": "say",
+      "who": "smoke",
+      "text": "You would give up the ride and the lap for an old cat?",
+      "emote": "sleepy"
+    },
+    {
+      "do": "cam",
+      "shot": "pickles"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "For your appointment. Yours is the truest on the timetable.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "tinsel"
+    },
+    {
+      "do": "say",
+      "who": "tinsel",
+      "text": "I had one lap tonight. Some cats had forty years of laps.",
+      "emote": "whisper"
+    },
+    {
+      "do": "cam",
+      "shot": "smoke"
+    },
+    {
+      "do": "say",
+      "who": "smoke",
+      "text": "Say the policy, driver. I want to argue with it and lose.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "cam",
+      "shot": "gus"
+    },
+    {
+      "do": "say",
+      "who": "gus",
+      "text": "The appointment stands. The bus runs light. We climb the hill.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "cam",
+      "shot": "pickles"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "Take my card. It is laminated. It survived a wedding.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "smoke"
+    },
+    {
+      "do": "say",
+      "who": "smoke",
+      "text": "What does it say?",
+      "emote": "sleepy"
+    },
+    {
+      "do": "cam",
+      "shot": "pickles"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "It says I sit quietly. A small lie in a strong frame.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "smoke"
+    },
+    {
+      "do": "say",
+      "who": "smoke",
+      "text": "I will sit on it with honor. It can lie under me.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "tinsel"
+    },
+    {
+      "do": "say",
+      "who": "tinsel",
+      "text": "I am tying my ribbon to your tail. So the night knows you.",
+      "emote": "whisper"
+    },
+    {
+      "do": "cam",
+      "shot": "smoke"
+    },
+    {
+      "do": "say",
+      "who": "smoke",
+      "text": "The night knows me. Keep the ribbon. It is a fine touch.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "cam",
+      "shot": "gus"
+    },
+    {
+      "do": "say",
+      "who": "gus",
+      "text": "Next stop, the snow. Step down gently. It is a nervous host.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "pickles"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "Goodbye, lap. You were everything the pamphlet promised.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "face",
+      "who": "tinsel",
+      "emote": "gloomy",
+      "hold": 1.5
+    },
+    {
+      "do": "cam",
+      "shot": "tinsel"
+    },
+    {
+      "do": "say",
+      "who": "tinsel",
+      "text": "Goodbye, lap. I will come back bigger. Do not shrink.",
+      "emote": "whisper"
+    },
+    {
+      "do": "cam",
+      "shot": "gus"
+    },
+    {
+      "do": "say",
+      "who": "gus",
+      "text": "The route comes back for people. It can come back for cats.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "pickles"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "Then keep the engine warm. We will take you up on that.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "smoke"
+    },
+    {
+      "do": "say",
+      "who": "smoke",
+      "text": "Walk well. Walk like the night owes you nothing.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "cam",
+      "shot": "tinsel"
+    },
+    {
+      "do": "say",
+      "who": "tinsel",
+      "text": "Walk slowly so I can keep up. Walk quickly so I can chase.",
+      "emote": "whisper"
+    },
+    {
+      "do": "cam",
+      "shot": "pickles"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "Those are two contradictory instructions. Typical walking.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "smoke"
+    },
+    {
+      "do": "say",
+      "who": "smoke",
+      "text": "Do both at once. It is called wintertime.",
+      "emote": "neutral"
+    },
+    {
+      "do": "act",
+      "who": "pickles",
+      "anim": "wave",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "gus"
+    },
+    {
+      "do": "say",
+      "who": "gus",
+      "text": "Two cats down the steps. The bus is one promise lighter.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "smoke"
+    },
+    {
+      "do": "say",
+      "who": "smoke",
+      "text": "Drive, driver. The forty-five does not wait for anyone.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "cam",
+      "shot": "gus"
+    },
+    {
+      "do": "say",
+      "who": "gus",
+      "text": "It waits for you. That is the whole route. Hold on.",
+      "emote": "neutral"
+    },
+    {
+      "do": "hold",
+      "hold": 2
+    },
+    {
+      "do": "set",
+      "name": "snowtown"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "The emergency walk. I trained in a laundry basket.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "tinsel",
+      "text": "I am whispering so the quiet stays safe for Smoke.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "My whisper is rusty. It has been stored since kittenhood.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "tinsel",
+      "text": "The lights are pretty. The night is enormous.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "Count the lights. It keeps paws moving and worry still.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "tinsel",
+      "text": "One, two, lots. I am excellent at the end of counting.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "I planned tonight for a year. I planned the wrong part.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "tinsel",
+      "text": "Which part is the right part?",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "I will know it when I sit in it. I hope it is a chair.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "tinsel",
+      "text": "The right part might be the promising. Here we are.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "That is close to a moral. Say something silly.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "tinsel",
+      "text": "Your whiskers have a snowflake wearing a smaller snowflake.",
+      "emote": "whisper"
+    },
+    {
+      "do": "cam",
+      "shot": "tinsel"
+    },
+    {
+      "do": "cam",
+      "shot": "pickles"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "Better. I feel de-moralized in the good way.",
+      "emote": "whisper"
+    },
+    {
+      "do": "cam",
+      "shot": "tinsel"
+    },
+    {
+      "do": "say",
+      "who": "tinsel",
+      "text": "I tied a ribbon to your tail earlier. For safekeeping.",
+      "emote": "whisper"
+    },
+    {
+      "do": "cam",
+      "shot": "pickles"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "I know. I have been carrying it like a bright promise.",
+      "emote": "whisper"
+    },
+    {
+      "do": "cam",
+      "shot": "tinsel"
+    },
+    {
+      "do": "say",
+      "who": "tinsel",
+      "text": "That is what ribbons are. Somebody holds the end.",
+      "emote": "whisper"
+    },
+    {
+      "do": "cam",
+      "shot": "pickles"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "There. The house with one light on. The last house.",
+      "emote": "whisper"
+    },
+    {
+      "do": "cam",
+      "shot": "tinsel"
+    },
+    {
+      "do": "say",
+      "who": "tinsel",
+      "text": "It looks like every other house. It sounds like a chair.",
+      "emote": "whisper"
+    },
+    {
+      "do": "cam",
+      "shot": "pickles"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "Listen. Under the wind. That is a clock or a purr.",
+      "emote": "whisper"
+    },
+    {
+      "do": "cam",
+      "shot": "tinsel"
+    },
+    {
+      "do": "say",
+      "who": "tinsel",
+      "text": "It is both! It is a clock purring! Christmas has upgrades!",
+      "emote": "whisper"
+    },
+    {
+      "do": "cam",
+      "shot": "pickles"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "Then we run. Quietly. The emergency walk of champions.",
+      "emote": "whisper"
+    },
+    {
+      "do": "cam",
+      "shot": "tinsel"
+    },
+    {
+      "do": "say",
+      "who": "tinsel",
+      "text": "I never ran quietly. There is a first time for everything.",
+      "emote": "whisper"
+    },
+    {
+      "do": "cam",
+      "shot": "pickles"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "That is my line. I allow it once, as a Christmas gift.",
+      "emote": "neutral"
+    },
+    {
+      "do": "face",
+      "who": "pickles",
+      "emote": "smug",
+      "hold": 1.4
+    },
+    {
+      "do": "act",
+      "who": "tinsel",
+      "anim": "hop",
+      "hold": 0.8
+    },
+    {
+      "do": "hold",
+      "hold": 2
+    },
+    {
+      "do": "set",
+      "name": "fireside"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "gus",
+      "text": "The forty-five. Right on time. The stove ticks. The lap is warm.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "smoke",
+      "text": "A good chair. It has his snoring shape in the cushion.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "say",
+      "who": "gus",
+      "text": "I kept the chair. I kept the stop. The rest was easier.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "smoke",
+      "text": "You kept the appointment too. Forty years of it. Then mine.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "say",
+      "who": "gus",
+      "text": "Timetables do not need a why. This one has one anyway.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "smoke",
+      "text": "Say the why. The quiet is not busy. It can listen.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "say",
+      "who": "gus",
+      "text": "Nobody should sit alone on the last lap of the year.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "smoke",
+      "text": "A small why. It fits the lap. Do not laminate it.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "face",
+      "who": "smoke",
+      "emote": "giddy",
+      "hold": 1.5
+    },
+    {
+      "do": "say",
+      "who": "gus",
+      "text": "The window. We have company. Two cats and a ribbon.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "We ran the emergency walk. The hill had opinions. We won.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "tinsel",
+      "text": "Is the quiet still going? We brought extra. Barely used it.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "smoke",
+      "text": "The quiet has room. It always did. That was the design.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "May we come up? The card says I sit quietly. I will comply.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "gus",
+      "text": "Policy check. One cat per lap. Two if they are small.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "There are three of us and it is the forty-five!",
+      "emote": "panicked"
+    },
+    {
+      "do": "cam",
+      "shot": "gus"
+    },
+    {
+      "do": "say",
+      "who": "gus",
+      "text": "Policy, amended for tonight. Three if it is Christmas.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "tinsel"
+    },
+    {
+      "do": "say",
+      "who": "tinsel",
+      "text": "I am the smallest. I will be the pause between your purrs.",
+      "emote": "whisper"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "smoke",
+      "text": "Come up then. Mind the ribbon tail. It is load-bearing now.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "Warm and full. The pamphlet undersold this by a winter.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "Your house looks exactly like Dolly's house.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "gus",
+      "text": "The houses on this route come flat-packed. It keeps cocoa honest.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "smoke",
+      "text": "I have sat on many laps. This is my top one.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "say",
+      "who": "smoke",
+      "text": "Do not tell the other laps. They did their best.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "I have it in writing. It finally came true tonight.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "tinsel",
+      "text": "My first Christmas is not shrinking. It is growing.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "gus",
+      "text": "They do that. Christmas grows when you carry someone.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "That is nearly a moral. Say something about the bus.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "gus",
+      "text": "The bus is outside being warm and smug. It made the hill.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "smoke",
+      "text": "Top marks, bus. Top marks, driver. Top one, lap. Do not move.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "say",
+      "who": "tinsel",
+      "text": "I am going to sleep now. Wake me at the good part.",
+      "emote": "whisper"
+    },
+    {
+      "do": "face",
+      "who": "tinsel",
+      "emote": "sleepy",
+      "hold": 1.5
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "It is all the good part. That is the trouble with Christmas.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "gus",
+      "text": "The forty-five. Right on time. Every year. Right on time.",
+      "emote": "neutral"
+    },
+    {
+      "do": "fx",
+      "hold": 2
+    },
+    {
+      "do": "hold",
+      "hold": 2
+    },
+    {
+      "do": "title",
+      "text": "CHRISTMAS CATS",
+      "sub": "Do not tell the other laps.",
+      "hold": 3
+    }
+  ]
+}

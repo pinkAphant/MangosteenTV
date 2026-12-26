@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Mangosteen TV · Studio</title>
+    <link rel="stylesheet" href="/training/dual/editor.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <a href="/?channel=45&view=picture"><b>◉</b> MANGOSTEEN <i>TV</i></a>
+        <div class="status" id="status">Local studio</div>
+      </header>
+      <section class="tools">
+        <nav aria-label="Task">
+          <button id="movie">Movie</button>
+          <button id="episode">Episode</button>
+          <button id="cad">CAD</button>
+        </nav>
+        <select id="examples" aria-label="Load a take"></select>
+      </section>
+      <section class="strip">
+        <input aria-label="Brief" id="brief" maxlength="420" autocomplete="off" spellcheck="false" />
+        <button id="local">Compose locally</button>
+        <button id="pocket" hidden title="Runs on this device. First load reads about 369 MiB of local weights.">Write · 0.5B</button>
+        <button id="generate" disabled>Generate · GLM</button>
+      </section>
+      <div id="meter" aria-live="polite">
+        Playback and local writing are free. Generate · GLM sends this brief to Fireworks.
+      </div>
+      <div class="desk">
+        <section class="panel">
+          <div class="bar">
+            <strong id="file">Screenplay</strong>
+            <button id="fit" hidden title="Join a centered stack or align a four-leg top. Use Height or Width in mm in the brief.">Fit parts</button>
+            <button id="save">↓ Text</button>
+          </div>
+          <textarea
+            id="source"
+            aria-label="Editable source"
+            spellcheck="false"
+            wrap="off"
+            autocorrect="off"
+            autocapitalize="off"
+          ></textarea>
+          <div class="bar">
+            <small id="count"></small><button id="attach" hidden>Use as prop</button
+            ><button class="primary" id="apply">▶ Play</button>
+          </div>
+        </section>
+        <section class="panel preview">
+          <div class="bar"><strong id="title">Preview</strong><button id="export" disabled>↓ Export</button></div>
+          <div id="stage"></div>
+          <div class="bar"><small id="stats"></small></div>
+        </section>
+      </div>
+      <div id="issues" role="status"></div>
+      <details>
+        <summary id="help">Writing a take</summary>
+        <pre id="syntax"></pre>
+      </details>
+    </main>
+    <script type="module" src="/training/dual/editor.mjs"></script>
+  </body>
+</html>

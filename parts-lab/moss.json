@@ -1,0 +1,5 @@
+{
+  "host": { "name": "Pip", "ears": "long", "tail": "brush", "eyes": "big", "face": "muzzle", "coat": "#f89b52", "wear": "bowtie" },
+  "set": { "sign": "MOSS FM", "sky": "dusk", "left": "pine", "right": "lamp", "ground": "#638c72" },
+  "radio": { "color": "#48cabb", "width": "wide" }
+}

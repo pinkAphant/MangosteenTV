@@ -1,0 +1,289 @@
+[
+  {
+    "model": "minimax-m4",
+    "guided": false,
+    "samples": [
+      {
+        "input": 317,
+        "output": 1500,
+        "cached": 0,
+        "ms": 10784,
+        "ok": false
+      },
+      {
+        "input": 317,
+        "output": 1500,
+        "cached": 128,
+        "ms": 9908,
+        "ok": false
+      },
+      {
+        "input": 317,
+        "output": 1500,
+        "cached": 128,
+        "ms": 10797,
+        "ok": false
+      },
+      {
+        "input": 318,
+        "output": 1500,
+        "cached": 128,
+        "ms": 10157,
+        "ok": false
+      },
+      {
+        "input": 318,
+        "output": 1500,
+        "cached": 128,
+        "ms": 10168,
+        "ok": false
+      }
+    ]
+  },
+  {
+    "model": "minimax-m3p1-flash",
+    "guided": false,
+    "samples": [
+      {
+        "input": 363,
+        "output": 1500,
+        "cached": 0,
+        "ms": 10354,
+        "ok": false
+      },
+      {
+        "input": 363,
+        "output": 1500,
+        "cached": 0,
+        "ms": 9735,
+        "ok": false
+      },
+      {
+        "input": 363,
+        "output": 1476,
+        "cached": 0,
+        "ms": 8245,
+        "ok": true
+      },
+      {
+        "input": 364,
+        "output": 1500,
+        "cached": 0,
+        "ms": 9079,
+        "ok": false
+      },
+      {
+        "input": 364,
+        "output": 1500,
+        "cached": 128,
+        "ms": 8893,
+        "ok": false
+      }
+    ]
+  },
+  {
+    "model": "minimax-m3",
+    "guided": false,
+    "samples": [
+      {
+        "input": 293,
+        "output": 108,
+        "cached": 0,
+        "ms": 1550,
+        "ok": true
+      },
+      {
+        "input": 293,
+        "output": 102,
+        "cached": 0,
+        "ms": 1302,
+        "ok": true
+      },
+      {
+        "input": 293,
+        "output": 97,
+        "cached": 137,
+        "ms": 1730,
+        "ok": true
+      },
+      {
+        "input": 294,
+        "output": 116,
+        "cached": 136,
+        "ms": 1532,
+        "ok": true
+      },
+      {
+        "input": 294,
+        "output": 103,
+        "cached": 136,
+        "ms": 1642,
+        "ok": true
+      }
+    ]
+  },
+  {
+    "model": "glm-5p3-flash",
+    "guided": false,
+    "samples": [
+      {
+        "input": 178,
+        "output": 118,
+        "cached": 128,
+        "ms": 1933,
+        "ok": false
+      },
+      {
+        "input": 176,
+        "output": 131,
+        "cached": 128,
+        "ms": 1932,
+        "ok": true
+      },
+      {
+        "input": 178,
+        "output": 140,
+        "cached": 128,
+        "ms": 1928,
+        "ok": true
+      },
+      {
+        "input": 177,
+        "output": 155,
+        "cached": 128,
+        "ms": 2785,
+        "ok": true
+      },
+      {
+        "input": 177,
+        "output": 132,
+        "cached": 128,
+        "ms": 1796,
+        "ok": true
+      }
+    ]
+  },
+  {
+    "model": "nemotron-lightning-3p5-30b-a3b",
+    "guided": false,
+    "samples": [
+      {
+        "input": 196,
+        "output": 100,
+        "cached": 0,
+        "ms": 435,
+        "ok": true
+      },
+      {
+        "input": 196,
+        "output": 108,
+        "cached": 0,
+        "ms": 559,
+        "ok": true
+      },
+      {
+        "input": 196,
+        "output": 98,
+        "cached": 0,
+        "ms": 437,
+        "ok": true
+      },
+      {
+        "input": 199,
+        "output": 89,
+        "cached": 0,
+        "ms": 403,
+        "ok": true
+      },
+      {
+        "input": 196,
+        "output": 103,
+        "cached": 0,
+        "ms": 478,
+        "ok": true
+      }
+    ]
+  },
+  {
+    "model": "glm-5p3-flash",
+    "guided": true,
+    "samples": [
+      {
+        "input": 292,
+        "output": 109,
+        "cached": 128,
+        "ms": 1974,
+        "ok": true
+      },
+      {
+        "input": 290,
+        "output": 104,
+        "cached": 128,
+        "ms": 1821,
+        "ok": true
+      },
+      {
+        "input": 292,
+        "output": 121,
+        "cached": 128,
+        "ms": 1814,
+        "ok": true
+      },
+      {
+        "input": 291,
+        "output": 120,
+        "cached": 0,
+        "ms": 3314,
+        "ok": true
+      },
+      {
+        "input": 291,
+        "output": 111,
+        "cached": 0,
+        "ms": 3171,
+        "ok": true
+      }
+    ]
+  },
+  {
+    "model": "nemotron-lightning-3p5-30b-a3b",
+    "guided": true,
+    "samples": [
+      {
+        "input": 314,
+        "output": 84,
+        "cached": 0,
+        "ms": 534,
+        "ok": true
+      },
+      {
+        "input": 314,
+        "output": 92,
+        "cached": 0,
+        "ms": 679,
+        "ok": true
+      },
+      {
+        "input": 314,
+        "output": 93,
+        "cached": 0,
+        "ms": 482,
+        "ok": true
+      },
+      {
+        "input": 317,
+        "output": 110,
+        "cached": 0,
+        "ms": 750,
+        "ok": true
+      },
+      {
+        "input": 314,
+        "output": 88,
+        "cached": 0,
+        "ms": 401,
+        "ok": true
+      }
+    ]
+  }
+]

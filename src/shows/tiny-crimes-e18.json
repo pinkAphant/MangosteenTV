@@ -1,0 +1,287 @@
+{
+  "format": "mangosteen-show/1",
+  "title": "TINY FOREST DETECTIVES",
+  "episode": "S1E18 The Forest That Solved Itself",
+  "seed": 412,
+  "channel": 66,
+  "set": "forest",
+  "cast": {
+    "truffle": {
+      "name": "Truffle",
+      "look": "pig",
+      "color": "#f2a6b3",
+      "accent": "#ffd9df",
+      "scale": 1,
+      "wear": [
+        "bowtie"
+      ],
+      "voice": {
+        "voice": "EN_F1",
+        "style": {
+          "happy": 0.6,
+          "excited": 0.3
+        },
+        "pitch": 1,
+        "speed": 1.01,
+        "range": 1.3
+      }
+    },
+    "squeak": {
+      "name": "Squeak",
+      "look": "mouse",
+      "color": "#b9b4ad",
+      "accent": "#f3d6cf",
+      "scale": 0.82,
+      "voice": {
+        "voice": "EN_F2",
+        "style": {
+          "excited": 0.8,
+          "soft": 0.3
+        },
+        "pitch": 6,
+        "speed": 1.04,
+        "range": 1.7
+      }
+    },
+    "prickle": {
+      "name": "Prickle",
+      "look": "hedgehog",
+      "color": "#8a6a4a",
+      "accent": "#e8d2a8",
+      "scale": 0.86,
+      "wear": [
+        "shades"
+      ],
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "soft": 0.5,
+          "sad": 0.3
+        },
+        "pitch": 1,
+        "speed": 0.98,
+        "range": 0.9
+      }
+    }
+  },
+  "cues": [
+    {
+      "do": "title",
+      "text": "TINY FOREST DETECTIVES",
+      "sub": "S1E18  THE FOREST THAT SOLVED ITSELF",
+      "hold": 3
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "truffle",
+      "text": "Case file day! We open every unsolved mystery in this forest by lunch.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "squeak",
+      "text": "The cabinet is empty. Every folder is gone. Even the drawer of feelings.",
+      "emote": "panicked"
+    },
+    {
+      "do": "cam",
+      "shot": "prickle"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "They were not stolen. They were returned. Solved. Stamped and everything.",
+      "emote": "neutral"
+    },
+    {
+      "do": "act",
+      "who": "prickle",
+      "anim": "wave",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "truffle",
+      "text": "Somebody solved our cases? That is our whole job. I am filing charges.",
+      "emote": "furious"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "The stamp says the acorn forest detective agency. It is inside the shell.",
+      "emote": "whisper"
+    },
+    {
+      "do": "cam",
+      "shot": "squeak"
+    },
+    {
+      "do": "say",
+      "who": "squeak",
+      "text": "The tiny forest got organized! Last time it just packed suitcases!",
+      "emote": "excited"
+    },
+    {
+      "do": "act",
+      "who": "squeak",
+      "anim": "spin",
+      "hold": 0.9
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "truffle",
+      "text": "Then we arrest it. For impersonating detectives. And for being better at it.",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "squeak",
+      "text": "It solved the case of the missing echo. Turns out the echo just wanted quiet.",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "prickle"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "It also solved the suitcase. The echo was paying rent in moonlight. Bookkeeping.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "truffle",
+      "anim": "bonk",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "truffle",
+      "text": "It solved cases we have not even filed yet. There is one about my left hoof.",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "Solved. The report says the hoof was always there and doing its best.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "squeak"
+    },
+    {
+      "do": "say",
+      "who": "squeak",
+      "text": "I am nothing without unsolved mysteries! What do I panic at now?",
+      "emote": "gloomy"
+    },
+    {
+      "do": "act",
+      "who": "squeak",
+      "anim": "shrug",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "truffle"
+    },
+    {
+      "do": "say",
+      "who": "truffle",
+      "text": "I hereby arrest the concept of being outsmarted. Everyone stay un-outsmarted.",
+      "emote": "furious"
+    },
+    {
+      "do": "cam",
+      "shot": "prickle"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "Wait. One case is still open. Left open on purpose, at the back of the drawer.",
+      "emote": "whisper"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "squeak",
+      "text": "It is labeled with a footprint. A tiny one. Shaped like a goodbye wave.",
+      "emote": "soft"
+    },
+    {
+      "do": "act",
+      "who": "prickle",
+      "anim": "nod",
+      "hold": 0.9
+    },
+    {
+      "do": "cam",
+      "shot": "prickle"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "The acorn did not solve this one because solving it would mean leaving us.",
+      "emote": "sad"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "truffle",
+      "text": "Then we keep it open forever. It is called the case of come back soon.",
+      "emote": "tender"
+    },
+    {
+      "do": "say",
+      "who": "squeak",
+      "text": "Best case ever. Nobody wins, and everybody cries a little bit happy.",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "truffle",
+      "anim": "dance",
+      "hold": 1.1
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "Case status: open. Detectives: still needed. Echo: apparently listening.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "truffle",
+      "text": "Tomorrow we investigate the mushroom that keeps apologizing. Adjourned!",
+      "emote": "giddy"
+    }
+  ]
+}

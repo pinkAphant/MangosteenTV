@@ -1,0 +1,138 @@
+{
+  "title": "TINY FOREST DETECTIVES",
+  "channel": 53,
+  "set": "forest",
+  "cast": {
+    "truffle": {
+      "name": "Truffle",
+      "look": "pig",
+      "color": "#f2a6b3",
+      "accent": "#ffd9df",
+      "scale": 1,
+      "wear": [
+        "bowtie"
+      ],
+      "voice": {
+        "voice": "EN_F1",
+        "style": {
+          "happy": 0.6,
+          "excited": 0.3
+        },
+        "pitch": 1,
+        "speed": 1.01,
+        "range": 1.3
+      }
+    },
+    "squeak": {
+      "name": "Squeak",
+      "look": "mouse",
+      "color": "#b9b4ad",
+      "accent": "#f3d6cf",
+      "scale": 0.82,
+      "voice": {
+        "voice": "EN_F2",
+        "style": {
+          "excited": 0.8,
+          "soft": 0.3
+        },
+        "pitch": 6,
+        "speed": 1.04,
+        "range": 1.7
+      }
+    },
+    "prickle": {
+      "name": "Prickle",
+      "look": "hedgehog",
+      "color": "#8a6a4a",
+      "accent": "#e8d2a8",
+      "scale": 0.86,
+      "wear": [
+        "shades"
+      ],
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "soft": 0.5,
+          "sad": 0.3
+        },
+        "pitch": 1,
+        "speed": 0.98,
+        "range": 0.9
+      }
+    }
+  },
+  "episodes": [
+    {
+      "episode": "S1E1 The Missing Acorn",
+      "logline": "Truffle and Squeak investigate the forest's most important acorn, which vanished during a squirrel's lunch. Prickle reveals that every tiny crime leaves one very large footprint."
+    },
+    {
+      "episode": "S1E2 The Stolen Echo",
+      "logline": "The forest's echo disappears, forcing Truffle to question a suspiciously quiet owl. Prickle finds a clue that connects the missing sound to the acorn case."
+    },
+    {
+      "episode": "S1E3 The Case of the Borrowed Moon",
+      "logline": "A bright puddle is mistaken for the moon, and Truffle arrests the wrong tree for theft. Squeak discovers that someone has been collecting pieces of the forest one by one."
+    },
+    {
+      "episode": "S1E4 The Very Small Mastermind",
+      "logline": "Truffle, Squeak and Prickle follow the stolen acorn, echo and moonlight to a hollow beneath the oldest tree. The culprit is tiny, but the final crime is the entire forest's missing shadow."
+    },
+    {
+      "episode": "S1E5 The Case of the Missing Shadow",
+      "logline": "The forest wakes without its shadow, and Truffle immediately arrests a lantern for acting suspiciously bright. Squeak finds one very large footprint beside the oldest tree, while Prickle notices it is shaped exactly like a tiny acorn's luggage."
+    },
+    {
+      "episode": "S1E6 The Footprint That Went Walking",
+      "logline": "The giant footprint gets up and walks away, forcing the detectives to chase a clue that refuses to stay evidence. It leads to a suitcase containing the stolen echo, and Prickle concludes that footprints cannot be trusted when they travel first class."
+    },
+    {
+      "episode": "S1E7 The Wrong Tree Again",
+      "logline": "Truffle arrests a young sapling for impersonating the oldest tree, despite its obvious alibi of being three inches tall. Squeak discovers a shadow-shaped hole in every trunk, and Prickle finds an acorn shell containing a list of things the forest should not miss."
+    },
+    {
+      "episode": "S1E8 The Stolen Tuesday",
+      "logline": "The forest skips Tuesday, leaving everyone with a suspicious Wednesday and no memory of what happened in between. Truffle charges a calendar with desertion, but Prickle finds Tuesday folded inside the stolen moonlight and labeled as packing material."
+    },
+    {
+      "episode": "S1E9 The Forest With Two Lefts",
+      "logline": "A second forest appears beside the first, except every tree leans the wrong way and all the puddles say hello. Truffle arrests a map for forgery, while Squeak and Prickle realize the duplicate was built from the missing shadow and the stolen echo."
+    },
+    {
+      "episode": "S1E10 The Borrowed Wind",
+      "logline": "The wind vanishes, so every leaf hangs in the air like a witness who has been told to stay put. Truffle arrests a cloud, but Prickle finds the wind tied around the acorn's new roots and realizes the tiny suspect is preparing to travel."
+    },
+    {
+      "episode": "S1E11 The Echo Who Knew Too Much",
+      "logline": "The stolen echo returns and begins answering questions before anyone asks them, which makes Squeak panic and Truffle arrest his own badge. Prickle records the echo saying the acorn is building a forest inside its shell, then notes that the echo has started charging them per clue."
+    },
+    {
+      "episode": "S1E12 The Acorn Beneath the Oldest Tree",
+      "logline": "Beneath the oldest tree, the detectives find a tiny office where the acorn has arranged the missing pieces into a miniature forest. Moonlight is the lamp, shadow is the floor, and the echo is the alarm, so Prickle declares the suspect both tiny and extremely well organized."
+    },
+    {
+      "episode": "S1E13 The Trial of the Acorn",
+      "logline": "Truffle puts the acorn on trial, but the defendant refuses to appear because it is busy being a tree. Squeak presents his panic as evidence, Prickle presents the giant footprint, and the acorn answers by borrowing the court's echo to accuse Truffle of stealing the show."
+    },
+    {
+      "episode": "S1E14 The Forest That Packed Its Bags",
+      "logline": "The acorn's inner forest outgrows its shell and starts packing the real forest into suitcases, including the oldest tree and the detectives' evidence. Truffle arrests the luggage, but Prickle spots one last enormous footprint leading out of the forest and says the case has finally walked away."
+    },
+    {
+      "episode": "S1E15 The Suitcase That Testified",
+      "logline": "The acorn's abandoned suitcase is found standing in the meadow and refusing to open, so Truffle arrests it for contempt of luggage. Squeak hears the stolen echo living inside it rent-free, and Prickle discovers the suitcase has been paying the echo in borrowed moonlight, making it the forest's first honest criminal."
+    },
+    {
+      "episode": "S1E16 The Case of the Second Truffle",
+      "logline": "The duplicate forest starts producing duplicate detectives, and a second Truffle arrests the first Truffle for impersonating himself. Squeak must determine which pig is real using the one question only the original would panic about, while Prickle notes both pigs are wrong, which proves nothing but feels official."
+    },
+    {
+      "episode": "S1E17 The Acorn Writes a Memoir",
+      "logline": "The acorn publishes a memoir claiming it was the detective all along, and Truffle is charged with being the tiny suspect's fictional sidekick. Squeak finds the manuscript is printed on stolen Tuesday paper, and Prickle concludes the acorn has moved on from stealing the forest to editing its history."
+    },
+    {
+      "episode": "S1E18 The Forest That Solved Itself",
+      "logline": "The miniature forest inside the acorn's shell opens its own detective agency and solves every open case in a single afternoon, including ones the trio had not filed yet. Truffle arrests the concept of being outsmarted, and Prickle finds one case left unsolved on purpose, labeled with a footprint shaped like a farewell."
+    }
+  ]
+}

@@ -1,0 +1,311 @@
+{
+  "format": "mangosteen-show/1",
+  "title": "TINY FOREST DETECTIVES",
+  "episode": "S1E16 The Case of the Second Truffle",
+  "seed": 116,
+  "channel": 66,
+  "set": "forest",
+  "cast": {
+    "truffle": {
+      "name": "Truffle",
+      "look": "pig",
+      "color": "#f2a6b3",
+      "accent": "#ffd9df",
+      "scale": 1,
+      "wear": [
+        "bowtie"
+      ],
+      "voice": {
+        "voice": "EN_F1",
+        "style": {
+          "happy": 0.6,
+          "excited": 0.3
+        },
+        "pitch": 1,
+        "speed": 1.01,
+        "range": 1.3
+      }
+    },
+    "squeak": {
+      "name": "Squeak",
+      "look": "mouse",
+      "color": "#b9b4ad",
+      "accent": "#f3d6cf",
+      "scale": 0.82,
+      "voice": {
+        "voice": "EN_F2",
+        "style": {
+          "excited": 0.8,
+          "soft": 0.3
+        },
+        "pitch": 6,
+        "speed": 1.04,
+        "range": 1.7
+      }
+    },
+    "prickle": {
+      "name": "Prickle",
+      "look": "hedgehog",
+      "color": "#8a6a4a",
+      "accent": "#e8d2a8",
+      "scale": 0.86,
+      "wear": [
+        "shades"
+      ],
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "soft": 0.5,
+          "sad": 0.3
+        },
+        "pitch": 1,
+        "speed": 0.98,
+        "range": 0.9
+      }
+    },
+    "truffle2": {
+      "name": "Truffle",
+      "look": "pig",
+      "color": "#f2a6b3",
+      "accent": "#ffd9df",
+      "scale": 1,
+      "wear": [
+        "bowtie"
+      ],
+      "voice": {
+        "voice": "EN_F1",
+        "style": {
+          "happy": 0.6,
+          "excited": 0.3
+        },
+        "pitch": 1,
+        "speed": 1.01,
+        "range": 1.3
+      }
+    }
+  },
+  "cues": [
+    {
+      "do": "title",
+      "text": "TINY FOREST DETECTIVES",
+      "sub": "S1E16  THE CASE OF THE SECOND TRUFFLE",
+      "hold": 3
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "squeak",
+      "text": "The duplicate forest is done. Now it is duplicating detectives.",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "truffle2",
+      "text": "Freeze! You are under arrest for impersonating Truffle.",
+      "emote": "furious"
+    },
+    {
+      "do": "cam",
+      "shot": "truffle"
+    },
+    {
+      "do": "say",
+      "who": "truffle",
+      "text": "That is my line. I wrote it. It is on my card.",
+      "emote": "furious"
+    },
+    {
+      "do": "act",
+      "who": "truffle2",
+      "anim": "bonk",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "truffle2"
+    },
+    {
+      "do": "say",
+      "who": "truffle2",
+      "text": "The card is also duplicated. Yours is a copy. Mine has the crumbs.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "prickle"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "For the record, both badges are drawn on acorn shells.",
+      "emote": "neutral"
+    },
+    {
+      "do": "act",
+      "who": "prickle",
+      "anim": "shrug",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "squeak",
+      "text": "This proves nothing! Except maybe everything! Mostly the nothing!",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "Correct. I will write it down in the official tone.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "truffle"
+    },
+    {
+      "do": "say",
+      "who": "truffle",
+      "text": "Squeak, ask us the question. Only the real me will panic.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "squeak"
+    },
+    {
+      "do": "say",
+      "who": "squeak",
+      "text": "Okay. At the trial of the acorn, what did YOU eat?",
+      "emote": "whisper"
+    },
+    {
+      "do": "cam",
+      "shot": "truffle2"
+    },
+    {
+      "do": "say",
+      "who": "truffle2",
+      "text": "Evidence. Calmly. A detective never eats evidence in a panic.",
+      "emote": "neutral"
+    },
+    {
+      "do": "act",
+      "who": "truffle",
+      "anim": "wiggle",
+      "hold": 1
+    },
+    {
+      "do": "cam",
+      "shot": "truffle"
+    },
+    {
+      "do": "say",
+      "who": "truffle",
+      "text": "THE BADGE! I ATE THE BADGE AND THE ECHO CHARGED ME RENT!",
+      "emote": "shout"
+    },
+    {
+      "do": "cam",
+      "shot": "squeak"
+    },
+    {
+      "do": "say",
+      "who": "squeak",
+      "text": "That is the one. No innocent pig remembers the echo's rent.",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "truffle",
+      "anim": "dance",
+      "hold": 1.1
+    },
+    {
+      "do": "cam",
+      "shot": "truffle2"
+    },
+    {
+      "do": "say",
+      "who": "truffle2",
+      "text": "Fine. I am the duplicate. The forest copied me from your luggage.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "The suitcase testified. Apparently it also photocopied.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "truffle",
+      "text": "Then I cannot arrest you. It would be impersonating myself twice.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "act",
+      "who": "truffle2",
+      "anim": "nod",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "prickle"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "New arrangement. Duplicate Truffle walks the duplicate forest beat.",
+      "emote": "soft"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "You arrest clouds. I arrest luggage. Nobody touches the acorn.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "truffle2"
+    },
+    {
+      "do": "say",
+      "who": "truffle2",
+      "text": "Agreed. If you need me, I will be two places. Only one is real.",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "squeak",
+      "text": "Case closed! The forest has two detectives and one badge, shared.",
+      "emote": "excited"
+    },
+    {
+      "do": "act",
+      "who": "squeak",
+      "anim": "hop",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "truffle",
+      "text": "Next case: whoever keeps borrowing the wind is back for the moon.",
+      "emote": "whisper"
+    }
+  ]
+}

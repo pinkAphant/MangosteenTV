@@ -1,0 +1,437 @@
+{
+  "format": "mangosteen-show/1",
+  "title": "PAPER WINGS AIRPORT",
+  "episode": "S1E7 Delay Is a Destination",
+  "seed": 407,
+  "channel": 68,
+  "set": "rooftop",
+  "cast": {
+    "trio": {
+      "name": "Three Penguins",
+      "look": "penguin",
+      "color": "#3f4a5c",
+      "accent": "#f4f4ee",
+      "scale": 1,
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "excited": 0.5,
+          "sad": 0.3
+        },
+        "pitch": 2,
+        "speed": 1.02,
+        "range": 1.3
+      }
+    },
+    "waddle": {
+      "name": "Waddle",
+      "look": "duck",
+      "color": "#f5d24a",
+      "accent": "#fff4c4",
+      "scale": 0.95,
+      "voice": {
+        "voice": "EN_F2",
+        "style": {
+          "happy": 0.7,
+          "loud": 0.3
+        },
+        "pitch": 3,
+        "speed": 1.03,
+        "range": 1.5
+      }
+    },
+    "russet": {
+      "name": "Russet",
+      "look": "fox",
+      "color": "#d9682f",
+      "accent": "#fff1dc",
+      "scale": 1.05,
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "soft": 0.5,
+          "happy": 0.4
+        },
+        "pitch": 0,
+        "speed": 1.01,
+        "range": 1.4
+      }
+    }
+  },
+  "cues": [
+    {
+      "do": "title",
+      "text": "PAPER WINGS AIRPORT",
+      "sub": "S1E7  DELAY IS A DESTINATION",
+      "hold": 3
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "trio",
+      "text": "Attention, passengers. Flight seven is delayed.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "waddle"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "How long?",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "russet"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "The runway ruler says next week.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "trio"
+    },
+    {
+      "do": "say",
+      "who": "trio",
+      "text": "That ruler was one foot long this morning.",
+      "emote": "panicked"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "It has been stretched by waiting. Waiting is very long.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "russet",
+      "anim": "shrug",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "waddle"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "The passengers are landmarks now. That one is a clock tower.",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "waddle",
+      "anim": "wave",
+      "hold": 0.9
+    },
+    {
+      "do": "cam",
+      "shot": "trio"
+    },
+    {
+      "do": "say",
+      "who": "trio",
+      "text": "Do clock towers need boarding passes?",
+      "emote": "whisper"
+    },
+    {
+      "do": "cam",
+      "shot": "russet"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "Only if they have shadows. Security still has questions.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "act",
+      "who": "trio",
+      "anim": "bonk",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "I could pull the runway toward us.",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "trio",
+      "text": "No, Waddle. Last time you helped, tomorrow lost its luggage.",
+      "emote": "furious"
+    },
+    {
+      "do": "act",
+      "who": "trio",
+      "anim": "bonk",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "russet"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "Pull it gently. Maybe the plane will arrive yesterday.",
+      "emote": "whisper"
+    },
+    {
+      "do": "cam",
+      "shot": "trio"
+    },
+    {
+      "do": "say",
+      "who": "trio",
+      "text": "Yesterday is still waiting for its napkin map.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "act",
+      "who": "trio",
+      "anim": "nod",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "waddle"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Then the plane is already here.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "russet"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "Where is here?",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Exactly. It is a very small airport.",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "waddle",
+      "anim": "hop",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "russet"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "It is hiding in the space between the ruler's marks.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "cam",
+      "shot": "trio"
+    },
+    {
+      "do": "say",
+      "who": "trio",
+      "text": "That space is called an inch.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "waddle"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Then the plane is one inch late.",
+      "emote": "panicked"
+    },
+    {
+      "do": "act",
+      "who": "trio",
+      "anim": "shrug",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "trio",
+      "text": "Waddle, do not announce anything.",
+      "emote": "shout"
+    },
+    {
+      "do": "cam",
+      "shot": "russet"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "Please do not.",
+      "emote": "furious"
+    },
+    {
+      "do": "cam",
+      "shot": "waddle"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Attention. The delayed flight has arrived.",
+      "emote": "shout"
+    },
+    {
+      "do": "act",
+      "who": "waddle",
+      "anim": "wave",
+      "hold": 1
+    },
+    {
+      "do": "cam",
+      "shot": "trio"
+    },
+    {
+      "do": "say",
+      "who": "trio",
+      "text": "From where?",
+      "emote": "panicked"
+    },
+    {
+      "do": "cam",
+      "shot": "waddle"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Nowhere. It did not come from anywhere.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "russet",
+      "anim": "bonk",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "russet"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "Stamp it ARRIVED.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "trio"
+    },
+    {
+      "do": "say",
+      "who": "trio",
+      "text": "The stamp is in lost-and-found.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Then lost-and-found has finally arrived.",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "waddle",
+      "anim": "spin",
+      "hold": 0.9
+    },
+    {
+      "do": "cam",
+      "shot": "trio"
+    },
+    {
+      "do": "say",
+      "who": "trio",
+      "text": "Look, the plane has reached next week.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "cam",
+      "shot": "waddle"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Good. Flight eight is boarding at the water tower.",
+      "emote": "shout"
+    },
+    {
+      "do": "cam",
+      "shot": "russet"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "That is the clock tower.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "russet",
+      "anim": "shrug",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Then delay is a destination.",
+      "emote": "neutral"
+    },
+    {
+      "do": "act",
+      "who": "waddle",
+      "anim": "hop",
+      "hold": 0.9
+    }
+  ]
+}

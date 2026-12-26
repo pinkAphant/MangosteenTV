@@ -1,0 +1,267 @@
+{
+  "format": "mangosteen-show/1",
+  "title": "PAPER WINGS AIRPORT",
+  "episode": "S1E17 The Suitcase Goes to School",
+  "seed": 118,
+  "channel": 68,
+  "set": "rooftop",
+  "cast": {
+    "trio": {
+      "name": "Three Penguins",
+      "look": "penguin",
+      "color": "#3f4a5c",
+      "accent": "#f4f4ee",
+      "scale": 1,
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "excited": 0.5,
+          "sad": 0.3
+        },
+        "pitch": 2,
+        "speed": 1.02,
+        "range": 1.3
+      }
+    },
+    "waddle": {
+      "name": "Waddle",
+      "look": "duck",
+      "color": "#f5d24a",
+      "accent": "#fff4c4",
+      "scale": 0.95,
+      "voice": {
+        "voice": "EN_F2",
+        "style": {
+          "happy": 0.7,
+          "loud": 0.3
+        },
+        "pitch": 3,
+        "speed": 1.03,
+        "range": 1.5
+      }
+    },
+    "russet": {
+      "name": "Russet",
+      "look": "fox",
+      "color": "#d9682f",
+      "accent": "#fff1dc",
+      "scale": 1.05,
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "soft": 0.5,
+          "happy": 0.4
+        },
+        "pitch": 0,
+        "speed": 1.01,
+        "range": 1.4
+      }
+    }
+  },
+  "cues": [
+    {
+      "do": "title",
+      "text": "PAPER WINGS AIRPORT",
+      "sub": "S1E17  THE SUITCASE GOES TO SCHOOL",
+      "hold": 3
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "trio",
+      "text": "Big day at the airport. The water tower suitcase starts pilot school today.",
+      "emote": "excited"
+    },
+    {
+      "do": "act",
+      "who": "trio",
+      "anim": "hop",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "I brought snacks. They are crackers I already chewed, for morale.",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "russet"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "The teacher is a paper airplane. It has a masters degree in drifting.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "Class, today we learn where you have been going all these years.",
+      "emote": "neutral"
+    },
+    {
+      "do": "act",
+      "who": "trio",
+      "anim": "nod",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "trio"
+    },
+    {
+      "do": "say",
+      "who": "trio",
+      "text": "The suitcase says it has been going to the moon. It has the sticker.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "That sticker is from the lost-and-found box. Everything is from the moon now.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "trio",
+      "anim": "shrug",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "The teacher is napping on the wind. Paper airplanes grade on a curve.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Then who teaches the suitcase to fly? It has no wings. It has a handle.",
+      "emote": "panicked"
+    },
+    {
+      "do": "act",
+      "who": "russet",
+      "anim": "shrug",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "trio"
+    },
+    {
+      "do": "say",
+      "who": "trio",
+      "text": "The suitcase has enrolled in the napping too. It is very committed.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "Wake up, student. The final exam is simple. Point at the moon.",
+      "emote": "shout"
+    },
+    {
+      "do": "act",
+      "who": "waddle",
+      "anim": "wiggle",
+      "hold": 0.9
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "It is pointing at the moon! Or it fell over. Either way, it is pointing.",
+      "emote": "excited"
+    },
+    {
+      "do": "act",
+      "who": "trio",
+      "anim": "dance",
+      "hold": 1.1
+    },
+    {
+      "do": "cam",
+      "shot": "russet"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "That is a perfect score. A suitcase that points at the moon is control tower material.",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "trio"
+    },
+    {
+      "do": "say",
+      "who": "trio",
+      "text": "Control tower? It is smaller than Gate Number Maybe. Maybe that is better.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "waddle",
+      "anim": "bonk",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Congratulations, suitcase! You graduated by falling over with confidence.",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "It has outlived two puddles, one tomorrow, and a pigeon. It earned this.",
+      "emote": "neutral"
+    },
+    {
+      "do": "act",
+      "who": "trio",
+      "anim": "wave",
+      "hold": 1
+    },
+    {
+      "do": "cam",
+      "shot": "russet"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "All planes must now land on the moon, because the tower points there.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "waddle"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Next week, flight school for the napkin map. It already knows the way.",
+      "emote": "whisper"
+    }
+  ]
+}

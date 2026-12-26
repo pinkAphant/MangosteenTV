@@ -1,0 +1,99 @@
+{
+  "format": "mangosteen-show/1",
+  "title": "ALLEY CATS",
+  "episode": "S1E3 The Rooftop Meeting",
+  "seed": 134,
+  "channel": 49,
+  "set": "alley",
+  "cast": {
+    "pickles": {
+      "name": "Pickles",
+      "look": "cat",
+      "color": "#f28c38",
+      "voice": {
+        "voice": "EN_F1",
+        "style": {
+          "tired": 0.35,
+          "happy": 0.4
+        },
+        "pitch": -3,
+        "speed": 0.98,
+        "range": 0.9
+      }
+    },
+    "russet": {
+      "name": "Russet",
+      "look": "fox",
+      "color": "#e2572b",
+      "wear": [
+        "scarf",
+        "shades"
+      ],
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "soft": 0.5,
+          "happy": 0.4
+        },
+        "pitch": 0,
+        "speed": 1.01,
+        "range": 1.4
+      }
+    }
+  },
+  "cues": [
+    { "do": "title", "text": "ALLEY CATS", "sub": "S1E3  THE ROOFTOP MEETING", "hold": 3 },
+    { "do": "cam", "shot": "wide" },
+    { "do": "say", "who": "russet", "text": "The meeting is on the roof, Pickles. Top floor, no stairs.", "emote": "whisper" },
+    { "do": "say", "who": "pickles", "text": "There is no top floor. This building has ambition instead.", "emote": "neutral" },
+    { "do": "act", "who": "russet", "anim": "bonk", "hold": 0.8 },
+    { "do": "cam", "shot": "russet" },
+    { "do": "say", "who": "russet", "text": "The whole deal is up there! The chairs! The tiny water!", "emote": "panicked" },
+    { "do": "cam", "shot": "pickles" },
+    { "do": "say", "who": "pickles", "text": "You know a guy with a ladder. Say the word, fixer.", "emote": "gloomy" },
+    { "do": "cam", "shot": "russet" },
+    { "do": "say", "who": "russet", "text": "I know a guy, but he is a ladder, and he is afraid of us.", "emote": "smug" },
+    { "do": "cam", "shot": "pickles" },
+    { "do": "say", "who": "pickles", "text": "A ladder afraid of cats. That explains the housing market.", "emote": "neutral" },
+    { "do": "act", "who": "pickles", "anim": "shrug", "hold": 0.8 },
+    { "do": "cam", "shot": "wide" },
+    { "do": "say", "who": "russet", "text": "Then we shout it up! Roofs hear everything, it is their job!", "emote": "shout" },
+    { "do": "cam", "shot": "pickles" },
+    { "do": "say", "who": "pickles", "text": "Fine. Attention, roof. The meeting is now down here.", "emote": "sleepy" },
+    { "do": "cam", "shot": "russet" },
+    { "do": "say", "who": "russet", "text": "It worked! The gutter just said our words back to us!", "emote": "giddy" },
+    { "do": "act", "who": "russet", "anim": "hop", "hold": 0.8 },
+    { "do": "cam", "shot": "pickles" },
+    { "do": "say", "who": "pickles", "text": "That is an echo, Russet. We are meeting with an echo.", "emote": "panicked" },
+    { "do": "cam", "shot": "russet" },
+    { "do": "say", "who": "russet", "text": "An echo never misses a meeting. Promote the echo to chair.", "emote": "smug" },
+    { "do": "cam", "shot": "pickles" },
+    { "do": "say", "who": "pickles", "text": "The chair is a drip. This is the proudest day of my career.", "emote": "gloomy" },
+    { "do": "act", "who": "pickles", "anim": "bonk", "hold": 0.9 },
+    { "do": "cam", "shot": "wide" },
+    { "do": "say", "who": "russet", "text": "Keep your voice down. The minutes are being taken by a pigeon.", "emote": "whisper" },
+    { "do": "cam", "shot": "pickles" },
+    { "do": "say", "who": "pickles", "text": "A pigeon is writing this down? What has it got so far?", "emote": "panicked" },
+    { "do": "cam", "shot": "russet" },
+    { "do": "say", "who": "russet", "text": "Item one, the roof exists. Item two, we are angry about it.", "emote": "neutral" },
+    { "do": "cam", "shot": "pickles" },
+    { "do": "say", "who": "pickles", "text": "Table the whole agenda! Table it before the pigeon laughs!", "emote": "furious" },
+    { "do": "act", "who": "pickles", "anim": "spin", "hold": 0.9 },
+    { "do": "cam", "shot": "russet" },
+    { "do": "say", "who": "russet", "text": "The alley seconds the table! Everything is official now!", "emote": "giddy" },
+    { "do": "act", "who": "russet", "anim": "dance", "hold": 1.0 },
+    { "do": "cam", "shot": "pickles" },
+    { "do": "say", "who": "pickles", "text": "Good. I move we adjourn before the moon asks a question.", "emote": "sleepy" },
+    { "do": "cam", "shot": "russet" },
+    { "do": "say", "who": "russet", "text": "Motion carried by one echo and a pigeon squint, kid.", "emote": "smug" },
+    { "do": "cam", "shot": "pickles" },
+    { "do": "say", "who": "pickles", "text": "Where do the minutes go now? Pigeons do not do filing.", "emote": "neutral" },
+    { "do": "cam", "shot": "russet" },
+    { "do": "say", "who": "russet", "text": "They roost on them. The minutes hatch in spring, probably.", "emote": "whisper" },
+    { "do": "cam", "shot": "pickles" },
+    { "do": "say", "who": "pickles", "text": "Next time, we file a complaint about the cans. They dance.", "emote": "gloomy" },
+    { "do": "cam", "shot": "russet" },
+    { "do": "say", "who": "russet", "text": "Good. I will bring the chair a snack. It earned it.", "emote": "giddy" },
+    { "do": "act", "who": "pickles", "anim": "wave", "hold": 1.0 }
+  ]
+}

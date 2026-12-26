@@ -1,0 +1,124 @@
+{
+  "format": "mangosteen-show/1",
+  "title": "OPEN MIC AT THE DRY HAM",
+  "episode": "S1E2 The Two-Joke Set",
+  "seed": 145,
+  "channel": 51,
+  "set": "club",
+  "cast": {
+    "wallace": {
+      "name": "Wallace",
+      "look": "penguin",
+      "color": "#2f4270",
+      "wear": [
+        "bowtie",
+        "tophat"
+      ],
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "excited": 0.5,
+          "sad": 0.3
+        },
+        "pitch": 2,
+        "speed": 1.02,
+        "range": 1.3
+      }
+    },
+    "pickles": {
+      "name": "Pickles",
+      "look": "cat",
+      "color": "#f28c38",
+      "voice": {
+        "voice": "EN_F1",
+        "style": {
+          "tired": 0.35,
+          "happy": 0.4
+        },
+        "pitch": -3,
+        "speed": 0.98,
+        "range": 0.9
+      }
+    },
+    "marge": {
+      "name": "Marge",
+      "look": "toad",
+      "color": "#a98a4b",
+      "wear": [
+        "bow"
+      ],
+      "voice": {
+        "voice": "EN_F1",
+        "style": {
+          "tired": 0.45,
+          "angry": 0.3
+        },
+        "pitch": -5,
+        "speed": 0.98,
+        "range": 0.7
+      }
+    }
+  },
+  "cues": [
+    { "do": "title", "text": "OPEN MIC AT THE DRY HAM", "sub": "S1E2  THE TWO-JOKE SET", "hold": 3 },
+    { "do": "cam", "shot": "wide" },
+    { "do": "say", "who": "wallace", "text": "Dry Ham! Tonight I am doing my entire catalog! Both jokes!", "emote": "shout" },
+    { "do": "cam", "shot": "pickles" },
+    { "do": "say", "who": "pickles", "text": "He has two jokes. I have counted. This will be a long night.", "emote": "sleepy" },
+    { "do": "act", "who": "pickles", "anim": "wiggle", "hold": 0.8 },
+    { "do": "cam", "shot": "wallace" },
+    { "do": "say", "who": "wallace", "text": "Joke one! I just flew in from the south pole. Boy, tired wings.", "emote": "giddy" },
+    { "do": "cam", "shot": "wide" },
+    { "do": "fx", "hold": 1.6 },
+    { "do": "cam", "shot": "pickles" },
+    { "do": "say", "who": "pickles", "text": "One. I am keeping a tally. I brought a pencil for this.", "emote": "smug" },
+    { "do": "cam", "shot": "wallace" },
+    { "do": "say", "who": "wallace", "text": "Joke two! I stood on an egg for two months in the dark!", "emote": "neutral" },
+    { "do": "cam", "shot": "marge" },
+    { "do": "say", "who": "marge", "text": "From an accounting view, two jokes is a very small asset.", "emote": "neutral" },
+    { "do": "act", "who": "marge", "anim": "shrug", "hold": 0.8 },
+    { "do": "cam", "shot": "wallace" },
+    { "do": "say", "who": "wallace", "text": "Joke one again! The wings are tired again! Timeless!", "emote": "shout" },
+    { "do": "cam", "shot": "pickles" },
+    { "do": "say", "who": "pickles", "text": "Two. The pencil is wearing down faster than the material.", "emote": "sleepy" },
+    { "do": "cam", "shot": "marge" },
+    { "do": "say", "who": "marge", "text": "Asset value is depreciating. The egg is worth four cents.", "emote": "furious" },
+    { "do": "cam", "shot": "wallace" },
+    { "do": "say", "who": "wallace", "text": "Joke one, number three! Flying! Tired! The crowd goes wild!", "emote": "giddy" },
+    { "do": "act", "who": "wallace", "anim": "hop", "hold": 0.8 },
+    { "do": "cam", "shot": "wide" },
+    { "do": "fx", "hold": 1.6 },
+    { "do": "cam", "shot": "pickles" },
+    { "do": "say", "who": "pickles", "text": "Three. Sir, the crowd is two chairs and a raccoon.", "emote": "smug" },
+    { "do": "say", "who": "pickles", "text": "Four. I am running out of pencil and out of patience.", "emote": "sleepy" },
+    { "do": "cam", "shot": "marge" },
+    { "do": "say", "who": "marge", "text": "Depreciation continues. By joke nine this asset is dust.", "emote": "sleepy" },
+    { "do": "act", "who": "wallace", "anim": "bonk", "hold": 0.8 },
+    { "do": "cam", "shot": "wallace" },
+    { "do": "say", "who": "wallace", "text": "Joke two, take six! The egg is angry and the shell is on!", "emote": "shout" },
+    { "do": "cam", "shot": "pickles" },
+    { "do": "say", "who": "pickles", "text": "Six. The tally has become my entire personality.", "emote": "smug" },
+    { "do": "cam", "shot": "wallace" },
+    { "do": "say", "who": "wallace", "text": "Joke one, take seven! Same wings! Same pole! Same joy!", "emote": "giddy" },
+    { "do": "cam", "shot": "marge" },
+    { "do": "say", "who": "marge", "text": "I am filing this set under losses. A clean round number.", "emote": "neutral" },
+    { "do": "cam", "shot": "wallace" },
+    { "do": "say", "who": "wallace", "text": "I know eleven. That is why I do the set eleven times!", "emote": "smug" },
+    { "do": "act", "who": "wallace", "anim": "spin", "hold": 0.8 },
+    { "do": "cam", "shot": "wide" },
+    { "do": "fx", "hold": 1.6 },
+    { "do": "cam", "shot": "marge" },
+    { "do": "say", "who": "marge", "text": "The books balance at eleven. Eleven jokes, eleven regrets.", "emote": "gloomy" },
+    { "do": "cam", "shot": "pickles" },
+    { "do": "say", "who": "pickles", "text": "Nine, ten. I am writing standing ovation under protest.", "emote": "whisper" },
+    { "do": "cam", "shot": "wallace" },
+    { "do": "say", "who": "wallace", "text": "Eleven! The full set! I am here all week, chairs!", "emote": "shout" },
+    { "do": "act", "who": "wallace", "anim": "dance", "hold": 0.9 },
+    { "do": "cam", "shot": "wide" },
+    { "do": "fx", "hold": 1.6 },
+    { "do": "cam", "shot": "marge" },
+    { "do": "say", "who": "marge", "text": "I clapped with my wallet closed. That is my review.", "emote": "neutral" },
+    { "do": "cam", "shot": "pickles" },
+    { "do": "say", "who": "pickles", "text": "Standing ovation achieved. Nobody knows why. Good night.", "emote": "smug" }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "theme": "disastrous competitive cooking on a tiny alien moon",
+  "cast": [
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41",
+    "42",
+    "43"
+  ],
+  "request": {
+    "model": "accounts/fireworks/models/glm-5p3-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Pitch eight different original MangosteenTV puppet shows on this theme: disastrous competitive cooking on a tiny alien moon. One per species in order: 36, 37, 38, 39, 40, 41, 42, 43. title is the TV sign (ASCII letters and spaces only, max 16 characters). host is a short name. Write a one sentence premise with real stakes, a machine description (a surprising physical tabletop prop with silhouette, parts, colors, buildable out of boxes and cylinders), coldOpen (one brutally funny spoken line in character), reveal (a silent visual punchline that changes what we just saw). Make it deranged, oddly specific, tactile, affectionate. No existing IP, no puns as substitutes for jokes. Each field under 28 words."
+      }
+    ],
+    "temperature": 0.94,
+    "max_tokens": 6000,
+    "reasoning_effort": "low",
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "pitches",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "shows": {
+              "type": "array",
+              "minItems": 8,
+              "maxItems": 8,
+              "items": {
+                "type": "object",
+                "properties": {
+                  "title": {
+                    "type": "string"
+                  },
+                  "host": {
+                    "type": "string"
+                  },
+                  "premise": {
+                    "type": "string"
+                  },
+                  "machine": {
+                    "type": "string"
+                  },
+                  "coldOpen": {
+                    "type": "string"
+                  },
+                  "reveal": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "title",
+                  "host",
+                  "premise",
+                  "machine",
+                  "coldOpen",
+                  "reveal"
+                ],
+                "additionalProperties": false
+              }
+            }
+          },
+          "required": [
+            "shows"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  },
+  "response": {
+    "id": "chatcmpl-91e16d5a",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "content": " {\n\"shows\": [\n{\n\"premise\": \"36\",\n\"title\": \"WHISK OMEGA 9\",\n\"host\": \"Blintz\",\n\"machine\": \"A nesting-pan tower shaped like a squatting heron: three copper pans for a body, dowel legs, a colander head with spoon-beak, whisk tail feathers painted warning-orange.\",\n\"coldOpen\": \"Blintz, muffled inside the colander head: \\\"If the gravity flickers, tuck and roll. The gravy always lands on the judge.\\\"\",\n\"reveal\": \"The judges' table tilts; all three judges are the same contestant in different aprons, each secretly voting for herself.\"\n},\n{\n\"premise\": \"37\",\n\"title\": \"SALT ORBIT\",\n\"host\": \"Moqui\",\n\"machine\": \"A salt-cellar carousel: six glass shakers bolted to a lazy Susan made from a jar lid, driven by a rubber-band motor, feathers glued to each shaker cap like tiny sails.\",\n\"coldOpen\": \"Moqui, breathing into a paper bag: \\\"Round one is seasoning. Round two is apologizing. I only trained for round one.\\\"\",\n\"reveal\": \"Slow pan under the table: the entire moon is the salt shaker from an abandoned picnic, half empty, held by an enormous hand-shaped cloud.\"\n},\n{\n\"premise\": \"38\",\n\"title\": \"HOTPLATE EXODUS\",\n\"host\": \"Grenda Vex\",\n\"machine\": \"A suitcase hotplate shrine: inside an open cardboard suitcase, one glowing coil, brass doorknobs as burner knobs, matchstick railing, a corkscrew hanging like sacred geometry on red thread.\",\n\"coldOpen\": \"Grenda Vex, kissing the coil: \\\"You burn my tentacles, I forgave you. You burn my souffl\u00e9? We renegotiate the lease.\\\"\",\n\"reveal\": \"Camera pulls back through the suitcase window: the set, the moon, the crowd are all a diorama she built inside a second, larger suitcase, closing.\"\n},\n{\n\"premise\": \"39\",\n\"title\": \"GRUB QUOTA\",\n\"host\": \"Pim\",\n\"machine\": \"A ration-stamp guillotine: a wooden bread-slicing frame with a stack of perforated cardboard coupons, a plunger made from a doorknob on a broomstick, drip-painted red, green, and white stripes.\",\n\"coldOpen\": \"Pim, slamming stamps: \\\"You cooked beautifully. Unfortunately beauty feeds nobody. Cut the crusts, we count the crumbs.\\\"\",\n\"reveal\": \"The coupon stack runs out; Pim's own ration card sits in the pile, already stamped 'CONSUMED', and his smile doesn't waver.\"\n},\n{\n\"premise\": \"40\",\n\"title\": \"THE FERMENT WARS\",\n\"host\": \"Auntie Kveik\",\n\"machine\": \"A crock-pot cathedral: a ceramic crock with a cutaway cardboard side showing layered bubbling strata in greens and ambers, aquarium tubing bubbling real water, a steeple made of stacked eggcups.\",\n\"coldOpen\": \"Auntie Kveik, inhaling deeply: \\\"Mmm. Somebody's jar is scared. Fear ferments faster. I can smell who's losing already.\\\"\",\n\"reveal\": \"The cutaway strata rearrange into tiny portraits of each contestant, and hers is the only one smiling back.\"\n},\n{\n\"premise\": \"41\",\n\"title\": \"ORDER UP CRASH\",\n\"host\": \"Duke Melba\",\n\"machine\": \"A diner-order wheel of doom: a bicycle wheel strung with paper tickets, spun by a hand-cranked eggbeater, mounted on a ketchup-red cylinder base, clothespins holding each ticket like little flags.\",\n\"coldOpen\": \"Duke Melba, into a bent spoon: \\\"Tonight's special is whatever survives the asteroid dusting. Compliments to the chef. Condolences to the chef.\\\"\",\n\"reveal\": \"The wheel keeps spinning after the tickets run out; each clothespin holds a photo of the Duke at every previous moon, always alone.\"\n},\n{\n\"premise\": \"42\",\n\"title\": \"TASTE TEST DUEL\",\n\"host\": \"Nona Zest\",\n\"machine\": \"A blindfold tasting organ: seven brass funnels on a pegboard pipe frame, each leading to a hidden mug, painted in gradient sour-yellow to deep plum, hammers on strings like a one-note calliope.\",\n\"coldOpen\": \"Nona Zest, tying the blindfold: \\\"I have tasted everything. Tonight I taste regret. It's the one that tastes like the contestant's mother's cooking.\\\"\",\n\"reveal\": \"She removes the blindfold; her eyes were bandaged all along, and the funnels are all plugged with wax except the one labeled 'SINCERITY'.\"\n},\n{\n\"premise\": \"43\",\n\"title\": \"LAST POT STANDING\",\n\"host\": \"Grand Marshal Ludo\",\n\"machine\": \"A ladle scepter throne: a tall cardboard throne wrapped in foil, armrests of bent serving spoons, a pedestal of stacked stockpots painted royal purple and gold, a chandelier of dangling measuring cups.\",\n\"coldOpen\": \"Grand Marshal Ludo, tapping the scepter: \\\"One chef leaves with dinner. Everyone else becomes the dinner's garnish. Chop chop.\\\"\",\n\"reveal\": \"The throne pot lid lifts from inside; the Marshal's uniform is empty, propped by the scepter, and the pot was cooking him the whole time.\"\n}\n]\n}",
+          "role": "assistant"
+        },
+        "finish_reason": "stop",
+        "logprobs": null,
+        "raw_output": null
+      }
+    ],
+    "created": 1798070556,
+    "model": "accounts/fireworks/models/glm-5p3-flash",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "object": "chat.completion",
+    "usage": {
+      "prompt_tokens": 178,
+      "completion_tokens": 1220,
+      "total_tokens": 1398,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "reasoning_tokens": 38,
+        "rejected_prediction_tokens": null
+      }
+    }
+  }
+}

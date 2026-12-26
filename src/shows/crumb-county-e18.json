@@ -1,0 +1,296 @@
+{
+  "format": "mangosteen-show/1",
+  "title": "THE TINY CRUMB",
+  "episode": "S1E18 The Bakery's Birthday",
+  "seed": 118,
+  "channel": 64,
+  "set": "bakery",
+  "cast": {
+    "nib": {
+      "name": "Nib",
+      "look": "goat",
+      "color": "#b9a27c",
+      "accent": "#f1e2c4",
+      "scale": 0.95,
+      "wear": [
+        "chefhat"
+      ],
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "happy": 0.5,
+          "loud": 0.3
+        },
+        "pitch": -2,
+        "speed": 1.01,
+        "range": 1.3
+      }
+    },
+    "fluff": {
+      "name": "Fluff",
+      "look": "sheep",
+      "color": "#f3ead8",
+      "accent": "#d9c7b0",
+      "scale": 1,
+      "wear": [
+        "scarf"
+      ],
+      "voice": {
+        "voice": "EN_F2",
+        "style": {
+          "tender": 0.6,
+          "happy": 0.3
+        },
+        "pitch": 3,
+        "speed": 1.02,
+        "range": 1.5
+      }
+    },
+    "daisy": {
+      "name": "Daisy",
+      "look": "cow",
+      "color": "#f1e7d2",
+      "accent": "#6f5646",
+      "scale": 1.2,
+      "wear": [
+        "bowtie"
+      ],
+      "voice": {
+        "voice": "EN_F1",
+        "style": {
+          "happy": 0.5,
+          "tender": 0.4
+        },
+        "pitch": -1,
+        "speed": 0.99,
+        "range": 1.1
+      }
+    }
+  },
+  "cues": [
+    {
+      "do": "title",
+      "text": "THE TINY CRUMB",
+      "sub": "S1E18  THE BAKERY'S BIRTHDAY",
+      "hold": 3
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "fluff",
+      "text": "Everybody stop kneading. The bakery is one year old today.",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "fluff",
+      "anim": "hop",
+      "hold": 0.9
+    },
+    {
+      "do": "cam",
+      "shot": "nib"
+    },
+    {
+      "do": "say",
+      "who": "nib",
+      "text": "Fluff, this building predates calendars. It possibly predates bread.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "daisy",
+      "text": "The ledger says the bakery was born on a Tuesday. It is in the ledger.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "fluff"
+    },
+    {
+      "do": "say",
+      "who": "fluff",
+      "text": "Then we celebrate. I have already told the crumbs.",
+      "emote": "happy"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "nib",
+      "text": "Told them what, exactly? Crumbs do not have ears, Fluff.",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "fluff",
+      "text": "They have corners, Nib. Corners hear everything.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "nib",
+      "anim": "shrug",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "daisy"
+    },
+    {
+      "do": "say",
+      "who": "daisy",
+      "text": "I baked a cake shaped like the bakery. It has a tiny door you can eat.",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "nib"
+    },
+    {
+      "do": "say",
+      "who": "nib",
+      "text": "A cake of the bakery, inside the bakery. That is how buildings are eaten.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "fluff",
+      "text": "The crumbs have filed a request. They want the day off. All of them.",
+      "emote": "whisper"
+    },
+    {
+      "do": "act",
+      "who": "nib",
+      "anim": "bonk",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "nib",
+      "text": "They took one day off in episode fifteen! It goes to their heads.",
+      "emote": "furious"
+    },
+    {
+      "do": "say",
+      "who": "daisy",
+      "text": "It is a paid day off. The ledger logged it as a loaf of nothing.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "fluff"
+    },
+    {
+      "do": "say",
+      "who": "fluff",
+      "text": "Be gentle, Nib. One of the crumbs is wearing a tiny hat for the occasion.",
+      "emote": "tender"
+    },
+    {
+      "do": "act",
+      "who": "fluff",
+      "anim": "nod",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "nib",
+      "text": "Fine. The crumbs may have the day off. But someone must run the register.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "say",
+      "who": "daisy",
+      "text": "The bakery itself can run it. Tuesday always said it was a hands-on building.",
+      "emote": "happy"
+    },
+    {
+      "do": "cam",
+      "shot": "nib"
+    },
+    {
+      "do": "say",
+      "who": "nib",
+      "text": "Tuesday buys the bakery? On its birthday? That is backwards paperwork.",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "fluff",
+      "text": "It is a gift, Nib. The building is buying itself a loving owner.",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "daisy",
+      "anim": "dance",
+      "hold": 1.1
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "fx",
+      "hold": 2.4
+    },
+    {
+      "do": "say",
+      "who": "daisy",
+      "text": "The flour settled into a signature. Tuesday signed in flour. It is official.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "nib",
+      "text": "One form. Signed in flour. This is the greatest day in bread history.",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "fluff"
+    },
+    {
+      "do": "say",
+      "who": "fluff",
+      "text": "Happy birthday, bakery. The crumbs send their corners as a hug.",
+      "emote": "tender"
+    },
+    {
+      "do": "act",
+      "who": "nib",
+      "anim": "wave",
+      "hold": 1
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "nib",
+      "text": "Next week we celebrate the ledger's birthday. It says it is four hundred.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "fluff",
+      "text": "Then we shall need a much bigger cake, and possibly a new bakery.",
+      "emote": "happy"
+    }
+  ]
+}

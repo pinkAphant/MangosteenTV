@@ -1,0 +1,110 @@
+{
+  "theme": "municipal services inside a giant sleeping animal",
+  "cast": [
+    "gator",
+    "donkey",
+    "elephant",
+    "capybara",
+    "redpanda",
+    "opossum",
+    "skunk",
+    "badger"
+  ],
+  "request": {
+    "model": "accounts/fireworks/models/glm-5p3-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Pitch eight different original MangosteenTV puppet shows on this theme: municipal services inside a giant sleeping animal. One per species in order: gator, donkey, elephant, capybara, redpanda, opossum, skunk, badger. title is the TV sign (ASCII letters and spaces only, max 16 characters). host is a short name. Write a one sentence premise with real stakes, a machine description (a surprising physical tabletop prop with silhouette, parts, colors, buildable out of boxes and cylinders), coldOpen (one brutally funny spoken line in character), reveal (a silent visual punchline that changes what we just saw). Make it deranged, oddly specific, tactile, affectionate. No existing IP, no puns as substitutes for jokes. Each field under 28 words."
+      }
+    ],
+    "temperature": 0.94,
+    "max_tokens": 6000,
+    "reasoning_effort": "low",
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "pitches",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "shows": {
+              "type": "array",
+              "minItems": 8,
+              "maxItems": 8,
+              "items": {
+                "type": "object",
+                "properties": {
+                  "title": {
+                    "type": "string"
+                  },
+                  "host": {
+                    "type": "string"
+                  },
+                  "premise": {
+                    "type": "string"
+                  },
+                  "machine": {
+                    "type": "string"
+                  },
+                  "coldOpen": {
+                    "type": "string"
+                  },
+                  "reveal": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "title",
+                  "host",
+                  "premise",
+                  "machine",
+                  "coldOpen",
+                  "reveal"
+                ],
+                "additionalProperties": false
+              }
+            }
+          },
+          "required": [
+            "shows"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  },
+  "response": {
+    "id": "chatcmpl-9b790d06",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "content": "{\"shows\":[\n{\"title\":\"GATOR GALLERIA\",\"host\":\"Bramwell\",\"premise\":\"Two mail-carrier mice must deliver a tax refund before the gator wakes at 4 PM sharp, or the whole belly district is evicted by peristalsis.\",\"machine\":\"A bumpy green cardboard hide arching over a conveyor of real envelopes; a ribcage of paper-towel tubes; fan-blown 'humidity' mist; a tail-shaped lever in two blues.\",\"coldOpen\":\"\\\"Forty-two years delivering mail in here and NOT ONE thank-you card, Gerald. Not one. It's a stomach, I know, I KNOW\u2014\\\"\",\"reveal\":\"The 'ceiling ribs' were teeth; the mice have been living in a mouth, and the mailboxes are fillings.\"},\n{\"title\":\"DONKEY DEPOT\",\"host\":\"Junie\",\"premise\":\"A parking enforcement flea must boot a hay truck parked illegally in the donkey's fourth stomach before the 5 AM bray, or she loses her tiny badge.\",\"machine\":\"A shoebox barn of gray felt with a crank that makes the whole structure slowly breathe; hay-colored drinking straws as bollards; a crank-up drawbridge of popsicle sticks.\",\"coldOpen\":\"\\\"Booted. Yes. On a truck. Inside a donkey. Ask me about my day, I dare you, ask me\u2014\\\"\",\"reveal\":\"The crank she's been turning 'for the department' is attached to the donkey's tail; the whole shift she's been winding up the wake-up.\"},\n{\"title\":\"ELEPHANT AQUEDUCT\",\"host\":\"Miss Odile\",\"premise\":\"The trunk's head water-clerk has one shift to reroute a clog before Tuesday's dust bath, or the entire second-floor snout district floods with lukewarm peanut water.\",\"machine\":\"A vacuum-hose trunk spiraling up through stacked cereal-box balcony towers, dripping real water through a garden-hose valve; gray tube-sock flap doors; a red felt 'emergency ear' that fans.\",\"coldOpen\":\"\\\"I said NO burping on the clock, Doreen. This is a municipal trunk, not a carnival, and you are a professional.\\\"\",\"reveal\":\"The valve she's been fighting is the elephant's nose being politely pinched by two enormous fingers entering frame.\"},\n{\"title\":\"CAPYBARA PUBLIC BATHS\",\"host\":\"Tangerine\",\"premise\":\"A hot-spring manager duck must keep the water exactly 99 degrees before the capybara rolls over, or three hundred bathing microbes unionize by sunset.\",\"machine\":\"A wide bathtub-lined box basin of orange and moss-green felt, ringed by bottle-cap hot tubs; a cotton-ball steam system on a dowel; a chess-piece lily-pad elevator.\",\"coldOpen\":\"\\\"Temperature's at 99.4. If it hits 100 we lose the moss district, the moss district being, obviously, my entire soul.\\\"\",\"reveal\":\"The 'hot spring' was the capybara's bathwater all along; a soap bar the size of a bus bobs past.\"},\n{\"title\":\"RED PANDA SWITCHYARD\",\"host\":\"Chief Bramble\",\"premise\":\"The fire-warden moth has until the panda's next sneeze to reroute a spark off the tail line, or the bamboo elevator district burns for the third time this month.\",\"machine\":\"A rust-orange track of yarn switchpoints across a cylinder-and-box rollercoaster shaped like a curled sleeping back; working brass buttons; a striped tail-shaped handbrake with a tassel.\",\"coldOpen\":\"\\\"Third fire this month, and EVERY time it's the tail line. Nobody respects the tail line. Nobody.\\\"\",\"reveal\":\"Every 'spark' was dandruff; the moth dusts as she goes\u2014the panda has been getting groomed the whole episode.\"},\n{\"title\":\"OPOSSUM SANITATION\",\"host\":\"Waffle\",\"premise\":\"The possum's garbage-collection committee has one night to empty every pouch before the moon rise triggers hibernation, or forty days of trash ferments behind them.\",\"machine\":\"A hinged cardboard mouth with drawstring pouch pockets in cream and blush pink; a hand-cranked conveyor of bottle-cap bins; a gray felt arm hanging from a coat-hanger moon.\",\"coldOpen\":\"\\\"People say playing dead is lazy. I say it's the only reliable break room this county's ever funded.\\\"\",\"reveal\":\"The 'moon' arm isn't the possum's\u2014it's a human hand reaching in; the crew freezes in a perfect faint, all together.\"},\n{\"title\":\"SKUNK POSTAL ROUTE\",\"host\":\"Perfume Daisy\",\"premise\":\"The scent-map courier beetle must stamp every parcel before a storm scramble erases the trail, or the skunk's whole neighborhood loses mail for a season.\",\"machine\":\"A black-and-white striped felt tunnel of numbered matchbox doors; a squeegee of scent-gel the beetle rides; a Q-tip fogger; a felt tail-shaped weather vane that actually spins.\",\"coldOpen\":\"\\\"I don't spray. I CATALOG. There's a difference and the difference is a bachelor's degree in Nose.\\\"\",\"reveal\":\"The numbered doors, opened wide at last, spell out a smiley face only visible from the beetle's final vantage point.\"},\n{\"title\":\"BADGER CIVIC CENTER\",\"host\":\"Deputy Spool\",\"premise\":\"The underground's tunnel inspector must pass the badger's new burrow extension by dawn inspection, or the entire subterranean city is condemned to the surface, forever.\",\"machine\":\"A cutaway diorama of stacked oatmeal-container burrows with tiny felt couches and a working dumbwaiter; black-and-white striped tape borders; a shovel-shaped plunger lever in real dirt.\",\"coldOpen\":\"\\\"Load-bearing? LOAD-BEARING? Frank, this wall is a noodle. I've seen sturdier noodles. I've EATEN sturdier noodles.\\\"\",\"reveal\":\"The camera pulls up through the ceiling: the 'skylight' is a paw, and the badger has been gently holding the whole city in her palm.\"}\n]}",
+          "role": "assistant"
+        },
+        "finish_reason": "stop",
+        "logprobs": null,
+        "raw_output": null
+      }
+    ],
+    "created": 1798070594,
+    "model": "accounts/fireworks/models/glm-5p3-flash",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "object": "chat.completion",
+    "usage": {
+      "prompt_tokens": 179,
+      "completion_tokens": 1291,
+      "total_tokens": 1470,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "reasoning_tokens": 12,
+        "rejected_prediction_tokens": null
+      }
+    }
+  }
+}

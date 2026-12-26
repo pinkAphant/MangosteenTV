@@ -1,0 +1,214 @@
+{
+  "format": "mangosteen-movie/1",
+  "title": "THE LAST TICKET",
+  "seed": 2,
+  "channel": 35,
+  "set": "train",
+  "opening": [],
+  "cast": {
+    "octopus": {
+      "name": "OCTOPUS",
+      "look": "octopus",
+      "color": "#884cc8",
+      "scale": 1,
+      "glasses": false,
+      "voice": {
+        "voice": "af_nicole",
+        "style": {
+          "whisper": 0.63,
+          "loud": 0.74
+        },
+        "speed": 0.95,
+        "pitch": -3.1,
+        "range": 0.68
+      }
+    },
+    "crab": {
+      "name": "CRAB",
+      "look": "crab",
+      "color": "#e84838",
+      "scale": 1,
+      "glasses": false,
+      "voice": {
+        "voice": "bm_lewis",
+        "style": {
+          "angry": 0.83,
+          "excited": 1.74,
+          "whisper": 1.79
+        },
+        "speed": 1.07,
+        "pitch": -1.7,
+        "range": 0.7
+      }
+    }
+  },
+  "cues": [
+    {
+      "do": "title",
+      "text": "THE LAST TICKET",
+      "sub": "train - harbor - seabed",
+      "hold": 3
+    },
+    {
+      "do": "cam",
+      "shot": "auto"
+    },
+    {
+      "do": "set",
+      "name": "train",
+      "cast": [
+        "octopus",
+        "crab"
+      ]
+    },
+    {
+      "do": "hold",
+      "hold": 0.6
+    },
+    {
+      "do": "say",
+      "who": "octopus",
+      "text": "All aboard the tide express! Final stop, the moon!",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "crab",
+      "text": "Sir! You gave me a ticket for a train that is not here!",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "octopus",
+      "text": "Not here? The platform is simply running late.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "crab",
+      "text": "Platforms do not run! I checked with a bucket!",
+      "emote": "furious"
+    },
+    {
+      "do": "say",
+      "who": "octopus",
+      "text": "Then the bucket knows more than the timetable.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "set",
+      "name": "harbor",
+      "cast": [
+        "octopus",
+        "crab"
+      ]
+    },
+    {
+      "do": "hold",
+      "hold": 0.6
+    },
+    {
+      "do": "say",
+      "who": "crab",
+      "text": "I would like a refund, a map, and an apology.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "octopus",
+      "text": "The refund is a seashell. The map is a napkin.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "crab",
+      "text": "This napkin says the station sank in 1902!",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "octopus",
+      "text": "Sank, relocated, or renamed. The sea is flexible.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "say",
+      "who": "crab",
+      "text": "Then I am flexible too. I am boarding the bucket.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "octopus",
+      "text": "The bucket is not certified for passengers!",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "crab",
+      "text": "Neither is this ticket, yet here we both are!",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "octopus",
+      "text": "Fine! Bucket class, one seat, unlimited drip.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "crab",
+      "text": "I accept. I have been drip certified since Tuesday.",
+      "emote": "neutral"
+    },
+    {
+      "do": "set",
+      "name": "seabed",
+      "cast": [
+        "octopus",
+        "crab"
+      ]
+    },
+    {
+      "do": "hold",
+      "hold": 0.6
+    },
+    {
+      "do": "say",
+      "who": "octopus",
+      "text": "Then punch your own ticket. You have claws.",
+      "emote": "whisper"
+    },
+    {
+      "do": "fx",
+      "hold": 2
+    },
+    {
+      "do": "say",
+      "who": "crab",
+      "text": "I punched it. Now it is two tickets and a hole.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "octopus",
+      "text": "That hole is a window! You are upgraded!",
+      "emote": "furious"
+    },
+    {
+      "do": "say",
+      "who": "crab",
+      "text": "To where? The bucket has no schedule.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "say",
+      "who": "octopus",
+      "text": "Exactly. We are early for everywhere.",
+      "emote": "smug"
+    }
+  ],
+  "food": [
+    "sushi"
+  ]
+}

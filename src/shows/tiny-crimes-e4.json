@@ -1,0 +1,393 @@
+{
+  "format": "mangosteen-show/1",
+  "title": "TINY FOREST DETECTIVES",
+  "episode": "S1E4 The Very Small Mastermind",
+  "seed": 534,
+  "channel": 66,
+  "set": "forest",
+  "cast": {
+    "truffle": {
+      "name": "Truffle",
+      "look": "pig",
+      "color": "#f2a6b3",
+      "accent": "#ffd9df",
+      "scale": 1,
+      "wear": [
+        "bowtie"
+      ],
+      "voice": {
+        "voice": "EN_F1",
+        "style": {
+          "happy": 0.6,
+          "excited": 0.3
+        },
+        "pitch": 1,
+        "speed": 1.01,
+        "range": 1.3
+      }
+    },
+    "squeak": {
+      "name": "Squeak",
+      "look": "mouse",
+      "color": "#b9b4ad",
+      "accent": "#f3d6cf",
+      "scale": 0.82,
+      "voice": {
+        "voice": "EN_F2",
+        "style": {
+          "excited": 0.8,
+          "soft": 0.3
+        },
+        "pitch": 6,
+        "speed": 1.04,
+        "range": 1.7
+      }
+    },
+    "prickle": {
+      "name": "Prickle",
+      "look": "hedgehog",
+      "color": "#8a6a4a",
+      "accent": "#e8d2a8",
+      "scale": 0.86,
+      "wear": [
+        "shades"
+      ],
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "soft": 0.5,
+          "sad": 0.3
+        },
+        "pitch": 1,
+        "speed": 0.98,
+        "range": 0.9
+      }
+    }
+  },
+  "cues": [
+    {
+      "do": "title",
+      "text": "TINY FOREST DETECTIVES",
+      "sub": "S1E4  THE VERY SMALL MASTERMIND",
+      "hold": 3
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "truffle",
+      "text": "The acorn, the echo and the moon all lead to this tree.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "squeak",
+      "text": "The oldest tree! It has had time to plan everything.",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "Quiet. The bark is listening.",
+      "emote": "whisper"
+    },
+    {
+      "do": "cam",
+      "shot": "truffle"
+    },
+    {
+      "do": "say",
+      "who": "truffle",
+      "text": "We are detectives. Bark cannot listen without a permit.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "squeak",
+      "text": "There is a hollow under the roots!",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "prickle"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "And one enormous footprint beside it.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "truffle"
+    },
+    {
+      "do": "say",
+      "who": "truffle",
+      "text": "Just like the acorn case. The tiny culprit has returned!",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "squeak"
+    },
+    {
+      "do": "say",
+      "who": "squeak",
+      "text": "What tiny culprit? This footprint is bigger than my house!",
+      "emote": "shout"
+    },
+    {
+      "do": "cam",
+      "shot": "prickle"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "It is not a footprint. It is a shadow shaped like a footprint.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "prickle",
+      "anim": "nod",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "truffle"
+    },
+    {
+      "do": "say",
+      "who": "truffle",
+      "text": "A shadow cannot be evidence. It is barely a suspect.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "squeak",
+      "text": "The acorn is inside! It is sitting under a tiny desk lamp.",
+      "emote": "panicked"
+    },
+    {
+      "do": "cam",
+      "shot": "prickle"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "That lamp is the moon puddle. The echo is in the acorn.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "cam",
+      "shot": "squeak"
+    },
+    {
+      "do": "say",
+      "who": "squeak",
+      "text": "Hello! It says, the boss is tiny.",
+      "emote": "whisper"
+    },
+    {
+      "do": "act",
+      "who": "squeak",
+      "anim": "hop",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "truffle"
+    },
+    {
+      "do": "say",
+      "who": "truffle",
+      "text": "The stolen echo has turned informant!",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "prickle"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "It only repeats the truth. That is how echoes work.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "squeak"
+    },
+    {
+      "do": "say",
+      "who": "squeak",
+      "text": "There is a tiny ladder. There is a tiny safe. There is a tiny hat.",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "prickle"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "The hat is for the mastermind. The safe is for the shadow.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "truffle"
+    },
+    {
+      "do": "say",
+      "who": "truffle",
+      "text": "Then the acorn is a desk, the moon is a lamp, and the echo is a bell.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "squeak"
+    },
+    {
+      "do": "say",
+      "who": "squeak",
+      "text": "Someone is building a tiny office for a very large crime!",
+      "emote": "shout"
+    },
+    {
+      "do": "cam",
+      "shot": "prickle"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "Not large. Small. The culprit is under this leaf.",
+      "emote": "whisper"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "truffle",
+      "text": "An ant! He has a desk, a lamp, a bell, and no permit.",
+      "emote": "furious"
+    },
+    {
+      "do": "act",
+      "who": "truffle",
+      "anim": "bonk",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "squeak"
+    },
+    {
+      "do": "say",
+      "who": "squeak",
+      "text": "Where is the forest's shadow? The whole forest has gone bright!",
+      "emote": "panicked"
+    },
+    {
+      "do": "cam",
+      "shot": "prickle"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "The ant stole it. Every shadow in the forest is in this hollow.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "cam",
+      "shot": "truffle"
+    },
+    {
+      "do": "say",
+      "who": "truffle",
+      "text": "Why would one tiny ant need every shadow in the forest?",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "prickle"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "To make one giant footprint. He wants us to blame something big.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "squeak"
+    },
+    {
+      "do": "say",
+      "who": "squeak",
+      "text": "The giant footprint from the acorn case was only a tiny ant's shadow!",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "squeak",
+      "anim": "spin",
+      "hold": 0.9
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "truffle",
+      "text": "Case solved. We return the shadow and confiscate the desk.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "truffle",
+      "anim": "wave",
+      "hold": 0.9
+    },
+    {
+      "do": "cam",
+      "shot": "squeak"
+    },
+    {
+      "do": "say",
+      "who": "squeak",
+      "text": "The ant is escaping! He is carrying the moon!",
+      "emote": "shout"
+    },
+    {
+      "do": "cam",
+      "shot": "prickle"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "Let him go. The echo says, next time, bring snacks.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "act",
+      "who": "prickle",
+      "anim": "shrug",
+      "hold": 0.9
+    }
+  ]
+}

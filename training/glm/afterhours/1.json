@@ -1,0 +1,110 @@
+{
+  "theme": "luxury shopping channel for embarrassingly specific curses",
+  "cast": [
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19"
+  ],
+  "request": {
+    "model": "accounts/fireworks/models/glm-5p3-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Pitch eight different original MangosteenTV puppet shows on this theme: luxury shopping channel for embarrassingly specific curses. One per species in order: 12, 13, 14, 15, 16, 17, 18, 19. title is the TV sign (ASCII letters and spaces only, max 16 characters). host is a short name. Write a one sentence premise with real stakes, a machine description (a surprising physical tabletop prop with silhouette, parts, colors, buildable out of boxes and cylinders), coldOpen (one brutally funny spoken line in character), reveal (a silent visual punchline that changes what we just saw). Make it deranged, oddly specific, tactile, affectionate. No existing IP, no puns as substitutes for jokes. Each field under 28 words."
+      }
+    ],
+    "temperature": 0.94,
+    "max_tokens": 6000,
+    "reasoning_effort": "low",
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "pitches",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "shows": {
+              "type": "array",
+              "minItems": 8,
+              "maxItems": 8,
+              "items": {
+                "type": "object",
+                "properties": {
+                  "title": {
+                    "type": "string"
+                  },
+                  "host": {
+                    "type": "string"
+                  },
+                  "premise": {
+                    "type": "string"
+                  },
+                  "machine": {
+                    "type": "string"
+                  },
+                  "coldOpen": {
+                    "type": "string"
+                  },
+                  "reveal": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "title",
+                  "host",
+                  "premise",
+                  "machine",
+                  "coldOpen",
+                  "reveal"
+                ],
+                "additionalProperties": false
+              }
+            }
+          },
+          "required": [
+            "shows"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  },
+  "response": {
+    "id": "chatcmpl-0ba01789",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "content": "\n{\n\"shows\": [\n{\n\"title\": \"HEX AND CHEESE\",\n\"host\": \"Brunhilde\",\n\"premise\": \"An axolotl auctions one-of-a-kind curses to desperate bidders, but tonight's inventory includes the curse that killed her own grandmother, and Gran's ghost is watching the phones.\",\n\"machine\": \"A wheel of Stinky cheeses mounted on a rotating cake stand, each wedge wired to a bell; cut the rind and the curse ships. Silhouette: a moon with teeth.\",\n\"coldOpen\": \"\\\"Lot one, callers: a curse that makes your houseplants judge you. I have personally wept in front of this fern. It works.\\\"\",\n\"reveal\": \"The camera pulls back: every phone-bank operator is the same grandmother, answering in shifts, still wearing her house key.\"\n},\n{\n\"premise\": \"A pangolin sells load-bearing curses that require structural permits, and when a buyer skips inspection, her own scales begin flaking into shipping confetti.\",\n\"machine\": \"A miniature lumberyard: balsa beams, tiny sawhorses, a hand-cranked permit stamper in blistering orange. Curses hang from the beams like wind chimes, each tagged with a load rating.\",\n\"coldOpen\": \"\\\"Do NOT install the Sneeze Beam without a stud finder. I am looking at you, Tallahassee. I am always looking at you.\\\"\",\n\"reveal\": \"The stamp pads refill themselves from a reservoir labeled TEARS, and the level never drops, no matter how much she stamps.\"\n,\n\"title\": \"BEAM ME UP\",\n\"host\": \"Percival\"\n},\n{\n\"title\": \"STEAM AND SIGH\",\n\"host\": \"Maribel\",\n\"premise\": \"A capybara hosts a sauna-themed hour of humidity curses, but the steam reveals each caller's true face, and tonight's top bidder is her estranged sister.\",\n\"machine\": \"A glass casserole dish sauna: boiling kettle underneath, cedar skewer benches, tiny towels folded on doll-sized rails. Curses float on cucumber slices in the steam channel.\",\n\"coldOpen\": \"\\\"This next curse fogged a mirror in Duluth for eleven straight months. The man's reflection simply moved out. Bidding starts at forty.\\\"\",\n\"reveal\": \"The sister's number flashes on the bid board; Maribel turns off the kettle, and in the stillness, the sauna's tiny towels are revealed to be folded into the shape of apologies.\"\n},\n{\n\"title\": \"POUND OF FLESH\",\n\"host\": \"Dot\",\n\"premise\": \"A mantis shrimp sells punches-as-a-service curses by weight, but a bulk buyer wants the punch that ended her championship career, and the escrow closes at midnight.\",\n\"machine\": \"A butcher's scale with a spring-loaded plunger hammer on one pan; punch the plunger and the curse's price prints on a receipt tape. Colors: bruise-purple, butcher-paper white.\",\n\"coldOpen\": \"\\\"Sixteen colorways of regret, people, and this one comes in aquamarine, which is rare, because aquamarine requires a personal betrayal to manufacture.\\\"\",\n\"reveal\": \"The receipt tape unspools across the desk and reads, in her own old fight handwriting, \\\"You owe me one,\\\" signed tonight's date.\"\n},\n{\n\"title\": \"NECK AND NECK\",\n\"host\": \"Odette\",\n\"premise\": \"An ostrich auctions curses stored in buried time capsules, but a buyer is digging up the one she buried to forget, and it surfaces on live television.\",\n\"machine\": \"A sandbox in a fish tank on a desk, with a garden trowel, a lamp, and brass soil-sifter; each curse is a buried capsule you sift for by hand.\",\n\"coldOpen\": \"\\\"Callers, this curse was buried at a crossroads under a moon so specific the moon filed a complaint. You cannot get this grounding anywhere else.\\\"\",\n\"reveal\": \"The capsule she digs up has her own baby picture taped inside, labeled in her handwriting: \\\"Do not sell. You will want this later.\\\"\"\n},\n{\n\"title\": \"WATER BEARS\",\n\"host\": \"Gus\",\n\"premise\": \"A tardigrade sells curses guaranteed to outlive the buyer's bloodline, but his millennium warranty is expiring tonight, and he must sell his final curse to remain mortal.\",\n\"machine\": \"A moss terrarium in a shoebox lid with a magnifying glass on a gimbal, a pipette, and a tiny oven door; the curse lives in a moss clump you must mist to activate.\",\n\"coldOpen\": \"\\\"I have personally survived five extinction events and one timeshare presentation. This curse is the only thing I have ever loved that I am legally allowed to sell.\\\"\",\n\"reveal\": \"Under the magnifier, the moss clump is shaped exactly like a tiny couch, and a microscopic version of Gus is already sitting on it, waiting for him.\"\n},\n{\n\"title\": \"SPIRAL BOUND\",\n\"host\": \"Colette\",\n\"premise\": \"A narwhal sells spiral-bound curses that rewrite the buyer's past one page at a time, but a caller is ordering the page where Colette chose the sea over her mother.\",\n\"machine\": \"A pencil sharpener bolted to a music box; insert a page and crank, and the curse spirals out in wood shavings that smell like the memory being erased. Teal and tinfoil.\",\n\"coldOpen\": \"\\\"You cannot return a rewritten childhood, callers. We accept tears as store credit, but only yours, and only fresh.\\\"\",\n\"reveal\": \"The shavings on the desk, seen from above, spell out the phone number of the mother she never calls, and the phone begins to ring.\"\n},\n{\n\"title\": \"SLOW BURN HOUR\",\n\"host\": \"Amos\",\n\"premise\": \"A sloth runs the overnight slot selling curses with decade-long fuses, but tonight a caller demands a fast curse, and giving him one would undo every promise Amos has kept.\",\n\"machine\": \"A desk made of stacked cigar boxes holding one enormous candle calendar, twelve wicks, a brass snuffer, and a hourglass full of glitter that falls upward, slowly, defiantly.\",\n\"coldOpen\": \"\\\"You want it fast, caller. Everything I sell is slow. The curse I am holding took nineteen years to light, and it is still, technically, a match.\\\"\",\n\"reveal\": \"He snuffs one candle and the studio lights go out; in the dark, every candle on the calendar is revealed to be already lit, burning in reverse.\"\n}\n]\n}",
+          "role": "assistant"
+        },
+        "finish_reason": "stop",
+        "logprobs": null,
+        "raw_output": null
+      }
+    ],
+    "created": 1798070541,
+    "model": "accounts/fireworks/models/glm-5p3-flash",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "object": "chat.completion",
+    "usage": {
+      "prompt_tokens": 178,
+      "completion_tokens": 1563,
+      "total_tokens": 1741,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "reasoning_tokens": 174,
+        "rejected_prediction_tokens": null
+      }
+    }
+  }
+}

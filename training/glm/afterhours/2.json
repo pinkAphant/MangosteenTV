@@ -1,0 +1,110 @@
+{
+  "theme": "daytime courtroom for natural phenomena",
+  "cast": [
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27"
+  ],
+  "request": {
+    "model": "accounts/fireworks/models/glm-5p3-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Pitch eight different original MangosteenTV puppet shows on this theme: daytime courtroom for natural phenomena. One per species in order: 20, 21, 22, 23, 24, 25, 26, 27. title is the TV sign (ASCII letters and spaces only, max 16 characters). host is a short name. Write a one sentence premise with real stakes, a machine description (a surprising physical tabletop prop with silhouette, parts, colors, buildable out of boxes and cylinders), coldOpen (one brutally funny spoken line in character), reveal (a silent visual punchline that changes what we just saw). Make it deranged, oddly specific, tactile, affectionate. No existing IP, no puns as substitutes for jokes. Each field under 28 words."
+      }
+    ],
+    "temperature": 0.94,
+    "max_tokens": 6000,
+    "reasoning_effort": "low",
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "pitches",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "shows": {
+              "type": "array",
+              "minItems": 8,
+              "maxItems": 8,
+              "items": {
+                "type": "object",
+                "properties": {
+                  "title": {
+                    "type": "string"
+                  },
+                  "host": {
+                    "type": "string"
+                  },
+                  "premise": {
+                    "type": "string"
+                  },
+                  "machine": {
+                    "type": "string"
+                  },
+                  "coldOpen": {
+                    "type": "string"
+                  },
+                  "reveal": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "title",
+                  "host",
+                  "premise",
+                  "machine",
+                  "coldOpen",
+                  "reveal"
+                ],
+                "additionalProperties": false
+              }
+            }
+          },
+          "required": [
+            "shows"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  },
+  "response": {
+    "id": "chatcmpl-ca6e0212",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "content": "{\"shows\":[\n{\"title\":\"FOG ON TRIAL\",\"host\":\"Bailiff Wisp\",\"premise\":\"Fog stands accused of hiding a lighthouse for six hours; if convicted, it must condense into a single drinking glass for one full year.\",\"machine\":\"A shoebox courthouse with hinged jury box; pulling a milk-carton lever lowers cotton batting from the ceiling, slowly erasing a bottle-cap lighthouse silhouette.\",\"coldOpen\":\"\\\"Order! ORDER! I can't see the defendant and frankly neither can the defendant!\\\"\",\"reveal\":\"The jury seats are all empty teacups, and the fog has been quietly filling them one sip at a time.\"},\n{\"title\":\"COURT OF BOLT\",\"host\":\"Judge Anvilda\",\"premise\":\"Lightning must prove it chose the tree on purpose; if it cannot, it owes the oak an apology carved in lightning-readable script.\",\"machine\":\"A copper-rod gallows of stacked cylinders; squeezing a bellows bulb fires a wire spark across a felt meadow, striking one matchstick tree from behind the bench.\",\"coldOpen\":\"\\\"The defendant keeps stalling. Every time I read the charges, the lights flicker.\\\"\",\"reveal\":\"The tree, up close, is a ladder rung \u2014 the lightning was climbing the whole time.\"},\n{\"title\":\"AURORA APPEALS\",\"host\":\"Clerk Tundra\",\"premise\":\"The aurora is contesting a noise complaint filed by every owl in the hemisphere; losing means performing in silence for eleven winters.\",\"machine\":\"A tilted box sky with magnetic river of green cellophane strips, combed by rotating salad-tongs arms; a dimmer slide bends the whole curtain sideways.\",\"coldOpen\":\"\\\"The owls submitted forty pages of testimony. All of it is the word WHO.\\\"\",\"reveal\":\"Cellophane strips, lit from behind, are actually owl feathers arranged in a sky.\"},\n{\"title\":\"HAIL HEARS ITS CASE\",\"host\":\"Registrar Plink\",\"premise\":\"Hail is suing the cloud that dropped it for reckless size; damages are payable only in dented tin roofs, which the court must now inventory.\",\"machine\":\"A tin-plate target wall under a colander cloud; pumping a bicycle bellows launches frozen peas through tissue-paper updrafts until one punches clean through.\",\"coldOpen\":\"\\\"Show the court your largest exhibit. Exhibit, not exit. STOP \u2014 that's the skylight.\\\"\",\"reveal\":\"The peas in the wall spell a tiny apology note from the cloud, dated before the storm.\"},\n{\"title\":\"THE QUICKSAND DOCKET\",\"host\":\"Marshal Dredge\",\"premise\":\"Quicksand stands accused of eating a picnic table; the table's four surviving legs are testifying, and the sand must produce the tabletop or serve five years as regular sand.\",\"machine\":\"A box of vibrating kinetic sand with a slowly sinking matchstick table; a crank of string spaghetti pumps air bubbles up through the bed to speed or reverse the swallow.\",\"coldOpen\":\"\\\"Counselor, if you sink any deeper into that chair, I'll have to add you to the evidence.\\\"\",\"reveal\":\"The tabletop surfaces polished \u2014 it has become the courtroom's own judge's bench.\"},\n{\"title\":\"MIRAGE V. DESERT\",\"host\":\"Foreperson Shimmer\",\"premise\":\"A mirage must justify promising a lake that never existed; if the desert wins, the mirage repays every thirsty traveler in actual water, forever.\",\"machine\":\"A hot-plate-warmed acrylic slab bends a straw silhouette at the far edge of a salt-box floor; a hand pump heats the slab until the water tower image dissolves.\",\"coldOpen\":\"\\\"Defense asks why the plaintiff walked forty miles toward a puddle. Plaintiff asks why the puddle waved hello.\\\"\",\"reveal\":\"Beneath the acrylic slab, scratched into paint, is a real lake map the mirage was tracing.\"},\n{\"title\":\"SMALL CLAIMS WHIRLPOOL\",\"host\":\"Arbiter Vortex\",\"premise\":\"A bathtub whirlpool is sued by three rubber ducks for unauthorized spinning; the whirlpool must return every duck to its original soap-dish coordinates.\",\"machine\":\"A clear cylinder tank with hand-crank paddle wheels and a marked grid of soap-dish dots; a slow figure-eight crank makes debris circles, then a lever reverses spin.\",\"coldOpen\":\"\\\"The whirlpool's statement is nine minutes long and entirely clockwise.\\\"\",\"reveal\":\"The 'ducks' are soap bars carved into duck shapes, dissolving \u2014 they wanted to vanish dramatically.\"},\n{\"title\":\"BALL LIGHTNING ARRRAIGNED\",\"host\":\"Constable Socket\",\"premise\":\"A ball lightning that rolled through a knitting circle must explain itself; verdict is exile to a wall socket for a century, or adoption by the circle.\",\"machine\":\"A grapefruit-sized glass dome on cylinder legs glows from a looping flashlight on a lazy susan; cranking it rolls the glow along a yarn-maze of pushpins toward a button-eye socket.\",\"coldOpen\":\"\\\"I've been a judge thirty years and never seen a defendant glow, hum, and knit.\\\"\",\"reveal\":\"Under the yarn maze, the ball's path spells the word STAY in tiny cardigan stitches.\"}\n]}",
+          "role": "assistant"
+        },
+        "finish_reason": "stop",
+        "logprobs": null,
+        "raw_output": null
+      }
+    ],
+    "created": 1798070541,
+    "model": "accounts/fireworks/models/glm-5p3-flash",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "object": "chat.completion",
+    "usage": {
+      "prompt_tokens": 175,
+      "completion_tokens": 1126,
+      "total_tokens": 1301,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "reasoning_tokens": 50,
+        "rejected_prediction_tokens": null
+      }
+    }
+  }
+}

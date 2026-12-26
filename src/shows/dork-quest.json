@@ -1,0 +1,67 @@
+{
+  "format": "mangosteen-show/1",
+  "title": "THE TINY QUEST",
+  "episode": "A short movie sketch",
+  "seed": 66,
+  "channel": 56,
+  "set": "yard",
+  "cast": {
+    "biscuit": {
+      "name": "Biscuit",
+      "look": "dog",
+      "color": "#d9a24a",
+      "accent": "#f6e3b4",
+      "scale": 1.15,
+      "voice": { "voice": "EN_M1", "style": { "happy": 0.8, "loud": 0.5 }, "pitch": -1, "speed": 1.02, "range": 1.5 }
+    },
+    "dot": {
+      "name": "Dot",
+      "look": "frog",
+      "color": "#3d9a45",
+      "accent": "#c8e86a",
+      "scale": 1.05,
+      "voice": { "voice": "EN_F2", "style": { "happy": 0.7, "excited": 0.4 }, "pitch": 4, "speed": 1.02, "range": 1.4 }
+    },
+    "clover": {
+      "name": "Clover",
+      "look": "bunny",
+      "color": "#e8d8c8",
+      "accent": "#f6eee4",
+      "scale": 1.0,
+      "voice": { "voice": "EN_F2", "style": { "happy": 0.8, "excited": 0.3 }, "pitch": 5, "speed": 1.03, "range": 1.55 }
+    },
+    "pickles": {
+      "name": "Pickles",
+      "look": "cat",
+      "color": "#c46a2a",
+      "accent": "#f0d0a0",
+      "scale": 1.1,
+      "voice": { "voice": "EN_M1", "style": { "tired": 0.3, "soft": 0.4 }, "pitch": -4, "speed": 0.98, "range": 0.65 }
+    }
+  },
+  "cues": [
+    { "do": "title", "text": "THE TINY QUEST", "sub": "CHAPTER ONE  THE YARD", "hold": 2.6 },
+    { "do": "cam", "shot": "wide" },
+    { "do": "say", "who": "biscuit", "text": "Friends, a bottle cap has gone missing and I love quests!", "emote": "giddy" },
+    { "do": "act", "who": "biscuit", "anim": "hop", "hold": 0.8 },
+    { "do": "say", "who": "dot", "text": "I will bounce to the pond and ask the lily pads.", "emote": "giddy" },
+    { "do": "act", "who": "dot", "anim": "hop", "hold": 0.8 },
+    { "do": "title", "text": "THE TINY QUEST", "sub": "CHAPTER TWO  THE POND", "hold": 2.2 },
+    { "do": "cam", "shot": "dot" },
+    { "do": "say", "who": "dot", "text": "The pond says the cap is round, so it might be lunch.", "emote": "smug" },
+    { "do": "act", "who": "dot", "anim": "wave", "hold": 0.8 },
+    { "do": "say", "who": "clover", "text": "If the cap is money, I will buy a carrot with the cap.", "emote": "giddy" },
+    { "do": "act", "who": "clover", "anim": "spin", "hold": 1.0 },
+    { "do": "title", "text": "THE TINY QUEST", "sub": "CHAPTER THREE  THE ALLEY", "hold": 2.2 },
+    { "do": "cam", "shot": "pickles" },
+    { "do": "say", "who": "pickles", "text": "I found a bottle cap that is my moon, so please do not quest it.", "emote": "sleepy" },
+    { "do": "act", "who": "pickles", "anim": "wave", "hold": 0.8 },
+    { "do": "cam", "shot": "wide" },
+    { "do": "say", "who": "biscuit", "text": "Then the moon was never missing, it was napping in the alley!", "emote": "shout" },
+    { "do": "act", "who": "biscuit", "anim": "spin", "hold": 1.0 },
+    { "do": "say", "who": "clover", "text": "We bounce because the quest is over and bouncing is free.", "emote": "smug" },
+    { "do": "act", "who": "dot", "anim": "hop", "hold": 0.7 },
+    { "do": "act", "who": "pickles", "anim": "hop", "hold": 0.7 },
+    { "do": "say", "who": "dot", "text": "To be continued, if anyone finds a bigger bottle cap.", "emote": "whisper" }
+  ]
+}

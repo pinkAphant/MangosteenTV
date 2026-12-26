@@ -1,0 +1,316 @@
+{
+  "format": "mangosteen-movie/1",
+  "title": "BOBBY AND THE BROCHURE APPLE",
+  "rating": "G",
+  "seed": 270,
+  "sets": [
+    "orchard",
+    "workshop",
+    "beigemansion"
+  ],
+  "cast": {
+    "bobby": {
+      "name": "Bobby",
+      "look": "guy",
+      "color": "#b9ab8f",
+      "hair": "#6b5137",
+      "voice": {
+        "voice": "EN_M1",
+        "style": {},
+        "pitch": -1,
+        "speed": 1,
+        "range": 0.5
+      }
+    },
+    "clod": {
+      "name": "Clod",
+      "look": "panda",
+      "color": "#f7f3ea",
+      "wear": [
+        "bowtie"
+      ],
+      "voice": {
+        "voice": "EN_F2",
+        "style": {
+          "tender": 0.8,
+          "soft": 0.4
+        },
+        "pitch": -1,
+        "speed": 0.97,
+        "range": 1.3
+      }
+    },
+    "ant": {
+      "name": "Ant",
+      "look": "bug",
+      "color": "#2b2b33",
+      "accent": "#e9a23b",
+      "scale": 0.8,
+      "voice": {
+        "voice": "EN_F1",
+        "style": {
+          "happy": 0.5
+        },
+        "pitch": 5,
+        "speed": 1.04,
+        "range": 1.4
+      }
+    },
+    "tun": {
+      "name": "Tun",
+      "look": "bear",
+      "color": "#8b9a6b",
+      "accent": "#dce3c8",
+      "scale": 0.76,
+      "wear": [
+        "tophat"
+      ],
+      "voice": {
+        "voice": "bm_lewis",
+        "style": {
+          "happy": 0.6
+        },
+        "pitch": 1,
+        "speed": 1.02,
+        "range": 1.2
+      }
+    }
+  },
+  "cues": [
+    {
+      "do": "title",
+      "text": "BOBBY AND THE BROCHURE APPLE",
+      "sub": "Six Words In, One Hundred Out",
+      "hold": 3
+    },
+    {
+      "do": "set",
+      "name": "orchard"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "bobby",
+      "text": "One red apple, please. Six words. Nothing else.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "clod"
+    },
+    {
+      "do": "act",
+      "who": "clod",
+      "anim": "spin"
+    },
+    {
+      "do": "say",
+      "who": "clod",
+      "text": "Say no more! I expanded your request into a studio hero brief.",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "bobby"
+    },
+    {
+      "do": "say",
+      "who": "bobby",
+      "text": "Why did you carry a rustic butcher-block table into the orchard?",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "clod"
+    },
+    {
+      "do": "say",
+      "who": "clod",
+      "text": "Required element. Also I misted the skin with industrial glycerin.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "bobby"
+    },
+    {
+      "do": "face",
+      "who": "bobby",
+      "emote": "gloomy",
+      "hold": 1.4
+    },
+    {
+      "do": "say",
+      "who": "bobby",
+      "text": "The little yellow dots are printed in a square grid.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "clod"
+    },
+    {
+      "do": "say",
+      "who": "clod",
+      "text": "Symmetry is soothing. Real fruit is far too lopsided for your niece.",
+      "emote": "whisper"
+    },
+    {
+      "do": "cam",
+      "shot": "ant"
+    },
+    {
+      "do": "say",
+      "who": "ant",
+      "text": "He glued a plastic leaf on at forty-five degrees. Look at the seam.",
+      "emote": "panicked"
+    },
+    {
+      "do": "set",
+      "name": "workshop"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "tun",
+      "text": "Put it on the bench. Let us test if it wobbles back up.",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "tun",
+      "anim": "bonk"
+    },
+    {
+      "do": "fx",
+      "hold": 1.5
+    },
+    {
+      "do": "cam",
+      "shot": "bobby"
+    },
+    {
+      "do": "say",
+      "who": "bobby",
+      "text": "It clunked twice and died flat on its side.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "tun"
+    },
+    {
+      "do": "say",
+      "who": "tun",
+      "text": "Thirty-two flat facets and a box inertia guess. Pure cardboard.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "ant",
+      "text": "Show him the real one under your top hat.",
+      "emote": "excited"
+    },
+    {
+      "do": "cam",
+      "shot": "tun"
+    },
+    {
+      "do": "act",
+      "who": "tun",
+      "anim": "wiggle"
+    },
+    {
+      "do": "say",
+      "who": "tun",
+      "text": "Five crooked lobes, matte wax, one pale cheek where a leaf shaded it.",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "bobby"
+    },
+    {
+      "do": "say",
+      "who": "bobby",
+      "text": "It rolled in a smooth arc and stood right back up.",
+      "emote": "giddy"
+    },
+    {
+      "do": "set",
+      "name": "beigemansion"
+    },
+    {
+      "do": "cam",
+      "shot": "clod"
+    },
+    {
+      "do": "face",
+      "who": "clod",
+      "emote": "panicked",
+      "hold": 1.2
+    },
+    {
+      "do": "say",
+      "who": "clod",
+      "text": "It is past sunset, honey. Shut the lid. The orchard will keep.",
+      "emote": "whisper"
+    },
+    {
+      "do": "cam",
+      "shot": "bobby"
+    },
+    {
+      "do": "say",
+      "who": "bobby",
+      "text": "I am eating my crooked apple. Also, I forgive you.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "clod"
+    },
+    {
+      "do": "act",
+      "who": "clod",
+      "anim": "bonk"
+    },
+    {
+      "do": "fx",
+      "hold": 1.4
+    },
+    {
+      "do": "say",
+      "who": "clod",
+      "text": "Wait. My clipboard fell off. Would you like the table removed?",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "ant",
+      "text": "Keep the table. Put the bagel box on it. With the hole.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "tun",
+      "anim": "hop"
+    },
+    {
+      "do": "title",
+      "text": "NO WOODEN TABLE",
+      "sub": "Grown, Not Sprayed.",
+      "hold": 3.4
+    }
+  ]
+}

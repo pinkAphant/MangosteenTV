@@ -1,0 +1,3033 @@
+{
+  "format": "mangosteen-movie/1",
+  "title": "THE MOON IN THE MIXING BOWL",
+  "rating": "PG",
+  "seed": 481516,
+  "sets": [
+    "yard",
+    "square",
+    "kitchen",
+    "forest",
+    "bridge",
+    "tower",
+    "volcano",
+    "keep",
+    "dungeon",
+    "throne"
+  ],
+  "cast": {
+    "biscuit": {
+      "name": "BISCUIT",
+      "look": "dog",
+      "color": "#d9a24a",
+      "accent": "#f6e3b4",
+      "scale": 1.15,
+      "voice": {
+        "voice": "am_adam",
+        "style": {
+          "happy": 0.8,
+          "loud": 0.5
+        },
+        "pitch": -1,
+        "speed": 1.02,
+        "range": 1.5
+      }
+    },
+    "mortimer": {
+      "name": "MORTIMER",
+      "look": "dog",
+      "color": "#8a8f98",
+      "accent": "#d7d9de",
+      "scale": 1,
+      "voice": {
+        "voice": "bm_lewis",
+        "style": {
+          "tired": 0.45,
+          "sad": 0.3
+        },
+        "pitch": -5,
+        "speed": 0.98,
+        "range": 0.6
+      }
+    },
+    "pip": {
+      "name": "PIP",
+      "look": "bug",
+      "color": "#d6322f",
+      "accent": "#f4f0e6",
+      "scale": 0.8,
+      "voice": {
+        "voice": "af_bella",
+        "style": {
+          "excited": 0.9,
+          "happy": 0.3
+        },
+        "pitch": 6,
+        "speed": 1.04,
+        "range": 1.7
+      }
+    },
+    "rumple": {
+      "name": "RUMPLE",
+      "look": "lion",
+      "color": "#f2b54a",
+      "scale": 1.08,
+      "wear": [
+        "crown"
+      ],
+      "voice": {
+        "voice": "am_michael",
+        "style": {
+          "loud": 0.5,
+          "happy": 0.4
+        },
+        "pitch": -3,
+        "speed": 0.99,
+        "range": 1.5
+      }
+    },
+    "hex": {
+      "name": "HEX",
+      "look": "crow",
+      "color": "#282838",
+      "wear": [
+        "tophat"
+      ],
+      "voice": {
+        "voice": "am_fenrir",
+        "style": {
+          "soft": 0.45,
+          "tired": 0.35
+        },
+        "pitch": -4,
+        "speed": 0.98,
+        "range": 0.9
+      }
+    },
+    "chip": {
+      "name": "CHIP",
+      "look": "beaver",
+      "color": "#7a4b2a",
+      "wear": [
+        "chefhat"
+      ],
+      "voice": {
+        "voice": "am_adam",
+        "style": {
+          "happy": 0.6,
+          "excited": 0.35
+        },
+        "pitch": -1,
+        "speed": 1.01,
+        "range": 1.25
+      }
+    },
+    "bandit": {
+      "name": "BANDIT",
+      "look": "raccoon",
+      "color": "#8b8f99",
+      "wear": [
+        "shades"
+      ],
+      "voice": {
+        "voice": "bm_lewis",
+        "style": {
+          "tired": 0.35,
+          "soft": 0.3
+        },
+        "pitch": -2,
+        "speed": 0.99,
+        "range": 1.1
+      }
+    },
+    "gulp": {
+      "name": "GULP",
+      "look": "frog",
+      "color": "#4fbf4a",
+      "voice": {
+        "voice": "am_fenrir",
+        "style": {
+          "excited": 0.6,
+          "loud": 0.4
+        },
+        "pitch": 2,
+        "speed": 1.02,
+        "range": 1.6
+      }
+    },
+    "boo": {
+      "name": "BOO",
+      "look": "ghost",
+      "color": "#eef2ff",
+      "scale": 0.96,
+      "voice": {
+        "voice": "af_heart",
+        "style": {
+          "soft": 0.7,
+          "happy": 0.35
+        },
+        "pitch": 3.5,
+        "speed": 0.99,
+        "range": 1.5
+      }
+    },
+    "ember": {
+      "name": "EMBER",
+      "look": "dragon",
+      "color": "#34a862",
+      "scale": 1.05,
+      "wear": [
+        "crown"
+      ],
+      "voice": {
+        "voice": "af_nicole",
+        "style": {
+          "loud": 0.45,
+          "excited": 0.5
+        },
+        "pitch": -1.5,
+        "speed": 1.01,
+        "range": 1.4
+      }
+    },
+    "wallace": {
+      "name": "WALLACE",
+      "look": "penguin",
+      "color": "#2f4270",
+      "wear": [
+        "bowtie"
+      ],
+      "voice": {
+        "voice": "bm_lewis",
+        "style": {
+          "excited": 0.5,
+          "sad": 0.3
+        },
+        "pitch": 2,
+        "speed": 1.02,
+        "range": 1.3
+      }
+    },
+    "shelly": {
+      "name": "SHELLY",
+      "look": "turtle",
+      "color": "#5aaa4a",
+      "voice": {
+        "voice": "bf_emma",
+        "style": {
+          "tired": 0.4,
+          "tender": 0.3
+        },
+        "pitch": -3,
+        "speed": 0.98,
+        "range": 0.7
+      }
+    }
+  },
+  "cues": [
+    {
+      "do": "title",
+      "text": "THE MOON IN THE MIXING BOWL",
+      "sub": "A FAIRY TALE WITH EXTRA CRUMBS",
+      "hold": 3
+    },
+    {
+      "do": "set",
+      "name": "yard"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "biscuit",
+      "text": "Royal picnic inspection complete. The grass is green and mostly dry.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "mortimer",
+      "text": "I inspected the picnic blanket by sleeping on it for three hours.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "say",
+      "who": "pip",
+      "text": "I inspected the sandwiches. One was inspected more thoroughly than others.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "biscuit",
+      "text": "Pip, you are not supposed to eat the evidence.",
+      "emote": "neutral"
+    },
+    {
+      "do": "act",
+      "who": "pip",
+      "anim": "shrug",
+      "hold": 0.9
+    },
+    {
+      "do": "say",
+      "who": "rumple",
+      "text": "Subjects! Emergency! Somebody has stolen the moon!",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "mortimer",
+      "text": "I knew this blanket felt darker than usual.",
+      "emote": "panicked"
+    },
+    {
+      "do": "fx",
+      "hold": 2
+    },
+    {
+      "do": "say",
+      "who": "pip",
+      "text": "Your Majesty, the moon is rather large for a pocket theft.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "rumple",
+      "text": "Then the thief has enormous pockets. Find them immediately.",
+      "emote": "furious"
+    },
+    {
+      "do": "say",
+      "who": "biscuit",
+      "text": "Perhaps we should look for clues before arresting trousers.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "rumple",
+      "text": "Tonight was my Moonlight Muffin Picnic. I ordered tiny forks.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "mortimer",
+      "text": "Not the tiny forks. They make cake feel important.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "rumple",
+      "text": "Without moonlight, the muffins will be merely muffins!",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "pip",
+      "text": "The horror. Plain baked goods in attractive paper cups.",
+      "emote": "whisper"
+    },
+    {
+      "do": "act",
+      "who": "rumple",
+      "anim": "bonk",
+      "hold": 0.9
+    },
+    {
+      "do": "say",
+      "who": "rumple",
+      "text": "Biscuit, you are my official Keeper of Picnic Crumbs.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "biscuit",
+      "text": "I sweep with honor, sire.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "rumple",
+      "text": "Take Mortimer and Pip. Bring back the moon before supper.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "mortimer",
+      "text": "Supper today? That gives us almost no time for lunch.",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "pip",
+      "text": "Quest rules. We get a dramatic departure and matching hats.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "biscuit",
+      "text": "We get a teaspoon and a note saying please hurry.",
+      "emote": "neutral"
+    },
+    {
+      "do": "act",
+      "who": "biscuit",
+      "anim": "wave",
+      "hold": 0.9
+    },
+    {
+      "do": "say",
+      "who": "rumple",
+      "text": "Hex says a dragon took it. Dragons collect shiny things.",
+      "emote": "furious"
+    },
+    {
+      "do": "say",
+      "who": "mortimer",
+      "text": "I collect spoons, but nobody calls me a spoon dragon.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "pip",
+      "text": "They call you Sir Drops Soup On Himself.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "biscuit",
+      "text": "Come on, team. We have a moon to fetch.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "mortimer",
+      "text": "Can we fetch it after a small quest nap?",
+      "emote": "sleepy"
+    },
+    {
+      "do": "hold",
+      "hold": 2
+    },
+    {
+      "do": "set",
+      "name": "square"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "rumple",
+      "text": "Hex, tell them your completely reliable dragon evidence.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "hex",
+      "text": "A scorched leaf, a loud roar, and my extremely expensive hat.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "Sire, your advisor appears to be holding a shopping receipt.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "hex",
+      "text": "That is a confidential receipt for advisor supplies.",
+      "emote": "furious"
+    },
+    {
+      "do": "act",
+      "who": "wallace",
+      "anim": "shrug",
+      "hold": 0.9
+    },
+    {
+      "do": "say",
+      "who": "biscuit",
+      "text": "What does a giant magnet have to do with advice?",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "hex",
+      "text": "It attracts good ideas. Also spoons. Mostly spoons.",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "rumple",
+      "text": "Excellent. My advisor attracts spoons. Case closed.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "biscuit",
+      "text": "Sire, perhaps we should question the dragon first.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "hex",
+      "text": "Question a dragon? Next you will ask soup for an alibi.",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "I asked soup once. It was stew. Very awkward.",
+      "emote": "whisper"
+    },
+    {
+      "do": "act",
+      "who": "hex",
+      "anim": "spin",
+      "hold": 0.9
+    },
+    {
+      "do": "say",
+      "who": "hex",
+      "text": "The dragon lives in Mount Grumble. Bring handcuffs and marshmallows.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "biscuit",
+      "text": "Why marshmallows?",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "hex",
+      "text": "For evidence. Sticky, delicious evidence.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "rumple",
+      "text": "Do not return without my moon, my picnic, or my tiny forks.",
+      "emote": "furious"
+    },
+    {
+      "do": "say",
+      "who": "biscuit",
+      "text": "We will find the truth, even if it is badly toasted.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "Please also find my left shoe. The geese have unionized.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "rumple",
+      "text": "Wallace, I am having a royal crisis.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "So am I, sire. One of my feet is extremely rural.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "hex",
+      "text": "Hurry along, little heroes. Do not inspect any magnets.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "biscuit",
+      "text": "You keep making magnets sound suspicious.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "hex",
+      "text": "What? No. Magnets are the socks of science.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "rumple",
+      "text": "I understood none of that, but I feel advised.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "Sire, the moonless pudding is wobbling toward the gate.",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "rumple",
+      "text": "Save the pudding! I shall save myself!",
+      "emote": "shout"
+    },
+    {
+      "do": "act",
+      "who": "rumple",
+      "anim": "hop",
+      "hold": 0.9
+    },
+    {
+      "do": "say",
+      "who": "biscuit",
+      "text": "Our quest begins with a lying crow and escaping dessert.",
+      "emote": "neutral"
+    },
+    {
+      "do": "hold",
+      "hold": 2
+    },
+    {
+      "do": "set",
+      "name": "kitchen"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "chip",
+      "text": "No moon means no moonlight muffins! My career is crumbs!",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "biscuit",
+      "text": "Chip, we need supplies for a dragon mountain.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "mortimer",
+      "text": "I packed lunch, second lunch, and a lunch for the lunches.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "pip",
+      "text": "He forgot water, but packed forty kinds of mustard.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "chip",
+      "text": "Take this mixing bowl. It belonged to the first royal baker.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "biscuit",
+      "text": "It has a dent shaped like a turnip.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "chip",
+      "text": "The first royal baker had difficult afternoons.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "act",
+      "who": "chip",
+      "anim": "bonk",
+      "hold": 0.9
+    },
+    {
+      "do": "say",
+      "who": "chip",
+      "text": "Listen. Moonlight is not an ingredient. It is a promise.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "mortimer",
+      "text": "I promise to eat your muffins. Is that helpful?",
+      "emote": "sleepy"
+    },
+    {
+      "do": "say",
+      "who": "chip",
+      "text": "Only if you promise with your mouth closed.",
+      "emote": "furious"
+    },
+    {
+      "do": "say",
+      "who": "pip",
+      "text": "We could use the bowl to carry the moon home.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "biscuit",
+      "text": "A moon in a mixing bowl. That sounds almost sensible.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "chip",
+      "text": "It is lined with silver. Silver remembers whatever light it holds.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "mortimer",
+      "text": "My pockets remember biscuits. Usually by becoming crumbs.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "pip",
+      "text": "What if the dragon does not want to give it back?",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "chip",
+      "text": "Offer dinner. Nobody negotiates well on an empty stomach.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "biscuit",
+      "text": "And if the dragon wants to eat us?",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "chip",
+      "text": "Serve yourselves with parsley. Presentation matters.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "mortimer",
+      "anim": "wiggle",
+      "hold": 0.9
+    },
+    {
+      "do": "say",
+      "who": "mortimer",
+      "text": "I do not like being a garnish.",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "pip",
+      "text": "Relax. You are more of a side dish.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "biscuit",
+      "text": "Pip, no eating our friends before the dragon gets a chance.",
+      "emote": "furious"
+    },
+    {
+      "do": "say",
+      "who": "chip",
+      "text": "Take this bag of flour too. Dragons hate dusty sneezes.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "biscuit",
+      "text": "Bowl, flour, lunches, mustard. We are basically wizards.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "mortimer",
+      "text": "I am Mustard, the Yellow and Mildly Lumpy.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "pip",
+      "text": "To Mount Grumble! And possibly a condiment museum!",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "chip",
+      "text": "Bring back the moon, or breakfast becomes a rumor.",
+      "emote": "shout"
+    },
+    {
+      "do": "act",
+      "who": "chip",
+      "anim": "wave",
+      "hold": 0.8
+    },
+    {
+      "do": "hold",
+      "hold": 2
+    },
+    {
+      "do": "set",
+      "name": "forest"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "Stop! This forest has a toll for heroes on official business.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "biscuit",
+      "text": "We have no money, only mustard and a heroic teaspoon.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "Mustard works. I am opening a very specific sandwich shop.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "mortimer",
+      "text": "Do not take my mustard. We have built a life together.",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "pip",
+      "text": "He means since breakfast.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "bandit",
+      "anim": "wave",
+      "hold": 0.9
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "Fine. Answer my riddle and pass without paying.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "biscuit",
+      "text": "We enjoy riddles almost as much as free passage.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "What gets bigger the more you take from it?",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "mortimer",
+      "text": "A sandwich, if you take bites from someone else's.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "say",
+      "who": "pip",
+      "text": "A hole.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "A hole. Yes. Obviously. Nobody likes a smart bug.",
+      "emote": "furious"
+    },
+    {
+      "do": "say",
+      "who": "biscuit",
+      "text": "You could charge people not to hear the riddle.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "I knew there was a business plan in here somewhere.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "mortimer",
+      "text": "Did you see the moon fall out of the sky?",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "I saw a bright thing roll toward the singing bridge.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "pip",
+      "text": "Why does the bridge sing?",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "It went to theater school. We do not discuss it.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "biscuit",
+      "text": "Was a dragon carrying the bright thing?",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "No dragon. Just a black feather and a magnetized badger.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "mortimer",
+      "text": "Grumble is going to be furious about the cutlery again.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "Your advisor crow bought my spare net yesterday.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "biscuit",
+      "text": "Hex is looking less helpful by the minute.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "pip",
+      "text": "And more feathery, which I did not think was possible.",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "Take this rope. It only tangles when it senses plot.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "mortimer",
+      "text": "It just tied my ears together.",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "biscuit",
+      "text": "Perfect. We found a clue and a new hairstyle.",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "biscuit",
+      "anim": "hop",
+      "hold": 0.9
+    },
+    {
+      "do": "set",
+      "name": "bridge"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "gulp",
+      "text": "Nobody crosses until somebody compliments my bridge!",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "biscuit",
+      "text": "It is very wooden and has an excellent bridge shape.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "gulp",
+      "text": "Accepted. You may cross while it performs its ballad.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "mortimer",
+      "text": "Does the ballad have a quiet verse for napping?",
+      "emote": "sleepy"
+    },
+    {
+      "do": "say",
+      "who": "pip",
+      "text": "The rails are shaking. Is that part of the song?",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "gulp",
+      "text": "The bridge gets nervous when people look down.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "act",
+      "who": "gulp",
+      "anim": "wiggle",
+      "hold": 0.9
+    },
+    {
+      "do": "say",
+      "who": "biscuit",
+      "text": "I looked down. There is a lot of down there.",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "gulp",
+      "text": "Hold hands, hop twice, and pretend you are confident laundry.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "mortimer",
+      "text": "I am a brave sock with excellent mustard.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "pip",
+      "text": "I am a tiny napkin with no respect for gravity!",
+      "emote": "shout"
+    },
+    {
+      "do": "act",
+      "who": "biscuit",
+      "anim": "hop",
+      "hold": 0.9
+    },
+    {
+      "do": "act",
+      "who": "mortimer",
+      "anim": "hop",
+      "hold": 0.9
+    },
+    {
+      "do": "act",
+      "who": "pip",
+      "anim": "hop",
+      "hold": 0.9
+    },
+    {
+      "do": "say",
+      "who": "gulp",
+      "text": "Beautiful! The bridge has stopped screaming in harmony.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "biscuit",
+      "text": "Gulp, did you see anything fall from the sky?",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "gulp",
+      "text": "The moon bounced off my lily pad and rolled uphill.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "mortimer",
+      "text": "The moon has no respect for frog property.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "gulp",
+      "text": "It cracked my favorite reflection. I looked extremely surprised.",
+      "emote": "furious"
+    },
+    {
+      "do": "say",
+      "who": "pip",
+      "text": "I have seen your face. That may be your normal reflection.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "biscuit",
+      "text": "Did a dragon collect it?",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "gulp",
+      "text": "Ember carried it away before it sank. Looked worried, not wicked.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "biscuit",
+      "text": "So Ember may have rescued the moon.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "gulp",
+      "text": "Also, a crow dropped a net and shouted about retirement.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "mortimer",
+      "text": "I would like to retire too. Preferably into a hammock.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "say",
+      "who": "pip",
+      "text": "Hex pulled down the moon, then blamed Ember.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "biscuit",
+      "text": "We need proof, not just a frog with a broken reflection.",
+      "emote": "furious"
+    },
+    {
+      "do": "say",
+      "who": "gulp",
+      "text": "Take this silver scale. It glows near stolen moonlight.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "biscuit",
+      "text": "Thank you. Your bridge is also surprisingly musical.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "gulp",
+      "text": "Stop. You will make it do an encore.",
+      "emote": "giddy"
+    },
+    {
+      "do": "hold",
+      "hold": 2
+    },
+    {
+      "do": "set",
+      "name": "tower"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "boo",
+      "text": "Welcome to the Tower of Mild Inconvenience.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "mortimer",
+      "text": "A ghost! Please haunt somebody with less to live for!",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "pip",
+      "text": "You live for naps and mustard. You will be fine.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "biscuit",
+      "text": "We seek proof that Hex stole the moon.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "boo",
+      "text": "He rents the attic for suspicious hobbies and hat storage.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "act",
+      "who": "boo",
+      "anim": "spin",
+      "hold": 0.9
+    },
+    {
+      "do": "say",
+      "who": "boo",
+      "text": "He left a book called Pulling Down Moons For Beginners.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "biscuit",
+      "text": "That is what adults call a clue with poor judgment.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "mortimer",
+      "text": "Does it have pictures? I only read pictures of snacks.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "pip",
+      "text": "Page one says aim magnet. Page two says deny everything.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "boo",
+      "text": "Page three is mostly soup stains and evil giggling.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "biscuit",
+      "text": "Why would Hex want endless night?",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "boo",
+      "text": "He owns every candle shop in the kingdom.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "mortimer",
+      "text": "A bedtime that never ends sounds nice until breakfast stops.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "pip",
+      "text": "And he framed Ember to sell waxy sticks. Rude.",
+      "emote": "furious"
+    },
+    {
+      "do": "say",
+      "who": "boo",
+      "text": "He also owes me rent. Haunting him is now personal.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "biscuit",
+      "text": "Will you testify before the king?",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "boo",
+      "text": "I love court. I can boo without being asked to leave.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "mortimer",
+      "text": "The book just bit my nose.",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "pip",
+      "text": "Hold it shut. We will bring the whole rude library.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "biscuit",
+      "text": "First we find Ember and return the moon safely.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "boo",
+      "text": "Take the spiral stairs. The other stairs are emotionally unavailable.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "mortimer",
+      "text": "I relate to those stairs.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "say",
+      "who": "boo",
+      "text": "If you meet a dragon, remember they hate being called lizards.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "pip",
+      "text": "Noted. I will call Ember a large flammable customer.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "biscuit",
+      "text": "You will call Ember Ember.",
+      "emote": "furious"
+    },
+    {
+      "do": "act",
+      "who": "biscuit",
+      "anim": "bonk",
+      "hold": 0.9
+    },
+    {
+      "do": "set",
+      "name": "volcano"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "ember",
+      "text": "Stay back! I am having a hiccup situation!",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "biscuit",
+      "text": "We are not here to fight. We brought mustard.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "mortimer",
+      "text": "Emotionally, I am not here to fight either.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "pip",
+      "text": "Great cave. Cozy lava. Excellent dramatic cheekbones.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "ember",
+      "text": "Everyone assumes I stole the moon because I have a crown.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "fx",
+      "hold": 2
+    },
+    {
+      "do": "say",
+      "who": "ember",
+      "text": "This crown came with a cereal box!",
+      "emote": "furious"
+    },
+    {
+      "do": "say",
+      "who": "biscuit",
+      "text": "A very regal breakfast.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "mortimer",
+      "text": "Can we see the moon? Our bowl feels empty and judged.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "ember",
+      "text": "It fell into the pond. I kept it warm so it would not fade.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "pip",
+      "text": "That is the brightest egg I have ever seen.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "ember",
+      "text": "It purrs when you polish it. I named it Gerald.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "biscuit",
+      "text": "Gerald needs to go back into the sky tonight.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "ember",
+      "text": "Will the king put me in a dungeon?",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "mortimer",
+      "text": "Only if his dungeons have pillows. Otherwise, probably.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "say",
+      "who": "pip",
+      "text": "Hex used a magnet, then blamed you for his candle scheme.",
+      "emote": "furious"
+    },
+    {
+      "do": "say",
+      "who": "ember",
+      "text": "I knew that crow was up to something feathery!",
+      "emote": "shout"
+    },
+    {
+      "do": "act",
+      "who": "ember",
+      "anim": "bonk",
+      "hold": 0.9
+    },
+    {
+      "do": "say",
+      "who": "biscuit",
+      "text": "We have his book, but Rumple prefers dramatic evidence.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "ember",
+      "text": "The moon can show what happened if somebody makes it laugh.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "mortimer",
+      "text": "Stand aside. I know jokes with no educational value.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "pip",
+      "text": "This may be his greatest or worst moment.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "mortimer",
+      "text": "Why did the cow become an astronaut? To visit the moooon!",
+      "emote": "giddy"
+    },
+    {
+      "do": "hold",
+      "hold": 2
+    },
+    {
+      "do": "say",
+      "who": "ember",
+      "text": "That was less a joke and more a livestock announcement.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "say",
+      "who": "biscuit",
+      "text": "Perhaps the moon needs physical comedy.",
+      "emote": "neutral"
+    },
+    {
+      "do": "act",
+      "who": "biscuit",
+      "anim": "spin",
+      "hold": 0.9
+    },
+    {
+      "do": "act",
+      "who": "mortimer",
+      "anim": "bonk",
+      "hold": 0.9
+    },
+    {
+      "do": "say",
+      "who": "pip",
+      "text": "It flickered! Bonk him again, but with artistic intention.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "ember",
+      "text": "Wait. I feel another hiccup coming.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "biscuit",
+      "text": "Everybody protect the mustard!",
+      "emote": "panicked"
+    },
+    {
+      "do": "fx",
+      "hold": 2
+    },
+    {
+      "do": "set",
+      "name": "keep"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "rumple",
+      "text": "No moon, no heroes, and my crown is full of pudding.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "On the bright side, sire, the pudding has stopped escaping.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "hex",
+      "text": "The dragon is clearly guilty. We should light more candles.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "Or we could consult the royal mirror of actual facts.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "rumple",
+      "text": "I have a mirror of actual facts?",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "You use it to check for spinach.",
+      "emote": "whisper"
+    },
+    {
+      "do": "act",
+      "who": "shelly",
+      "anim": "shrug",
+      "hold": 0.9
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "The mirror shows moonlight memories. It is older than your crown.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "hex",
+      "text": "Old mirrors are unreliable. Especially honest ones.",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "rumple",
+      "text": "Are you calling my royal mirror dishonest?",
+      "emote": "furious"
+    },
+    {
+      "do": "say",
+      "who": "hex",
+      "text": "I am calling it vintage. Vintage things lie beautifully.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "Like your estimate for three thousand emergency candles.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "The invoice says scented with victory and mild fraud.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "hex",
+      "text": "That scent was a limited edition!",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "rumple",
+      "text": "Why does endless night help you, Hex?",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "hex",
+      "text": "Candles, sire. People buy them when the sun stops working.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "I knew capitalism would ruin the picnic.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "We still require proof before accusing the royal advisor.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "rumple",
+      "text": "Good. I was about to accuse a chair.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "say",
+      "who": "hex",
+      "text": "The chair has always seemed shifty to me.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "You sat on my lunch, you feathered candlestick.",
+      "emote": "furious"
+    },
+    {
+      "do": "say",
+      "who": "hex",
+      "text": "I mean, let us remain calm and dragon focused.",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "rumple",
+      "text": "Where is the mirror?",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "In the dungeon, behind the door marked definitely not mirror.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "rumple",
+      "text": "Then fetch it! And fetch my pudding spoon!",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "Your Majesty, that is your crown.",
+      "emote": "whisper"
+    },
+    {
+      "do": "hold",
+      "hold": 2
+    },
+    {
+      "do": "set",
+      "name": "volcano"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "ember",
+      "text": "Hiccup!",
+      "emote": "panicked"
+    },
+    {
+      "do": "fx",
+      "hold": 2
+    },
+    {
+      "do": "say",
+      "who": "biscuit",
+      "text": "The moon is giggling! Keep being on fire!",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "mortimer",
+      "text": "Usually I object to that advice.",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "pip",
+      "text": "Gerald likes sparks. Do the little spin again.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "ember",
+      "anim": "spin",
+      "hold": 0.9
+    },
+    {
+      "do": "say",
+      "who": "ember",
+      "text": "I have not danced since somebody called me a flying barbecue.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "biscuit",
+      "text": "Whoever said that lacked manners and good sauce.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "mortimer",
+      "text": "I have sauce. We could fix one problem.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "pip",
+      "text": "Look! The moon is showing the magnet above the pond.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "ember",
+      "text": "There is Hex, pulling the string with both wings.",
+      "emote": "furious"
+    },
+    {
+      "do": "say",
+      "who": "biscuit",
+      "text": "And there he is, dropping his candle invoice.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "mortimer",
+      "text": "Even the moon keeps receipts. I feel judged.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "say",
+      "who": "pip",
+      "text": "Gerald recorded the whole crime. Good moon. Excellent moon.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "ember",
+      "text": "So you believe me?",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "biscuit",
+      "text": "We believed you before the evidence. The evidence just helps.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "mortimer",
+      "text": "Also, villains rarely share their warm caves.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "ember",
+      "text": "I wanted friends, but visitors kept bringing nets.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "pip",
+      "text": "Our net is for Hex. Our mustard is for friendship.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "biscuit",
+      "text": "Help us return Gerald, then come to the picnic.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "ember",
+      "text": "What if I hiccup and roast the tiny forks?",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "mortimer",
+      "text": "Stand downwind of the king. He is mostly pudding anyway.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "ember",
+      "text": "I could be the official marshmallow toaster.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "biscuit",
+      "text": "Only if you promise not to toast Wallace.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "pip",
+      "text": "He looks flammable in a formal way.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "ember",
+      "text": "How do we carry the moon uphill?",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "biscuit",
+      "text": "In the silver mixing bowl, with dragon steam for lift.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "mortimer",
+      "text": "I knew cooking would save astronomy.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "pip",
+      "text": "Team Gerald, prepare for takeoff!",
+      "emote": "shout"
+    },
+    {
+      "do": "act",
+      "who": "biscuit",
+      "anim": "hop",
+      "hold": 0.9
+    },
+    {
+      "do": "set",
+      "name": "dungeon"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "hex",
+      "text": "Well, well. The crumb crew has brought me a mixing bowl.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "biscuit",
+      "text": "We brought proof, Hex. Your moon pulling book bit Mortimer.",
+      "emote": "furious"
+    },
+    {
+      "do": "say",
+      "who": "mortimer",
+      "text": "It has no respect for noses or personal boundaries.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "I have the mirror. Place the moon before it, please.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "hex",
+      "text": "Nobody place anything! Placing things is how traps start!",
+      "emote": "panicked"
+    },
+    {
+      "do": "act",
+      "who": "hex",
+      "anim": "wiggle",
+      "hold": 0.9
+    },
+    {
+      "do": "say",
+      "who": "biscuit",
+      "text": "You already confessed to the candle scheme upstairs.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "hex",
+      "text": "That was an artistic confession. Not legally binding.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "mortimer",
+      "text": "You also called Wallace a formal lunch.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "That is not a crime, but it is very strange.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "hex",
+      "text": "Enough! With this magnet, I control the night!",
+      "emote": "furious"
+    },
+    {
+      "do": "say",
+      "who": "biscuit",
+      "text": "It is pointed at your own hat.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "hex",
+      "text": "That explains the spoons.",
+      "emote": "panicked"
+    },
+    {
+      "do": "fx",
+      "hold": 2
+    },
+    {
+      "do": "say",
+      "who": "mortimer",
+      "text": "His hat is full of forks! The tiny forks!",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "Stolen cutlery. Now we have a charge everyone understands.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "hex",
+      "text": "You cannot stop me! I have read three chapters of a book!",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "biscuit",
+      "text": "And I have swept three kings out of a pudding.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "mortimer",
+      "text": "That sentence sounded more impressive in your head.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "say",
+      "who": "hex",
+      "text": "Give me the moon, or I will lock you in here forever.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "You locked the door from the outside five minutes ago.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "hex",
+      "text": "I wondered why the cell had such excellent lighting.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "biscuit",
+      "text": "Open up and we will ask Rumple for a reasonable sentence.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "hex",
+      "text": "Will there be candles?",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "mortimer",
+      "text": "No candles. No magnets. No biting books.",
+      "emote": "furious"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "There may be a strongly worded broom.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "hex",
+      "text": "Fine. The door key is under the suspicious skull.",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "biscuit",
+      "text": "Of course it is. Villains never use a bowl.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "biscuit",
+      "anim": "wave",
+      "hold": 0.9
+    },
+    {
+      "do": "set",
+      "name": "kitchen"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "chip",
+      "text": "Places, everybody! The moon is coming home and I am behind schedule!",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "gulp",
+      "text": "I brought pond salad. It is mostly pond.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "boo",
+      "text": "I brought ghost toast. It goes straight through you.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "I brought toll sandwiches. First bite free, rest negotiable.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "chip",
+      "text": "No tolls, no pond water, and no transparent toast!",
+      "emote": "furious"
+    },
+    {
+      "do": "act",
+      "who": "chip",
+      "anim": "bonk",
+      "hold": 0.9
+    },
+    {
+      "do": "say",
+      "who": "gulp",
+      "text": "You are very bossy for a beaver in a soup stained hat.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "chip",
+      "text": "This hat has seen things. Mostly chowder.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "boo",
+      "text": "Nobody appreciates my haunting until dessert disappears.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "Can I sell tickets to watch the king get exposed?",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "chip",
+      "text": "Only if proceeds buy new tiny forks.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "gulp",
+      "text": "Hex stole those too. His hat was a cutlery drawer.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "boo",
+      "text": "I knew he had no respect for headwear.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "What is our part in Biscuit's plan?",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "chip",
+      "text": "When I ring the bell, wheel in the muffin mountain.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "gulp",
+      "text": "I carry the moon scale and look official.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "boo",
+      "text": "I lower the lights and make Hex nervous.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "I tie the rope to his magnet before he can monologue.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "chip",
+      "text": "He does love a monologue with headings.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "say",
+      "who": "gulp",
+      "text": "Mine had better not include another bridge ballad.",
+      "emote": "furious"
+    },
+    {
+      "do": "say",
+      "who": "boo",
+      "text": "I liked the bridge. It has a haunting middle section.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "Everyone likes the bridge. It charges no toll.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "chip",
+      "text": "Teamwork, friends. Tonight we save dinner and daylight.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "gulp",
+      "text": "And perhaps get a compliment for my salad.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "boo",
+      "text": "Do not push your luck.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "hold",
+      "hold": 2
+    },
+    {
+      "do": "set",
+      "name": "throne"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "rumple",
+      "text": "Hex, my advisor, my hat rack, explain the moon book!",
+      "emote": "furious"
+    },
+    {
+      "do": "say",
+      "who": "hex",
+      "text": "A hobby, sire. Many respectable crows collect celestial bodies.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "Name one.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "hex",
+      "text": "I do not associate with respectable crows.",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "The mirror is ready. Where is the moon?",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "rumple",
+      "text": "And where are my heroes? Supper is becoming breakfast!",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "hex",
+      "text": "The dragon probably ate them. Dragons love crunchy sidekicks.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "You are making this very easy to enjoy.",
+      "emote": "furious"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "Patience. Biscuit asked us to wait for the bell.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "rumple",
+      "text": "I am terrible at patience. I had it removed.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "say",
+      "who": "hex",
+      "text": "Sire, let us simply buy candles and blame weather.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "Your invoice already says congratulations on eternal darkness.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "hex",
+      "text": "That was a motivational invoice!",
+      "emote": "furious"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "It has a drawing of you sitting on money.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "rumple",
+      "text": "I cannot sit on money. My tail falls asleep.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "hex",
+      "text": "We could rule the night together, Your Majesty.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "rumple",
+      "text": "What does one do at night?",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "hex",
+      "text": "Wear robes, count candles, and avoid healthy hobbies.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "Sire, he is describing your Tuesdays.",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "The bell has rung. Look toward the doors.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "hex",
+      "text": "No! Nobody look toward the doors!",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "rumple",
+      "text": "Now I absolutely must look toward the doors.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "At last, a royal command with public support.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "Let the moon remember.",
+      "emote": "neutral"
+    },
+    {
+      "do": "hold",
+      "hold": 2
+    },
+    {
+      "do": "set",
+      "name": "throne"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "biscuit",
+      "text": "Special delivery! One moon, lightly singed!",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "mortimer",
+      "text": "And forty kinds of mustard, mostly unharmed!",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "pip",
+      "text": "Plus one dragon who did not steal anything.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "ember",
+      "text": "Hello. Please do not net me. I brought dessert.",
+      "emote": "panicked"
+    },
+    {
+      "do": "fx",
+      "hold": 2
+    },
+    {
+      "do": "say",
+      "who": "biscuit",
+      "text": "Gerald, show everyone what happened at the pond.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "mortimer",
+      "text": "He likes applause. And Mortimer falling over.",
+      "emote": "whisper"
+    },
+    {
+      "do": "act",
+      "who": "mortimer",
+      "anim": "bonk",
+      "hold": 0.9
+    },
+    {
+      "do": "say",
+      "who": "pip",
+      "text": "There is Hex with the magnet!",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "ember",
+      "text": "And there is me, catching the moon before it sank.",
+      "emote": "furious"
+    },
+    {
+      "do": "say",
+      "who": "biscuit",
+      "text": "Ember rescued the moon while Hex planned endless night.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "mortimer",
+      "text": "He also stole the tiny forks. That felt personal.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "pip",
+      "text": "The book, invoice, and mirror memory all agree.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "ember",
+      "text": "I kept Gerald warm because he was fading.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "biscuit",
+      "text": "A thief does not usually polish the stolen goods.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "mortimer",
+      "text": "Unless it is a spoon. I would polish a spoon.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "pip",
+      "text": "Focus, Sir Soup Shirt.",
+      "emote": "furious"
+    },
+    {
+      "do": "say",
+      "who": "ember",
+      "text": "Your Majesty, I only wanted to help.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "biscuit",
+      "text": "Sometimes helping looks suspicious from far away.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "mortimer",
+      "text": "Like when I carry twelve pies into a bush.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "pip",
+      "text": "That remains suspicious from every distance.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "ember",
+      "text": "May I put Gerald back now?",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "biscuit",
+      "text": "On three. One, two, three!",
+      "emote": "neutral"
+    },
+    {
+      "do": "act",
+      "who": "ember",
+      "anim": "hop",
+      "hold": 0.9
+    },
+    {
+      "do": "fx",
+      "hold": 2
+    },
+    {
+      "do": "say",
+      "who": "mortimer",
+      "text": "The sky has its nightlight back.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "say",
+      "who": "pip",
+      "text": "And somebody is glowing. Is that me?",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "biscuit",
+      "text": "Yes, Pip. Try not to become a second moon.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "ember",
+      "text": "Now who wants a marshmallow?",
+      "emote": "giddy"
+    },
+    {
+      "do": "hold",
+      "hold": 2
+    },
+    {
+      "do": "set",
+      "name": "throne"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "rumple",
+      "text": "I blamed Ember because it made a tidy story.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "hex",
+      "text": "Tidy stories are my specialty, sire.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "So are untidy invoices.",
+      "emote": "furious"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "A good king repairs the story when he gets it wrong.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "rumple",
+      "text": "Ember, I am sorry. Please accept my crown pudding.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "hex",
+      "text": "Surely we are not trusting a dragon over an advisor?",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "The dragon brought marshmallows. You brought treason.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "rumple",
+      "text": "Hex, you are sentenced to community service!",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "hex",
+      "text": "How dreadful. Shall I advise the community?",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "You shall polish every spoon you magnetized.",
+      "emote": "furious"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "And return the tiny forks one at a time.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "rumple",
+      "text": "Then you will repair Gulp's reflection.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "hex",
+      "text": "That frog has seen enough of my face.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "The feeling is widely shared.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "rumple",
+      "text": "Biscuit, name your reward.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "hex",
+      "text": "Choose candles. They are elegant and flammable.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "Do not help.",
+      "emote": "furious"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "Perhaps Biscuit wants a medal or a larger broom.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "rumple",
+      "text": "A golden broom! With a smaller golden broom beside it!",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "hex",
+      "text": "This kingdom has strange spending priorities.",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "Says the crow with three thousand candles.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "rumple",
+      "text": "I thought a perfect picnic needed a perfect sky.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "A perfect picnic needs people who feel welcome.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "rumple",
+      "text": "Then everyone is invited. Even the suspicious chair.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "The chair remains on probation, sire.",
+      "emote": "whisper"
+    },
+    {
+      "do": "act",
+      "who": "rumple",
+      "anim": "wave",
+      "hold": 0.9
+    },
+    {
+      "do": "set",
+      "name": "yard"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "biscuit",
+      "text": "Moonlight muffins, dragon toasted marshmallows, and no arrests.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "mortimer",
+      "text": "This quest improved considerably after the falling stopped.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "say",
+      "who": "pip",
+      "text": "I am glowing, famous, and still extremely handsome.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "ember",
+      "text": "Is it all right that I scorched the picnic banner?",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "biscuit",
+      "text": "It now says welcome instead of welcome to my rule.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "mortimer",
+      "text": "Shorter banners leave more room for snacks.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "pip",
+      "text": "Rumple is dancing with the suspicious chair.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "ember",
+      "text": "He apologizes nicely once somebody hands him a script.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "biscuit",
+      "text": "You helped too. You gave the moon a name.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "mortimer",
+      "text": "Gerald sounds friendlier than giant sky rock.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "pip",
+      "text": "I still think Captain Glowball had more drama.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "ember",
+      "text": "Will you visit my cave after the picnic?",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "biscuit",
+      "text": "Of course. We will bring a less bitey book.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "mortimer",
+      "text": "And mustard. Friendship requires a dependable mustard.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "say",
+      "who": "pip",
+      "text": "I will bring tiny sunglasses for my new glow.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "ember",
+      "text": "Hiccup!",
+      "emote": "panicked"
+    },
+    {
+      "do": "fx",
+      "hold": 2
+    },
+    {
+      "do": "say",
+      "who": "biscuit",
+      "text": "My tail is toasted!",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "mortimer",
+      "text": "Good news. Your tail smells like a biscuit.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "pip",
+      "text": "Do not eat the hero, Mortimer.",
+      "emote": "furious"
+    },
+    {
+      "do": "say",
+      "who": "ember",
+      "text": "Sorry. I laugh when I am happy, then I hiccup.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "biscuit",
+      "text": "Then we will keep a bucket of frosting nearby.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "mortimer",
+      "text": "For safety?",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "pip",
+      "text": "For Mortimer. Safety gets whatever is left.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "ember",
+      "text": "Best picnic ever.",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "ember",
+      "anim": "dance",
+      "hold": 0.9
+    },
+    {
+      "do": "set",
+      "name": "yard"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "rumple",
+      "text": "I hereby declare tonight an almost perfect ending!",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "chip",
+      "text": "Almost? I folded forty napkins into swans!",
+      "emote": "furious"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "I folded mine into a bill. Payment is due eventually.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "boo",
+      "text": "I folded mine into a ghost. It left without paying.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "rumple",
+      "text": "Very well. A perfectly imperfect ending!",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "chip",
+      "text": "Better. Now everybody eat before the swans get stale.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "My sandwich shop opens tomorrow. No heroes charged extra.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "boo",
+      "text": "That slogan needs work.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "rumple",
+      "text": "Let the royal record show that I solved everything.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "chip",
+      "text": "Your Majesty, Biscuit has the royal record.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "rumple",
+      "text": "Then let it show I supervised with great courage.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "And that I provided rope at a reasonable price.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "boo",
+      "text": "And that I frightened Hex into hiccuping forks.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "rumple",
+      "text": "Must everyone improve my official version?",
+      "emote": "furious"
+    },
+    {
+      "do": "say",
+      "who": "chip",
+      "text": "Yes. It comes with soup.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "I hear Ember is joining the picnic patrol.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "boo",
+      "text": "Good. The ghost toast needs toasting.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "rumple",
+      "text": "What if another moon falls tomorrow?",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "chip",
+      "text": "Then we use a bigger bowl.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "And charge it a forest toll.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "boo",
+      "text": "And read it a bedtime story about responsible magnets.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "rumple",
+      "text": "Wonderful! Same heroes, same picnic, fewer crimes.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "chip",
+      "text": "Speech over! Muffins now!",
+      "emote": "shout"
+    },
+    {
+      "do": "act",
+      "who": "chip",
+      "anim": "wave",
+      "hold": 0.9
+    },
+    {
+      "do": "hold",
+      "hold": 2
+    },
+    {
+      "do": "title",
+      "text": "THE MOON IN THE MIXING BOWL",
+      "sub": "THE END",
+      "hold": 3
+    }
+  ]
+}

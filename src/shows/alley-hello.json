@@ -1,0 +1,53 @@
+{
+  "format": "mangosteen-show/1",
+  "title": "ALLEY CATS",
+  "episode": "A short alley hello",
+  "seed": 65,
+  "channel": 49,
+  "set": "alley",
+  "cast": {
+    "pickles": {
+      "name": "Pickles",
+      "look": "cat",
+      "color": "#c46a2a",
+      "accent": "#f0d0a0",
+      "scale": 1.1,
+      "voice": { "voice": "EN_M1", "style": { "tired": 0.3, "soft": 0.4 }, "pitch": -4, "speed": 0.98, "range": 0.65 }
+    },
+    "miso": {
+      "name": "Miso",
+      "look": "cat",
+      "color": "#d8c8b0",
+      "accent": "#fff4e8",
+      "scale": 0.95,
+      "voice": { "voice": "EN_F1", "style": { "tender": 0.7, "happy": 0.3 }, "pitch": 1, "speed": 1.0, "range": 1.15 }
+    },
+    "crumb": {
+      "name": "Crumb",
+      "look": "cat",
+      "color": "#6a6a72",
+      "accent": "#d0d0d6",
+      "scale": 0.85,
+      "voice": { "voice": "EN_F2", "style": { "excited": 0.6, "happy": 0.4 }, "pitch": 4, "speed": 1.02, "range": 1.45 }
+    }
+  },
+  "cues": [
+    { "do": "title", "text": "ALLEY CATS", "sub": "A SHORT ALLEY HELLO", "hold": 2.4 },
+    { "do": "cam", "shot": "wide" },
+    { "do": "say", "who": "pickles", "text": "This dumpster is my sofa, so please bounce quietly.", "emote": "sleepy" },
+    { "do": "act", "who": "pickles", "anim": "hop", "hold": 0.8 },
+    { "do": "say", "who": "miso", "text": "Hello alley, I waved first so I am winning manners.", "emote": "smug" },
+    { "do": "act", "who": "miso", "anim": "wave", "hold": 0.9 },
+    { "do": "cam", "shot": "crumb" },
+    { "do": "say", "who": "crumb", "text": "I found a bottle cap and I am keeping it as a moon!", "emote": "giddy" },
+    { "do": "act", "who": "crumb", "anim": "spin", "hold": 1.0 },
+    { "do": "cam", "shot": "wide" },
+    { "do": "say", "who": "pickles", "text": "Fine, one hop for the bottle cap moon and then naps.", "emote": "neutral" },
+    { "do": "act", "who": "miso", "anim": "hop", "hold": 0.7 },
+    { "do": "say", "who": "crumb", "text": "The moon is sticky and I love it more than naps.", "emote": "whisper" },
+    { "do": "act", "who": "crumb", "anim": "wave", "hold": 0.8 },
+    { "do": "say", "who": "miso", "text": "Alley closed, and the dumpster thanks you for your quiet.", "emote": "whisper" },
+    { "do": "say", "who": "crumb", "text": "I will guard the moon by sitting on it gently.", "emote": "giddy" },
+    { "do": "say", "who": "pickles", "text": "Goodnight bottle cap, please do not roll away.", "emote": "sleepy" }
+  ]
+}

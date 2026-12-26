@@ -1,0 +1,267 @@
+{
+  "format": "mangosteen-show/1",
+  "title": "PAPER WINGS AIRPORT",
+  "episode": "S1E15 The Puddle Gets a Passport",
+  "seed": 315,
+  "channel": 68,
+  "set": "rooftop",
+  "cast": {
+    "trio": {
+      "name": "Three Penguins",
+      "look": "penguin",
+      "color": "#3f4a5c",
+      "accent": "#f4f4ee",
+      "scale": 1,
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "excited": 0.5,
+          "sad": 0.3
+        },
+        "pitch": 2,
+        "speed": 1.02,
+        "range": 1.3
+      }
+    },
+    "waddle": {
+      "name": "Waddle",
+      "look": "duck",
+      "color": "#f5d24a",
+      "accent": "#fff4c4",
+      "scale": 0.95,
+      "voice": {
+        "voice": "EN_F2",
+        "style": {
+          "happy": 0.7,
+          "loud": 0.3
+        },
+        "pitch": 3,
+        "speed": 1.03,
+        "range": 1.5
+      }
+    },
+    "russet": {
+      "name": "Russet",
+      "look": "fox",
+      "color": "#d9682f",
+      "accent": "#fff1dc",
+      "scale": 1.05,
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "soft": 0.5,
+          "happy": 0.4
+        },
+        "pitch": 0,
+        "speed": 1.01,
+        "range": 1.4
+      }
+    }
+  },
+  "cues": [
+    {
+      "do": "title",
+      "text": "PAPER WINGS AIRPORT",
+      "sub": "S1E15  THE PUDDLE GETS A PASSPORT",
+      "hold": 3
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "trio",
+      "text": "Attention, rooftop. The puddle at Gate Number Maybe wants to see the world.",
+      "emote": "excited"
+    },
+    {
+      "do": "act",
+      "who": "trio",
+      "anim": "wave",
+      "hold": 0.9
+    },
+    {
+      "do": "cam",
+      "shot": "russet"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "A puddle cannot travel. It has no suitcase, no legs, and no edges.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "trio",
+      "text": "It has edges, Russet. They are just shy. We filed the passport forms anyway.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "russet",
+      "anim": "shrug",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "waddle"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "The customs umbrellas said no! They said a puddle must drain itself to leave the roof!",
+      "emote": "shout"
+    },
+    {
+      "do": "cam",
+      "shot": "trio"
+    },
+    {
+      "do": "say",
+      "who": "trio",
+      "text": "That is umbrella law. Written by umbrellas, for umbrellas, about draining.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "act",
+      "who": "waddle",
+      "anim": "bonk",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "waddle"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Then I will carry the puddle through the ruler runway myself! One drop at a time!",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "russet"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "Waddle, the ruler runway is eleven rulers long. That is four thousand drops.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Perfect! I have been training since episode nine. I was a hat. Hats hold water.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "waddle",
+      "anim": "hop",
+      "hold": 0.9
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "trio",
+      "text": "Drop one is away. The puddle reports it is having the time of its life.",
+      "emote": "excited"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "Drop two landed in my shoe. Drop three landed in drop two. This is going backwards.",
+      "emote": "neutral"
+    },
+    {
+      "do": "act",
+      "who": "trio",
+      "anim": "wiggle",
+      "hold": 0.9
+    },
+    {
+      "do": "cam",
+      "shot": "waddle"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Correction! The puddle is not traveling. The puddle is reassembling near the lost-and-found box!",
+      "emote": "panicked"
+    },
+    {
+      "do": "cam",
+      "shot": "trio"
+    },
+    {
+      "do": "say",
+      "who": "trio",
+      "text": "The lost-and-found box! We put it in next Thursday at the time zone desk!",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "Then the puddle is not leaving the roof. It is going to Thursday. That is technically a trip.",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "waddle",
+      "anim": "spin",
+      "hold": 1
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Final drop delivered! The puddle is whole, it is in the box, and the box says WATER TOWER!",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "trio",
+      "text": "So the puddle flew to Thursday, moved into the water tower, and kept its edges. Approved!",
+      "emote": "excited"
+    },
+    {
+      "do": "act",
+      "who": "russet",
+      "anim": "clap",
+      "hold": 1
+    },
+    {
+      "do": "cam",
+      "shot": "russet"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "I am stamping the passport TOMORROW. It is the only stamp we never lost.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "waddle"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Next week: the umbrellas apply for passports, and I teach a spoon to swim. Gate closed!",
+      "emote": "shout"
+    },
+    {
+      "do": "act",
+      "who": "trio",
+      "anim": "dance",
+      "hold": 1.1
+    }
+  ]
+}

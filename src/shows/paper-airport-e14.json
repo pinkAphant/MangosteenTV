@@ -1,0 +1,385 @@
+{
+  "format": "mangosteen-show/1",
+  "title": "PAPER WINGS AIRPORT",
+  "episode": "S1E14 The Airport Folded Away",
+  "seed": 1414,
+  "channel": 68,
+  "set": "rooftop",
+  "cast": {
+    "trio": {
+      "name": "Three Penguins",
+      "look": "penguin",
+      "color": "#3f4a5c",
+      "accent": "#f4f4ee",
+      "scale": 1,
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "excited": 0.5,
+          "sad": 0.3
+        },
+        "pitch": 2,
+        "speed": 1.02,
+        "range": 1.3
+      }
+    },
+    "waddle": {
+      "name": "Waddle",
+      "look": "duck",
+      "color": "#f5d24a",
+      "accent": "#fff4c4",
+      "scale": 0.95,
+      "voice": {
+        "voice": "EN_F2",
+        "style": {
+          "happy": 0.7,
+          "loud": 0.3
+        },
+        "pitch": 3,
+        "speed": 1.03,
+        "range": 1.5
+      }
+    },
+    "russet": {
+      "name": "Russet",
+      "look": "fox",
+      "color": "#d9682f",
+      "accent": "#fff1dc",
+      "scale": 1.05,
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "soft": 0.5,
+          "happy": 0.4
+        },
+        "pitch": 0,
+        "speed": 1.01,
+        "range": 1.4
+      }
+    }
+  },
+  "cues": [
+    {
+      "do": "title",
+      "text": "PAPER WINGS AIRPORT",
+      "sub": "S1E14  THE AIRPORT FOLDED AWAY",
+      "hold": 3
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "trio",
+      "text": "The whole airport has folded itself into a paper airplane.",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Did we pack the water tower, or did it pack us?",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "waddle",
+      "anim": "wiggle",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "russet"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "It took Gate Number Maybe, the tomorrow stamp, and my desk.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "cam",
+      "shot": "trio"
+    },
+    {
+      "do": "say",
+      "who": "trio",
+      "text": "Why would an airport leave the roof?",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "It saw next week coming and panicked.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Thursday is only Wednesday wearing a hat.",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "waddle",
+      "anim": "hop",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "trio"
+    },
+    {
+      "do": "say",
+      "who": "trio",
+      "text": "Then Wednesday has stolen our runway.",
+      "emote": "furious"
+    },
+    {
+      "do": "cam",
+      "shot": "russet"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "The napkin map says we must follow it into the sky.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "waddle"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "How does a napkin give directions?",
+      "emote": "whisper"
+    },
+    {
+      "do": "cam",
+      "shot": "trio"
+    },
+    {
+      "do": "say",
+      "who": "trio",
+      "text": "It has folds, Waddle. That is how paper thinks.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "trio",
+      "anim": "nod",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "We are on a paper airplane with no pilot.",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "trio",
+      "text": "We are the pilot. All three of us.",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "I am one duck. I can be the pilot, the snack, or the hat.",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "russet"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "Be the hat. The hat has the best landing record.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "waddle",
+      "anim": "spin",
+      "hold": 0.9
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "trio",
+      "text": "The water tower is blocking the sky.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Maybe it is not a tower now. Maybe it is a tail.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "russet"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "The napkin says turn left at the moon.",
+      "emote": "whisper"
+    },
+    {
+      "do": "cam",
+      "shot": "trio"
+    },
+    {
+      "do": "say",
+      "who": "trio",
+      "text": "The spoon said that last time. Then we landed in soup.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "cam",
+      "shot": "waddle"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "I liked the soup. It was honest.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "waddle",
+      "anim": "shrug",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "Gate Number Maybe is ahead. It is open and also closed.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "trio",
+      "text": "That is not a useful gate.",
+      "emote": "furious"
+    },
+    {
+      "do": "cam",
+      "shot": "waddle"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "It is the only gate that agrees with everybody.",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "trio",
+      "anim": "bonk",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "russet"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "The ruler runway is floating over there.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "cam",
+      "shot": "trio"
+    },
+    {
+      "do": "say",
+      "who": "trio",
+      "text": "Prepare to land on next week.",
+      "emote": "shout"
+    },
+    {
+      "do": "cam",
+      "shot": "waddle"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Stamp it before next week notices we are missing.",
+      "emote": "panicked"
+    },
+    {
+      "do": "cam",
+      "shot": "russet"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "The tomorrow stamp says ARRIVED. That is legally a landing.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "russet",
+      "anim": "wave",
+      "hold": 0.9
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "trio",
+      "text": "We have landed. The airport is safe.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Now, where is the runway?",
+      "emote": "whisper"
+    },
+    {
+      "do": "cam",
+      "shot": "russet"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "It landed without us. Very professional.",
+      "emote": "neutral"
+    },
+    {
+      "do": "act",
+      "who": "trio",
+      "anim": "dance",
+      "hold": 1.1
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Next week, we fold the moon.",
+      "emote": "smug"
+    }
+  ]
+}

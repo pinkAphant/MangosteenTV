@@ -1,0 +1,171 @@
+{
+  "format": "mangosteen-show/1",
+  "title": "THE SKYLINE AUDIT",
+  "episode": "S1E1 The Skyline Audit",
+  "seed": 2,
+  "channel": 73,
+  "set": "rooftop",
+  "cast": {
+    "cat": {
+      "name": "CAT",
+      "look": "cat",
+      "color": "#f28c38",
+      "scale": 1,
+      "glasses": false,
+      "voice": {
+        "voice": "af_nicole",
+        "style": {
+          "whisper": 0.63,
+          "loud": 0.74
+        },
+        "speed": 0.95,
+        "pitch": -3.1,
+        "range": 0.68
+      }
+    },
+    "owl": {
+      "name": "OWL",
+      "look": "owl",
+      "color": "#8a5a32",
+      "scale": 1,
+      "glasses": false,
+      "voice": {
+        "voice": "bm_lewis",
+        "style": {
+          "angry": 0.83,
+          "excited": 1.74,
+          "whisper": 1.79
+        },
+        "speed": 1.07,
+        "pitch": -1.7,
+        "range": 0.7
+      }
+    }
+  },
+  "cues": [
+    {
+      "do": "title",
+      "text": "THE SKYLINE AUDIT",
+      "sub": "rooftop",
+      "hold": 3
+    },
+    {
+      "do": "cam",
+      "shot": "auto"
+    },
+    {
+      "do": "say",
+      "who": "owl",
+      "text": "Good evening. I audit the skyline from nine to dawn.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "say",
+      "who": "cat",
+      "text": "Then audit this: one skyline, slightly used, no refunds.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "owl",
+      "text": "I need an itemized receipt. Line one, please.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "cat",
+      "text": "Line one: the moon, full, no dents, delivered on time.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "owl",
+      "text": "The moon is not on the invoice. It is a fixture.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "cat",
+      "text": "Fixtures bill monthly. That moon has never paid rent.",
+      "emote": "furious"
+    },
+    {
+      "do": "say",
+      "who": "owl",
+      "text": "Line two, then. Keep it under one hoot.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "say",
+      "who": "cat",
+      "text": "Line two: forty windows, lit, each one a small excuse.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "owl",
+      "text": "Excuses are not taxable. I checked the night code.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "cat",
+      "text": "Then line three: one crane, standing very still, suspicious.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "owl",
+      "text": "The crane is a decoy. The real crane left at dusk.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "cat",
+      "text": "A decoy crane? Who signed off on the decoy crane?",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "owl",
+      "text": "The night shift. We decoy everything after midnight.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "cat",
+      "text": "Then the skyline is one hundred percent decoy by dawn.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "owl",
+      "text": "Correct. I will write that down as a rounding error.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "cat",
+      "text": "Round it to one skyline. The city hates decimals.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "owl",
+      "text": "Approved. One skyline, itemized, paid in quiet.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "cat",
+      "text": "Quiet is my favorite currency. It never bounces.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "say",
+      "who": "owl",
+      "text": "Audit closed. The moon may stay, rent free, forever.",
+      "emote": "sleepy"
+    }
+  ]
+}

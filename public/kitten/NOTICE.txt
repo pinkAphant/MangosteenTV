@@ -1,0 +1,8 @@
+KittenTTS Nano 0.1 by KittenML
+https://huggingface.co/KittenML/kitten-tts-nano-0.1
+
+Quantized ONNX distribution, tokenizer and voice embeddings
+https://huggingface.co/onnx-community/kitten-tts-nano-0.1-ONNX
+
+The model is distributed under the Apache License, Version 2.0.
+The application also uses a separate pronunciation lexicon from its previous speech pipeline.

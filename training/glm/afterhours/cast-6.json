@@ -1,0 +1,110 @@
+{
+  "theme": "after-hours repair shops for impossible musical instruments",
+  "cast": [
+    "alpaca",
+    "reindeer",
+    "snowman",
+    "gingerbread",
+    "yeti",
+    "elf",
+    "cat",
+    "bear"
+  ],
+  "request": {
+    "model": "accounts/fireworks/models/glm-5p3-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Pitch eight different original MangosteenTV puppet shows on this theme: after-hours repair shops for impossible musical instruments. One per species in order: alpaca, reindeer, snowman, gingerbread, yeti, elf, cat, bear. title is the TV sign (ASCII letters and spaces only, max 16 characters). host is a short name. Write a one sentence premise with real stakes, a machine description (a surprising physical tabletop prop with silhouette, parts, colors, buildable out of boxes and cylinders), coldOpen (one brutally funny spoken line in character), reveal (a silent visual punchline that changes what we just saw). Make it deranged, oddly specific, tactile, affectionate. No existing IP, no puns as substitutes for jokes. Each field under 28 words."
+      }
+    ],
+    "temperature": 0.94,
+    "max_tokens": 6000,
+    "reasoning_effort": "low",
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "pitches",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "shows": {
+              "type": "array",
+              "minItems": 8,
+              "maxItems": 8,
+              "items": {
+                "type": "object",
+                "properties": {
+                  "title": {
+                    "type": "string"
+                  },
+                  "host": {
+                    "type": "string"
+                  },
+                  "premise": {
+                    "type": "string"
+                  },
+                  "machine": {
+                    "type": "string"
+                  },
+                  "coldOpen": {
+                    "type": "string"
+                  },
+                  "reveal": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "title",
+                  "host",
+                  "premise",
+                  "machine",
+                  "coldOpen",
+                  "reveal"
+                ],
+                "additionalProperties": false
+              }
+            }
+          },
+          "required": [
+            "shows"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  },
+  "response": {
+    "id": "chatcmpl-292ceb1f",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "content": "\n{\n\"shows\": [\n{\n\"host\": \"MARIGOLD\",\n\"premise\": \"Every midnight a lullaby-powered metronome keeps the valley asleep, and last night it stopped.\",\n\"machine\": \"A quilted felt drum shaped like a sleeping hill, half cream, half storm-blue, with seven brass milk-glass knobs, a chimney that exhales ribbon, and a hand-crank wool wheel.\",\n\"reveal\": \"A curtain of alpaca fleece lifts from the back panel: the hill has legs, all six, and one is wearing the metronome's escaped pendulum as a bell boot.\"\n,\n\"title\": \"SOFT MIDNIGHT\",\n\"coldOpen\": \"Do not touch the drum, darling. It remembers hands. Especially yours.\"\n},\n{\n\"host\": \"TUNDRID\",\n\"premise\": \"The aurora has gone silent because someone cracked the whistle that conducts it, and the town's heating depends on the glow.\",\n\"machine\": \"A knee-high copper stag-skull lathed into a kettle, antler spouts dripping green glycerin, a frosted glass chest cavity with a leather bellows lung, resting on a sled made of a cigar box.\",\n\"reveal\": \"The cracked whistle was never missing: it has been the shop's doorbell all along, and it flinches when knocked.\"\n,\n\"title\": \"GREEN OVERHEAD\",\n\"coldOpen\": \"It conducted auroras with its nostrils. Now it wheezes glitter. SIT DOWN, GLOWY.\"\n},\n{\n\"host\": \"BOOTS\",\n\"premise\": \"A father's snow-flute is melting and only plays his daughter's name; by dawn it will be a puddle and she'll forget his voice.\",\n\"machine\": \"A three-tier wedding-cake freezer of actual snow packed in a biscuit tin, icicle keys descending its side, a carrot thermometer like a hatpin, breath-fog huffing from a red mitten bellows.\",\n\"reveal\": \"The flute's fog, frozen mid-air above the bench, spells a second name in old handwriting: Boots's own, from a customer long melted.\"\n,\n\"title\": \"COLD BENCH\",\n\"coldOpen\": \"People ask why a snowman repairs cold instruments. I say: because warm ones can leave.\"\n},\n{\n\"host\": \"SNAPP\",\n\"premise\": \"The kingdom's treaty horn is a gingerbread reed instrument that must play the peace song by morning or two duchies resume a 300-year feud.\",\n\"machine\": \"A brick-oven workbench with a sugar-glass window, rolling-pin vise, a jaw of licorice whistles sorted by pitch in matchbox drawers, and a steam wand that fogs caramel cracks for inspection.\",\n\"reveal\": \"Snapp bites the repaired horn to test it, and the bite marks form the exact notches of the peace song's opening bar. He chews the rest and swallows the feud.\"\n,\n\"title\": \"KINDLY OVENS\",\n\"coldOpen\": \"Everyone wants me to fix the horn. NOBODY asks if I'm hungry. Rude. Professional, but rude.\"\n},\n{\n\"host\": \"GRUMBLE\",\n\"premise\": \"The yeti's avalanche-warning choir of icicle horns cracked in one warm winter, and Grumble must re-grow them before the spring melt lies to the village below.\",\n\"machine\": \"A glacier-tap refrigeration bench: a moss-draped stone slab breathing cold through knitted tubes, rows of icicle blanks hanging like ribs from a coat rack, a whalebone tuning fork, and a lantern of trapped moonlight.\",\n\"reveal\": \"The last horn, when blown, produces no sound: only silence so perfect that the lantern's trapped moonlight visibly shivers. Grumble nods and stamps it APPROVED.\"\n,\n\"title\": \"PEAK HEARING\",\n\"coldOpen\": \"Loud horns warn of avalanches. My horns warn of worse. QUIET avalanches. Ask me how.\"\n},\n{\n\"host\": \"PIM\",\n\"premise\": \"Santa's sleigh runs on a music box, not magic, and Pim broke the comb teeth replacing them with his own baby teeth, which are running out.\",\n\"machine\": \"A walnut thimble-workshop on a cork board: tweezers as tall as Pim, a spool of tinsel wire, a jeweler's loupe made from a dewdrop in a bottle-cap frame, and a music box gutted like a car in a garage.\",\n\"reveal\": \"The final tooth Pim seats is not a tooth at all: it's a splinter of the workbench, and the bench has a small, healing scar where it was donated.\"\n,\n\"title\": \"SMALL HOURS\",\n\"coldOpen\": \"Three molars left. The sleigh needs four. This is what we call a WORKSHOP EMERGENCY, cheese-breath.\"\n},\n{\n\"host\": \"MRS. NOODLE\",\n\"premise\": \"The city's lightning rod is a bass, and its strings are down; strike twelve without the thunder note and the harbor lights go out for a season.\",\n\"machine\": \"An overturned bathtub on claw feet: a felt-lined interior of drawers, an upright bass neck jutting out like a periscope, a winch of twine for restringing, and a saucer of milk that doubles as a level.\",\n\"reveal\": \"Mrs. Noodle plays the repaired bass and every streetlight outside bows in unison, revealing they were always her kittens' collars, hung on the sky.\"\n,\n\"title\": \"NINE LIVES SHOP\",\n\"coldOpen\": \"I napped through two storms and a drum solo. Wake me only for thunder. THIS qualifies. Unfortunately.\"\n},\n{\n\"host\": \"BARNABY\",\n\"premise\": \"The forest's rhythm keeper, a bear-sized hollow log drum, has a woodpecker infestation, and without its beat the river forgets which way is downhill.\",\n\"machine\": \"A workbench carved INTO the drum itself: Barnaby sits inside it, peering out of two sound holes, tools racked on the inner curve, a honey-jar humidifier, a bark-patch quilt, and a felt mallet the size of a ham.\",\n\"reveal\": \"The woodpeckers weren't infesting: they were tuning, tap by tap, for decades. Barnaby feeds them, closes the lid, and plays the log from inside with them.\"\n,\n\"title\": \"HOLLOW SOLO\",\n\"coldOpen\": \"I live in the drum I repair. Yes, the acoustics are incredible. NO, I will not stop the woodpeckers. They're colleagues.\"\n}\n]\n}",
+          "role": "assistant"
+        },
+        "finish_reason": "stop",
+        "logprobs": null,
+        "raw_output": null
+      }
+    ],
+    "created": 1798070609,
+    "model": "accounts/fireworks/models/glm-5p3-flash",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "object": "chat.completion",
+    "usage": {
+      "prompt_tokens": 176,
+      "completion_tokens": 1443,
+      "total_tokens": 1619,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "reasoning_tokens": 37,
+        "rejected_prediction_tokens": null
+      }
+    }
+  }
+}

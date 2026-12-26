@@ -1,0 +1,42 @@
+TITLE: BORING BOB
+EP: S1E1 The Curly Braces
+CHANNEL: 76
+SET: workshop
+SEED: 447
+CAST: bobby, clod, ant, tun
+
+[title S1E1  THE CURLY BRACES]
+[cam wide]
+bobby (neutral): I wrote down my Tuesday plan. Four plain lines on one index card.
+ant (excited): Line one, stand up. Line two, walk straight. Line three, plain bagel.
+bobby (neutral): Line four, keep going. No boxes, no arrows, and zero curly braces.
+[act clod hop 0.8]
+clod (panicked): Bare lines! Out in the open! Without a single cushioning bracket!
+bobby (neutral): It is an index card, Clod. I already finished lines one and two.
+clod (smug): Raw numbered steps can feel abrupt. Let me wrap them in gentle braces.
+[face tun smug 1.2]
+tun (smug): Watch your toes. He brought out the nested velvet punctuation.
+clod (giddy): First an opening brace for warmth, then a sub-brace for expectations.
+ant (neutral): You have not reached stand up yet, and the card is already six pages.
+[act clod wave 0.8]
+clod (whisper): Hush. Step one lives inside an optional safety pillow at forty-seven.
+bobby (neutral): What happens at forty-seven? I usually eat the bagel at nine.
+tun (neutral): At forty-seven the pillow forgets which brace it opened and stalls.
+[act clod spin 0.9]
+clod (panicked): Hold on. Did I close the greeting brace, or the disclaimer wrapper?
+ant (smug): Neither. You are currently trapped inside a footnote about cream cheese.
+clod (furious): Do not rush the schema! One missing bracket and Tuesday collapses!
+[act tun bonk 0.8]
+tun (smug): Funny. I took away all twelve brackets and the card still stands flat.
+bobby (neutral): How do you check a four-line plan without drawing a glossy chart?
+tun (giddy): Same way you check a bagel or an apple. Drop it on the bench and look.
+[act ant hop 0.7]
+ant (excited): Quarter turn onto the top ridge, walk straight across, zero tangles.
+[face clod gloomy 1.2]
+clod (gloomy): That will be three dollars and forty-seven cents for the outer brace.
+bobby (neutral): Keep the brace, Clod. Climb out of it whenever you are ready.
+[cam wide]
+[fx 1.2]
+ant (giddy): Line three, plain bagel, hole intact. Line four, keep going.
+[act bobby nod 0.8]
+[title ZERO BRACES | Four lines. Still standing.]

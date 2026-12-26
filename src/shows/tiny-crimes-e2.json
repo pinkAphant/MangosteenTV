@@ -1,0 +1,415 @@
+{
+  "format": "mangosteen-show/1",
+  "title": "TINY FOREST DETECTIVES",
+  "episode": "S1E2 The Stolen Echo",
+  "seed": 204,
+  "channel": 66,
+  "set": "forest",
+  "cast": {
+    "truffle": {
+      "name": "Truffle",
+      "look": "pig",
+      "color": "#f2a6b3",
+      "accent": "#ffd9df",
+      "scale": 1,
+      "wear": [
+        "bowtie"
+      ],
+      "voice": {
+        "voice": "EN_F1",
+        "style": {
+          "happy": 0.6,
+          "excited": 0.3
+        },
+        "pitch": 1,
+        "speed": 1.01,
+        "range": 1.3
+      }
+    },
+    "squeak": {
+      "name": "Squeak",
+      "look": "mouse",
+      "color": "#b9b4ad",
+      "accent": "#f3d6cf",
+      "scale": 0.82,
+      "voice": {
+        "voice": "EN_F2",
+        "style": {
+          "excited": 0.8,
+          "soft": 0.3
+        },
+        "pitch": 6,
+        "speed": 1.04,
+        "range": 1.7
+      }
+    },
+    "prickle": {
+      "name": "Prickle",
+      "look": "hedgehog",
+      "color": "#8a6a4a",
+      "accent": "#e8d2a8",
+      "scale": 0.86,
+      "wear": [
+        "shades"
+      ],
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "soft": 0.5,
+          "sad": 0.3
+        },
+        "pitch": 1,
+        "speed": 0.98,
+        "range": 0.9
+      }
+    }
+  },
+  "cues": [
+    {
+      "do": "title",
+      "text": "TINY FOREST DETECTIVES",
+      "sub": "S1E2  THE STOLEN ECHO",
+      "hold": 3
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "truffle",
+      "text": "The forest has lost its echo. I shouted at a tree and it said nothing.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "squeak",
+      "text": "That is silence! The trees are guilty!",
+      "emote": "panicked"
+    },
+    {
+      "do": "act",
+      "who": "squeak",
+      "anim": "hop",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "prickle"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "Silence is not a clue. It is a very loud clue.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "truffle"
+    },
+    {
+      "do": "say",
+      "who": "truffle",
+      "text": "We must question the owl. It has been suspiciously quiet.",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "squeak"
+    },
+    {
+      "do": "say",
+      "who": "squeak",
+      "text": "The owl is always quiet. It is an owl.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "prickle"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "Exactly. It is hiding behind its reputation.",
+      "emote": "whisper"
+    },
+    {
+      "do": "act",
+      "who": "prickle",
+      "anim": "nod",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "truffle",
+      "text": "Owl! Where were you when the echo disappeared?",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "squeak",
+      "text": "It said hoo. That is owl for I refuse to answer.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "prickle"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "No, it did not. I heard nothing. That is how I found the clue.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "cam",
+      "shot": "truffle"
+    },
+    {
+      "do": "say",
+      "who": "truffle",
+      "text": "What clue?",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "prickle"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "One very large footprint. Tiny crime, large footprint.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "act",
+      "who": "prickle",
+      "anim": "shrug",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "squeak"
+    },
+    {
+      "do": "say",
+      "who": "squeak",
+      "text": "That is from the acorn case! The acorn had feet?",
+      "emote": "panicked"
+    },
+    {
+      "do": "cam",
+      "shot": "truffle"
+    },
+    {
+      "do": "say",
+      "who": "truffle",
+      "text": "So the acorn stole the echo?",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "squeak",
+      "text": "An acorn cannot steal. It has no pockets.",
+      "emote": "furious"
+    },
+    {
+      "do": "cam",
+      "shot": "prickle"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "It has a cap. That is basically a pocket.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "squeak",
+      "anim": "bonk",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "truffle",
+      "text": "We need to open the acorn.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "squeak",
+      "text": "Do not open it! It may be evidence!",
+      "emote": "shout"
+    },
+    {
+      "do": "cam",
+      "shot": "prickle"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "It is also a lunch box. I am a detective, not a chef.",
+      "emote": "whisper"
+    },
+    {
+      "do": "cam",
+      "shot": "truffle"
+    },
+    {
+      "do": "say",
+      "who": "truffle",
+      "text": "I will ask politely. Acorn, return the forest's echo.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "truffle",
+      "anim": "wave",
+      "hold": 0.9
+    },
+    {
+      "do": "cam",
+      "shot": "squeak"
+    },
+    {
+      "do": "say",
+      "who": "squeak",
+      "text": "It said nothing. That is an admission.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "cam",
+      "shot": "prickle"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "Wait. The shell is hollow. Something is bouncing inside.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "truffle",
+      "text": "The echo is in there!",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "squeak",
+      "text": "Why would an echo hide in an acorn?",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "prickle"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "It wanted a quiet place. The forest is very loud.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "cam",
+      "shot": "truffle"
+    },
+    {
+      "do": "say",
+      "who": "truffle",
+      "text": "We need a loud noise to shake it out.",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "squeak",
+      "text": "I can scream. I have been practicing.",
+      "emote": "panicked"
+    },
+    {
+      "do": "act",
+      "who": "squeak",
+      "anim": "wiggle",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "prickle"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "No. I will say one word. HOO.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "prickle",
+      "anim": "hop",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "squeak",
+      "text": "The forest said hoo back!",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "squeak",
+      "anim": "dance",
+      "hold": 1.1
+    },
+    {
+      "do": "cam",
+      "shot": "truffle"
+    },
+    {
+      "do": "say",
+      "who": "truffle",
+      "text": "The echo is back. The owl is innocent.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "prickle"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "It was not quiet. It was waiting for its echo.",
+      "emote": "whisper"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "truffle",
+      "text": "Case closed. Next case: the moon has a cough.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "truffle",
+      "anim": "nod",
+      "hold": 0.8
+    }
+  ]
+}

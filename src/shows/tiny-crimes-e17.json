@@ -1,0 +1,303 @@
+{
+  "format": "mangosteen-show/1",
+  "title": "TINY FOREST DETECTIVES",
+  "episode": "S1E17 The Acorn Writes a Memoir",
+  "seed": 217,
+  "channel": 66,
+  "set": "forest",
+  "cast": {
+    "truffle": {
+      "name": "Truffle",
+      "look": "pig",
+      "color": "#f2a6b3",
+      "accent": "#ffd9df",
+      "scale": 1,
+      "wear": [
+        "bowtie"
+      ],
+      "voice": {
+        "voice": "EN_F1",
+        "style": {
+          "happy": 0.6,
+          "excited": 0.3
+        },
+        "pitch": 1,
+        "speed": 1.01,
+        "range": 1.3
+      }
+    },
+    "squeak": {
+      "name": "Squeak",
+      "look": "mouse",
+      "color": "#b9b4ad",
+      "accent": "#f3d6cf",
+      "scale": 0.82,
+      "voice": {
+        "voice": "EN_F2",
+        "style": {
+          "excited": 0.8,
+          "soft": 0.3
+        },
+        "pitch": 6,
+        "speed": 1.04,
+        "range": 1.7
+      }
+    },
+    "prickle": {
+      "name": "Prickle",
+      "look": "hedgehog",
+      "color": "#8a6a4a",
+      "accent": "#e8d2a8",
+      "scale": 0.86,
+      "wear": [
+        "shades"
+      ],
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "soft": 0.5,
+          "sad": 0.3
+        },
+        "pitch": 1,
+        "speed": 0.98,
+        "range": 0.9
+      }
+    }
+  },
+  "cues": [
+    {
+      "do": "title",
+      "text": "TINY FOREST DETECTIVES",
+      "sub": "S1E17  THE ACORN WRITES A MEMOIR",
+      "hold": 3
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "truffle",
+      "text": "Case file, day sixty. The acorn has published a book. We are in chapter two.",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "truffle",
+      "anim": "wave",
+      "hold": 0.9
+    },
+    {
+      "do": "say",
+      "who": "squeak",
+      "text": "It is a memoir! Chapter one is called, I Was The Detective All Along.",
+      "emote": "panicked"
+    },
+    {
+      "do": "cam",
+      "shot": "prickle"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "Chapter two accuses Truffle of being the tiny suspect's fictional sidekick.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "truffle"
+    },
+    {
+      "do": "say",
+      "who": "truffle",
+      "text": "Fictional? I have a badge. I am holding the badge right now. Read it, badge!",
+      "emote": "furious"
+    },
+    {
+      "do": "act",
+      "who": "truffle",
+      "anim": "bonk",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "squeak"
+    },
+    {
+      "do": "say",
+      "who": "squeak",
+      "text": "The badge says, property of a minor character. Truffle, your badge has opinions.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "truffle",
+      "text": "Then the badge is fired. The forest will hear my side of the story.",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "Careful. The memoir covers everything. Even the part where we arrested the luggage.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "act",
+      "who": "squeak",
+      "anim": "wiggle",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "squeak"
+    },
+    {
+      "do": "say",
+      "who": "squeak",
+      "text": "Wait. I examined the pages. This manuscript is printed on stolen Tuesday paper!",
+      "emote": "panicked"
+    },
+    {
+      "do": "cam",
+      "shot": "prickle"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "Of course. Last week a Tuesday went missing. I filed it under Monday by mistake.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "truffle"
+    },
+    {
+      "do": "say",
+      "who": "truffle",
+      "text": "So the acorn stole a day, dried it flat, and wrote lies on it. That is so organized.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "act",
+      "who": "squeak",
+      "anim": "spin",
+      "hold": 0.9
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "squeak",
+      "text": "There is worse. Page forty-one says the oldest tree is his mother and we owe her rent.",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "Page forty-two says the echo wrote the foreword. The echo charges by the clue, not by the word.",
+      "emote": "neutral"
+    },
+    {
+      "do": "act",
+      "who": "truffle",
+      "anim": "shrug",
+      "hold": 0.9
+    },
+    {
+      "do": "cam",
+      "shot": "truffle"
+    },
+    {
+      "do": "say",
+      "who": "truffle",
+      "text": "Then we arrest the book. It has no legs, so this should be easy.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "squeak",
+      "text": "I already tried. The book asked me to leave a review. It was very polite. I gave it four stars.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "act",
+      "who": "prickle",
+      "anim": "nod",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "prickle"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "Then I have my conclusion. The acorn has moved on from stealing the forest to editing its history.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "You cannot arrest an editor. They only get sad, and then it becomes a second edition.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "truffle"
+    },
+    {
+      "do": "say",
+      "who": "truffle",
+      "text": "Fine. Then I will write my own memoir. Chapter one, the pig who was definitely real.",
+      "emote": "excited"
+    },
+    {
+      "do": "act",
+      "who": "truffle",
+      "anim": "dance",
+      "hold": 1.1
+    },
+    {
+      "do": "cam",
+      "shot": "squeak"
+    },
+    {
+      "do": "say",
+      "who": "squeak",
+      "text": "Ooh! Can I be the villain? I have always wanted to be mysterious and damp.",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "You already are. I wrote it down last Tuesday. Before the paper went missing.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "truffle",
+      "text": "Case closed. Nobody tell the acorn. Next week, the suitcase gets a podcast.",
+      "emote": "whisper"
+    },
+    {
+      "do": "act",
+      "who": "squeak",
+      "anim": "clap",
+      "hold": 1
+    }
+  ]
+}

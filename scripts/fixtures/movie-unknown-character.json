@@ -1,0 +1,21 @@
+{
+  "format": "mangosteen-movie/1",
+  "title": "GATE TEST OGRE",
+  "rating": "PG",
+  "seed": 1,
+  "sets": ["yard"],
+  "cast": {
+    "bog": {
+      "name": "Bog",
+      "look": "ogre",
+      "color": "#6a8f3a",
+      "voice": { "voice": "EN_M1", "style": { "tired": 0.4 }, "pitch": -4, "speed": 1, "range": 0.8 }
+    }
+  },
+  "cues": [
+    { "do": "title", "text": "GATE TEST OGRE", "sub": "UNKNOWN CHARACTER", "hold": 2 },
+    { "do": "set", "name": "yard" },
+    { "do": "cam", "shot": "wide" },
+    { "do": "say", "who": "bog", "text": "I am not a built puppet yet.", "emote": "neutral" }
+  ]
+}

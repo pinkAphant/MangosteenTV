@@ -1,0 +1,392 @@
+{
+  "format": "mangosteen-show/1",
+  "title": "THE TINY LIGHTHOUSE",
+  "episode": "S1E6 The Wrong Bell",
+  "seed": 606,
+  "channel": 60,
+  "set": "harbor",
+  "cast": {
+    "wick": {
+      "name": "Wick",
+      "look": "owl",
+      "color": "#8b6a4a",
+      "accent": "#f2e2c0",
+      "scale": 0.9,
+      "wear": [
+        "bowtie"
+      ],
+      "voice": {
+        "voice": "EN_F2",
+        "style": {
+          "excited": 0.6,
+          "soft": 0.4
+        },
+        "pitch": 4,
+        "speed": 1.04,
+        "range": 1.6
+      }
+    },
+    "marina": {
+      "name": "Marina",
+      "look": "seal",
+      "color": "#8e9aa8",
+      "accent": "#e9eef2",
+      "scale": 1.05,
+      "wear": [
+        "bow"
+      ],
+      "voice": {
+        "voice": "EN_F1",
+        "style": {
+          "tender": 0.7,
+          "happy": 0.4
+        },
+        "pitch": -2,
+        "speed": 0.98,
+        "range": 1.3
+      }
+    },
+    "ledger": {
+      "name": "Ledger",
+      "look": "raccoon",
+      "color": "#868a93",
+      "accent": "#e1e3e8",
+      "scale": 0.95,
+      "wear": [
+        "scarf"
+      ],
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "tired": 0.35,
+          "soft": 0.3
+        },
+        "pitch": -3,
+        "speed": 0.99,
+        "range": 0.7
+      }
+    }
+  },
+  "cues": [
+    {
+      "do": "title",
+      "text": "THE TINY LIGHTHOUSE",
+      "sub": "S1E6  THE WRONG BELL",
+      "hold": 3
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "The new bell has no label. That means it is for emergencies.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "It means it was delivered because I look magnificent in this bow.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "It means I have a complaint pile with a bell on top.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "act",
+      "who": "ledger",
+      "anim": "shrug",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "wick"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "Emergency! The complaints have become furniture!",
+      "emote": "panicked"
+    },
+    {
+      "do": "act",
+      "who": "wick",
+      "anim": "hop",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "ledger"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "I read them. Bell, crowd, smoke, flames. Seventeen times.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "marina"
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "That is not a complaint. That is a parade.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "wick"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "A parade is just a fire that learned to march.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "wick",
+      "anim": "nod",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "I made a chart. Every ring brings more people and more smoke.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "Perhaps the smoke admires me too.",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "marina",
+      "anim": "wiggle",
+      "hold": 0.9
+    },
+    {
+      "do": "cam",
+      "shot": "ledger"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "The smoke is coming from the harbor.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "cam",
+      "shot": "wick"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "Then the harbor is smoking. That is a job for the bell!",
+      "emote": "shout"
+    },
+    {
+      "do": "act",
+      "who": "wick",
+      "anim": "spin",
+      "hold": 0.9
+    },
+    {
+      "do": "cam",
+      "shot": "marina"
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "I am ringing it because this is my best side.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "marina",
+      "anim": "hop",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "The crowd is cheering. The flames are also cheering.",
+      "emote": "whisper"
+    },
+    {
+      "do": "cam",
+      "shot": "wick"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "A cheering fire is still an emergency, Marina!",
+      "emote": "furious"
+    },
+    {
+      "do": "cam",
+      "shot": "marina"
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "The green captain would understand. He sent me a sandwich.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "ledger"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "That sandwich was a treaty. I ate the evidence.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "ledger",
+      "anim": "shrug",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "We must label the bell before the harbor becomes famous.",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "Label it 'Marina's Fan Club.'",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "ledger"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "I have a better label. 'Fire bell.'",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "wick"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "That is too clear. People might learn something.",
+      "emote": "whisper"
+    },
+    {
+      "do": "act",
+      "who": "wick",
+      "anim": "bonk",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "marina"
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "Fine. Ring it for emergencies only.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "Too late. The harbor has become a very popular fire.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "fx",
+      "hold": 2
+    },
+    {
+      "do": "cam",
+      "shot": "wick"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "Emergency! The fire is more popular than the lighthouse!",
+      "emote": "shout"
+    },
+    {
+      "do": "act",
+      "who": "wick",
+      "anim": "dance",
+      "hold": 1
+    },
+    {
+      "do": "cam",
+      "shot": "marina"
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "I am not jealous of a bell. I am ringing it.",
+      "emote": "furious"
+    },
+    {
+      "do": "act",
+      "who": "marina",
+      "anim": "wave",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "ledger"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "Now the fire has filed a complaint. It says the bell is too loud.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "Good. Now the bell is blinking three times.",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "ledger",
+      "anim": "bonk",
+      "hold": 0.8
+    }
+  ]
+}

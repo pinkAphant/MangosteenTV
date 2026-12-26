@@ -1,0 +1,339 @@
+{
+  "format": "mangosteen-show/1",
+  "title": "PAPER WINGS AIRPORT",
+  "episode": "S1E2 Gate Number Maybe",
+  "seed": 202,
+  "channel": 68,
+  "set": "rooftop",
+  "cast": {
+    "trio": {
+      "name": "Three Penguins",
+      "look": "penguin",
+      "color": "#3f4a5c",
+      "accent": "#f4f4ee",
+      "scale": 1,
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "excited": 0.5,
+          "sad": 0.3
+        },
+        "pitch": 2,
+        "speed": 1.02,
+        "range": 1.3
+      }
+    },
+    "waddle": {
+      "name": "Waddle",
+      "look": "duck",
+      "color": "#f5d24a",
+      "accent": "#fff4c4",
+      "scale": 0.95,
+      "voice": {
+        "voice": "EN_F2",
+        "style": {
+          "happy": 0.7,
+          "loud": 0.3
+        },
+        "pitch": 3,
+        "speed": 1.03,
+        "range": 1.5
+      }
+    },
+    "russet": {
+      "name": "Russet",
+      "look": "fox",
+      "color": "#d9682f",
+      "accent": "#fff1dc",
+      "scale": 1.05,
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "soft": 0.5,
+          "happy": 0.4
+        },
+        "pitch": 0,
+        "speed": 1.01,
+        "range": 1.4
+      }
+    }
+  },
+  "cues": [
+    {
+      "do": "title",
+      "text": "PAPER WINGS AIRPORT",
+      "sub": "S1E2  GATE NUMBER MAYBE",
+      "hold": 3
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "An airport needs boarding passes. I have invented them.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Good! I have invented Gate Number Maybe. It is this puddle.",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "waddle",
+      "anim": "hop",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "trio"
+    },
+    {
+      "do": "say",
+      "who": "trio",
+      "text": "The puddle is beside the ruler. That makes it an international puddle.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "russet"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "My boarding pass is a leaf with the word PASS written on it.",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Does it say which seat?",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "It says SEAT. There was no room for the number.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "trio",
+      "anim": "nod",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "trio"
+    },
+    {
+      "do": "say",
+      "who": "trio",
+      "text": "Very official. The leaf has more authority than we do.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "cam",
+      "shot": "waddle"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "I do not need a pass. I am already inside the puddle.",
+      "emote": "whisper"
+    },
+    {
+      "do": "act",
+      "who": "russet",
+      "anim": "bonk",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "russet"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "You cannot board from inside the gate. That is airport math.",
+      "emote": "shout"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "trio",
+      "text": "Look! The tomorrow plane is landing again!",
+      "emote": "panicked"
+    },
+    {
+      "do": "act",
+      "who": "trio",
+      "anim": "spin",
+      "hold": 1.1
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "It is early! Tomorrow came in the mail!",
+      "emote": "shout"
+    },
+    {
+      "do": "cam",
+      "shot": "trio"
+    },
+    {
+      "do": "say",
+      "who": "trio",
+      "text": "We are landing by the ruler. One, two, three, four, five, splash.",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "waddle",
+      "anim": "wiggle",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "Check the seats. Every passenger must present a leaf.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "trio",
+      "text": "There is one blank seat and no passenger.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "cam",
+      "shot": "waddle"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Maybe the passenger is invisible. Or very flat.",
+      "emote": "whisper"
+    },
+    {
+      "do": "cam",
+      "shot": "russet"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "No. The seat is blank because it has not been filled in yet.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "trio",
+      "anim": "shrug",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "trio"
+    },
+    {
+      "do": "say",
+      "who": "trio",
+      "text": "Then the passenger is still tomorrow. We cannot charge them for snacks.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "I will sit in the blank seat and become tomorrow.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "You cannot. I stamped the seat with my foot.",
+      "emote": "panicked"
+    },
+    {
+      "do": "act",
+      "who": "waddle",
+      "anim": "bonk",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "trio"
+    },
+    {
+      "do": "say",
+      "who": "trio",
+      "text": "Good. A foot stamp is the highest form of airport math.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "russet"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "The problem is solved. We will leave the seat for tomorrow.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Then tomorrow needs a boarding pass. I gave it to the puddle.",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "russet",
+      "anim": "shrug",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "trio",
+      "text": "The puddle has boarded. Please remain calm during the splash.",
+      "emote": "whisper"
+    },
+    {
+      "do": "cam",
+      "shot": "waddle"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Gate Number Maybe is now Gate Number Tuesday.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "trio",
+      "anim": "dance",
+      "hold": 1.1
+    }
+  ]
+}

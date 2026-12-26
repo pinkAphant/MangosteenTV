@@ -1,0 +1,196 @@
+{
+  "format": "mangosteen-show/1",
+  "title": "THE APPLE THAT WAS SOLD TWICE",
+  "episode": "S1E1 The Apple That Was Sold Twice",
+  "seed": 2,
+  "channel": 74,
+  "set": "market",
+  "cast": {
+    "raccoon": {
+      "name": "RACCOON",
+      "look": "raccoon",
+      "color": "#8b8f99",
+      "scale": 1,
+      "glasses": false,
+      "voice": {
+        "voice": "af_nicole",
+        "style": {
+          "whisper": 0.63,
+          "loud": 0.74
+        },
+        "speed": 0.95,
+        "pitch": -3.1,
+        "range": 0.68
+      }
+    },
+    "otter": {
+      "name": "OTTER",
+      "look": "otter",
+      "color": "#8a5a3a",
+      "scale": 1,
+      "glasses": false,
+      "voice": {
+        "voice": "bm_lewis",
+        "style": {
+          "angry": 0.83,
+          "excited": 1.74,
+          "whisper": 1.79
+        },
+        "speed": 1.07,
+        "pitch": -1.7,
+        "range": 0.7
+      }
+    }
+  },
+  "cues": [
+    {
+      "do": "title",
+      "text": "THE APPLE THAT WAS SOLD TWICE",
+      "sub": "market",
+      "hold": 3
+    },
+    {
+      "do": "cam",
+      "shot": "auto"
+    },
+    {
+      "do": "say",
+      "who": "raccoon",
+      "text": "Fresh apples! One coin! This one is the finest apple in the market!",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "raccoon",
+      "text": "I call it the Golden Crunch. It has never been bitten by anyone.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "otter",
+      "text": "I am a detective. I will buy it and inspect it for crimes.",
+      "emote": "neutral"
+    },
+    {
+      "do": "act",
+      "who": "otter",
+      "anim": "nod",
+      "hold": 0.8
+    },
+    {
+      "do": "fx",
+      "hold": 2
+    },
+    {
+      "do": "say",
+      "who": "otter",
+      "text": "Sold. Here is one coin for the apple.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "raccoon",
+      "text": "Thank you! It is the best apple. Do not eat it too fast.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "otter",
+      "text": "I will eat it slowly, like a professional.",
+      "emote": "neutral"
+    },
+    {
+      "do": "act",
+      "who": "otter",
+      "anim": "wiggle",
+      "hold": 1
+    },
+    {
+      "do": "say",
+      "who": "raccoon",
+      "text": "Now that the apple is sold, I will sell it again to someone else.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "otter",
+      "text": "Wait. I am still holding the apple. It is in my paw.",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "raccoon",
+      "text": "That is a different apple. This one is also the Golden Crunch.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "otter",
+      "text": "There cannot be two Golden Crunches. That is apple fraud.",
+      "emote": "furious"
+    },
+    {
+      "do": "say",
+      "who": "raccoon",
+      "text": "There can be four. I have a whole basket of Golden Crunches.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "otter",
+      "text": "Then I am arresting the basket. It is an accomplice.",
+      "emote": "neutral"
+    },
+    {
+      "do": "act",
+      "who": "raccoon",
+      "anim": "bonk",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "raccoon",
+      "text": "Not the basket! The basket is innocent! It only holds things!",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "otter",
+      "text": "Baskets that hold things are the most dangerous kind of basket.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "raccoon",
+      "text": "Fine. I confess. I sold one apple twice and felt powerful.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "otter",
+      "text": "Confession accepted. Your sentence is one honest apple.",
+      "emote": "neutral"
+    },
+    {
+      "do": "act",
+      "who": "raccoon",
+      "anim": "nod",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "raccoon",
+      "text": "Here. One honest apple. It has never lied to anyone.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "otter",
+      "text": "Perfect. I will question it gently and then eat the evidence.",
+      "emote": "giddy"
+    }
+  ],
+  "food": [
+    "apple"
+  ]
+}

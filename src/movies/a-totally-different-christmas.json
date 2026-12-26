@@ -1,0 +1,1747 @@
+{
+  "format": "mangosteen-movie/1",
+  "title": "THE CHRISTMAS TRAIN TO NOWHERE",
+  "rating": "G",
+  "seed": 241225,
+  "sets": [
+    "station",
+    "train",
+    "ridge",
+    "aurora",
+    "rink",
+    "bakery"
+  ],
+  "cast": {
+    "mochi": {
+      "name": "MOCHI",
+      "look": "capybara",
+      "color": "#9e7248",
+      "scale": 1.06,
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "tired": 0.5,
+          "tender": 0.5
+        },
+        "pitch": -3,
+        "speed": 0.96,
+        "range": 0.65
+      }
+    },
+    "prickle": {
+      "name": "PRICKLE",
+      "look": "hedgehog",
+      "color": "#c4a07a",
+      "scale": 0.88,
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "soft": 0.5,
+          "sad": 0.3
+        },
+        "pitch": 1,
+        "speed": 0.98,
+        "range": 0.9
+      }
+    },
+    "crumb": {
+      "name": "CRUMB",
+      "look": "pigeon",
+      "color": "#8896ab",
+      "scale": 0.9,
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "tired": 0.4,
+          "excited": 0.4
+        },
+        "pitch": 3,
+        "speed": 1.03,
+        "range": 1.3
+      }
+    },
+    "shelly": {
+      "name": "SHELLY",
+      "look": "turtle",
+      "color": "#5aaa4a",
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "tired": 0.4,
+          "tender": 0.3
+        },
+        "pitch": -3,
+        "speed": 0.98,
+        "range": 0.7
+      }
+    },
+    "yodel": {
+      "name": "YODEL",
+      "look": "yeti",
+      "color": "#eef4fa",
+      "scale": 1.18,
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "soft": 0.6,
+          "tender": 0.4
+        },
+        "pitch": -6,
+        "speed": 0.96,
+        "range": 0.9
+      }
+    }
+  },
+  "cues": [
+    {
+      "do": "title",
+      "text": "THE CHRISTMAS TRAIN TO NOWHERE",
+      "sub": "A MIDNIGHT MYSTERY WITH EXTRA BUNS",
+      "hold": 3
+    },
+    {
+      "do": "set",
+      "name": "station"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "Christmas Eve announcement, the last train is almost on time.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "Almost is a terrible temperature for a train and a bun.",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "Relax, because Detective Crumb has never missed a Christmas breakfast.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "You missed last year because you interrogated a mailbox.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "The mailbox knew what it did.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "act",
+      "who": "crumb",
+      "anim": "bonk",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "Tonight we have weather, one blank ticket, and no actual crime.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "My buns are for the empty chair breakfast at the rink.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "One hundred buns, one chair, and absolutely no custard this year.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "That is what the custard wants you to think.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "The blank ticket was left beside the last train door.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "mochi"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "The ticket says nowhere, the passenger is unknown, and the snow is extensive.",
+      "emote": "neutral"
+    },
+    {
+      "do": "face",
+      "who": "mochi",
+      "emote": "neutral",
+      "hold": 1.5
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "A phantom passenger with cold feet and no itinerary.",
+      "emote": "excited"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "Is the phantom hungry? I only planned for one empty chair.",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "The handwriting is extremely large.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "Or a small passenger with excellent self esteem.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "There is also a footprint wider than the ticket window.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "My largest bun is not wider than the ticket window.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "cam",
+      "shot": "prickle"
+    },
+    {
+      "do": "face",
+      "who": "prickle",
+      "emote": "gloomy",
+      "hold": 1.5
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "Then the bun must come with us as a measuring tool.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "No bun becomes evidence on my watch.",
+      "emote": "furious"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "The train can take us to Pine Ridge before the snow closes in.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "We return the ticket, find the passenger, and come home for breakfast.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "The case of the ticket to nowhere is officially open.",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "crumb",
+      "anim": "spin",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "The doors are officially open, so try to keep up.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "What if nowhere has no oven?",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "Then we shall find the passenger and leave before brunch.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "Somewhere, a mailbox is feeling very nervous.",
+      "emote": "whisper"
+    },
+    {
+      "do": "hold",
+      "hold": 2
+    },
+    {
+      "do": "set",
+      "name": "train"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "This is the last stop before the ridge, so keep feet, feathers, and theories inside.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "My theories prefer to roam free.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "Your last theory bit the station clock.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "Why would anyone buy a ticket to nowhere on Christmas Eve?",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "Perhaps nowhere is having a sale.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "There is writing on the back.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "mochi"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "It says, somewhere I can stay until morning.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "prickle"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "That is not a destination, but a wish.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "hold",
+      "hold": 2
+    },
+    {
+      "do": "cam",
+      "shot": "crumb"
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "I preferred the sale.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "The punch mark puts it on the Pine Ridge train last week.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "The passenger got off before anyone said good evening.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "Nobody should spend Christmas Eve avoiding a good evening.",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "We need a profile. Tall, cold, and afraid of stationery.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "We need to listen.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "Somebody is humming above us.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "That is the tune from the rink breakfast.",
+      "emote": "excited"
+    },
+    {
+      "do": "act",
+      "who": "crumb",
+      "anim": "hop",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "The ceiling knows the tune, so I was right about the ceiling.",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "That is the luggage vent.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "A vent can still have motives.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "The humming stopped when you accused it.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "prickle"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "Perhaps our passenger is shy.",
+      "emote": "whisper"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "This is Pine Ridge, so mind the snow and the detective.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "I am a trained observer.",
+      "emote": "furious"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "Observe the open door.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "I saw it first.",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "crumb",
+      "anim": "hop",
+      "hold": 0.8
+    },
+    {
+      "do": "hold",
+      "hold": 2
+    },
+    {
+      "do": "set",
+      "name": "ridge"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "The snow has eaten the path.",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "It has left the difficult bits.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "Follow me, because I have the instincts of a migratory bloodhound.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "You are a pigeon.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "Exactly. Nobody suspects the pigeon.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "Excuse me, but you are standing on my scarf.",
+      "emote": "whisper"
+    },
+    {
+      "do": "cam",
+      "shot": "yodel"
+    },
+    {
+      "do": "face",
+      "who": "yodel",
+      "emote": "whisper",
+      "hold": 1.5
+    },
+    {
+      "do": "cam",
+      "shot": "crumb"
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "The snow has a scarf and a legal case.",
+      "emote": "panicked"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "Sorry, I was trying not to be noticed.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "You are doing a very interesting job of it.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "We found your ticket.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "Oh, I hoped nowhere would keep it.",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "So you admit you are the phantom of the luggage vent.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "I am Yodel, and I am mostly a yeti.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "I am Prickle, and your humming improved my entire evening.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "Please do not tell the vent. It gets embarrassed.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "Why did you leave before the town stop?",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "Towns have small chairs and large Christmas songs.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "I am the other way around.",
+      "emote": "whisper"
+    },
+    {
+      "do": "hold",
+      "hold": 2
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "My buns are small, so you may have several.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "I once ate six in a professional capacity.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "I do not want to break Christmas.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "Christmas is sturdier than it looks.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "Last time I said hello, the fire brigade arrived.",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "Were you on fire?",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "No. They were singing too. Everyone stopped.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "cam",
+      "shot": "mochi"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "Come home with us, and we can begin with a very quiet hello.",
+      "emote": "neutral"
+    },
+    {
+      "do": "act",
+      "who": "mochi",
+      "anim": "wave",
+      "hold": 0.8
+    },
+    {
+      "do": "hold",
+      "hold": 2
+    },
+    {
+      "do": "set",
+      "name": "aurora"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "This is where I watch Christmas.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "From so far away?",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "The lights look friendly when they cannot see me.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "That is a long way to come for a friendly light.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "cam",
+      "shot": "yodel"
+    },
+    {
+      "do": "face",
+      "who": "yodel",
+      "emote": "gloomy",
+      "hold": 1.5
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "I have conducted a thorough review of your evidence.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "You are enormous, musical, and bad at hiding.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "Those are also my three main features.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "Excellent. We can work with two of those.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "Which two?",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "Musical and bad at hiding.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "At the rink, one chair is always left empty.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "It belongs to anyone who needs breakfast and a place to sit.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "What if nobody ever needs it?",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "Then I sit there. It is a demanding public service.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "What if I need it?",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "Then it has been waiting for you.",
+      "emote": "neutral"
+    },
+    {
+      "do": "hold",
+      "hold": 2
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "The fire brigade stopped singing when I joined in.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "They stop for every solo, even Crumb's.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "My solo was described as legally interesting.",
+      "emote": "furious"
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "They did not look angry?",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "They looked surprised. Surprise is not the same as unwelcome.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "fx",
+      "hold": 2
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "Come hear the difference over a warm bun.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "May I leave before the singing?",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "You may leave whenever you like, and you may also stay.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "Then I would like to try staying for one bun.",
+      "emote": "excited"
+    },
+    {
+      "do": "act",
+      "who": "yodel",
+      "anim": "nod",
+      "hold": 0.8
+    },
+    {
+      "do": "hold",
+      "hold": 2
+    },
+    {
+      "do": "set",
+      "name": "ridge"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "The snow has covered our footprints.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "And the mountain has moved.",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "Mountains do that when you watch them too hard.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "Please do not give the mountain ideas.",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "The train whistle is somewhere beyond that ridge.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "I shall triangulate it using my beak.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "crumb",
+      "anim": "bonk",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "What did your beak find?",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "Snow.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "I know a way down, but it is narrow.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "I am narrow, so for once this is my moment.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "Yodel, lead, and we will follow your voice.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "My speaking voice?",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "Your humming voice.",
+      "emote": "neutral"
+    },
+    {
+      "do": "act",
+      "who": "yodel",
+      "anim": "wiggle",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "It may be too quiet in this wind.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "Then hum like a bun just came out of the oven.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "I do not know that feeling yet.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "Imagine a warm little cloud with raisins.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "That is a very good feeling.",
+      "emote": "excited"
+    },
+    {
+      "do": "cam",
+      "shot": "yodel"
+    },
+    {
+      "do": "face",
+      "who": "yodel",
+      "emote": "excited",
+      "hold": 1.5
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "The humming is coming from everywhere.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "Then everywhere is going the right way.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "Stay close, and I will make the path wide enough.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "You are not too much yeti for this path.",
+      "emote": "excited"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "Tonight, you are exactly loud enough.",
+      "emote": "neutral"
+    },
+    {
+      "do": "hold",
+      "hold": 2
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "Please tell the mountain I said something useful.",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "yodel",
+      "anim": "hop",
+      "hold": 0.8
+    },
+    {
+      "do": "set",
+      "name": "train"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "You found a yeti in the snow.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "He found us standing on his scarf.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "I can wait outside if yetis are not allowed.",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "Yetis are allowed. Standing on scarves is discouraged.",
+      "emote": "neutral"
+    },
+    {
+      "do": "act",
+      "who": "shelly",
+      "anim": "nod",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "Shelly, Yodel is coming to the empty chair breakfast.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "Then his ticket has the wrong destination.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "I wrote nowhere because I did not know what else to write.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "Next time, write rink, because we have excellent soup there too.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "Who brought soup? This was supposed to be a bun year.",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "The soup has been with us all along.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "I can still get off before the town.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "You can, but the train will stop, and we will be sad.",
+      "emote": "neutral"
+    },
+    {
+      "do": "hold",
+      "hold": 2
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "You would be sad?",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "I have already imagined you trying a cinnamon bun.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "It was a very detailed imagination.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "There was icing.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "Was I any good at it?",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "You were excellent. You used both hands.",
+      "emote": "excited"
+    },
+    {
+      "do": "act",
+      "who": "prickle",
+      "anim": "dance",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "No pressure, because breakfast is not an examination.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "What if everyone looks at me?",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "They will, and then someone will ask you to pass the cocoa.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "Being included is mostly small jobs and warm drinks.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "yodel"
+    },
+    {
+      "do": "face",
+      "who": "yodel",
+      "emote": "neutral",
+      "hold": 1.5
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "I can pass cocoa.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "And I can finally stop describing icing to a train.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "Rink, please, because I would like the small job.",
+      "emote": "excited"
+    },
+    {
+      "do": "act",
+      "who": "yodel",
+      "anim": "nod",
+      "hold": 0.8
+    },
+    {
+      "do": "hold",
+      "hold": 2
+    },
+    {
+      "do": "set",
+      "name": "rink"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "We are late. The buns have entered their thoughtful phase.",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "I had a dream that a yeti ate my measuring bun.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "I did not eat any bun.",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "Nobody has eaten anything, which is why Prickle is shaking.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "The empty chair is still here.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "It looks very empty.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "It has been professionally guarded.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "You were asleep on the train.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "Guarding is mostly presence.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "Perhaps it was meant for somebody else.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "It was meant for anybody. Tonight, anybody is you.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "Does anybody need a very large scarf?",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "Absolutely. I am freezing in a detective sort of way.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "Sit down, Yodel.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "Is sitting the whole job?",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "First bun, then sitting, then cocoa passing.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "That is more steps than I practiced.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "We can do them slowly.",
+      "emote": "neutral"
+    },
+    {
+      "do": "hold",
+      "hold": 2
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "This bun is warm.",
+      "emote": "excited"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "That is the cloud feeling.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "It has raisins, so the cloud has weather.",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "yodel",
+      "anim": "hop",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "I like him. He understands food.",
+      "emote": "whisper"
+    },
+    {
+      "do": "cam",
+      "shot": "yodel"
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "Everyone is singing now, so should I go?",
+      "emote": "gloomy"
+    },
+    {
+      "do": "face",
+      "who": "yodel",
+      "emote": "gloomy",
+      "hold": 1.5
+    },
+    {
+      "do": "cam",
+      "shot": "mochi"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "Only if you want to.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "prickle"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "Or you could hum with us.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "yodel"
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "I would like to try one line.",
+      "emote": "whisper"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "The winter night is wide, but breakfast makes it home.",
+      "emote": "neutral"
+    },
+    {
+      "do": "fx",
+      "hold": 2
+    },
+    {
+      "do": "hold",
+      "hold": 2
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "He rhymed, so somebody get this yeti a regular chair.",
+      "emote": "excited"
+    },
+    {
+      "do": "act",
+      "who": "crumb",
+      "anim": "hop",
+      "hold": 0.8
+    },
+    {
+      "do": "set",
+      "name": "bakery"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "Christmas morning inventory shows ninety nine buns served.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "One bun remains under investigation.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "That bun is in your pocket.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "crumb"
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "It is a secure evidence pocket.",
+      "emote": "neutral"
+    },
+    {
+      "do": "face",
+      "who": "crumb",
+      "emote": "smug",
+      "hold": 1.5
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "Thank you for saving me a chair.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "Thank you for passing cocoa to everybody twice.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "The second time, somebody said good morning before I spoke.",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "yodel"
+    },
+    {
+      "do": "face",
+      "who": "yodel",
+      "emote": "giddy",
+      "hold": 1.5
+    },
+    {
+      "do": "cam",
+      "shot": "mochi"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "That is a very advanced small job.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "I think I can do Christmas again next year.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "I have availability, depending on mailbox activity.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "You could come before Christmas.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "Is coming before Christmas allowed?",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "We have Tuesdays.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "What happens on Tuesdays?",
+      "emote": "excited"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "We have buns, dishes, and Crumb making up mysteries.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "The flour bin has been avoiding me.",
+      "emote": "whisper"
+    },
+    {
+      "do": "act",
+      "who": "crumb",
+      "anim": "wiggle",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "I could help with the dishes.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "You could also just sit.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "Sitting without a holiday feels very daring.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "Start with one Tuesday, then work up to a weekend.",
+      "emote": "smug"
+    },
+    {
+      "do": "hold",
+      "hold": 2
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "Your new ticket says destination, home.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "Does home have to be a place?",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "Usually it is whoever saves you a chair.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "prickle",
+      "text": "Then home is about to get flour on its scarf.",
+      "emote": "excited"
+    },
+    {
+      "do": "fx",
+      "hold": 2
+    },
+    {
+      "do": "say",
+      "who": "yodel",
+      "text": "Good, because I would like to be easy to find.",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "yodel",
+      "anim": "wave",
+      "hold": 0.8
+    },
+    {
+      "do": "hold",
+      "hold": 2
+    },
+    {
+      "do": "title",
+      "text": "THE CHRISTMAS TRAIN TO NOWHERE",
+      "sub": "NEXT STOP, BREAKFAST.",
+      "hold": 3
+    }
+  ]
+}

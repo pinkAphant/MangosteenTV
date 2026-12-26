@@ -1,0 +1,2547 @@
+{
+  "format": "mangosteen-movie/1",
+  "title": "THE KITE THAT ATE TUESDAY",
+  "rating": "G",
+  "seed": 4827,
+  "sets": [
+    "square",
+    "rooftop",
+    "library",
+    "meadow",
+    "sky",
+    "canyon",
+    "bridge",
+    "cave",
+    "forest",
+    "ridge"
+  ],
+  "cast": {
+    "waddle": {
+      "name": "WADDLE",
+      "look": "duck",
+      "color": "#f5d24a",
+      "voice": {
+        "voice": "af_heart",
+        "style": {
+          "happy": 0.7,
+          "loud": 0.3
+        },
+        "pitch": 3,
+        "speed": 1.03,
+        "range": 1.5
+      }
+    },
+    "shelly": {
+      "name": "SHELLY",
+      "look": "turtle",
+      "color": "#5aaa4a",
+      "voice": {
+        "voice": "am_adam",
+        "style": {
+          "tired": 0.4,
+          "tender": 0.3
+        },
+        "pitch": -3,
+        "speed": 0.98,
+        "range": 0.7
+      }
+    },
+    "nutmeg": {
+      "name": "NUTMEG",
+      "look": "squirrel",
+      "color": "#c4783a",
+      "scale": 0.84,
+      "voice": {
+        "voice": "af_bella",
+        "style": {
+          "excited": 0.8,
+          "happy": 0.3
+        },
+        "pitch": 5,
+        "speed": 1.04,
+        "range": 1.6
+      }
+    },
+    "bandit": {
+      "name": "BANDIT",
+      "look": "raccoon",
+      "color": "#8b8f99",
+      "wear": [
+        "shades"
+      ],
+      "voice": {
+        "voice": "am_fenrir",
+        "style": {
+          "tired": 0.35,
+          "soft": 0.3
+        },
+        "pitch": -2,
+        "speed": 0.99,
+        "range": 1.1
+      }
+    },
+    "hoot": {
+      "name": "HOOT",
+      "look": "owl",
+      "color": "#8a5a32",
+      "voice": {
+        "voice": "am_michael",
+        "style": {
+          "tired": 0.4,
+          "tender": 0.4
+        },
+        "pitch": -4,
+        "speed": 0.98,
+        "range": 0.8
+      }
+    },
+    "mochi": {
+      "name": "MOCHI",
+      "look": "capybara",
+      "color": "#9e7248",
+      "scale": 1.06,
+      "voice": {
+        "voice": "bm_lewis",
+        "style": {
+          "tired": 0.5,
+          "tender": 0.5
+        },
+        "pitch": -3,
+        "speed": 0.96,
+        "range": 0.65
+      }
+    },
+    "cluck": {
+      "name": "CLUCK",
+      "look": "chicken",
+      "color": "#f6f1e8",
+      "wear": [
+        "bow"
+      ],
+      "voice": {
+        "voice": "af_nicole",
+        "style": {
+          "loud": 0.4,
+          "excited": 0.4
+        },
+        "pitch": 2,
+        "speed": 1.03,
+        "range": 1.4
+      }
+    }
+  },
+  "cues": [
+    {
+      "do": "title",
+      "text": "THE KITE THAT ATE TUESDAY",
+      "sub": "SOME DAYS NEED A LITTLE HELP",
+      "hold": 3
+    },
+    {
+      "do": "set",
+      "name": "square"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "cluck",
+      "text": "Bunting up, soup down, and nobody step on my clipboard!",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "nutmeg",
+      "text": "Your clipboard is wearing a very fashionable gravy boat.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "cluck",
+      "text": "That was my spare clipboard, Nutmeg!",
+      "emote": "furious"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Perhaps we could cancel tomorrow and keep the gravy.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "The kite festival cannot be cancelled for gravy, Waddle.",
+      "emote": "neutral"
+    },
+    {
+      "do": "act",
+      "who": "nutmeg",
+      "anim": "hop",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "nutmeg",
+      "text": "It could if the gravy achieved a leadership position!",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Tomorrow I fly Grandpa Puddle's kite in front of everyone.",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "You have practiced the loop in our yard all month.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "My yard has never once booed or dropped a sandwich.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "cluck",
+      "text": "The crowd will be kind, and lunch stays firmly wrapped.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "nutmeg",
+      "text": "I wrapped mine in string, then lost the important end.",
+      "emote": "giddy"
+    },
+    {
+      "do": "hold",
+      "hold": 2
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Grandpa made every loop look easier than lying down.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "He also napped through his own award ceremony.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "He said napping kept his head full of soft landings.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "cluck",
+      "text": "Tomorrow your soft landings open my favorite festival!",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "nutmeg",
+      "text": "Today is Monday, so tonight is turnip soup night.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "That gives Tuesday plenty of time to become a disaster.",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "Tuesday is just Monday with better shoes, my friend.",
+      "emote": "neutral"
+    },
+    {
+      "do": "act",
+      "who": "cluck",
+      "anim": "wave",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "cluck",
+      "text": "Places, everyone! The rehearsal breeze arrives at noon!",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "I wish Tuesday would simply pack a bag and leave.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "Wishes sound safer when nobody magical is listening.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "nutmeg",
+      "text": "Relax, only pigeons listen on this square, and they gossip.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "cluck",
+      "text": "Waddle, fetch your kite from Bandit's rooftop workshop.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "I shall fetch it without making any further wishes.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "Excellent. I shall fetch the soup spoons just in case.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "cluck",
+      "text": "Nobody puts soup in my festival schedule again!",
+      "emote": "furious"
+    },
+    {
+      "do": "set",
+      "name": "rooftop"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "Your grandfather's kite is patched, polished, and slightly haunted.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Could you un-haunt it before the festival tomorrow?",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "He means the humming, the glowing, or the tiny footsteps.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "Those are premium features, but the humming is free.",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "bandit",
+      "anim": "shrug",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Why does its tail look like an old calendar page?",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "I found a sturdy Tuesday in the lost and found box.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "You used a whole day as a kite tail?",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "Only the boring bits around breakfast and errands.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "I wish Tuesday would disappear before I embarrass everyone.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "fx",
+      "hold": 2
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "Please avoid wishing near experimental household materials!",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "Waddle, the kite has opened its patchwork mouth!",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Kites do not get mouths just because I am worried!",
+      "emote": "furious"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "This one may have misunderstood my instructions completely.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "act",
+      "who": "waddle",
+      "anim": "hop",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "It just swallowed the Tuesday hanging off its tail!",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "Now it is chewing the appointments out of your pocket!",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "Spit out the dentist, keep the picnic, you silly sail!",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "This is precisely why I prefer predictable sandwiches.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "Hold its string while Bandit closes the calendar clasp.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "The clasp is inside the kite, which feels like progress.",
+      "emote": "panicked"
+    },
+    {
+      "do": "fx",
+      "hold": 2
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "It is flying away with Tuesday and my good hat!",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "Your good hat is making a break for the weather vane.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "Good news, the kite flies beautifully under guilty pressure.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Your good news needs a much smaller trumpet, Bandit!",
+      "emote": "furious"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "We must tell Hoot before tomorrow becomes strangely absent.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "I shall bring tools and pretend this was a demonstration.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Demonstrate how we get Tuesday back before sunset tomorrow!",
+      "emote": "panicked"
+    },
+    {
+      "do": "set",
+      "name": "square"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "cluck",
+      "text": "Monday again! Who polished the sun and repeated my soup?",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "hoot",
+      "text": "Nobody polished anything. The calendar has lost Tuesday.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "I can explain, though the explanation has very poor manners.",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "His grandfather's kite swallowed Tuesday and flew east.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "cluck",
+      "text": "I specifically banned kites from eating civic infrastructure!",
+      "emote": "furious"
+    },
+    {
+      "do": "say",
+      "who": "hoot",
+      "text": "Without Tuesday, today will repeat until the calendar tires.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "So I wished away the festival and trapped us in soup.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "cluck",
+      "text": "The soup is now repeating the part with the bay leaf.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "hold",
+      "hold": 2
+    },
+    {
+      "do": "say",
+      "who": "hoot",
+      "text": "The kite must return Tuesday before tomorrow's sunset.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "What happens if we miss the sunset deadline?",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "hoot",
+      "text": "Tuesday slips away permanently, and Wednesday gets nervous.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "I cannot let Wednesday down. We have plans together.",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "cluck",
+      "text": "You have a dental appointment and a coupon for peas.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Wednesday believed in me, Cluck.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "hoot",
+      "text": "Then bring back its neighbor and restore the week.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "Where would a runaway kite take a stolen day?",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "hoot",
+      "text": "Beyond the eastern ridge, where loose wishes gather.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "cluck",
+      "text": "Take the festival balloon and my least gravy-stained map!",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "I should go alone, since I made the wish.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "You also made a sandwich alone and glued it to a chair.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "That chair knew what it did.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "hoot",
+      "text": "Take Shelly, Bandit, and Mochi. They pack sensibly.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "cluck",
+      "text": "Bandit packs locks without doors and calls them surprises.",
+      "emote": "furious"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Then this team has exactly the right level of surprise.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "We shall fetch Tuesday and be home for a new soup.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "cluck",
+      "text": "Any soup except turnip! My ladle is developing memories!",
+      "emote": "shout"
+    },
+    {
+      "do": "set",
+      "name": "library"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "hoot",
+      "text": "The Wishwind Road crosses meadow, canyon, bridge, and forest.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "nutmeg",
+      "text": "I labeled the forest with an acorn so we feel welcome.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Why does the map show a cave full of tiny grumbles?",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "Those are rocks. Hoot draws all rocks slightly disappointed.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "hoot",
+      "text": "They know what they did, Waddle.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "nutmeg",
+      "text": "I packed twine, crackers, and a backup pair of eyebrows.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "My own eyebrows are already working too hard.",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "Then save the backups for the return journey.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "hoot",
+      "text": "A calendar kite follows wishes, especially worried wishes.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "So it will come straight to me and my worried face.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "nutmeg",
+      "text": "Good. Your worried face has excellent outdoor visibility.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "We can use that, but you must not chase it alone.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "hoot",
+      "text": "And never promise the kite a perfect day.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Why not? Perfect days sound quite tidy.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "hoot",
+      "text": "Perfection is a heavy wish. Even the wind drops it.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "nutmeg",
+      "text": "I once carried a perfect acorn and sat on it immediately.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "Was the acorn improved by the sitting?",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "nutmeg",
+      "text": "It became a very modern pancake.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Grandpa's kite never needed to be perfect before.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "hoot",
+      "text": "Your grandfather flew it badly for years, quite gloriously.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "He told me every wobble was part of the design.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "That sounds less like design and more like Grandpa.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "nutmeg",
+      "text": "I shall help Cluck keep Monday from wearing a groove.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "hoot",
+      "text": "Mochi waits with the balloon. Bring back our Tuesday.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "And if we meet Wednesday, say the peas are still coming.",
+      "emote": "giddy"
+    },
+    {
+      "do": "set",
+      "name": "meadow"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "Welcome aboard the Turnip, my least judgmental balloon.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "Does it have brakes, armor, or a useful legal department?",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "It has a basket, a blanket, and confidence.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "The blanket has already earned my trust.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "The basket is making a noise like an elderly staircase.",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "That is Bandit sitting on the lunch hamper.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "The lunch has agreed not to press charges.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "act",
+      "who": "mochi",
+      "anim": "wave",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "Climb in, everyone. East is where the laundry looks nervous.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "I see the kite! It is tying Tuesday around a cloud.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "That cloud appears to be enjoying the attention.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "At last, a crime with decorative presentation.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "No crime talk in my balloon unless it helps with steering.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "I wish I had never wished that wish.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "Wishing backward only gives the wind more paperwork.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "I built the clasp. I can catch the kite and open it.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "Can you do that without opening Tuesday at the edges?",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "My success rate improves when nobody asks follow-ups.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Bandit!",
+      "emote": "furious"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "Yes, gently, with only modest amounts of raccoon.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "Modest raccoon is my favorite travel size.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "Hold the basket. The meadow breeze is about to hop.",
+      "emote": "neutral"
+    },
+    {
+      "do": "act",
+      "who": "waddle",
+      "anim": "bonk",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Why did the basket just honk at me?",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "It does that when it is happy or full of beetles.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "Let us choose happiness and avoid checking the blanket.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "East, Mochi! Tuesday is flapping its appointments at us!",
+      "emote": "shout"
+    },
+    {
+      "do": "set",
+      "name": "sky"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "We have clear sky, full sandwiches, and one suspicious cloud.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "That cloud is shaped like Grandpa shaking his head.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "Now it is shaped like Grandpa losing his hat.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "I could shape mine into an apology, but it might rain.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "You really did not know the kite could eat a weekday?",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "I knew it glowed near wishes, which seemed festive.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "Festive is how trouble dresses for a party.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "We can discuss repairs after the week has been rescued.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "What if I cannot fly it at the festival?",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "Then the crowd sees an honest wobble and eats more pie.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "Pie has solved worse problems than public wobbling.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Grandpa's loops were smooth as butter on a window.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "Waddle, Hoot told us he wobbled for years.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Yes, but he wobbled with a magnificent mustache.",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "I can lend you a mustache, though it is technically rope.",
+      "emote": "neutral"
+    },
+    {
+      "do": "hold",
+      "hold": 2
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "Crosswind! Everybody lean toward the responsible sandwich!",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "The sandwiches have escaped their responsible positions!",
+      "emote": "panicked"
+    },
+    {
+      "do": "act",
+      "who": "mochi",
+      "anim": "spin",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "Hold the ropes! We are sliding down a cloud!",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "This is almost fun if I keep screaming very quietly.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "The kite is below us, and Tuesday looks crumpled!",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "Aim for the canyon shelf. It has fewer pointy clouds.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "The basket has found a pointy cloud anyway.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "fx",
+      "hold": 2
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "We are descending through somebody's washing!",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "Good news, I caught a sock and it matches my conscience!",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "Brace for landing, and please return any laundry.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "set",
+      "name": "canyon"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "The balloon needs a patch, a rest, and a small compliment.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "You descended with tremendous softness, dear Turnip.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "Apart from the bit where we became canyon furniture.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "The kite escaped again because I leaned the wrong way.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "You leaned away from falling, which I strongly support.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "Blame can wait. The canyon echo is repeating it anyway.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "I should have thrown the calendar page back.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Why did you keep it in the first place?",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "It was Grandpa Puddle's lost page from the workshop.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Grandpa wrote on the back of every spare day.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "This one said save room for the surprising bits.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "That sounds exactly like his scheduling system.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "He once scheduled a nap inside another nap.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "I wanted Tuesday to be perfect because he would watch.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "He watched you crash into a hedge and cheered.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "The hedge had just been trimmed, so it looked intentional.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "I turned his note into a trap for your wish.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "Then we untrap it together, with better knots this time.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "I know a knot Grandpa taught me before loops.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "The one that looks like a confused pretzel?",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "It holds best when you stop arguing with the pretzel.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "Teach me. My knots usually resign under pressure.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "While you knot, I shall flirt this balloon back into shape.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "The canyon wall is moving!",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "That is no wall! It is Nutmeg in a very large backpack!",
+      "emote": "shout"
+    },
+    {
+      "do": "set",
+      "name": "bridge"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "nutmeg",
+      "text": "Special delivery! One patch kit and six emergency crackers!",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "How did you cross the canyon before our balloon?",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "nutmeg",
+      "text": "Squirrel shortcuts, plus Hoot's map is mostly suggestions.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "Why is your backpack taller than you are?",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "nutmeg",
+      "text": "Cluck packed soup. I have chosen not to discuss it.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "I accept the soup and the emotional burden.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "The rope bridge is swinging before we even touch it.",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "It is not swinging. It is waving us away politely.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "nutmeg",
+      "text": "Bridges do that when they have read your diary.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "I shall cross first and test its professional standards.",
+      "emote": "neutral"
+    },
+    {
+      "do": "act",
+      "who": "bandit",
+      "anim": "bonk",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "The bridge has failed my interview!",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Try stepping on the wooden parts instead of the air.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "We must cross before the kite reaches the Wishwind cave.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "nutmeg",
+      "text": "I can scamper across and secure the far rope.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "I can hold this rope, if my wings stop sweating.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "Your wings are allowed to sweat. They are working hard.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "I shall tie Bandit's Pretzel at this end.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "nutmeg",
+      "text": "You named a knot after yourself already?",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "Branding calms me during structural uncertainty.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "nutmeg",
+      "anim": "hop",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "nutmeg",
+      "text": "Far rope secured! Also, the soup has crossed without us!",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Never leave soup unsupervised on a suspension bridge!",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "One at a time, slowly, with no heroic soup rescue.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "The bridge has eaten one cracker and wants another.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Give it the stale one. We need the brave crackers.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "nutmeg",
+      "text": "Across! That was easier than apologizing to a turnip.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "I am across too, though my shell crossed yesterday.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "We did it! Nobody look down, especially the bridge!",
+      "emote": "shout"
+    },
+    {
+      "do": "set",
+      "name": "cave"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "Balloon patched, compliments accepted, ready for mild peril.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "The cave is humming the same tune as the kite.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "Listen. The walls are repeating Waddle's wish.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "I wish Tuesday would disappear. It sounds sillier now.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "Worries always sound bigger when they get an echo.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "My echo just asked for a smaller raccoon.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "Your echo has excellent comic timing.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Grandpa used to bring me here when storms scared me.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "Did he teach you to shout at the weather?",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "He taught me to name the thunder after breakfast foods.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "That explains why you yelled pancake at my doorbell.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "What else did he teach you?",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "A loop is just a fall that remembers to come home.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "That is a fine thing to keep in a pocket.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "I only kept his note. You kept the good part.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "I kept the part where everyone watches me fall.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "We watch because we want to see you come home.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "Also because falling into pie is financially efficient.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "If you crash into mine, I charge only crumbs.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "You three are terrible at letting me stay gloomy.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "We brought snacks. Gloom never had a fair chance.",
+      "emote": "giddy"
+    },
+    {
+      "do": "fx",
+      "hold": 2
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "Tuesday is glowing deeper inside the cave.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "The kite has tied itself around a stalactite!",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "It is not attacking. It is shivering.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "Perhaps it is frightened of the wish it swallowed.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Then let us stop chasing and start listening.",
+      "emote": "giddy"
+    },
+    {
+      "do": "set",
+      "name": "forest"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "nutmeg",
+      "text": "The kite slipped past us, but Tuesday dropped a receipt.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "One appointment with peas, slightly chewed.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "That is Wednesday's receipt. Tuesday is still trapped.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "The kite left a trail of worried wishes on the branches.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "nutmeg",
+      "text": "This one says did I leave the acorn in the acorn?",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "Finally, a worry with practical applications.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "It will keep running while we keep grabbing at it.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "So we offer it somewhere safe to land.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "nutmeg",
+      "text": "I can make a landing strip from crackers and bureaucracy.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "I have the calendar clasp, but it needs a calm wish.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Calm wishes and I have never been properly introduced.",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "Try wishing for a day with room for mistakes.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "I wish Tuesday could be surprising and still be enough.",
+      "emote": "neutral"
+    },
+    {
+      "do": "fx",
+      "hold": 2
+    },
+    {
+      "do": "say",
+      "who": "nutmeg",
+      "text": "The trees stopped wobbling. That is probably good.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "Either good, or the trees are holding their breath.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "The kite is circling above the clearing.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Here, kite. I have a day with loose corners.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "nutmeg",
+      "text": "And I have soup with extremely tight corners.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "Nutmeg, do not threaten the magical aircraft!",
+      "emote": "furious"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "You can keep Grandpa's note. I only need Tuesday back.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "Offer it your hand, not your string.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "nutmeg",
+      "text": "It is backing away. Perhaps it needs a smaller audience.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "We shall hide behind this suspiciously narrow bush.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Come on, old friend. Let us make one wobbly loop.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "nutmeg",
+      "text": "It landed! It also sat on the bureaucracy!",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "The clasp is opening! Everyone hold onto Tuesday!",
+      "emote": "shout"
+    },
+    {
+      "do": "set",
+      "name": "ridge"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "The wind snatched the kite before the clasp released!",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Tuesday is hanging over the ridge by one corner!",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "My clasp is jammed with cracker bureaucracy.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "Nutmeg stayed to free it. We must keep the kite in sight.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "The balloon cannot rise against this crosswind.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Then it ends here. I wished, I chased, I lost Tuesday.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "Your grandfather's kite is waiting on that rock.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "It did not fly away. It wants you to take the string.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "If I fly it now, the whole ridge will see me fall.",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "The ridge is famously discreet.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "I shall distract any judgmental pebbles.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "You do not need a perfect loop. You need a homeward one.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "A loop is just a fall that remembers to come home.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "There it is. Keep that thought above your knees.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Bandit, open the clasp when I bring the kite low.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "I shall open it so gently it apologizes to itself.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "Mochi, hold my shell. I am anchoring the string.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "Your shell and I have an excellent anchoring relationship.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "act",
+      "who": "waddle",
+      "anim": "hop",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Up we go! No wishing, no perfect, just wind!",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "He is looping sideways!",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "Sideways is a direction! Let him have it!",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "The kite is laughing. I had forgotten that sound.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "So had I! It sounds like Grandpa dropping a pie!",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "Lower, Waddle! Tuesday is beside the clasp!",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "Easy now. Bring the whole wobble home.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "I have the string, and Tuesday has my other shoe!",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "Shoes return later! Weekdays take priority!",
+      "emote": "giddy"
+    },
+    {
+      "do": "set",
+      "name": "sky"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "The clasp is open, but Tuesday is stuck inside!",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "Waddle, guide us over the balloon basket.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "I can catch a weekday. I have caught larger lunches.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Kite, let go! You do not have to keep every day!",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "It thinks losing Tuesday means losing Grandpa's note.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "Tell it what you told us in the cave.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "I was afraid a bad loop would erase the good ones.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "A day cannot erase the person who helped you love it.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Grandpa is in every wobble, not just this kite!",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "And his note says save room for surprising bits!",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "This is certainly a surprising bit!",
+      "emote": "giddy"
+    },
+    {
+      "do": "fx",
+      "hold": 2
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "Tuesday is free! Catch the corners, not the appointments!",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "I caught breakfast and what appears to be a haircut!",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "Smooth it out! Days work better without folds!",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "So do trousers, but I refuse to discuss yours.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Tuesday is glowing! It remembers where it belongs!",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "The wind is turning west. Even the sky wants supper.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "The kite is dropping. Its patchwork is all worn out.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Not yet. Take my string, old friend.",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "You cannot carry both Tuesday and the kite alone.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "I am not alone. That is the entire point of the loop!",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "Basket ready! Deliver one kite and one slightly used duck!",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "Tuesday is heading home ahead of us!",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "Look, the clouds are changing from turnip to confetti!",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "I am ready for tomorrow, after a small yesterday nap.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "Nap later. You have a festival to wobble at.",
+      "emote": "smug"
+    },
+    {
+      "do": "set",
+      "name": "square"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "cluck",
+      "text": "Tuesday! Beautiful Tuesday! Get away from Monday's soup!",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "hoot",
+      "text": "The calendar is restored, and Wednesday has stopped pacing.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "nutmeg",
+      "text": "I smoothed Tuesday, but breakfast remains slightly heroic.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Sorry I am late. I flew home inside a laundry basket.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "say",
+      "who": "cluck",
+      "text": "You are exactly on time for the grand opening loop.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "hoot",
+      "text": "The crowd has waited through six Mondays for this.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Six? My knees have only practiced for one.",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "nutmeg",
+      "text": "Good news, the soup has learned to applaud.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "cluck",
+      "text": "Stop interviewing the soup and take your kite!",
+      "emote": "furious"
+    },
+    {
+      "do": "say",
+      "who": "hoot",
+      "text": "Remember, perfection is heavy. Leave it on the ground.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "I shall. It can watch beside Cluck's clipboard.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "cluck",
+      "text": "My clipboard has seen enough gravy-based ambition.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "nutmeg",
+      "text": "Launch the duck! Politely, and away from the dessert!",
+      "emote": "shout"
+    },
+    {
+      "do": "act",
+      "who": "waddle",
+      "anim": "spin",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Here comes a loop with room for surprising bits!",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "hoot",
+      "text": "Magnificent! Entirely sideways and completely his!",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "cluck",
+      "text": "He is heading toward the pie table!",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "nutmeg",
+      "text": "The pies have volunteered for a softer landing!",
+      "emote": "giddy"
+    },
+    {
+      "do": "fx",
+      "hold": 2
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "I am all right, but the berry pie has joined the festival.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "hoot",
+      "text": "A homeward loop, just as your grandfather described.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "cluck",
+      "text": "Best opening ever! The pie caught most of the feathers!",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "nutmeg",
+      "text": "Can we do it again tomorrow, or is Wednesday busy?",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Wednesday has peas, but Thursday looks wonderfully empty.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "cluck",
+      "text": "Thursday is now pie recovery day, by official decree.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "hoot",
+      "text": "Put it on the calendar where no raccoon can find it.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Grandpa would have laughed until his hat fell off.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "cluck",
+      "text": "Then let him laugh. You brought us back a whole Tuesday.",
+      "emote": "giddy"
+    },
+    {
+      "do": "set",
+      "name": "rooftop"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "Your pie landing is already improving in the retelling.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "By Friday, you will have landed on a moving parade.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "By Saturday, the parade will be carrying the balloon.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Grandpa always said a story needs one extra wobble.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "I repaired the kite without any calendar materials.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "What did you use for the tail this time?",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "Cluck's old soup schedule. It volunteered.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "The soup schedule has suffered enough.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Keep Grandpa's note inside. It belongs with the kite.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "Are you sure? It is the only copy we found.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "I know the words now, so I can carry the light part.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "Save room for the surprising bits.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "I saved room for pie, but the pie found me first.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "That pie had excellent aim and a generous crust.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "Tomorrow I could build a kite that only eats errands.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "No.",
+      "emote": "furious"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "A firm no, with a blanket around it.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Perhaps a kite that carries worried wishes for a while.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "Then brings them back smaller?",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "That sounds useful, provided it avoids weekdays.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "And soup. My balloon needs a quiet winter.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Thank you for coming after my terrible wish.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "Thank you for coming after my terrible clasp.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "shelly",
+      "text": "Thank you both for giving me so many chances to sigh.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "Group hug, gently. Someone here is still full of pie.",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "waddle",
+      "anim": "wave",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Same time next Tuesday? I hear it is a pretty good day.",
+      "emote": "giddy"
+    },
+    {
+      "do": "hold",
+      "hold": 2
+    },
+    {
+      "do": "title",
+      "text": "THE KITE THAT ATE TUESDAY",
+      "sub": "THE END",
+      "hold": 3
+    }
+  ]
+}

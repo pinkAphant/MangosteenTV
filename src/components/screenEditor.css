@@ -1,0 +1,99 @@
+#root {
+  display: flex;
+  flex-direction: column;
+}
+
+.screen-tools, .screen-frame {
+  font: 500 13px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+.screen-tools {
+  flex: none;
+  position: relative;
+  z-index: 5;
+  padding: 14px 16px max(12px, env(safe-area-inset-bottom));
+  color: #16253b;
+  background: #f8fafc;
+  border-top: 1px solid #cbd5e1;
+  box-shadow: 0 -3px 18px #16253b0d;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+.screen-actions, .screen-buttons, .screen-precision {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+  align-items: center;
+}
+
+.screen-actions { gap: 10px 24px; }
+.screen-title { text-align: left; }
+.screen-title strong { display: block; font-size: 15px; }
+.screen-title span { color: #526076; font-size: 12px; }
+.screen-tools > p, .screen-precision { color: #526076; margin-top: 9px; }
+.screen-precision output { min-width: 64px; }
+
+.screen-tools button {
+  min-height: 36px;
+  min-width: 36px;
+  padding: 0 12px;
+  background: white;
+  color: inherit;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 1px 2px #16253b0a;
+}
+
+.screen-tools button:hover, .screen-tools button[aria-expanded="true"] {
+  background: #e0f2fe;
+  border-color: #7dd3fc;
+}
+.screen-tools button:disabled { background: #f1f5f9; border-color: #e2e8f0; color: #718096; cursor: default; }
+.screen-tools .finish { color: white; background: #0369a1; border-color: #0369a1; padding: 0 18px; }
+.screen-tools .finish:hover { background: #075985; }
+.screen-tools button:focus-visible, .screen-frame button:focus-visible {
+  outline: 3px solid #0284c7;
+  outline-offset: 2px;
+}
+
+.screen-frame {
+  position: relative;
+  outline: 2px solid #38bdf8;
+  cursor: move;
+  touch-action: none;
+}
+.screen-frame button {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  width: 34px;
+  height: 34px;
+  background: transparent;
+  border: 0;
+  display: grid;
+  place-items: center;
+  touch-action: none;
+}
+.screen-frame button::before {
+  content: "";
+  width: 11px;
+  height: 11px;
+  border: 2px solid #0369a1;
+  border-radius: 4px;
+  box-shadow: 0 1px 4px #0f172a55;
+  background: white;
+}
+.screen-frame button:hover::before, .screen-frame button:active::before { background: #7dd3fc; }
+@media (max-width: 660px) {
+  .screen-tools { padding: 10px; }
+  .screen-title { width: 100%; text-align: center; }
+  .screen-title strong { display: inline; margin-right: 8px; }
+  .screen-tools button { padding: 0 9px; }
+  .screen-buttons { gap: 5px; }
+}

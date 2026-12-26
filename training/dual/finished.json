@@ -1,0 +1,56 @@
+[
+  {
+    "id": "tea",
+    "arm": "finished",
+    "task": "cad",
+    "brief": "A 160 mm tall teal tea tin with a brass cylindrical lid, round red finial and cream front label. Parts: body lid finial label",
+    "title": "Production · tea",
+    "edit": "Include the lid and finial in the total height.",
+    "source": "cylinder body #1d6d6d 0 62 0 120 124\ncylinder lid #c9a227 0 134 0 128 20\nsphere finial #b33831 0 150 0 20\nbox label #f2e5c9 0 62 60 64 58 10"
+  },
+  {
+    "id": "desk",
+    "arm": "finished",
+    "task": "cad",
+    "brief": "An oak writing desk 1200 mm wide with four square legs, a blue drawer and one brass knob. Parts: top leg_fl leg_fr leg_bl leg_br drawer knob",
+    "title": "Production · desk",
+    "edit": "Keep the original desk unchanged.",
+    "source": "box top #8c5427 0 740 0 1200 40 600\nbox leg_fl #5e3719 -540 360 240 80 720 80\nbox leg_fr #5e3719 540 360 240 80 720 80\nbox leg_bl #5e3719 -540 360 -240 80 720 80\nbox leg_br #5e3719 540 360 -240 80 720 80\nbox drawer #2c5d8f 0 620 300 1000 120 40\nsphere knob #d9a441 0 620 324 40"
+  },
+  {
+    "id": "beacon",
+    "arm": "finished",
+    "task": "cad",
+    "brief": "A red harbor beacon 600 mm tall. Stacked cylindrical concrete footing, red tower, white band, yellow light and black cap. Parts: foot tower band light cap",
+    "title": "Production · beacon",
+    "edit": "Extend the lamp to meet the white band.",
+    "source": "cylinder foot #949494 0 60 0 400 120\ncylinder tower #d0342c 0 240 0 240 360\ncylinder band #ffffff 0 420 0 260 60\ncylinder light #ffd23f 0 495 0 160 90\ncylinder cap #26221f 0 570 0 200 60"
+  },
+  {
+    "id": "espresso",
+    "arm": "finished",
+    "task": "cad",
+    "brief": "A red espresso machine 340 mm tall with black plinth, steel spout, drip tray, white cylindrical cup and two gold buttons. Parts: base body spout tray cup button_left button_right",
+    "title": "Production · espresso",
+    "edit": "Set the cup height, move it onto the tray, align the spout and clear space for the controls.",
+    "source": "box base #1e1e1e 0 20 0 300 40 320\nbox body #b7232c 0 190 -65 280 300 190\nbox spout #b9b9b9 0 220 70 40 40 120\nbox tray #333333 0 50 91 240 20 130\ncylinder cup #ffffff 0 112 101 92 104\nsphere button_left #e3b341 -85 278 31 30\nsphere button_right #e3b341 85 278 31 30"
+  },
+  {
+    "id": "bench",
+    "arm": "finished",
+    "task": "cad",
+    "brief": "A park bench 1400 mm wide with three green wood seat slats, two stone supports and a back on two posts. Parts: slat_front slat_middle slat_rear support_left support_right back post_left post_right",
+    "title": "Production · bench",
+    "edit": "Set each slat on both supports and extend the posts into the back.",
+    "source": "box slat_front #4a7c59 0 450 130 1400 40 120\nbox slat_middle #4a7c59 0 450 0 1400 40 120\nbox slat_rear #4a7c59 0 450 -130 1400 40 120\nbox support_left #7d7469 -532 215 0 105 430 370\nbox support_right #7d7469 532 215 0 105 430 370\nbox back #4a7c59 0 780 -155 1400 260 40\nbox post_left #7d7469 -532 650 -190 60 440 40\nbox post_right #7d7469 532 650 -190 60 440 40"
+  },
+  {
+    "id": "cake",
+    "arm": "finished",
+    "task": "cad",
+    "brief": "A 240 mm diameter two-tier chocolate cake with ivory frosting on each tier and a cherry on top. Parts: lower lower_icing upper upper_icing cherry",
+    "title": "Production · cake",
+    "edit": "Include frosting in the outer diameter.",
+    "source": "cylinder lower #542e21 0 60 0 232 120\ncylinder lower_icing #fff5e1 0 124 0 240 16\ncylinder upper #542e21 0 184 0 160 112\ncylinder upper_icing #fff5e1 0 244 0 168 16\nsphere cherry #d8262c 0 268 0 40"
+  }
+]

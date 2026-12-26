@@ -1,0 +1,77 @@
+{
+  "records": [
+    {
+      "asset": "hex-lodge",
+      "x": -13,
+      "z": -10,
+      "yaw": 0,
+      "value": 3.75,
+      "purpose": "Warm timber lodge anchoring the back-left ridge; guests check in and warm up by the hearth. Widened bays (3.75m) for tall entry glazing facing the festival path.",
+      "domain": "architecture",
+      "file": "market-0.glb",
+      "w": 7.562353739722793,
+      "d": 10.40301086862925,
+      "triangles": 15784,
+      "bodies": 12
+    },
+    {
+      "asset": "diner-loft",
+      "x": 12,
+      "z": -9,
+      "yaw": 90,
+      "value": 3,
+      "purpose": "Midnight diner on the back-right, rotated to face the central walkway; serves hot cocoa and chili to festivalgoers descending the mountain.",
+      "domain": "architecture",
+      "file": "market-1.glb",
+      "w": 9.046000000089407,
+      "d": 8.673076183246298,
+      "triangles": 23324,
+      "bodies": 16
+    },
+    {
+      "asset": "bay-cottage",
+      "x": -13,
+      "z": 8,
+      "yaw": 90,
+      "value": 3,
+      "purpose": "Cozy cottage mid-left, turned sideways as the festival ticket office / lost-and-found, its long bay windows glowing onto the plaza.",
+      "domain": "architecture",
+      "file": "market-2.glb",
+      "w": 3.234759569168091,
+      "d": 11.268152387235014,
+      "triangles": 10548,
+      "bodies": 7
+    },
+    {
+      "asset": "arcade-cabinet",
+      "x": 2.5,
+      "z": 12,
+      "yaw": 0,
+      "value": 1,
+      "purpose": "Lone glowing arcade cabinet near the front-right of the path — a retro 'summit high-score' station for waiting visitors.",
+      "domain": "screens",
+      "file": "market-3.glb",
+      "w": 0.696392297744751,
+      "d": 0.8256888878528935,
+      "triangles": 2444,
+      "bodies": 1
+    },
+    {
+      "asset": "led-marquee",
+      "x": -2.5,
+      "z": 14,
+      "yaw": 0,
+      "value": 1.25,
+      "purpose": "Illuminated entrance marquee just left of the central path, widened to 1.25 to spell 'MIDNIGHT SUMMIT FESTIVAL' over the entryway.",
+      "domain": "screens",
+      "file": "market-4.glb",
+      "w": 2.6128917373642326,
+      "d": 0.23899999260902405,
+      "triangles": 642,
+      "bodies": 1
+    }
+  ],
+  "issues": [
+    "path 4"
+  ]
+}

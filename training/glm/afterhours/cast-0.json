@@ -1,0 +1,110 @@
+{
+  "theme": "pirate call-in shows with a practical effect gone horribly right",
+  "cast": [
+    "frog",
+    "toad",
+    "bunny",
+    "fox",
+    "penguin",
+    "duck",
+    "owl",
+    "pig"
+  ],
+  "request": {
+    "model": "accounts/fireworks/models/glm-5p3-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Pitch eight different original MangosteenTV puppet shows on this theme: pirate call-in shows with a practical effect gone horribly right. One per species in order: frog, toad, bunny, fox, penguin, duck, owl, pig. title is the TV sign (ASCII letters and spaces only, max 16 characters). host is a short name. Write a one sentence premise with real stakes, a machine description (a surprising physical tabletop prop with silhouette, parts, colors, buildable out of boxes and cylinders), coldOpen (one brutally funny spoken line in character), reveal (a silent visual punchline that changes what we just saw). Make it deranged, oddly specific, tactile, affectionate. No existing IP, no puns as substitutes for jokes. Each field under 28 words."
+      }
+    ],
+    "temperature": 0.94,
+    "max_tokens": 6000,
+    "reasoning_effort": "low",
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "pitches",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "shows": {
+              "type": "array",
+              "minItems": 8,
+              "maxItems": 8,
+              "items": {
+                "type": "object",
+                "properties": {
+                  "title": {
+                    "type": "string"
+                  },
+                  "host": {
+                    "type": "string"
+                  },
+                  "premise": {
+                    "type": "string"
+                  },
+                  "machine": {
+                    "type": "string"
+                  },
+                  "coldOpen": {
+                    "type": "string"
+                  },
+                  "reveal": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "title",
+                  "host",
+                  "premise",
+                  "machine",
+                  "coldOpen",
+                  "reveal"
+                ],
+                "additionalProperties": false
+              }
+            }
+          },
+          "required": [
+            "shows"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  },
+  "response": {
+    "id": "chatcmpl-02ac73ec",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "content": "\n{\n\"shows\": [\n{\n\"host\": \"Wex\",\n\"premise\": \"A frog pirate takes calls from sunken shipwrecks on the ocean floor, deciding which treasure rescue to approve before their oxygen moss runs out tonight.\",\n\"machine\": \"A lagoon-green cabinet shaped like a diving bell silhouette; brass crank, aquarium bubblers, cork levers, a rotating conch-shell receiver, fishing-rod antenna, and a glass tank of lightning bugs on top.\",\n\"coldOpen\": \"You've reached the Bottom Line, callers! Squeeze the bladderfish twice for yes, once if you're dissolving!\",\n\"reveal\": \"The crank pulls back: Wex's whole 'radio studio' is rowing furiously inside a giant mussel shell, oars through the portholes.\"\n,\n\"title\": \"BOTTOM LINE BAYOU\"\n},\n{\n\"host\": \"Mudge\",\n\"premise\": \"A toad pirate arbitrates live disputes between hermit crabs fighting over stolen shells, ruling by jury of warts, with exile to dry land as the penalty.\",\n\"machine\": \"A lumpy mud-brick desk with a bathtub silhouette; squeeze-bulb wart lights, a bucket-and-rope gavel, a drip-feed hourglass of swamp water, and brass foot-pump bellows puffing dust clouds.\",\n\"coldOpen\": \"Court is WET! Caller, state your grievance and hold still, I'm leaking from excitement!\",\n\"reveal\": \"The hourglass tips: Mudge's judge robe was a moulted skin the entire time, and the real Mudge is sitting inside it, smaller, applauding.\"\n,\n\"title\": \"WARTS AND ALL\"\n},\n{\n\"host\": \"Cinna\",\n\"premise\": \"A bunny pirate runs an all-night buried-carrot tip line for warrens in famine, but every true tip she confirms costs her one of her nine remaining whiskers.\",\n\"machine\": \"A burrow-shaped console with a molehill silhouette; a hop-pedal air pump, carrot-top dials, yarn whisker spool, dirt sifter hopper, and a row of tea-tin candle lanterns glowing rose pink.\",\n\"coldOpen\": \"Tip line's OPEN, diggers! Speak fast and speak true, my face is the currency and the market's diving!\",\n\"reveal\": \"A whisker plucks free: it floats up and clicks into the console as a new antenna, and the dials glow brighter.\"\n,\n\"title\": \"WHISKER TIP WAGON\"\n},\n{\n\"host\": \"Gyle\",\n\"premise\": \"A fox pirate hosts a lost-cargo claim show, reuniting hens with stolen eggs via telephone, while secretly trying to prove foxes can be trusted with a delivery route.\",\n\"machine\": \"A chicken-wire and papier-m\u00e2ch\u00e9 henhouse desk with a weathervane silhouette; egg-carton button bank, a pulley basket that lifts caller tokens, feather duster microphone, and a hand-crank conveyor of painted stones.\",\n\"coldOpen\": \"Caller eight, describe your egg! Color, spots, and the exact temperature of your betrayal!\",\n\"reveal\": \"The conveyor reverses: every 'recovered egg' stone cracks open, and each was holding a folded apology letter from Gyle, hundreds, unsent.\"\n,\n\"title\": \"CLAIM GAME HEN\"\n},\n{\n\"host\": \"Pippin\",\n\"premise\": \"A penguin pirate hosts the southernmost emergency line, towing stranded icebergs by phone request, but the studio's meltwater is rising past his waistband on air.\",\n\"machine\": \"An iceberg-humped desk with a snowdrift silhouette; a bilge-pump handle he must pump while hosting, icicle key panels, a sled-dog team of bobbins, and a fish-ice lollipop antenna.\",\n\"coldOpen\": \"No panic, callers! This is a scheduled flood! I scheduled it! Tonight! Possibly by accident!\",\n\"reveal\": \"The pump handle breaks off: the 'leak' is a piped fountain, and the studio floor is a paddlewheel boat the whole time.\"\n,\n\"title\": \"MAYDAY PENGUIN\"\n},\n{\n\"host\": \"Brack\",\n\"premise\": \"A duck pirate takes calls to assign ocean legs of a Round-the-World Bread Crumb Relay, with every flock's winter ration staked on his routing chart.\",\n\"machine\": \"A wooden pond-table with a lily pad silhouette; a webbed-foot treadle that ripples real water, cork bobber switches, a reed-whistle intercom, and a bread-crumb dispensing brass funnel overhead.\",\n\"coldOpen\": \"Routes are locking in, callers! Feed the funnel your coordinates and PRAY nothing eats the dispatch!\",\n\"reveal\": \"A goldfish surfaces in the pond-table and spits out the day's entire routing chart, written in crumbs, more accurate than Brack's.\"\n,\n\"title\": \"RELAY DUCK DECK\"\n},\n{\n\"host\": \"Moth\",\n\"premise\": \"A owl pirate runs a midnight lighthouse-keeper advice line, and every call she answers burns one hour off the lighthouse lamp that keeps the night fleet from wrecking.\",\n\"machine\": \"A hollow-tree control panel with a beacon silhouette; a rotating stained-glass lens drum, moth-wing switch flaps, a candle staircase of birthday candles, and a bellows hooter for caller alerts.\",\n\"coldOpen\": \"You've reached the Long Night Line. State your trouble briefly; the lamp is listening and the lamp is expensive!\",\n\"reveal\": \"The lens drum stops: all the candles are unlit, and the glow was a jar of fireflies she's been slowly feeding her own supper crumbs.\"\n,\n\"title\": \"LONG NIGHT LINE\"\n},\n{\n\"host\": \"Truffle\",\n\"premise\": \"A pig pirate hosts the Snout Weather Bulletin, forecasting storms by smell for the trawler fleet, one honest whiff from losing the truffle-sniffing sponsorship that pays his feed.\",\n\"machine\": \"A trough-shaped broadcast desk with a rain barrel silhouette; a snout-hole scent pump with interchangeable smell jars, lightning-cork flicker lamps, a barometer made of stacked teacups, and a wind sock of dish towels.\",\n\"coldOpen\": \"Fleet, I smell low pressure, old kelp, and SOMEBODY hiding a sausage. Forecasts in a moment!\",\n\"reveal\": \"He drops the sponsored jar in the trough: the whole forecast desk tilts like a coin bank, and decades of crumpled honest forecasts pour out of his vest.\"\n,\n\"title\": \"SNOUT FORECAST SEVEN\"\n}\n]\n}",
+          "role": "assistant"
+        },
+        "finish_reason": "stop",
+        "logprobs": null,
+        "raw_output": null
+      }
+    ],
+    "created": 1798070579,
+    "model": "accounts/fireworks/models/glm-5p3-flash",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "object": "chat.completion",
+    "usage": {
+      "prompt_tokens": 175,
+      "completion_tokens": 1432,
+      "total_tokens": 1607,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "reasoning_tokens": 33,
+        "rejected_prediction_tokens": null
+      }
+    }
+  }
+}

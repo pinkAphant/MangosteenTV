@@ -1,0 +1,110 @@
+{
+  "theme": "disastrous competitive cooking on a tiny alien moon",
+  "cast": [
+    "sloth",
+    "axolotl",
+    "bat",
+    "crab",
+    "beaver",
+    "hippo",
+    "giraffe",
+    "flamingo"
+  ],
+  "request": {
+    "model": "accounts/fireworks/models/glm-5p3-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Pitch eight different original MangosteenTV puppet shows on this theme: disastrous competitive cooking on a tiny alien moon. One per species in order: sloth, axolotl, bat, crab, beaver, hippo, giraffe, flamingo. title is the TV sign (ASCII letters and spaces only, max 16 characters). host is a short name. Write a one sentence premise with real stakes, a machine description (a surprising physical tabletop prop with silhouette, parts, colors, buildable out of boxes and cylinders), coldOpen (one brutally funny spoken line in character), reveal (a silent visual punchline that changes what we just saw). Make it deranged, oddly specific, tactile, affectionate. No existing IP, no puns as substitutes for jokes. Each field under 28 words."
+      }
+    ],
+    "temperature": 0.94,
+    "max_tokens": 6000,
+    "reasoning_effort": "low",
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "pitches",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "shows": {
+              "type": "array",
+              "minItems": 8,
+              "maxItems": 8,
+              "items": {
+                "type": "object",
+                "properties": {
+                  "title": {
+                    "type": "string"
+                  },
+                  "host": {
+                    "type": "string"
+                  },
+                  "premise": {
+                    "type": "string"
+                  },
+                  "machine": {
+                    "type": "string"
+                  },
+                  "coldOpen": {
+                    "type": "string"
+                  },
+                  "reveal": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "title",
+                  "host",
+                  "premise",
+                  "machine",
+                  "coldOpen",
+                  "reveal"
+                ],
+                "additionalProperties": false
+              }
+            }
+          },
+          "required": [
+            "shows"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  },
+  "response": {
+    "id": "chatcmpl-cc70258e",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "content": " {\n\"shows\": [\n{\n\"host\": \"Marisol\",\n\"premise\": \"Sloth chef Marisol must plate one perfect bite before her moon's slow orbit tips the entire kitchen into the Cold Sea, where her grandmother never surfaced.\",\n\"machine\": \"The Slow Cooker Cathedral: a shoebox basilica in mossy green with toilet-tube bell towers, a salt-shaker bell, and a casserole-dish dome glowing amber through tissue-paper stained glass.\",\n\"coldOpen\": \"Marisol, already crying: 'Fast food is a lie my uncle died believing. Tonight we cook at the speed of grief.'\",\n\"reveal\": \"The camera pulls back: Marisol has been standing on another, larger sloth the whole time, and that sloth is also crying.\"\n,\n\"title\": \"SLOW BURN MOON\"\n},\n{\n\"host\": \"Dr. Pinkwater\",\n\"premise\": \"Axolotl surgeon-chef Dr. Pinkwater must regrow a competitor's amputated flavor gland on live television or lose her medical license and her lagoon citizenship forever.\",\n\"machine\": \"The Gumball Regenerator: a cereal-box pink carousel with drinking-straw spokes, a yogurt-cup centrifuge spinning glitter water, and six pom-pom buds swelling in graduated mason jars.\",\n\"coldOpen\": \"Dr. Pinkwater, snapping a glove: 'Tastes like chicken? Everything tastes like chicken when I'm holding the forceps.'\",\n\"reveal\": \"Her jar of 'house stock' tips over, and dozens of tiny severed thumbs inside wave politely at the camera.\"\n,\n\"title\": \"REGEN & DINE\"\n},\n{\n\"host\": \"Baroness Umbra\",\n\"premise\": \"Bat aristocrat Baroness Umbra must serve dinner entirely upside down while gravity taxes her moon hourly, or her family loses the only chandelier cave with clean air.\",\n\"machine\": \"The Inversion Buffet: a shoebox chandelier dripping wax-red crayon stalactites, fork tines pointing up into nothing, and a marble-run of soup descending through translucent bendy straws.\",\n\"coldOpen\": \"Baroness Umbra, hanging: 'Gravity is a gossip. Everything it touches, it eventually lets fall.'\",\n\"reveal\": \"The kitchen rotates; the 'chandelier' is the real floor, and a petrified human contestant is strapped to the ceiling, chewing slowly.\"\n,\n\"title\": \"UPSIDE DINNER\"\n},\n{\n\"host\": \"Old Tenacity\",\n\"premise\": \"Crab line-cook Old Tenacity must crack every shell in the tidal pantry before the eighteen-minute moonquake, or his beach bar is legally reclassified as a condiment.\",\n\"machine\": \"The Shellcracker 9: a cereal-box steam engine in barnacle white, pistoned hammer arms made of dowels, a jacuzzi-tub of bubbling green brine, and a conveyor of doomed hermit shells.\",\n\"coldOpen\": \"Old Tenacity, brandishing a mallet: 'I have cracked 40,000 shells and zero marriages. Do the math, sweetheart.'\",\n\"reveal\": \"He cracks the final shell; inside is his own molted claw, holding a tiny written apology from the moon itself.\"\n,\n\"title\": \"CRACK THE MOON\"\n},\n{\n\"host\": \"Bramble\",\n\"premise\": \"Beaver baker Bramble must build an edible dam holding back a soup flood before her lodge's mortgage inspection, or the river takes back everything her mother gnawed for.\",\n\"machine\": \"The Lumbercake Mill: a oatmeal-can waterwheel in syrup brown, paddle blades of wafer, a jam-jar flood gauge filling with real broth, and twigs of pretzel architecture straining wetly.\",\n\"coldOpen\": \"Bramble, spitting wood chips: 'They said you can't eat a levee. They also said my father had a weak bite. Both wrong.'\",\n\"reveal\": \"The dam holds perfectly; the flood gauge was upside down, and the soup was flowing away from the lodge all along, toward the judges.\"\n,\n\"title\": \"DAM GOOD BAKING\"\n},\n{\n\"host\": \"Madame Sublime\",\n\"premise\": \"Hippo judge Madame Sublime must eat every dish she criticizes or drown in the moon's rising gravy tide, and tonight every dish is genuinely, catastrophically terrible.\",\n\"machine\": \"The Verdict Vat: a fifty-gallon stock-pot mouth tiled in bathroom tiles, a foot-pedal jaw of mop-handles, and a tasting spoon the size of an oar lacquered in nail polish.\",\n\"coldOpen\": \"Madame Sublime, licking her lips: 'My doctor says stop. My doctor is also delicious. Bring the first tragedy.'\",\n\"reveal\": \"She swallows the final dish and the gravy tide recedes, revealing it was never gravy; it was the previous season's contestants, still politely floating.\"\n,\n\"title\": \"SWALLOWED WHOLE\"\n},\n{\n\"host\": \"Percival Up-Top\",\n\"premise\": \"Giraffe sommelier Percival Up-Top must taste sauces at cloud altitude before the fog erases the recipe from his own memory, saving his neck's ancestral archive.\",\n\"machine\": \"The Neckreduce: a ladder of taped paper-towel tubes climbing a bookshelf spine, vertebrae of egg-cartons, a periscope tongue of silver foil, and a maraca heart thumping at the base.\",\n\"coldOpen\": \"Percival, head in the fog: 'Down here the food is fine. Up here the food is destiny. I stockpile destiny in my second stomach.'\",\n\"reveal\": \"His neck telescopes back down holding the tasting spoon; the head at the top was a puppet the entire time, and it keeps talking.\"\n,\n\"title\": \"HIGH SAUCE CLUB\"\n},\n{\n\"host\": \"Minette\",\n\"premise\": \"Flamingo teen Minette must balance one hundred appetizers on her raised leg through the moon's weekly wobble, or her flock loses its migration lease to the locusts.\",\n\"machine\": \"The Legwash Tower: a cardboard column in candy pink, a feather duster crown, serving plates glued down one leg's length apart, and a bubble-machine tide lapping the base.\",\n\"coldOpen\": \"Minette, not looking up: 'My leg has never bent in my life. My doctor has never seen my other leg. Neither have I.'\",\n\"reveal\": \"The camera tilts; Minette's standing leg is the tower's base, and the moon's 'wobble' was just her shifting her weight to scratch an itch.\"\n,\n\"title\": \"LEG UP LOUNGE\"\n}\n]\n}",
+          "role": "assistant"
+        },
+        "finish_reason": "stop",
+        "logprobs": null,
+        "raw_output": null
+      }
+    ],
+    "created": 1798070595,
+    "model": "accounts/fireworks/models/glm-5p3-flash",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "object": "chat.completion",
+    "usage": {
+      "prompt_tokens": 178,
+      "completion_tokens": 1425,
+      "total_tokens": 1603,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "reasoning_tokens": 14,
+        "rejected_prediction_tokens": null
+      }
+    }
+  }
+}

@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#180f36">
+  <title>MangosteenTV</title>
+  <meta name="description" content="Tune into an illustrated collection of MangosteenTV shows, films and RambutanOS games.">
+  <link rel="icon" href="./assets/mangosteen.svg">
+  <link rel="preload" href="./assets/Jersey10.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="./assets/room.webp" as="image">
+  <link rel="preload" href="./assets/dogs.webp" as="image">
+  <link rel="stylesheet" href="./tv.css">
+</head>
+<body>
+<div id="room">
+  <div id="sky" aria-hidden="true"></div>
+  <header>
+    <h1><img src="./assets/mangosteen.svg" alt="">Mangosteen<span>TV</span></h1>
+    <nav aria-label="Television">
+      <button id="guide" class="key" aria-haspopup="dialog" aria-label="Channel Guide"><i data-icon="guide"></i><span>Channel Guide</span></button>
+      <button id="games" class="key"><i data-icon="games"></i><span>Games</span></button>
+      <button id="settings" class="key" aria-label="Settings" title="Settings" aria-haspopup="dialog"><i data-icon="settings"></i></button>
+    </nav>
+  </header>
+  <div id="styleSwitch" role="group" aria-label="Picture style">
+    <button id="pixelView" aria-pressed="true" title="Pixel art (V)">Pixel</button>
+    <button id="studioView" aria-pressed="false" title="3D puppets (V)">3D</button>
+  </div>
+  <button class="prop" id="console" tabindex="-1" aria-label="Play games" title="RambutanOS"></button>
+  <button class="prop" id="tapes" tabindex="-1" aria-label="Browse movies" title="Movies"></button>
+  <main>
+    <section id="tv" aria-label="Trisotron television">
+      <img class="case" src="./assets/trisotron.webp" alt="" draggable="false">
+      <div id="glass">
+        <div id="picture" role="button" tabindex="0" aria-label="Play Dogs and Bugs">
+          <canvas id="scene" width="360" height="270" aria-hidden="true"></canvas>
+          <canvas id="stage" width="640" height="480" aria-hidden="true" hidden></canvas>
+          <img id="poster" alt="Dogs and Bugs" src="./assets/dogs.webp" draggable="false">
+          <div id="titleCard" hidden><div id="title"></div><div id="sub"></div></div>
+          <div id="captions" aria-live="polite" hidden></div>
+          <canvas id="arcade" width="320" height="240" hidden></canvas>
+          <div id="notice" hidden></div>
+          <div id="snow" hidden></div>
+        </div>
+        <div id="transport" hidden>
+          <div class="timeline"><span id="label"></span><span id="clock"></span></div>
+          <input id="seek" type="range" aria-label="Seek" value="0" step=".1" min="0" max="100">
+        </div>
+      </div>
+      <div class="badge">TRISOTRON</div>
+      <div class="hardware">
+        <button id="minus" title="Volume down" aria-label="Volume down">−</button>
+        <button id="plus" title="Volume up" aria-label="Volume up">+</button>
+        <button id="input" title="Switch input" aria-label="Switch input"><i data-icon="input"></i></button>
+      </div>
+      <div id="led"></div>
+      <button id="power" aria-label="Turn off" title="Power"><i data-icon="power"></i></button>
+    </section>
+    <section id="dock" aria-label="Remote control">
+      <div id="receiver" class="group">
+        <button class="key" id="down" aria-label="Previous channel" title="Previous channel (↓)"><i data-icon="down"></i></button>
+        <button id="number" aria-label="Open channel guide" title="Channel guide">CH 45</button>
+        <button class="key" id="up" aria-label="Next channel" title="Next channel (↑)"><i data-icon="up"></i></button>
+      </div>
+      <div class="divider"></div>
+      <div id="playback" class="group">
+        <button id="prev" title="Previous episode" aria-label="Previous episode"><i data-icon="prev"></i></button>
+        <button class="key gold" id="play" aria-label="Play" title="Play (Space)"><i data-icon="play"></i></button>
+        <button id="next" title="Next episode" aria-label="Next episode"><i data-icon="next"></i></button>
+      </div>
+      <div class="divider"></div>
+      <div class="group audio">
+        <button id="volume" aria-label="Mute" title="Mute (M)"><i data-icon="loud"></i></button>
+        <input type="range" min="0" max="100" step="1" value="50" id="level" aria-label="Volume">
+      </div>
+      <div class="divider small"></div>
+      <button id="expand" aria-label="Fullscreen" title="Fullscreen (F)"><i data-icon="expand"></i></button>
+    </section>
+    <div class="sr" id="announce" role="status"></div>
+  </main>
+</div>
+<dialog id="listing" aria-labelledby="guideTitle">
+  <div class="modalHead"><h2 id="guideTitle">Channel Guide</h2><button class="close" aria-label="Close guide"><i data-icon="close"></i></button></div>
+  <div id="browse">
+    <div class="tabs"><button id="showsTab" aria-pressed="true">Shows</button><button id="filmTab" aria-pressed="false">Movies</button></div>
+    <label id="searchBar"><i data-icon="search"></i><input type="search" id="search" aria-label="Search the guide" placeholder="Search shows and episodes" autocomplete="off"></label>
+  </div>
+  <div id="details" hidden><button id="back"><i data-icon="list"></i> All shows</button><h3 id="series"></h3></div>
+  <div id="results"></div>
+</dialog>
+<dialog id="prefs" aria-labelledby="settingsTitle">
+  <div class="modalHead"><h2 id="settingsTitle">Settings</h2><button class="close" aria-label="Close settings"><i data-icon="close"></i></button></div>
+  <div class="settingsBody">
+    <label>CRT scanlines<input type="checkbox" id="lines" checked></label>
+    <label>Large captions<input type="checkbox" id="large"></label>
+    <label>Play next episode<input type="checkbox" id="auto" checked></label>
+    <label>Playback speed<select id="rate" aria-label="Playback speed"><option value="0.75">0.75×</option><option value="1" selected>1×</option><option value="1.25">1.25×</option><option value="1.5">1.5×</option><option value="2">2×</option></select></label>
+    <div class="catalogState"><span id="catalogStatus" role="status">Checking for episodes…</span><button class="key" id="sync">Refresh</button></div>
+    <h3>Keyboard controls</h3>
+    <dl>
+      <div><dt>Play or pause</dt><dd>Space</dd></div>
+      <div><dt>Switch Pixel / 3D</dt><dd>V</dd></div>
+      <div><dt>Change channel</dt><dd>↑ ↓</dd></div>
+      <div><dt>Seek 10 seconds</dt><dd>← →</dd></div>
+      <div><dt>Guide / mute / fullscreen</dt><dd>G / M / F</dd></div>
+      <div><dt>Game controls</dt><dd>A D / Space</dd></div>
+      <div><dt>Game menu / exit</dt><dd>C / Esc</dd></div>
+    </dl>
+    <p>Pixel and 3D editions of <a href="https://github.com/pinkAphant/MangosteenTV" target="_blank" rel="noopener noreferrer">MangosteenTV</a> by pinkAphant. Dialogue appears in captions with an instrumental soundtrack.</p>
+  </div>
+</dialog>
+<script type="module" src="./main.js"></script>
+</body>
+</html>

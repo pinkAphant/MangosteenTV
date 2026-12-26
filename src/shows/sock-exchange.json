@@ -1,0 +1,119 @@
+{
+  "format": "mangosteen-show/1",
+  "title": "THE SOCK EXCHANGE",
+  "episode": "S1E1 A Run on the Bank",
+  "seed": 2370,
+  "channel": 70,
+  "set": "laundromat",
+  "cast": {
+    "clamps": {
+      "name": "CLAMPS",
+      "look": "crab",
+      "color": "#e84838",
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "loud": 0.6,
+          "angry": 0.35
+        },
+        "pitch": 1,
+        "speed": 1.02,
+        "range": 1.35
+      }
+    },
+    "inky": {
+      "name": "INKY",
+      "look": "octopus",
+      "color": "#884cc8",
+      "wear": [
+        "partyhat"
+      ],
+      "voice": {
+        "voice": "EN_F2",
+        "style": {
+          "excited": 0.65,
+          "soft": 0.3
+        },
+        "pitch": 2,
+        "speed": 1.02,
+        "range": 1.45
+      }
+    },
+    "fluff": {
+      "name": "FLUFF",
+      "look": "sheep",
+      "color": "#f4efe6",
+      "wear": [
+        "bow"
+      ],
+      "voice": {
+        "voice": "EN_F2",
+        "style": {
+          "tender": 0.6,
+          "happy": 0.3
+        },
+        "pitch": 3,
+        "speed": 1.02,
+        "range": 1.5
+      }
+    }
+  },
+  "cues": [
+    {"do":"title","text":"THE SOCK EXCHANGE","sub":"S1E1  A RUN ON THE BANK","hold":2.6},
+    {"do":"cam","shot":"wide"},
+    {"do":"say","who":"inky","text":"The market is open! Left socks are up! Right socks are missing!","emote":"shout"},
+    {"do":"act","who":"inky","anim":"spin","hold":1},
+    {"do":"cam","shot":"clamps"},
+    {"do":"say","who":"clamps","text":"I'll take six left socks and a small interest in that damp towel.","emote":"smug"},
+    {"do":"cam","shot":"fluff"},
+    {"do":"say","who":"fluff","text":"Excuse me. I put two socks in the wash.","emote":"neutral"},
+    {"do":"cam","shot":"inky"},
+    {"do":"say","who":"inky","text":"A first time investor!","emote":"excited"},
+    {"do":"cam","shot":"fluff"},
+    {"do":"say","who":"fluff","text":"I'd like my two socks back.","emote":"gloomy"},
+    {"do":"cam","shot":"wide"},
+    {"do":"face","who":"inky","emote":"panicked","hold":1},
+    {"do":"say","who":"clamps","text":"Can she do that?","emote":"whisper"},
+    {"do":"cam","shot":"inky"},
+    {"do":"say","who":"inky","text":"Of course. Which two?","emote":"neutral"},
+    {"do":"cam","shot":"fluff"},
+    {"do":"say","who":"fluff","text":"The green ones. I knitted them myself.","emote":"neutral"},
+    {"do":"cam","shot":"clamps"},
+    {"do":"say","who":"clamps","text":"Oh, those are holding up the entire trouser market.","emote":"panicked"},
+    {"do":"cam","shot":"wide"},
+    {"do":"act","who":"fluff","anim":"shrug","hold":0.7},
+    {"do":"say","who":"fluff","text":"I have cold feet.","emote":"neutral"},
+    {"do":"say","who":"inky","text":"Cold feet! Everybody sell!","emote":"shout"},
+    {"do":"act","who":"clamps","anim":"dance","hold":1.25},
+    {"do":"fx","hold":0.8},
+    {"do":"cam","shot":"inky"},
+    {"do":"say","who":"inky","text":"We've lost three shirts, a nightgown and the bottom half of a mayor.","emote":"panicked"},
+    {"do":"cam","shot":"fluff"},
+    {"do":"say","who":"fluff","text":"Who put my socks in charge of pants?","emote":"furious"},
+    {"do":"cam","shot":"clamps"},
+    {"do":"say","who":"clamps","text":"They came out of the dryer stuck together. People thought it was a merger.","emote":"whisper"},
+    {"do":"cam","shot":"wide"},
+    {"do":"say","who":"fluff","text":"That's static. Touch the little metal door.","emote":"neutral"},
+    {"do":"act","who":"inky","anim":"bonk","hold":0.7},
+    {"do":"fx","hold":0.65},
+    {"do":"cam","shot":"inky"},
+    {"do":"say","who":"inky","text":"I can feel my elbows! I didn't know I had elbows!","emote":"giddy"},
+    {"do":"cam","shot":"clamps"},
+    {"do":"say","who":"clamps","text":"Two green socks. Paid in full.","emote":"neutral"},
+    {"do":"cam","shot":"fluff"},
+    {"do":"say","who":"fluff","text":"These are both lefts.","emote":"gloomy"},
+    {"do":"cam","shot":"wide"},
+    {"do":"face","who":"clamps","emote":"panicked","hold":0.9},
+    {"do":"say","who":"inky","text":"Fluff. Can I borrow one strand of wool?","emote":"whisper"},
+    {"do":"cam","shot":"fluff"},
+    {"do":"say","who":"fluff","text":"What for?","emote":"neutral"},
+    {"do":"cam","shot":"inky"},
+    {"do":"say","who":"inky","text":"I want to open a very small savings account.","emote":"whisper"},
+    {"do":"cam","shot":"fluff"},
+    {"do":"say","who":"fluff","text":"Fine. Hold still.","emote":"smug"},
+    {"do":"act","who":"fluff","anim":"wiggle","hold":1.1},
+    {"do":"cam","shot":"wide"},
+    {"do":"say","who":"clamps","text":"What's she making?","emote":"excited"},
+    {"do":"say","who":"fluff","text":"A pocket. Try keeping your money in it.","emote":"neutral"}
+  ]
+}

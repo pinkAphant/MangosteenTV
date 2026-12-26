@@ -1,0 +1,110 @@
+{
+  "theme": "daytime courtroom for natural phenomena",
+  "cast": [
+    "squirrel",
+    "chicken",
+    "wolf",
+    "hamster",
+    "deer",
+    "parrot",
+    "turtle",
+    "lion"
+  ],
+  "request": {
+    "model": "accounts/fireworks/models/glm-5p3-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Pitch eight different original MangosteenTV puppet shows on this theme: daytime courtroom for natural phenomena. One per species in order: squirrel, chicken, wolf, hamster, deer, parrot, turtle, lion. title is the TV sign (ASCII letters and spaces only, max 16 characters). host is a short name. Write a one sentence premise with real stakes, a machine description (a surprising physical tabletop prop with silhouette, parts, colors, buildable out of boxes and cylinders), coldOpen (one brutally funny spoken line in character), reveal (a silent visual punchline that changes what we just saw). Make it deranged, oddly specific, tactile, affectionate. No existing IP, no puns as substitutes for jokes. Each field under 28 words."
+      }
+    ],
+    "temperature": 0.94,
+    "max_tokens": 6000,
+    "reasoning_effort": "low",
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "pitches",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "shows": {
+              "type": "array",
+              "minItems": 8,
+              "maxItems": 8,
+              "items": {
+                "type": "object",
+                "properties": {
+                  "title": {
+                    "type": "string"
+                  },
+                  "host": {
+                    "type": "string"
+                  },
+                  "premise": {
+                    "type": "string"
+                  },
+                  "machine": {
+                    "type": "string"
+                  },
+                  "coldOpen": {
+                    "type": "string"
+                  },
+                  "reveal": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "title",
+                  "host",
+                  "premise",
+                  "machine",
+                  "coldOpen",
+                  "reveal"
+                ],
+                "additionalProperties": false
+              }
+            }
+          },
+          "required": [
+            "shows"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  },
+  "response": {
+    "id": "chatcmpl-922739a4",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "content": "{\"shows\":[\n{\"title\":\"NUT VS NUT\",\"host\":\"Pip\",\n\"premise\":\"Squirrel Pip sues a mailbox for hoarding her winter acorns, and if she loses by sunset she must spend hibernation married to a bocce ball named Gerald.\",\n\"machine\":\"A mailbox-on-a-stand with a working flag made of a paint stirrer, a gravity chute of paper-towel tubes raining acorns into a tuna-can scale, all silhouette-black against a candy-orange backdrop.\",\n\"coldOpen\":\"Pip, banging a gavel shaped like a frozen waffle: 'Court is in session, the mailman is a coward, and Gerald is watching from the car.'\",\n\"reveal\":\"The camera pans under the mailbox: Gerald the bocce ball has been living inside it the whole time, wearing a tiny scarf, holding Pip's missing acorn like an engagement ring.\"},\n{\"title\":\"THE ROOST REPORT\",\"host\":\"Dotty\",\n\"premise\":\"Hen Dotty presides over whether the sunrise may legally begin at 5:47, with the sun's entire career on the line and an insomniac rooster as plaintiff.\",\n\"machine\":\"A shoebox courthouse with a crank-operated cardboard sun that rises along a coat-hanger track; tissue-paper dawn colors seep through pinholes, and a feather duster bailiff sways on a spring.\",\n\"coldOpen\":\"Dotty, squinting at her watch: 'If the sun is late one more morning, I am legally required to replace it with a heat lamp and I have already bought the heat lamp.'\",\n\"reveal\":\"The crank jams; the sun won't rise. Dotty sighs, reaches behind the set, and yanks the sun up by its hidden string \u2014 she has been its puppeteer all along.\"},\n{\"title\":\"HOWL ODDS COURT\",\"host\":\"Bricky\",\n\"premise\":\"Wolf Bricky must decide tonight's moon's fate \u2014 full, or cut to half to save a mouse's moonlight cheese commute \u2014 and whatever he doesn't pick, he personally loses.\",\n\"machine\":\"A cardboard moon on a lazy-susan that rotates through cardboard phase discs; a cereal-box mountain range stands before it, backlit blue, with a matchstick cheese wagon crossing on a string.\",\n\"coldOpen\":\"Bricky, adjusting his tiny tie: 'The moon will be told its verdict to its face. It has asked for that. It says it can take it.'\",\n\"reveal\":\"As he rules, the spotlight widens: the entire jury box is mice, all holding tiny cheese briefcases, and they slowly, unanimously nod at the moon.\"},\n{\"title\":\"CHEEK HOLDINGS\",\"host\":\"Norm\",\n\"premise\":\"Hamster Norm audits a sunflower seed that claims to be two seeds, and if he rules wrong, either his cheek pouches or his reputation as a fair auditor collapses forever.\",\n\"machine\":\"A two-sided seed scale built from egg cartons and dowels, with a hand-cranked conveyor of drinking-straw rollers; the seed itself is a felt bean that visibly splits down a hidden zipper.\",\n\"coldOpen\":\"Norm, patting his cheeks flat with both paws: 'I have emptied my pouches for this hearing so you all know I come to this bench with nothing.'\",\n\"reveal\":\"He unzips the seed: inside are two even smaller seeds, each holding a tiny handwritten note that says 'we agreed to this,' signed in seed graffiti.\"},\n{\"title\":\"LEAF PARDON\",\"host\":\"Marta\",\n\"premise\":\"Deer Marta hears the case of one doomed autumn leaf fighting its own scheduled fall, with the entire forest's color budget hanging on her antler-gavel decision.\",\n\"machine\":\"A Plexiglas-style cardboard wind tunnel with a hand-fanned tissue leaf that flutters on a fishing line; dye-dripped paper trees in red and gold flank a cork-log witness stand.\",\n\"coldOpen\":\"Marta, stamping one hoof: 'This court does not grant extensions to gravity. Gravity has never once been late and I respect that about it.'\",\n\"reveal\":\"The leaf loses, falls \u2014 and lands in a puddle that instantly reflects every tree in full summer green; the leaf's fall was the reflection flipping all along.\"},\n{\"title\":\"SQUAWK LAW\",\"host\":\"Coco\",\n\"premise\":\"Parrot Coco must rule on whether the echo in the canyon owes back-pay to every bird who ever talked to it, and the echo holds her entire vocabulary as collateral.\",\n\"machine\":\"A cardboard canyon of crumpled brown paper bags with a tin-foil river, a functioning tube-telephone 'echo line' of dryer-duct, and a perch gavel that rings a soup-can chime.\",\n\"coldOpen\":\"Coco, leaning into the duct: 'Say the thing back to me exactly or the deal is off.' The duct answers her perfectly, one beat too early.\",\n\"reveal\":\"Coco speaks \u2014 and her beak doesn't move. We see the duct is feeding her lines through a earpiece of bendy straws; the echo has been hosting the show.\"},\n{\"title\":\"SLOW GAVEL\",\"host\":\"Ambrose\",\n\"premise\":\"Turtle Ambrose must finish this trial before his own pond freezes, in real time, or the frog defendant stays a legally frozen statue until spring thaw.\",\n\"machine\":\"A moss-green shoebox courtroom on a turntable that rotates one degree per gavel strike; a salt-crystal 'ice' border creeps inward along wet-felt edges with every rotation.\",\n\"coldOpen\":\"Ambrose, slow-blinking at the clock: 'We have eleven hours. The defense will now present its opening argument in no more than eleven hours.'\",\n\"reveal\":\"The camera pulls back: the 'ice' is Ambrose's own shell dusted in frost \u2014 he's been outside the whole time, and the courtroom is built on his back.\"},\n{\"title\":\"PRIDE DOCKET\",\"host\":\"Regina\",\n\"premise\":\"Lion Regina judges which cloud is legally responsible for today's one drop of rain, and if she can't decide by naptime, the savanna's whole water table repossesses itself.\",\n\"machine\":\"A cotton-ball cloud mobile on crossed hangers, each cloud hiding a squeeze-bulb eyedropper; amber light from a party bulb makes a cardboard termite-mound courthouse glow like honey.\",\n\"coldOpen\":\"Regina, yawning with full majesty: 'I have eaten the previous judge. This is not relevant to the case but I want it on the record.'\",\n\"reveal\":\"She squeezes a bulb; the raindrop falls \u2014 into her own open mouth, and every cloud in the mobile turns slightly, in unison, to face her.\"}\n]}",
+          "role": "assistant"
+        },
+        "finish_reason": "stop",
+        "logprobs": null,
+        "raw_output": null
+      }
+    ],
+    "created": 1798070579,
+    "model": "accounts/fireworks/models/glm-5p3-flash",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "object": "chat.completion",
+    "usage": {
+      "prompt_tokens": 169,
+      "completion_tokens": 1449,
+      "total_tokens": 1618,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "reasoning_tokens": 41,
+        "rejected_prediction_tokens": null
+      }
+    }
+  }
+}

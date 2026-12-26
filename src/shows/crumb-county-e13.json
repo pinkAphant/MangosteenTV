@@ -1,0 +1,482 @@
+{
+  "format": "mangosteen-show/1",
+  "title": "THE TINY CRUMB",
+  "episode": "S1E13 The Customer With No Name",
+  "seed": 513,
+  "channel": 64,
+  "set": "bakery",
+  "cast": {
+    "nib": {
+      "name": "Nib",
+      "look": "goat",
+      "color": "#b9a27c",
+      "accent": "#f1e2c4",
+      "scale": 0.95,
+      "wear": [
+        "chefhat"
+      ],
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "happy": 0.5,
+          "loud": 0.3
+        },
+        "pitch": -2,
+        "speed": 1.01,
+        "range": 1.3
+      }
+    },
+    "fluff": {
+      "name": "Fluff",
+      "look": "sheep",
+      "color": "#f3ead8",
+      "accent": "#d9c7b0",
+      "scale": 1,
+      "wear": [
+        "scarf"
+      ],
+      "voice": {
+        "voice": "EN_F2",
+        "style": {
+          "tender": 0.6,
+          "happy": 0.3
+        },
+        "pitch": 3,
+        "speed": 1.02,
+        "range": 1.5
+      }
+    },
+    "daisy": {
+      "name": "Daisy",
+      "look": "cow",
+      "color": "#f1e7d2",
+      "accent": "#6f5646",
+      "scale": 1.2,
+      "wear": [
+        "bowtie"
+      ],
+      "voice": {
+        "voice": "EN_F1",
+        "style": {
+          "happy": 0.5,
+          "tender": 0.4
+        },
+        "pitch": -1,
+        "speed": 0.99,
+        "range": 1.1
+      }
+    }
+  },
+  "cues": [
+    {
+      "do": "title",
+      "text": "THE TINY CRUMB",
+      "sub": "S1E13  THE CUSTOMER WITH NO NAME",
+      "hold": 3
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "nib",
+      "text": "A customer has arrived without a name. This is illegal in a bakery.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "fluff",
+      "text": "Maybe they left it in a cloud. Clouds are excellent at names.",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "daisy"
+    },
+    {
+      "do": "say",
+      "who": "daisy",
+      "text": "I will ask them. Customer, what is your name?",
+      "emote": "neutral"
+    },
+    {
+      "do": "act",
+      "who": "daisy",
+      "anim": "wave",
+      "hold": 0.9
+    },
+    {
+      "do": "cam",
+      "shot": "nib"
+    },
+    {
+      "do": "say",
+      "who": "nib",
+      "text": "They said nothing. Silence is not a name. It is not even a loaf.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "nib",
+      "anim": "shrug",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "fluff"
+    },
+    {
+      "do": "say",
+      "who": "fluff",
+      "text": "Perhaps they are choosing a cloud. I can offer three.",
+      "emote": "whisper"
+    },
+    {
+      "do": "cam",
+      "shot": "daisy"
+    },
+    {
+      "do": "say",
+      "who": "daisy",
+      "text": "One cloud is called Tuesday. The others are called bigger Tuesday.",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "fluff",
+      "anim": "nod",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "nib",
+      "text": "No. A form is required. It must include name, address, and favorite corner.",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "fluff",
+      "text": "I brought the form. It is a cloud with lines on it.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "daisy",
+      "text": "I will write on the cloud. Clouds are difficult to file.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "daisy",
+      "anim": "wiggle",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "nib"
+    },
+    {
+      "do": "say",
+      "who": "nib",
+      "text": "Use the ledger. It has been crying since the bread was unpaid.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "cam",
+      "shot": "fluff"
+    },
+    {
+      "do": "say",
+      "who": "fluff",
+      "text": "The ledger says the customer is a loaf. That feels unfair.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "cam",
+      "shot": "daisy"
+    },
+    {
+      "do": "say",
+      "who": "daisy",
+      "text": "The receipt needs a name. I am writing Tuesday.",
+      "emote": "neutral"
+    },
+    {
+      "do": "act",
+      "who": "daisy",
+      "anim": "nod",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "nib"
+    },
+    {
+      "do": "say",
+      "who": "nib",
+      "text": "You cannot name a stranger Tuesday. Tuesday already has a table.",
+      "emote": "furious"
+    },
+    {
+      "do": "cam",
+      "shot": "fluff"
+    },
+    {
+      "do": "say",
+      "who": "fluff",
+      "text": "The table is bread. Maybe the customer can sit on it.",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "daisy"
+    },
+    {
+      "do": "say",
+      "who": "daisy",
+      "text": "The letter is already seated. There is room if the bread behaves.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "nib",
+      "anim": "bonk",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "nib",
+      "text": "This is why forms have corners. Everyone stand in one.",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "fluff",
+      "text": "The customer has signed the form with a crumb.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "daisy",
+      "text": "Good. The crumb is a witness. Put it beside the butter.",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "fluff"
+    },
+    {
+      "do": "say",
+      "who": "fluff",
+      "text": "The crumb says the customer's name is a tiny hat.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "nib"
+    },
+    {
+      "do": "say",
+      "who": "nib",
+      "text": "A tiny hat is not a name. It is a hat with ambitions.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "fluff",
+      "anim": "hop",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "daisy"
+    },
+    {
+      "do": "say",
+      "who": "daisy",
+      "text": "Then the receipt says Tuesday, and the hat can be a witness.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "fx",
+      "hold": 2
+    },
+    {
+      "do": "say",
+      "who": "fluff",
+      "text": "The crumb is returning. It has brought the hat to testify.",
+      "emote": "panicked"
+    },
+    {
+      "do": "act",
+      "who": "daisy",
+      "anim": "spin",
+      "hold": 0.9
+    },
+    {
+      "do": "cam",
+      "shot": "nib"
+    },
+    {
+      "do": "say",
+      "who": "nib",
+      "text": "State your name, crumb. And speak up, you are very small.",
+      "emote": "shout"
+    },
+    {
+      "do": "cam",
+      "shot": "fluff"
+    },
+    {
+      "do": "say",
+      "who": "fluff",
+      "text": "It says its name is Crumb. It says the hat is the customer.",
+      "emote": "whisper"
+    },
+    {
+      "do": "cam",
+      "shot": "daisy"
+    },
+    {
+      "do": "say",
+      "who": "daisy",
+      "text": "That makes sense. The customer came in wearing a crumb.",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "nib",
+      "anim": "shrug",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "nib"
+    },
+    {
+      "do": "say",
+      "who": "nib",
+      "text": "No. The customer came in without a name, and now the crumb has one.",
+      "emote": "furious"
+    },
+    {
+      "do": "cam",
+      "shot": "fluff"
+    },
+    {
+      "do": "say",
+      "who": "fluff",
+      "text": "Perhaps the customer was a cloud all along.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "cam",
+      "shot": "daisy"
+    },
+    {
+      "do": "say",
+      "who": "daisy",
+      "text": "I will put Tuesday on the receipt anyway.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "daisy",
+      "anim": "nod",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "nib",
+      "text": "Fine. But the form requires a signature.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "fluff",
+      "text": "The crumb has signed. It used butter.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "daisy",
+      "text": "The ledger says the hat is a new employee.",
+      "emote": "neutral"
+    },
+    {
+      "do": "act",
+      "who": "fluff",
+      "anim": "dance",
+      "hold": 1
+    },
+    {
+      "do": "cam",
+      "shot": "nib"
+    },
+    {
+      "do": "say",
+      "who": "nib",
+      "text": "Then the customer is Tuesday, the crumb is Crumb, and the hat is staff.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "cam",
+      "shot": "fluff"
+    },
+    {
+      "do": "say",
+      "who": "fluff",
+      "text": "Does the hat get a cloud?",
+      "emote": "whisper"
+    },
+    {
+      "do": "cam",
+      "shot": "daisy"
+    },
+    {
+      "do": "say",
+      "who": "daisy",
+      "text": "It gets Tuesday's table. The bread can stand.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "nib",
+      "anim": "bonk",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "nib",
+      "text": "Next customer, please have a name ready. The form is watching.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "fluff",
+      "anim": "wave",
+      "hold": 0.9
+    }
+  ]
+}

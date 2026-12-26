@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="../public/mangosteen.svg" type="image/svg+xml" />
+    <title>Mangosteen TV · Studio</title>
+    <link rel="stylesheet" href="../parts-lab/base.css" />
+    <link rel="stylesheet" href="./studio.css" />
+  </head>
+  <body>
+    <header>
+      <img src="../public/mangosteen.svg" width="37" alt="" />Mangosteen TV <span>3D PROP LAB</span>
+      <a class="emoji-link" href="https://mangosteen-tv.optimuspi.workers.dev/?view=picture&make=1">✨ Emoji Show Maker →</a>
+    </header>
+    <p id="status" role="status">Loading studio…</p>
+    <main>
+      <section>
+        <canvas aria-label="3D studio preview"></canvas>
+        <nav class="tools" aria-label="Camera">
+          <button data-view="front">Front</button><button data-view="angle">Angle</button
+          ><button data-view="prop">Prop</button><button data-view="back">Back</button
+          ><button data-view="top">Top</button><button data-view="belly">Belly</button>
+          <button id="motion">Play</button>
+        </nav>
+        <footer id="stats"></footer>
+        <p id="error" role="alert"></p>
+        <div id="work">
+          <label for="prompt">Director’s desk</label>
+          <textarea
+            maxlength="4000"
+            id="prompt"
+            rows="3"
+            placeholder="A moth who repairs broken stars in a rooftop workshop…"
+          ></textarea>
+          <div class="tools">
+            <button id="new" class="primary">Create new</button><button id="revise">Improve selected</button>
+          </div>
+          <p id="hint"></p>
+          <details>
+            <summary>Training data</summary>
+            <p>
+              Approved exports pair briefs and accepted recipes. The private archive includes prompts,
+              renders, rejected drafts, model feedback and your review history.
+            </p>
+            <div class="tools">
+              <button id="train">Export training data</button><button id="archive">Full archive</button>
+            </div>
+            <p id="counts"></p>
+          </details>
+        </div>
+      </section>
+      <aside>
+        <label for="library">Library</label
+        ><select id="library" aria-label="Choose design"></select>
+        <small id="byline"></small>
+        <h1></h1>
+        <p id="cast"></p>
+        <p id="sample-note" hidden>Read-only prototype sample. Pick a <b>#</b> draft in Library (or click <b>Create new</b>) to approve or reject.</p>
+        <div id="review" hidden>
+          <small id="decision"></small>
+          <p id="original"></p>
+          <textarea
+            rows="2"
+            maxlength="4000"
+            id="note"
+            placeholder="Optional review note"
+            aria-label="Review note"
+          ></textarea>
+          <div class="tools">
+            <button id="approve">Approve</button><button id="reject">Reject</button
+            ><button id="reset">Reset</button>
+          </div>
+          <details>
+            <summary>Review history</summary>
+            <p id="history"></p>
+          </details>
+        </div>
+        <div id="notes"></div>
+        <details>
+          <summary>Recipe JSON</summary>
+          <pre></pre>
+        </details>
+      </aside>
+    </main>
+    <script type="module" src="./app.mjs"></script>
+  </body>
+</html>

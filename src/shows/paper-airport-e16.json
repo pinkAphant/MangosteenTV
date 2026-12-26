@@ -1,0 +1,321 @@
+{
+  "format": "mangosteen-show/1",
+  "title": "PAPER WINGS AIRPORT",
+  "episode": "S1E16 Baggage Claim Is a Bird",
+  "seed": 207,
+  "channel": 68,
+  "set": "rooftop",
+  "cast": {
+    "trio": {
+      "name": "Three Penguins",
+      "look": "penguin",
+      "color": "#3f4a5c",
+      "accent": "#f4f4ee",
+      "scale": 1,
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "excited": 0.5,
+          "sad": 0.3
+        },
+        "pitch": 2,
+        "speed": 1.02,
+        "range": 1.3
+      }
+    },
+    "waddle": {
+      "name": "Waddle",
+      "look": "duck",
+      "color": "#f5d24a",
+      "accent": "#fff4c4",
+      "scale": 0.95,
+      "voice": {
+        "voice": "EN_F2",
+        "style": {
+          "happy": 0.7,
+          "loud": 0.3
+        },
+        "pitch": 3,
+        "speed": 1.03,
+        "range": 1.5
+      }
+    },
+    "russet": {
+      "name": "Russet",
+      "look": "fox",
+      "color": "#d9682f",
+      "accent": "#fff1dc",
+      "scale": 1.05,
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "soft": 0.5,
+          "happy": 0.4
+        },
+        "pitch": 0,
+        "speed": 1.01,
+        "range": 1.4
+      }
+    }
+  },
+  "cues": [
+    {
+      "do": "title",
+      "text": "PAPER WINGS AIRPORT",
+      "sub": "S1E16  BAGGAGE CLAIM IS A BIRD",
+      "hold": 3
+    },
+    {
+      "do": "cam",
+      "shot": "auto"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "trio",
+      "text": "Attention, passengers. Our baggage carousel is late. Again.",
+      "emote": "neutral"
+    },
+    {
+      "do": "act",
+      "who": "trio",
+      "anim": "shrug",
+      "hold": 0.9
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "The old one was a cardboard tube. It just rolled away with everyone's socks.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "cam",
+      "shot": "russet"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "Wait. Something has landed on the spoon control tower.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "trio",
+      "text": "It is a pigeon. It is carrying a button, a leaf, and what appears to be a shoelace.",
+      "emote": "excited"
+    },
+    {
+      "do": "act",
+      "who": "trio",
+      "anim": "point",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "It carries things AND it coos with authority. That is the whole job description!",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "russet"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "I am not sure a pigeon can be a carousel.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Russet, the control tower is a SPOON. We are not a picky airport.",
+      "emote": "shout"
+    },
+    {
+      "do": "act",
+      "who": "russet",
+      "anim": "bonk",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "trio",
+      "text": "Motion passes. The pigeon is now Baggage Claim. Everyone smile and hand it something.",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "waddle",
+      "anim": "wave",
+      "hold": 1
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "There. I gave it my napkin map. Now it coos in a very official direction.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "trio"
+    },
+    {
+      "do": "say",
+      "who": "trio",
+      "text": "That is not a coo, Russet. That is the coo of JURISDICTION. The pigeon is pointing at the sky.",
+      "emote": "panicked"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "The sky! The tomorrow plane! It has been arriving for WEEKS and never once landed!",
+      "emote": "excited"
+    },
+    {
+      "do": "act",
+      "who": "trio",
+      "anim": "nod",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "The napkin map! The map shows the way to next week. The pigeon knows what it holds.",
+      "emote": "excited"
+    },
+    {
+      "do": "cam",
+      "shot": "russet"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "Baggage Claim, return that map to the tomorrow plane. It is the only luggage it ever checked.",
+      "emote": "tender"
+    },
+    {
+      "do": "act",
+      "who": "russet",
+      "anim": "wave",
+      "hold": 1.1
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "trio",
+      "text": "The pigeon has taken off. It is flying straight up, which is technically toward eventually.",
+      "emote": "neutral"
+    },
+    {
+      "do": "act",
+      "who": "waddle",
+      "anim": "hop",
+      "hold": 0.9
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "The tomorrow plane! It landed! It is filing a complaint at the desk made of an umbrella!",
+      "emote": "panicked"
+    },
+    {
+      "do": "cam",
+      "shot": "trio"
+    },
+    {
+      "do": "say",
+      "who": "trio",
+      "text": "The complaint states, and I quote, I have been arriving for weeks. I would like a stamp that says TODAY.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "We do not have a TODAY stamp. We only have the TOMORROW stamp from the storm episode.",
+      "emote": "sad"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Then we shall write TODAY on the TOMORROW stamp with a crayon. That is called government.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "waddle",
+      "anim": "spin",
+      "hold": 1
+    },
+    {
+      "do": "cam",
+      "shot": "trio"
+    },
+    {
+      "do": "say",
+      "who": "trio",
+      "text": "Stamp applied. The tomorrow plane is now the today plane. It looks extremely confused.",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "trio",
+      "anim": "nod",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "Baggage Claim has returned. It brought back my map, one button, and a smell of soup.",
+      "emote": "happy"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "The spoon is so proud. It is pointing at absolutely nothing, which means thank you.",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "russet",
+      "anim": "bow",
+      "hold": 1
+    },
+    {
+      "do": "cam",
+      "shot": "russet"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "Same time next week, everyone. Or as the plane now calls it, later today.",
+      "emote": "smug"
+    }
+  ]
+}

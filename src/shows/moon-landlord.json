@@ -1,0 +1,119 @@
+{
+  "format": "mangosteen-show/1",
+  "title": "DOGS AND BUGS",
+  "episode": "S1E4 The Moon Is a Landlord",
+  "seed": 92,
+  "channel": 45,
+  "set": "yard",
+  "cast": {
+    "biscuit": {
+      "name": "Biscuit",
+      "look": "dog",
+      "color": "#d9a24a",
+      "accent": "#f6e3b4",
+      "scale": 1.15,
+      "voice": {
+        "voice": "EN_M1",
+        "style": { "happy": 0.8, "loud": 0.5 },
+        "pitch": -1,
+        "speed": 1.02,
+        "range": 1.5
+      }
+    },
+    "mortimer": {
+      "name": "Mortimer",
+      "look": "dog",
+      "color": "#8a8f98",
+      "accent": "#d7d9de",
+      "scale": 1.0,
+      "voice": {
+        "voice": "EN_M1",
+        "style": { "tired": 0.45, "sad": 0.3 },
+        "pitch": -5,
+        "speed": 0.98,
+        "range": 0.6
+      }
+    },
+    "pip": {
+      "name": "Pip",
+      "look": "bug",
+      "color": "#d6322f",
+      "accent": "#f4f0e6",
+      "scale": 0.8,
+      "voice": {
+        "voice": "EN_F2",
+        "style": { "excited": 0.9, "happy": 0.3 },
+        "pitch": 6,
+        "speed": 1.04,
+        "range": 1.7
+      }
+    },
+    "beatrice": {
+      "name": "Lady Beatrice",
+      "look": "bug",
+      "color": "#2f6f4e",
+      "accent": "#bfe6a8",
+      "scale": 1.0,
+      "voice": {
+        "voice": "EN_F1",
+        "style": { "tender": 0.7, "angry": 0.3 },
+        "pitch": -1.5,
+        "speed": 0.97,
+        "range": 1.1
+      }
+    }
+  },
+  "cues": [
+    { "do": "title", "text": "DOGS AND BUGS", "sub": "S1E4  THE MOON IS A LANDLORD", "hold": 3 },
+    { "do": "cam", "shot": "wide" },
+    { "do": "say", "who": "biscuit", "text": "Good evening! I have solved the moon. It is a landlord.", "emote": "giddy" },
+    { "do": "act", "who": "biscuit", "anim": "hop", "hold": 0.8 },
+    { "do": "cam", "shot": "mortimer" },
+    { "do": "say", "who": "mortimer", "text": "The moon is not a landlord. It does not even have a door.", "emote": "sleepy" },
+    { "do": "cam", "shot": "pip" },
+    { "do": "say", "who": "pip", "text": "That is why the rent is high! There is nowhere to knock!", "emote": "panicked" },
+    { "do": "cam", "shot": "beatrice" },
+    { "do": "say", "who": "beatrice", "text": "The moon sits above your house without a lease, darling.", "emote": "smug" },
+    { "do": "cam", "shot": "wide" },
+    { "do": "say", "who": "biscuit", "text": "Then I will serve it a notice on a very large napkin!", "emote": "shout" },
+    { "do": "act", "who": "biscuit", "anim": "spin", "hold": 1.0 },
+    { "do": "cam", "shot": "mortimer" },
+    { "do": "say", "who": "mortimer", "text": "A napkin is not paper. A napkin is a rumor with butter.", "emote": "neutral" },
+    { "do": "cam", "shot": "pip" },
+    { "do": "say", "who": "pip", "text": "I saw the moon move! It is stealing our chimney!", "emote": "giddy" },
+    { "do": "say", "who": "beatrice", "text": "A moon that moves is a thief with good lighting.", "emote": "furious" },
+    { "do": "cam", "shot": "biscuit" },
+    { "do": "say", "who": "biscuit", "text": "The chimney was never ours! It was a deposit!", "emote": "giddy" },
+    { "do": "act", "who": "biscuit", "anim": "bonk", "hold": 0.9 },
+    { "do": "cam", "shot": "mortimer" },
+    { "do": "say", "who": "mortimer", "text": "If the moon is a landlord, it owes me eleven years of quiet.", "emote": "sleepy" },
+    { "do": "cam", "shot": "pip" },
+    { "do": "say", "who": "pip", "text": "Quiet costs extra! Quiet is the expensive floor!", "emote": "shout" },
+    { "do": "act", "who": "pip", "anim": "hop", "hold": 0.8 },
+    { "do": "cam", "shot": "wide" },
+    { "do": "say", "who": "beatrice", "text": "We shall write to the Moon, Esquire, and demand answers.", "emote": "neutral" },
+    { "do": "say", "who": "biscuit", "text": "We have no stamps! The moon took the stamps too!", "emote": "panicked" },
+    { "do": "cam", "shot": "mortimer" },
+    { "do": "say", "who": "mortimer", "text": "Then we deliver it out loud. Landlords love noise.", "emote": "smug" },
+    { "do": "cam", "shot": "pip" },
+    { "do": "say", "who": "pip", "text": "Dear moon, please stop moving. You are scaring the fence.", "emote": "whisper" },
+    { "do": "cam", "shot": "beatrice" },
+    { "do": "say", "who": "beatrice", "text": "Return the chimney at once, or we shall glare!", "emote": "shout" },
+    { "do": "cam", "shot": "wide" },
+    { "do": "say", "who": "biscuit", "text": "It is not working. The moon is ignoring us brightly.", "emote": "gloomy" },
+    { "do": "cam", "shot": "mortimer" },
+    { "do": "say", "who": "mortimer", "text": "The moon is not ignoring us. It is on its break.", "emote": "neutral" },
+    { "do": "cam", "shot": "pip" },
+    { "do": "say", "who": "pip", "text": "A break from what? Being round is a full time job!", "emote": "panicked" },
+    { "do": "cam", "shot": "beatrice" },
+    { "do": "say", "who": "beatrice", "text": "Then it cannot collect rent this month, can it?", "emote": "smug" },
+    { "do": "cam", "shot": "wide" },
+    { "do": "say", "who": "biscuit", "text": "Then we are free! I will celebrate as a small cloud!", "emote": "giddy" },
+    { "do": "act", "who": "biscuit", "anim": "dance", "hold": 1.0 },
+    { "do": "say", "who": "mortimer", "text": "Clouds do not get deposits back. I checked.", "emote": "sleepy" },
+    { "do": "cam", "shot": "pip" },
+    { "do": "say", "who": "pip", "text": "Tune in next time, when the sun complains about noise!", "emote": "whisper" },
+    { "do": "cam", "shot": "beatrice" },
+    { "do": "say", "who": "beatrice", "text": "And stamp it, or it will drift off like the chimney.", "emote": "smug" }
+  ]
+}

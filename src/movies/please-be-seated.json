@@ -1,0 +1,68 @@
+{
+  "format": "mangosteen-movie/1",
+  "title": "PLEASE BE SEATED",
+  "rating": "G",
+  "seed": 35,
+  "sets": ["theater", "counter"],
+  "cast": {
+    "wallace": {
+      "name": "Wallace",
+      "look": "penguin",
+      "color": "#2f4270",
+      "wear": ["bowtie"],
+      "voice": { "voice": "EN_M1", "style": { "excited": 0.5, "sad": 0.3 }, "pitch": 2, "speed": 1.02, "range": 1.3 }
+    },
+    "peanut": {
+      "name": "Peanut",
+      "look": "elephant",
+      "color": "#9aa3bd",
+      "scale": 1.15,
+      "voice": { "voice": "EN_M1", "style": { "tender": 0.6, "soft": 0.4 }, "pitch": -5, "speed": 0.98, "range": 1.1 }
+    },
+    "marge": {
+      "name": "Marge",
+      "look": "toad",
+      "color": "#a98a4b",
+      "wear": ["bow"],
+      "voice": { "voice": "EN_F1", "style": { "tired": 0.45, "angry": 0.3 }, "pitch": -5, "speed": 0.98, "range": 0.7 }
+    }
+  },
+  "cues": [
+    { "do": "title", "text": "PLEASE BE SEATED", "sub": "A short film about sitting", "hold": 3 },
+    { "do": "set", "name": "theater" },
+    { "do": "act", "who": "wallace", "anim": "wave" },
+    { "do": "say", "who": "wallace", "text": "Welcome to the matinee. I am Wallace, and I have a flashlight.", "emote": "giddy" },
+    { "do": "say", "who": "marge", "text": "Is this seat free?", "emote": "neutral" },
+    { "do": "say", "who": "wallace", "text": "Madam, that is the stage.", "emote": "panicked" },
+    { "do": "cam", "shot": "marge" },
+    { "do": "say", "who": "marge", "text": "It has a lovely view of the seats.", "emote": "smug" },
+    { "do": "cam", "shot": "wallace" },
+    { "do": "face", "who": "wallace", "emote": "gloomy", "hold": 1.6 },
+    { "do": "cam", "shot": "wide" },
+    { "do": "say", "who": "peanut", "text": "Excuse me. I am sitting behind somebody very tall.", "emote": "whisper" },
+    { "do": "say", "who": "wallace", "text": "Peanut, there is nobody in front of you.", "emote": "neutral" },
+    { "do": "cam", "shot": "peanut" },
+    { "do": "say", "who": "peanut", "text": "Then it is me. I am the somebody.", "emote": "gloomy" },
+    { "do": "set", "name": "counter" },
+    { "do": "say", "who": "wallace", "text": "One small popcorn. That is three forty seven.", "emote": "giddy" },
+    { "do": "say", "who": "peanut", "text": "Do you have just the one? I only need a popcorn.", "emote": "whisper" },
+    { "do": "fx", "hold": 2.4 },
+    { "do": "say", "who": "marge", "text": "I would like the butter. Only the butter.", "emote": "smug" },
+    { "do": "say", "who": "wallace", "text": "In a cup?", "emote": "panicked" },
+    { "do": "cam", "shot": "marge" },
+    { "do": "say", "who": "marge", "text": "In a chair. You told me to be seated.", "emote": "smug" },
+    { "do": "cam", "shot": "wallace" },
+    { "do": "face", "who": "wallace", "emote": "panicked", "hold": 1.6 },
+    { "do": "set", "name": "theater" },
+    { "do": "say", "who": "wallace", "text": "The film is starting. Please hush.", "emote": "whisper" },
+    { "do": "say", "who": "peanut", "text": "I am hushing as hard as I can!", "emote": "shout" },
+    { "do": "say", "who": "marge", "text": "Peanut. You sat in my butter.", "emote": "gloomy" },
+    { "do": "cam", "shot": "peanut" },
+    { "do": "act", "who": "peanut", "anim": "wiggle" },
+    { "do": "say", "who": "peanut", "text": "It is a very comfortable film so far.", "emote": "giddy" },
+    { "do": "cam", "shot": "wide" },
+    { "do": "say", "who": "wallace", "text": "And now, our feature presentation.", "emote": "smug" },
+    { "do": "fx", "hold": 2.5 },
+    { "do": "title", "text": "ENJOY THE SHOW", "sub": "Please mind the butter", "hold": 3.5 }
+  ]
+}

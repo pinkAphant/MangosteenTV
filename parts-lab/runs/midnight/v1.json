@@ -1,0 +1,270 @@
+{
+  "model": "accounts/fireworks/models/glm-5p3-flash",
+  "usage": {
+    "prompt_tokens": 379,
+    "completion_tokens": 2767,
+    "total_tokens": 3146,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "reasoning_tokens": 1644,
+      "rejected_prediction_tokens": null
+    }
+  },
+  "recipe": {
+    "set": {
+      "backdrop": "clouds",
+      "sign": "MOON JUICE  24HR",
+      "pedestal": "crate",
+      "trim": "stones",
+      "ground": "#2a1f3d",
+      "sky": "night",
+      "hills": "#3a2f55",
+      "signBack": "#1a1a2e",
+      "signEdge": "#ffd700",
+      "signInk": "#fff8e7",
+      "left": "mushroom",
+      "right": "crate"
+    },
+    "host": {
+      "name": "MangosteenTV",
+      "build": "tiny",
+      "wear": "scarf",
+      "eyes": "dot",
+      "accent": "#ff3355",
+      "tail": "brush",
+      "dark": "#3a2f55",
+      "face": "snout",
+      "ears": "round",
+      "coat": "#3a2f55",
+      "markings": "none"
+    },
+    "prop": {
+      "name": "juicer",
+      "parts": [
+        {
+          "id": "a",
+          "shape": "box",
+          "x": -40,
+          "y": 40,
+          "z": 0,
+          "w": 380,
+          "h": 80,
+          "d": 280,
+          "color": "#8a5a2b"
+        },
+        {
+          "id": "b",
+          "shape": "box",
+          "x": -40,
+          "y": 160,
+          "z": 0,
+          "w": 300,
+          "h": 200,
+          "d": 240,
+          "color": "#c46a2a"
+        },
+        {
+          "id": "c",
+          "shape": "box",
+          "x": -40,
+          "y": 330,
+          "z": 0,
+          "w": 220,
+          "h": 160,
+          "d": 200,
+          "color": "#e8912d"
+        },
+        {
+          "id": "d",
+          "shape": "box",
+          "x": -40,
+          "y": 460,
+          "z": 0,
+          "w": 140,
+          "h": 120,
+          "d": 160,
+          "color": "#f2b134"
+        },
+        {
+          "id": "e",
+          "shape": "box",
+          "x": -40,
+          "y": 560,
+          "z": 0,
+          "w": 90,
+          "h": 90,
+          "d": 120,
+          "color": "#ffd700"
+        },
+        {
+          "id": "f",
+          "shape": "box",
+          "x": -40,
+          "y": 620,
+          "z": 0,
+          "w": 60,
+          "h": 50,
+          "d": 90,
+          "color": "#fff8e7"
+        },
+        {
+          "id": "g",
+          "shape": "box",
+          "x": -180,
+          "y": 200,
+          "z": 0,
+          "w": 70,
+          "h": 240,
+          "d": 60,
+          "color": "#8a5a2b"
+        },
+        {
+          "id": "h",
+          "shape": "box",
+          "x": -180,
+          "y": 360,
+          "z": 0,
+          "w": 50,
+          "h": 110,
+          "d": 50,
+          "color": "#c46a2a"
+        },
+        {
+          "id": "i",
+          "shape": "box",
+          "x": 100,
+          "y": 180,
+          "z": 0,
+          "w": 70,
+          "h": 240,
+          "d": 60,
+          "color": "#8a5a2b"
+        },
+        {
+          "id": "j",
+          "shape": "box",
+          "x": 100,
+          "y": 340,
+          "z": 0,
+          "w": 50,
+          "h": 110,
+          "d": 50,
+          "color": "#c46a2a"
+        },
+        {
+          "id": "k",
+          "shape": "box",
+          "x": -40,
+          "y": 130,
+          "z": 150,
+          "w": 200,
+          "h": 90,
+          "d": 40,
+          "color": "#fff8e7"
+        },
+        {
+          "id": "l",
+          "shape": "box",
+          "x": -90,
+          "y": 130,
+          "z": 175,
+          "w": 60,
+          "h": 50,
+          "d": 30,
+          "color": "#ff3355"
+        },
+        {
+          "id": "m",
+          "shape": "box",
+          "x": 20,
+          "y": 130,
+          "z": 175,
+          "w": 60,
+          "h": 50,
+          "d": 30,
+          "color": "#ffd700"
+        },
+        {
+          "id": "n",
+          "shape": "box",
+          "x": -40,
+          "y": 250,
+          "z": 130,
+          "w": 120,
+          "h": 110,
+          "d": 30,
+          "color": "#3a2f55"
+        },
+        {
+          "id": "o",
+          "shape": "box",
+          "x": -40,
+          "y": 250,
+          "z": 150,
+          "w": 70,
+          "h": 60,
+          "d": 20,
+          "color": "#8ef0c8"
+        },
+        {
+          "id": "p",
+          "shape": "box",
+          "x": -40,
+          "y": 400,
+          "z": 110,
+          "w": 80,
+          "h": 80,
+          "d": 30,
+          "color": "#3a2f55"
+        },
+        {
+          "id": "q",
+          "shape": "box",
+          "x": -40,
+          "y": 400,
+          "z": 130,
+          "w": 44,
+          "h": 44,
+          "d": 20,
+          "color": "#ffd700"
+        },
+        {
+          "id": "r",
+          "shape": "box",
+          "x": -40,
+          "y": 510,
+          "z": 90,
+          "w": 50,
+          "h": 50,
+          "d": 30,
+          "color": "#ff3355"
+        },
+        {
+          "id": "s",
+          "shape": "box",
+          "x": -40,
+          "y": 660,
+          "z": 0,
+          "w": 30,
+          "h": 110,
+          "d": 30,
+          "color": "#8ef0c8"
+        },
+        {
+          "id": "t",
+          "shape": "box",
+          "x": -40,
+          "y": 730,
+          "z": 0,
+          "w": 70,
+          "h": 40,
+          "d": 70,
+          "color": "#fff8e7"
+        }
+      ]
+    }
+  }
+}

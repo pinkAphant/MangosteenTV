@@ -1,0 +1,127 @@
+{
+  "format": "mangosteen-show/1",
+  "title": "EXACT CHANGE",
+  "episode": "S1E2 One Receipt, Please",
+  "seed": 141,
+  "channel": 50,
+  "set": "counter",
+  "cast": {
+    "marge": {
+      "name": "Marge",
+      "look": "toad",
+      "color": "#a98a4b",
+      "wear": [
+        "bow"
+      ],
+      "voice": {
+        "voice": "EN_F1",
+        "style": {
+          "tired": 0.45,
+          "angry": 0.3
+        },
+        "pitch": -5,
+        "speed": 0.98,
+        "range": 0.7
+      }
+    },
+    "hank": {
+      "name": "Hank",
+      "look": "bear",
+      "color": "#9a5b32",
+      "scale": 1.12,
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "loud": 0.4,
+          "tender": 0.5
+        },
+        "pitch": -6,
+        "speed": 0.98,
+        "range": 1
+      },
+      "wear": [
+        "scarf"
+      ]
+    },
+    "dot": {
+      "name": "Dot",
+      "look": "bunny",
+      "color": "#f3e3ea",
+      "scale": 0.85,
+      "voice": {
+        "voice": "EN_F2",
+        "style": {
+          "excited": 0.9
+        },
+        "pitch": 5,
+        "speed": 1.04,
+        "range": 1.6
+      },
+      "wear": [
+        "bow"
+      ]
+    }
+  },
+  "cues": [
+    { "do": "title", "text": "EXACT CHANGE", "sub": "S1E2  ONE RECEIPT, PLEASE", "hold": 3 },
+    { "do": "cam", "shot": "wide" },
+    { "do": "say", "who": "marge", "text": "Next. Welcome to the store. Today we sell one gum.", "emote": "sleepy" },
+    { "do": "cam", "shot": "hank" },
+    { "do": "say", "who": "hank", "text": "One gum, please. And I will need a receipt for taxes.", "emote": "neutral" },
+    { "do": "cam", "shot": "marge" },
+    { "do": "say", "who": "marge", "text": "It is one gum. The receipt would be bigger than the gum.", "emote": "neutral" },
+    { "do": "act", "who": "hank", "anim": "nod", "hold": 0.8 },
+    { "do": "cam", "shot": "hank" },
+    { "do": "say", "who": "hank", "text": "Taxes, Marge. The government must know I chew responsibly.", "emote": "smug" },
+    { "do": "cam", "shot": "dot" },
+    { "do": "say", "who": "dot", "text": "Hi! I am buying nothing! Can I pay for it in advance?", "emote": "giddy" },
+    { "do": "cam", "shot": "marge" },
+    { "do": "say", "who": "marge", "text": "Paying in advance for nothing is just donating.", "emote": "smug" },
+    { "do": "cam", "shot": "dot" },
+    { "do": "say", "who": "dot", "text": "Charge me! I have been saving my whole life for this!", "emote": "shout" },
+    { "do": "cam", "shot": "wide" },
+    { "do": "fx", "hold": 2.4 },
+    { "do": "cam", "shot": "dot" },
+    { "do": "say", "who": "dot", "text": "I own nothing! This is the best day of my life!", "emote": "giddy" },
+    { "do": "act", "who": "dot", "anim": "wiggle", "hold": 0.8 },
+    { "do": "cam", "shot": "hank" },
+    { "do": "say", "who": "hank", "text": "Sweet. Now, my receipt. I have waited eras for it.", "emote": "neutral" },
+    { "do": "cam", "shot": "marge" },
+    { "do": "say", "who": "marge", "text": "The drawer refuses. It has principles. I taught it that.", "emote": "neutral" },
+    { "do": "cam", "shot": "hank" },
+    { "do": "say", "who": "hank", "text": "Then I appeal to the manager. Marge, you are the manager.", "emote": "smug" },
+    { "do": "cam", "shot": "dot" },
+    { "do": "say", "who": "dot", "text": "Buy more gums! Big receipt, tiny gum, huge joy!", "emote": "shout" },
+    { "do": "cam", "shot": "hank" },
+    { "do": "say", "who": "hank", "text": "Correct! Four gums, one for each season of chewing!", "emote": "shout" },
+    { "do": "act", "who": "hank", "anim": "spin", "hold": 0.8 },
+    { "do": "cam", "shot": "marge" },
+    { "do": "say", "who": "marge", "text": "Four gums is one dollar. Your receipt now has a plot.", "emote": "smug" },
+    { "do": "cam", "shot": "wide" },
+    { "do": "fx", "hold": 2.4 },
+    { "do": "cam", "shot": "marge" },
+    { "do": "say", "who": "marge", "text": "The printer is the drawer, and it is still refusing.", "emote": "furious" },
+    { "do": "act", "who": "marge", "anim": "shrug", "hold": 0.8 },
+    { "do": "cam", "shot": "dot" },
+    { "do": "say", "who": "dot", "text": "Ask it nicely! Drawers love manners! I read that once!", "emote": "whisper" },
+    { "do": "cam", "shot": "hank" },
+    { "do": "say", "who": "hank", "text": "Drawer, please. I am a bear with a dream and a scarf.", "emote": "whisper" },
+    { "do": "cam", "shot": "marge" },
+    { "do": "say", "who": "marge", "text": "It printed. The font is tiny. That is my kindness.", "emote": "smug" },
+    { "do": "cam", "shot": "hank" },
+    { "do": "say", "who": "hank", "text": "It is beautiful. I will frame it by my other gum.", "emote": "gloomy" },
+    { "do": "act", "who": "hank", "anim": "wave", "hold": 0.8 },
+    { "do": "cam", "shot": "dot" },
+    { "do": "say", "who": "dot", "text": "Let me see! I cannot read it! What a generous gift!", "emote": "shout" },
+    { "do": "act", "who": "dot", "anim": "spin", "hold": 0.8 },
+    { "do": "cam", "shot": "marge" },
+    { "do": "say", "who": "marge", "text": "Keep it safe. Tax men respect what they cannot read.", "emote": "sleepy" },
+    { "do": "cam", "shot": "dot" },
+    { "do": "say", "who": "dot", "text": "Tomorrow I invent a card that gives stamps for hugs!", "emote": "giddy" },
+    { "do": "act", "who": "dot", "anim": "hop", "hold": 0.8 },
+    { "do": "cam", "shot": "hank" },
+    { "do": "say", "who": "hank", "text": "I will collect every stamp. My scarf has room for joy.", "emote": "neutral" },
+    { "do": "cam", "shot": "marge" },
+    { "do": "say", "who": "marge", "text": "I invented nothing today, and I regret it already.", "emote": "whisper" }
+  ]
+}

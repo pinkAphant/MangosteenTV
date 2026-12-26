@@ -1,0 +1,110 @@
+{
+  "theme": "wildlife documentaries filmed by the prey",
+  "cast": [
+    "44",
+    "45",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50",
+    "51"
+  ],
+  "request": {
+    "model": "accounts/fireworks/models/glm-5p3-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Pitch eight different original MangosteenTV puppet shows on this theme: wildlife documentaries filmed by the prey. One per species in order: 44, 45, 46, 47, 48, 49, 50, 51. title is the TV sign (ASCII letters and spaces only, max 16 characters). host is a short name. Write a one sentence premise with real stakes, a machine description (a surprising physical tabletop prop with silhouette, parts, colors, buildable out of boxes and cylinders), coldOpen (one brutally funny spoken line in character), reveal (a silent visual punchline that changes what we just saw). Make it deranged, oddly specific, tactile, affectionate. No existing IP, no puns as substitutes for jokes. Each field under 28 words."
+      }
+    ],
+    "temperature": 0.94,
+    "max_tokens": 6000,
+    "reasoning_effort": "low",
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "pitches",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "shows": {
+              "type": "array",
+              "minItems": 8,
+              "maxItems": 8,
+              "items": {
+                "type": "object",
+                "properties": {
+                  "title": {
+                    "type": "string"
+                  },
+                  "host": {
+                    "type": "string"
+                  },
+                  "premise": {
+                    "type": "string"
+                  },
+                  "machine": {
+                    "type": "string"
+                  },
+                  "coldOpen": {
+                    "type": "string"
+                  },
+                  "reveal": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "title",
+                  "host",
+                  "premise",
+                  "machine",
+                  "coldOpen",
+                  "reveal"
+                ],
+                "additionalProperties": false
+              }
+            }
+          },
+          "required": [
+            "shows"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  },
+  "response": {
+    "id": "chatcmpl-c1f6db17",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "content": "\n{\n\"shows\": [\n{\n\"host\": \"Wimple\",\n\"premise\": \"A moonfish films the shark silhouette above her, narrating calmly while her entire extended family dims their photophores one by one, betting on who gets eaten first.\",\n\"machine\": \"A tilted glass tank-diorama: blue gel 'ocean', a cardboard shark fin on a dowel track, and forty red LED dots hand-poked through a shoebox lid, flickering out in sequence.\",\n\"coldOpen\": \"\\\"Today's forecast: thirty percent chance of cousin Deemer. He was delicious, and he knew it.\\\"\",\n\"reveal\": \"The camera pans up; the 'shark' is a grouper in a cardboard fin, and every fish silently turns and looks directly into the lens.\"\n,\n\"title\": \"DIM THE LIGHTS DEEPLY\"\n},\n{\n\"host\": \"Sorrel\",\n\"premise\": \"A rabbit vole documents the owl that took her sister, interviewing every blade of grass in the meadow until the owl agrees to a sit-down interview.\",\n\"machine\": \"A tabletop meadow of green pipe-cleaner stalks on a foam base, with a felt owl on a coat-hanger wire that lowers silently over a matchbox burrow.\",\n\"coldOpen\": \"\\\"Episode one: the grass at coordinate fourteen. It saw everything. It refuses to talk.\\\"\",\n\"reveal\": \"The owl's felt head lifts off; beneath it, the sister's paws adjust a tiny microphone, and she winks one slow, complicit blink at the lens.\"\n,\n\"title\": \"THE MEADOW HEARD IT TOO\"\n},\n{\n\"host\": \"Burlap\",\n\"premise\": \"A dung beetle films his nightly roll across the savanna while rival beetles sabotage his documentary with tracking shots and stolen glitter, prize: one perfect sphere.\",\n\"machine\": \"A brown yarn ball on two bottle-cap wheels, pushed by a clothespin beetle with spoon-shell and googly eyes, along a sandpaper strip flanked by glitter-dusted matchbox dunes.\",\n\"coldOpen\": \"\\\"They call this the Ball. I call it the Ball. There is no drama here except all of it.\\\"\",\n\"reveal\": \"The ball cracks open along a hidden seam; inside, lined with felt, are every stolen glitter cap, arranged like a tiny jeweled museum.\"\n,\n\"title\": \"HOLY ROLL SOLO\"\n},\n{\n\"host\": \"Petal\",\n\"premise\": \"A katydid hosts a home-improvement show from inside the leaf she is slowly being eaten on, renovating rooms faster than the caterpillar tenant devours them.\",\n\"machine\": \"A giant silk leaf on wire ribs, hinged to fold; inside, matchbox furniture, a thimble chandelier, and a hole in the leaf-edge that grows larger each act.\",\n\"coldOpen\": \"\\\"Open concept! Load-bearing veins! And a roommate with fourteen mouths. Location, location, location.\\\"\",\n\"reveal\": \"The leaf folds flat for the credits; both hosts are revealed sitting inside a bird's nest, being filmed by a third, smaller camera.\"\n,\n\"title\": \"OPEN HOUSE OPEN WIDE\"\n},\n{\n\"host\": \"Cinder\",\n\"premise\": \"A pika documents the weasel that winters in her haypile, renting him the spare burrow at exorbitant interest because the alternative is becoming the documentary.\",\n\"machine\": \"A felt mountain of hay-colonized egg-carton stones, with a weasel puppet on a magnet sliding through cylinder tunnels; the hay is real, packed into matchbox bales.\",\n\"coldOpen\": \"\\\"He pays in teeth. I prefer teeth to nothing. Nothing, historically, has poor credit.\\\"\",\n\"reveal\": \"The weasel's tunnel leads not out but down to a fully furnished second burrow, where the pika's own spare key hangs on a bent-pin hook.\"\n,\n\"title\": \"SUBLET OF THE WEASEL\"\n},\n{\n\"host\": \"Marl\",\n\"premise\": \"An octopus arm (severed, regenerating) hosts a travel show about the reef it used to belong to, searching for the body that abandoned it mid-escape.\",\n\"machine\": \"A segmented felt arm on eight hinged cardboard rings, crawling across a papier-m\u00e2ch\u00e9 reef of cylinder corals; it visibly shortens one segment per episode, regrowing a tiny bud.\",\n\"coldOpen\": \"\\\"I had eight jobs. I was good at seven. Today we review the exit strategy.\\\"\",\n\"reveal\": \"The arm finds the body; the body waves a cheerful new arm wearing a tiny felt producer hat, and the old arm quietly keeps filming.\"\n,\n\"title\": \"ARM AND AWAY\"\n},\n{\n\"host\": \"Nub\",\n\"premise\": \"A seal pup live-streams the surf line where the orca pods strand-hunt, charging kelp flakes for commentary she cannot legally provide because she is the target demographic.\",\n\"machine\": \"A wet-sandpaper beach ramp tilting into a blue cellophane surf on rollers; a felt orca mounted on a piston-cylinder lurches up the ramp and slides back, dripping beads.\",\n\"coldOpen\": \"\\\"Wave three. Pod of six. I'm rating this beach one kelp, and I'm the kelp.\\\"\",\n\"reveal\": \"The surf rollers reverse; the entire 'beach' is revealed as the inside of the orca's open mouth, and the pup's tripod is a tooth.\"\n,\n\"title\": \"SURFS UP BRIEFLY\"\n},\n{\n\"host\": \"Twig\",\n\"premise\": \"A stick insect judges the annual Camouflage Awards from inside the hedge, where every contestant is a predator, every judge is prey, and nobody has moved in years.\",\n\"machine\": \"A hedge of green bottle-brush cylinders on a foam base; cardboard leaf-masks on wooden skewers rotate slowly, and a felt stick-insect judge sits motionless on a pencil perch, indistinguishable until she blinks.\",\n\"coldOpen\": \"\\\"This year's field is fierce. I've been sitting next to a mantis since March. We're close now.\\\"\",\n\"reveal\": \"Every contestant's leaf-mask drops simultaneously; they are all the same mantis, cloned in cardboard, applauding with forelegs, and the trophy is already in her mouth.\"\n,\n\"title\": \"THE STILLNESS AWARDS\"\n}\n]\n}",
+          "role": "assistant"
+        },
+        "finish_reason": "stop",
+        "logprobs": null,
+        "raw_output": null
+      }
+    ],
+    "created": 1798070557,
+    "model": "accounts/fireworks/models/glm-5p3-flash",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "object": "chat.completion",
+    "usage": {
+      "prompt_tokens": 176,
+      "completion_tokens": 1357,
+      "total_tokens": 1533,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "reasoning_tokens": 20,
+        "rejected_prediction_tokens": null
+      }
+    }
+  }
+}

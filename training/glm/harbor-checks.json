@@ -1,0 +1,75 @@
+{
+  "records": [
+    {
+      "asset": "bay-cottage",
+      "x": 0,
+      "z": -13,
+      "yaw": 0,
+      "value": 3,
+      "purpose": "Keeper's cottage — ticket office and museum shop at the rear of the site",
+      "domain": "architecture",
+      "file": "harbor-0.glb",
+      "w": 11.268152387235014,
+      "d": 3.234759569168091,
+      "triangles": 10548,
+      "bodies": 7
+    },
+    {
+      "asset": "tug",
+      "x": -10,
+      "z": 2,
+      "yaw": 90,
+      "value": 1.15,
+      "purpose": "Restored harbor tug, dry-berthed on cradles as the centerpiece exhibit (lengthened 15%)",
+      "domain": "marine",
+      "file": "harbor-1.glb",
+      "w": 20.5079265832901,
+      "d": 6.896484375,
+      "triangles": 14688,
+      "bodies": 1
+    },
+    {
+      "asset": "canoe",
+      "x": 10,
+      "z": 0,
+      "yaw": 0,
+      "value": 1,
+      "purpose": "Traditional birch-bark canoe on low trestles in the small-craft display",
+      "domain": "marine",
+      "file": "harbor-2.glb",
+      "w": 1.6791102886199951,
+      "d": 4.607421875,
+      "triangles": 5750,
+      "bodies": 1
+    },
+    {
+      "asset": "led-marquee",
+      "x": -4,
+      "z": 14,
+      "yaw": 0,
+      "value": 1,
+      "purpose": "Entrance marquee announcing today's exhibits and tour times",
+      "domain": "screens",
+      "file": "harbor-3.glb",
+      "w": 2.122891732595861,
+      "d": 0.23899999260902405,
+      "triangles": 642,
+      "bodies": 1
+    },
+    {
+      "asset": "cash-register",
+      "x": 2,
+      "z": 14,
+      "yaw": 0,
+      "value": 1,
+      "purpose": "Vintage brass ticket register at the admission kiosk",
+      "domain": "screens",
+      "file": "harbor-4.glb",
+      "w": 0.3959999978542328,
+      "d": 0.42800000015646217,
+      "triangles": 3150,
+      "bodies": 2
+    }
+  ],
+  "issues": []
+}

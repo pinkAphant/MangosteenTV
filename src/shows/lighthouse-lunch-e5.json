@@ -1,0 +1,274 @@
+{
+  "format": "mangosteen-show/1",
+  "title": "THE TINY LIGHTHOUSE",
+  "episode": "S1E5 Lunch Signal",
+  "seed": 485,
+  "channel": 60,
+  "set": "harbor",
+  "cast": {
+    "wick": {
+      "name": "Wick",
+      "look": "owl",
+      "color": "#8b6a4a",
+      "accent": "#f2e2c0",
+      "scale": 0.9,
+      "wear": [
+        "bowtie"
+      ],
+      "voice": {
+        "voice": "EN_F2",
+        "style": {
+          "excited": 0.6,
+          "soft": 0.4
+        },
+        "pitch": 4,
+        "speed": 1.04,
+        "range": 1.6
+      }
+    },
+    "marina": {
+      "name": "Marina",
+      "look": "seal",
+      "color": "#8e9aa8",
+      "accent": "#e9eef2",
+      "scale": 1.05,
+      "wear": [
+        "bow"
+      ],
+      "voice": {
+        "voice": "EN_F1",
+        "style": {
+          "tender": 0.7,
+          "happy": 0.4
+        },
+        "pitch": -2,
+        "speed": 0.98,
+        "range": 1.3
+      }
+    },
+    "ledger": {
+      "name": "Ledger",
+      "look": "raccoon",
+      "color": "#868a93",
+      "accent": "#e1e3e8",
+      "scale": 0.95,
+      "wear": [
+        "scarf"
+      ],
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "tired": 0.35,
+          "soft": 0.3
+        },
+        "pitch": -3,
+        "speed": 0.99,
+        "range": 0.7
+      }
+    }
+  },
+  "cues": [
+    {
+      "do": "title",
+      "text": "THE TINY LIGHTHOUSE",
+      "sub": "S1E5  LUNCH SIGNAL",
+      "hold": 3
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "Ledger, why is there a sandwich on top of the lamp?",
+      "emote": "panicked"
+    },
+    {
+      "do": "cam",
+      "shot": "ledger"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "The manual says to place lunch at the highest point.",
+      "emote": "neutral"
+    },
+    {
+      "do": "act",
+      "who": "ledger",
+      "anim": "wave",
+      "hold": 0.9
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "I read that line twice. Then I stopped reading.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "wick"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "That line is about the lunch hour, not the lunch!",
+      "emote": "panicked"
+    },
+    {
+      "do": "act",
+      "who": "wick",
+      "anim": "hop",
+      "hold": 0.9
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "The beam is shining right through the cheese. It looks lovely.",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "marina",
+      "anim": "wiggle",
+      "hold": 0.9
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "Ships will think the cheese is a warning!",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "Then ships will be cautious about cheese. That is a public service.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "marina"
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "A boat is signaling us back. Two long blinks and one short.",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "wick"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "That is not in the code book. Nothing is in the code book.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "I will check the book.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "ledger"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "It is a soggy sandwich now. Page forty is mostly mustard.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "Let me translate. Two long, one short. I think it means: save us some.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "Save them some what?",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "Lunch, Wick. The ship is hungry.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "Then I will send the sandwich down the rope.",
+      "emote": "neutral"
+    },
+    {
+      "do": "act",
+      "who": "ledger",
+      "anim": "hop",
+      "hold": 0.9
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "You cannot feed a ship with a rope!",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "Correct. It is a very small rope. I will feed the captain.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "wick"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "Fine. But we keep the lamp lunch free from now on.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "Three blinks for yes.",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "marina",
+      "anim": "wave",
+      "hold": 1.2
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "Three blinks means emergency!",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "Not today. Today it means lunch.",
+      "emote": "smug"
+    }
+  ]
+}

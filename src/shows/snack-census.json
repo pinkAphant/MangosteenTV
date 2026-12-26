@@ -1,0 +1,113 @@
+{
+  "format": "mangosteen-show/1",
+  "title": "TECHNICALLY BEARS",
+  "episode": "S1E5 The Snack Census",
+  "seed": 116,
+  "channel": 48,
+  "set": "camp",
+  "cast": {
+    "hank": {
+      "name": "Hank",
+      "look": "bear",
+      "color": "#9a5b32",
+      "scale": 1.12,
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "loud": 0.4,
+          "tender": 0.5
+        },
+        "pitch": -6,
+        "speed": 0.98,
+        "range": 1
+      },
+      "wear": [
+        "partyhat"
+      ]
+    },
+    "domino": {
+      "name": "Domino",
+      "look": "panda",
+      "color": "#f7f3ea",
+      "scale": 1.05,
+      "voice": {
+        "voice": "EN_F2",
+        "style": {
+          "tender": 0.6,
+          "sad": 0.4
+        },
+        "pitch": -2,
+        "speed": 0.99,
+        "range": 1.2
+      }
+    },
+    "kevin": {
+      "name": "Kevin",
+      "look": "koala",
+      "color": "#93a1b5",
+      "scale": 0.9,
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "excited": 0.8
+        },
+        "pitch": 4,
+        "speed": 1.03,
+        "range": 1.5
+      }
+    }
+  },
+  "cues": [
+    { "do": "title", "text": "TECHNICALLY BEARS", "sub": "S1E5  THE SNACK CENSUS", "hold": 3 },
+    { "do": "cam", "shot": "wide" },
+    { "do": "say", "who": "hank", "text": "Bears, the official snack census starts now. Count honestly.", "emote": "neutral" },
+    { "do": "act", "who": "hank", "anim": "nod", "hold": 0.8 },
+    { "do": "cam", "shot": "kevin" },
+    { "do": "say", "who": "kevin", "text": "Census day! I counted myself twice, once per excited arm!", "emote": "giddy" },
+    { "do": "cam", "shot": "domino" },
+    { "do": "say", "who": "domino", "text": "I found one cracker, a dream about jam, and a feeling.", "emote": "gloomy" },
+    { "do": "cam", "shot": "kevin" },
+    { "do": "say", "who": "kevin", "text": "Write the feeling down! Feelings are slow snacks, technically.", "emote": "smug" },
+    { "do": "cam", "shot": "hank" },
+    { "do": "say", "who": "hank", "text": "Slow snacks! Kevin, do not redefine the snack charter!", "emote": "panicked" },
+    { "do": "cam", "shot": "domino" },
+    { "do": "say", "who": "domino", "text": "Then I am the richest bear here. I have eleven sad feelings.", "emote": "whisper" },
+    { "do": "act", "who": "domino", "anim": "nod", "hold": 0.8 },
+    { "do": "cam", "shot": "hank" },
+    { "do": "say", "who": "hank", "text": "Feelings are not snacks! Snacks have wrappers or fur!", "emote": "furious" },
+    { "do": "cam", "shot": "kevin" },
+    { "do": "say", "who": "kevin", "text": "Then count my belly. It holds snacks that never came out.", "emote": "neutral" },
+    { "do": "cam", "shot": "hank" },
+    { "do": "say", "who": "hank", "text": "Nobody audit the belly, Kevin. The belly is personal space.", "emote": "sleepy" },
+    { "do": "cam", "shot": "kevin" },
+    { "do": "say", "who": "kevin", "text": "The belly says thank you. It also says four, maybe nine.", "emote": "smug" },
+    { "do": "act", "who": "kevin", "anim": "wiggle", "hold": 0.8 },
+    { "do": "cam", "shot": "domino" },
+    { "do": "say", "who": "domino", "text": "I counted the tree. It has zero snacks and infinite shade.", "emote": "neutral" },
+    { "do": "act", "who": "domino", "anim": "shrug", "hold": 0.8 },
+    { "do": "cam", "shot": "kevin" },
+    { "do": "say", "who": "kevin", "text": "Shade is a snack for the soul. Add it to the shade column!", "emote": "giddy" },
+    { "do": "cam", "shot": "hank" },
+    { "do": "say", "who": "hank", "text": "Census totals! Feelings, one belly, a tree, and one Kevin!", "emote": "shout" },
+    { "do": "cam", "shot": "domino" },
+    { "do": "say", "who": "domino", "text": "Wait, behind the log there is something glass and very brave.", "emote": "giddy" },
+    { "do": "cam", "shot": "kevin" },
+    { "do": "say", "who": "kevin", "text": "The honey jar! The census found the honey jar, technically!", "emote": "shout" },
+    { "do": "act", "who": "kevin", "anim": "hop", "hold": 0.8 },
+    { "do": "cam", "shot": "domino" },
+    { "do": "say", "who": "domino", "text": "It is still empty. Empty things make the best echo homes.", "emote": "gloomy" },
+    { "do": "cam", "shot": "kevin" },
+    { "do": "say", "who": "kevin", "text": "I knocked on it. It said nothing, bravely, in jar language.", "emote": "neutral" },
+    { "do": "cam", "shot": "hank" },
+    { "do": "say", "who": "hank", "text": "Then record it as brave, empty, and loudly ours. Magnificent.", "emote": "smug" },
+    { "do": "act", "who": "hank", "anim": "wave", "hold": 0.9 },
+    { "do": "cam", "shot": "domino" },
+    { "do": "say", "who": "domino", "text": "The census is a triumph. I am filing it under feelings.", "emote": "smug" },
+    { "do": "cam", "shot": "kevin" },
+    { "do": "say", "who": "kevin", "text": "I will guard the jar forever, by napping on it, technically.", "emote": "whisper" },
+    { "do": "cam", "shot": "domino" },
+    { "do": "say", "who": "domino", "text": "Goodnight, brave jar. Goodnight, census. Goodnight, everyone.", "emote": "sleepy" },
+    { "do": "cam", "shot": "hank" },
+    { "do": "say", "who": "hank", "text": "And goodnight to the feelings. They are the healthiest snacks.", "emote": "sleepy" }
+  ]
+}

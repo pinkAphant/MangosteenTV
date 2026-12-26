@@ -1,0 +1,123 @@
+{
+  "format": "mangosteen-show/1",
+  "title": "OPEN MIC AT THE DRY HAM",
+  "episode": "S1E5 The Encore",
+  "seed": 148,
+  "channel": 51,
+  "set": "club",
+  "cast": {
+    "wallace": {
+      "name": "Wallace",
+      "look": "penguin",
+      "color": "#2f4270",
+      "wear": [
+        "bowtie",
+        "tophat"
+      ],
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "excited": 0.5,
+          "sad": 0.3
+        },
+        "pitch": 2,
+        "speed": 1.02,
+        "range": 1.3
+      }
+    },
+    "pickles": {
+      "name": "Pickles",
+      "look": "cat",
+      "color": "#f28c38",
+      "voice": {
+        "voice": "EN_F1",
+        "style": {
+          "tired": 0.35,
+          "happy": 0.4
+        },
+        "pitch": -3,
+        "speed": 0.98,
+        "range": 0.9
+      }
+    },
+    "marge": {
+      "name": "Marge",
+      "look": "toad",
+      "color": "#a98a4b",
+      "wear": [
+        "bow"
+      ],
+      "voice": {
+        "voice": "EN_F1",
+        "style": {
+          "tired": 0.45,
+          "angry": 0.3
+        },
+        "pitch": -5,
+        "speed": 0.98,
+        "range": 0.7
+      }
+    }
+  },
+  "cues": [
+    { "do": "title", "text": "OPEN MIC AT THE DRY HAM", "sub": "S1E5  THE ENCORE", "hold": 3 },
+    { "do": "cam", "shot": "wide" },
+    { "do": "say", "who": "wallace", "text": "Dry Ham! You asked for nothing, so here is the encore!", "emote": "shout" },
+    { "do": "cam", "shot": "pickles" },
+    { "do": "say", "who": "pickles", "text": "Nobody asked. I am leaving. I am leaving right now.", "emote": "sleepy" },
+    { "do": "cam", "shot": "wallace" },
+    { "do": "say", "who": "wallace", "text": "The encore! Joke one, part two! The wings are STILL tired!", "emote": "giddy" },
+    { "do": "cam", "shot": "wide" },
+    { "do": "fx", "hold": 1.6 },
+    { "do": "cam", "shot": "pickles" },
+    { "do": "say", "who": "pickles", "text": "I have not left. I want to see how bad this gets.", "emote": "smug" },
+    { "do": "cam", "shot": "wallace" },
+    { "do": "say", "who": "wallace", "text": "Joke two, part two! The egg's son demands the manager!", "emote": "shout" },
+    { "do": "cam", "shot": "marge" },
+    { "do": "say", "who": "marge", "text": "The premise is flawed. Eggs do not have sons, Wallace.", "emote": "furious" },
+    { "do": "cam", "shot": "wallace" },
+    { "do": "say", "who": "wallace", "text": "They do if the first egg hatched! It is continuity!", "emote": "giddy" },
+    { "do": "act", "who": "wallace", "anim": "spin", "hold": 0.8 },
+    { "do": "cam", "shot": "marge" },
+    { "do": "say", "who": "marge", "text": "Continuity is not biology. I am heckling the premise only.", "emote": "sleepy" },
+    { "do": "cam", "shot": "pickles" },
+    { "do": "say", "who": "pickles", "text": "This is it. I am leaving for real. Watch the door, all.", "emote": "neutral" },
+    { "do": "cam", "shot": "wallace" },
+    { "do": "say", "who": "wallace", "text": "And now the twist! The egg's son meets the tired wings!", "emote": "shout" },
+    { "do": "cam", "shot": "wide" },
+    { "do": "fx", "hold": 1.6 },
+    { "do": "cam", "shot": "pickles" },
+    { "do": "say", "who": "pickles", "text": "The door is stuck. I live here now. Tell my agent, no.", "emote": "gloomy" },
+    { "do": "act", "who": "pickles", "anim": "wiggle", "hold": 0.8 },
+    { "do": "cam", "shot": "marge" },
+    { "do": "say", "who": "marge", "text": "The encore has no structure. It is just more Wallace.", "emote": "furious" },
+    { "do": "cam", "shot": "wallace" },
+    { "do": "say", "who": "wallace", "text": "Structure! There is a beginning, a middle, and an egg!", "emote": "giddy" },
+    { "do": "act", "who": "wallace", "anim": "hop", "hold": 0.8 },
+    { "do": "cam", "shot": "wallace" },
+    { "do": "say", "who": "wallace", "text": "The lights are blinking! Is that applause or a fire?", "emote": "panicked" },
+    { "do": "cam", "shot": "marge" },
+    { "do": "say", "who": "marge", "text": "The lights gave up first. Even the wiring has taste.", "emote": "smug" },
+    { "do": "act", "who": "marge", "anim": "nod", "hold": 0.8 },
+    { "do": "cam", "shot": "pickles" },
+    { "do": "say", "who": "pickles", "text": "The lights quit. The door quit. I respect them both.", "emote": "sleepy" },
+    { "do": "cam", "shot": "wallace" },
+    { "do": "say", "who": "wallace", "text": "An encore is never over! It rests and encores again!", "emote": "shout" },
+    { "do": "cam", "shot": "marge" },
+    { "do": "say", "who": "marge", "text": "I am invoicing you for the second encore. Pay in jokes.", "emote": "neutral" },
+    { "do": "cam", "shot": "wide" },
+    { "do": "fx", "hold": 1.6 },
+    { "do": "cam", "shot": "wallace" },
+    { "do": "say", "who": "wallace", "text": "I will pay in jokes! I have one left! I am saving it!", "emote": "panicked" },
+    { "do": "cam", "shot": "pickles" },
+    { "do": "say", "who": "pickles", "text": "You have a third joke? Wallace, that changes everything.", "emote": "smug" },
+    { "do": "cam", "shot": "wallace" },
+    { "do": "say", "who": "wallace", "text": "It does! Next season! The third joke, live, at the Ham!", "emote": "giddy" },
+    { "do": "act", "who": "wallace", "anim": "dance", "hold": 0.9 },
+    { "do": "cam", "shot": "marge" },
+    { "do": "say", "who": "marge", "text": "Booked. The stool opens, the lights close, I do taxes.", "emote": "whisper" },
+    { "do": "cam", "shot": "pickles" },
+    { "do": "say", "who": "pickles", "text": "Good night! I am leaving now. I mean it this time.", "emote": "sleepy" },
+    { "do": "act", "who": "pickles", "anim": "wave", "hold": 0.8 }
+  ]
+}

@@ -1,0 +1,291 @@
+{
+  "format": "mangosteen-show/1",
+  "title": "THE POND REPORT",
+  "episode": "S1E1 Partly Wet",
+  "seed": 61,
+  "channel": 59,
+  "set": "pond",
+  "cast": {
+    "gulp": {
+      "name": "Gulp",
+      "look": "frog",
+      "color": "#4fbf4a",
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "excited": 0.6,
+          "loud": 0.4
+        },
+        "pitch": 2,
+        "speed": 1.02,
+        "range": 1.6
+      },
+      "wear": [
+        "bowtie"
+      ]
+    },
+    "marge": {
+      "name": "Marge",
+      "look": "toad",
+      "color": "#a98a4b",
+      "wear": [
+        "bow"
+      ],
+      "voice": {
+        "voice": "EN_F1",
+        "style": {
+          "tired": 0.45,
+          "angry": 0.3
+        },
+        "pitch": -5,
+        "speed": 0.98,
+        "range": 0.7
+      }
+    },
+    "dot": {
+      "name": "Dot",
+      "look": "bunny",
+      "color": "#f3e3ea",
+      "scale": 0.85,
+      "voice": {
+        "voice": "EN_F2",
+        "style": {
+          "excited": 0.9
+        },
+        "pitch": 5,
+        "speed": 1.04,
+        "range": 1.6
+      }
+    }
+  },
+  "cues": [
+    {
+      "do": "title",
+      "text": "THE POND REPORT",
+      "sub": "S1E1  PARTLY WET",
+      "hold": 3
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "gulp",
+      "text": "Good evening, pond! Tonight's top story is that I am very handsome!",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "marge",
+      "text": "It is not. The top story is that somebody moved the moon.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "cam",
+      "shot": "gulp"
+    },
+    {
+      "do": "say",
+      "who": "gulp",
+      "text": "Moved it? I had a reservation on that moon!",
+      "emote": "panicked"
+    },
+    {
+      "do": "act",
+      "who": "gulp",
+      "anim": "hop",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "marge",
+      "text": "We go live to Dot with the weather. Dot is standing next to us.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "dot"
+    },
+    {
+      "do": "say",
+      "who": "dot",
+      "text": "Thank you, Marge! The pond will be wet, then wet, then a surprise!",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "dot",
+      "anim": "wave",
+      "hold": 1.1
+    },
+    {
+      "do": "cam",
+      "shot": "marge"
+    },
+    {
+      "do": "say",
+      "who": "marge",
+      "text": "What is the surprise, Dot?",
+      "emote": "gloomy"
+    },
+    {
+      "do": "cam",
+      "shot": "dot"
+    },
+    {
+      "do": "say",
+      "who": "dot",
+      "text": "A second pond. On top of the first one.",
+      "emote": "whisper"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "gulp",
+      "text": "That is called rain! We are not insured for a second pond!",
+      "emote": "panicked"
+    },
+    {
+      "do": "act",
+      "who": "gulp",
+      "anim": "bonk",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "marge",
+      "text": "I have lived under a rock for nine years. It never called the rain a pond.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "dot",
+      "text": "In sports, a duck sat down.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "gulp"
+    },
+    {
+      "do": "say",
+      "who": "gulp",
+      "text": "Unbelievable! Nobody saw that coming! Was it a good sit?",
+      "emote": "shout"
+    },
+    {
+      "do": "cam",
+      "shot": "dot"
+    },
+    {
+      "do": "say",
+      "who": "dot",
+      "text": "The judges gave it a seven! The judges are also ducks!",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "dot",
+      "anim": "dance",
+      "hold": 1.1
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "marge",
+      "text": "Those ducks have been judging this pond since spring.",
+      "emote": "furious"
+    },
+    {
+      "do": "say",
+      "who": "gulp",
+      "text": "Let them judge. I have been swallowing my own microphone for a year.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "marge"
+    },
+    {
+      "do": "say",
+      "who": "marge",
+      "text": "That explains why your stomach has a traffic report.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "act",
+      "who": "gulp",
+      "anim": "shrug",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "dot",
+      "text": "Breaking news! I found the moon! It is in the water, right there!",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "gulp",
+      "text": "It fell in! I can return it and collect the reward!",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "marge"
+    },
+    {
+      "do": "say",
+      "who": "marge",
+      "text": "Gulp. That is a reflection.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "cam",
+      "shot": "gulp"
+    },
+    {
+      "do": "say",
+      "who": "gulp",
+      "text": "Then I will return the reflection, and they will owe me half!",
+      "emote": "shout"
+    },
+    {
+      "do": "act",
+      "who": "gulp",
+      "anim": "spin",
+      "hold": 1.1
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "dot",
+      "text": "Tomorrow, wet. This has been the Pond Report.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "marge",
+      "text": "The duck has requested that we stop saying sat.",
+      "emote": "whisper"
+    }
+  ]
+}

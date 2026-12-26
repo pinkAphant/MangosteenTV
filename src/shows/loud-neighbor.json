@@ -1,0 +1,97 @@
+{
+  "format": "mangosteen-show/1",
+  "title": "ALLEY CATS",
+  "episode": "S1E4 The Loud Neighbor",
+  "seed": 135,
+  "channel": 49,
+  "set": "alley",
+  "cast": {
+    "pickles": {
+      "name": "Pickles",
+      "look": "cat",
+      "color": "#f28c38",
+      "voice": {
+        "voice": "EN_F1",
+        "style": {
+          "tired": 0.35,
+          "happy": 0.4
+        },
+        "pitch": -3,
+        "speed": 0.98,
+        "range": 0.9
+      }
+    },
+    "russet": {
+      "name": "Russet",
+      "look": "fox",
+      "color": "#e2572b",
+      "wear": [
+        "scarf",
+        "shades"
+      ],
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "soft": 0.5,
+          "happy": 0.4
+        },
+        "pitch": 0,
+        "speed": 1.01,
+        "range": 1.4
+      }
+    }
+  },
+  "cues": [
+    { "do": "title", "text": "ALLEY CATS", "sub": "S1E4  THE LOUD NEIGHBOR", "hold": 3 },
+    { "do": "cam", "shot": "wide" },
+    { "do": "say", "who": "pickles", "text": "It is three in the morning and the cans are line dancing.", "emote": "gloomy" },
+    { "do": "say", "who": "russet", "text": "Those are new cans, Pickles. New money. Be very polite.", "emote": "whisper" },
+    { "do": "act", "who": "russet", "anim": "bonk", "hold": 0.8 },
+    { "do": "cam", "shot": "pickles" },
+    { "do": "say", "who": "pickles", "text": "Polite? They slammed a lid during my second dream!", "emote": "furious" },
+    { "do": "cam", "shot": "russet" },
+    { "do": "say", "who": "russet", "text": "A slam is how cans say good evening. It is just their way.", "emote": "smug" },
+    { "do": "cam", "shot": "pickles" },
+    { "do": "say", "who": "pickles", "text": "It is how they say good evening at one hundred decibels!", "emote": "panicked" },
+    { "do": "act", "who": "pickles", "anim": "wiggle", "hold": 0.9 },
+    { "do": "cam", "shot": "russet" },
+    { "do": "say", "who": "russet", "text": "We file a complaint. In this alley, complaints are yelled.", "emote": "neutral" },
+    { "do": "cam", "shot": "wide" },
+    { "do": "say", "who": "pickles", "text": "Then I yell it formally. Dear cans, please lower your lids.", "emote": "neutral" },
+    { "do": "cam", "shot": "russet" },
+    { "do": "say", "who": "russet", "text": "Beautiful. Very legal. The alley is taking it under review.", "emote": "giddy" },
+    { "do": "cam", "shot": "pickles" },
+    { "do": "say", "who": "pickles", "text": "The alley reviews nothing. The alley is a hallway with moss.", "emote": "gloomy" },
+    { "do": "cam", "shot": "russet" },
+    { "do": "say", "who": "russet", "text": "Do not insult the venue while it is deciding our case.", "emote": "whisper" },
+    { "do": "cam", "shot": "pickles" },
+    { "do": "say", "who": "pickles", "text": "A reply! The cans answered with one lid, half open.", "emote": "sleepy" },
+    { "do": "cam", "shot": "russet" },
+    { "do": "say", "who": "russet", "text": "Half open is can for we are listening and we hate you.", "emote": "smug" },
+    { "do": "cam", "shot": "pickles" },
+    { "do": "say", "who": "pickles", "text": "Mediate, Russet. You are the fixer. Fix the noise.", "emote": "neutral" },
+    { "do": "act", "who": "russet", "anim": "wave", "hold": 0.8 },
+    { "do": "say", "who": "russet", "text": "Gentlemen! One side wants sleep, the other wants rhythm!", "emote": "shout" },
+    { "do": "cam", "shot": "pickles" },
+    { "do": "say", "who": "pickles", "text": "Do not call me gentleman and do not call them rhythm!", "emote": "panicked" },
+    { "do": "cam", "shot": "russet" },
+    { "do": "say", "who": "russet", "text": "Negotiation is slow. Also I made that part up to seem busy.", "emote": "whisper" },
+    { "do": "cam", "shot": "pickles" },
+    { "do": "say", "who": "pickles", "text": "The cans just rolled a little closer, Russet. Look.", "emote": "gloomy" },
+    { "do": "cam", "shot": "russet" },
+    { "do": "say", "who": "russet", "text": "That is a warning shot! Cans only roll with intent!", "emote": "panicked" },
+    { "do": "act", "who": "russet", "anim": "wiggle", "hold": 0.9 },
+    { "do": "cam", "shot": "pickles" },
+    { "do": "say", "who": "pickles", "text": "Then they get our warning shot. One very disappointed look.", "emote": "smug" },
+    { "do": "act", "who": "pickles", "anim": "nod", "hold": 1.0 },
+    { "do": "cam", "shot": "wide" },
+    { "do": "say", "who": "russet", "text": "The look landed! The cans went quiet out of pure respect!", "emote": "giddy" },
+    { "do": "cam", "shot": "pickles" },
+    { "do": "say", "who": "pickles", "text": "One disappointed look, filed. The loudest case is closed.", "emote": "sleepy" },
+    { "do": "cam", "shot": "russet" },
+    { "do": "say", "who": "russet", "text": "Next time, we take the long way home to avoid a famous dog.", "emote": "whisper" },
+    { "do": "cam", "shot": "pickles" },
+    { "do": "say", "who": "pickles", "text": "I have never seen the dog. That is what scares me most.", "emote": "neutral" },
+    { "do": "act", "who": "pickles", "anim": "wave", "hold": 1.0 }
+  ]
+}

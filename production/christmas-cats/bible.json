@@ -1,0 +1,308 @@
+{
+  "logline": "On the longest night of the year, the old Christmas lights of Little Wick only stay lit because cats walk the wires. This year the town's oldest cat is retiring, the town's newest lights are a mistake, and the town's most talented cat has just locked his rival in an attic.",
+  "castAndVoices": "PICKLES (orange, Santa hat): boasts in short jabs, flicks everything off every ledge. TINSEL (cream, bow): earnest, counts things in threes. SMOKE (grey, scarf): slow, unfinished sentences. GUS: warm, wanders off-topic. DOLLY: dry, practical, secretly sentimental. SLIP (seal): wet delight, repeats words.",
+  "continuityRules": "Director's locked canon overriding any conflicting beats: Little Wick's String is a magic garland of glass stars on braided wool, charged by purring and paws, never electric. Its connector is a frozen brass catch; NEVER suggest touching electric wires. The deadline is to glow end to end BEFORE sunrise on Christmas morning, NOT all night. Scenes 1–11 Dec 23. 12–24 Christmas Eve through midnight. 25–31 night before dawn. 32–36 Christmas Day into evening. Everyone understands animals. Tinsel she, Smoke he, Pickles he, Slip he. Pickles doesn't accept carrying the spare until 15. In 8 the GLASS SPARE stays in Smoke's pouch with Smoke; only the empty box remains upstairs. Pickles sends Tinsel on a false errand for the spare in 13; she finds the box empty in 14. Smoke gives Pickles the full pouch in 15. Ridge loops past square then climbs back up. Only the ridge flag snags in 21; the actual catch is farther north, never reached until 30. Smoke resting silently offstage at 22 is taken to the igloo before the cave. In 23 retrieve the bulb by flicking a crystal chip to nudge it, and Tinsel secures it in the pouch. In 28 install this spare in a missing socket at the ridge flag, vital to completing the String. 30 must pay off early flick and Tinsel's whisker rhythm together. No new magic or backstory. Use the bible's quoted lines where good, don't repeat the same speech across scenes.",
+  "scenes": [
+    {
+      "set": "fireside",
+      "players": [
+        "pickles",
+        "tinsel",
+        "smoke"
+      ],
+      "beat": "ESTABLISH THE FLICK. Decorating. Pickles bats an ornament off the tree, catches it, bows. Tinsel: 'You did that off the mantel. And the bookshelf. And the—' Smoke, tapping the window: the square wires are dark, and dark wires are his job. Pickles: 'Your job?' Smoke: 'Our job. Soon.' Handoff: wires."
+    },
+    {
+      "set": "kitchen",
+      "players": [
+        "gus",
+        "dolly"
+      ],
+      "beat": "THE CUSTOM. Gus stirs dried fish for the Fir—Little Wick hangs one fish on the town tree each Christmas Eve, 'for whoever keeps the lights on.' Dolly unpacks a box of NEW lights: 'Safe. Bright. Nobody has to climb anything.' Gus protests weakly. Handoff: the new lights are a threat nobody's named yet."
+    },
+    {
+      "set": "square",
+      "players": [
+        "smoke",
+        "tinsel",
+        "pickles"
+      ],
+      "beat": "THE LESSON. Smoke drills line-walking on the clock tower wires. Tinsel learns the whisker-rhythm wiggle that steadies a swaying strand—nails it twice. Pickles struts the wire, shows off, wobbles, saves it ugly. Smoke, quiet: 'Her feet listen. Yours argue.' Power shift: Tinsel is the better walker. Handoff: Pickles stung."
+    },
+    {
+      "set": "bakery",
+      "players": [
+        "dolly",
+        "tinsel"
+      ],
+      "beat": "TINSEL'S NAME. Tinsel watches Dolly frost cat-shaped buns. Dolly, to the cat, casually: 'Smoke's walked those wires forty years. Somebody small has to learn before his knees quit.' Tinsel sits up very straight. Dolly slides her a bun. Handoff: Tinsel named, informally, as Smoke's heir."
+    },
+    {
+      "set": "ridge",
+      "players": [
+        "smoke",
+        "pickles"
+      ],
+      "beat": "THE SUCCESSION. Smoke walks the ridge, slower than he pretends. He offers Pickles the spare-bulb pouch: 'Second on the Line. She leads; you carry.' Pickles: 'I don't carry. I lead.' Smoke: 'Then you walk alone, and alone is cold.' Handoff: Pickles refuses the pouch—pride planted."
+    },
+    {
+      "set": "rink",
+      "players": [
+        "pickles",
+        "slip"
+      ],
+      "beat": "SLIP. Pickles sulks at the pond. SLIP erupts through a breathing hole: 'Cold! Cold cold cold. Sit? SIT.' Slip ferries Pickles across on his back. Pickles, showing off, bats a lamp reflector off the Cocoa stand—it spins, lands spinning forever. Slip applauds. Handoff: Pickles' flick can turn anything; established as a gag, filed as a weapon."
+    },
+    {
+      "set": "cottage",
+      "players": [
+        "gus",
+        "dolly"
+      ],
+      "beat": "THREE STOCKINGS. Gus hangs stockings—his, Dolly's, and a small knitted one Dolly pretends not to care about: 'It was Mum's. For the mouser.' Gus sets a saucer of cream by the door 'in case the orange one's cold.' Dolly, softer than she means: 'The old string goes down this week, Gus. It's held up by hope and squirrels.' Handoff: deadline set."
+    },
+    {
+      "set": "attic",
+      "players": [
+        "tinsel",
+        "smoke"
+      ],
+      "beat": "ONE BULB. Tinsel and Smoke climb for the spare-bulb box beneath the OLD HATS ONLY sign. One bulb left in the tissue paper. Smoke wraps the pouch twice around Tinsel's neck, then unwraps it and pockets it himself: 'Not yet. Night of the walk.' Tinsel: 'What if it breaks?' Smoke: 'Then we're a dark town with good memories.' Handoff: the bulb is sacred."
+    },
+    {
+      "set": "square",
+      "players": [
+        "gus",
+        "dolly",
+        "pickles",
+        "tinsel"
+      ],
+      "beat": "THE FISH HANGS. The whole square smells of dried fish. Gus hangs it high on the fir. Dolly announces: new lights go up tomorrow—if they test well, the old String comes down for good. Pickles and Tinsel exchange a look under the tree. Pickles mouths 'comes down.' Handoff: the cats' whole world has an eviction date."
+    },
+    {
+      "set": "ice",
+      "players": [
+        "smoke",
+        "tinsel",
+        "pickles"
+      ],
+      "beat": "THE CHOICE. On the pond ice, Smoke names Tinsel to walk the Long Line tomorrow night; Pickles will carry the pouch behind her. Pickles: 'She's half a cat.' Smoke: 'She's the right size for the wire.' Tinsel, glowing. Pickles, not. Handoff: humiliation with an audience."
+    },
+    {
+      "set": "aurora",
+      "players": [
+        "smoke",
+        "pickles"
+      ],
+      "beat": "THE QUIET. Night tundra, aurora overhead. Pickles follows Smoke to the igloo, spoiling for a fight; Smoke just watches the sky. 'Why do you still walk it?' Pickles finally asks. Smoke: 'Somebody's window is dark otherwise. That's the whole speech.' Long silence. Pickles can't stand it. Handoff: Pickles leaves early, something curdling."
+    },
+    {
+      "set": "bakery",
+      "players": [
+        "dolly",
+        "pickles"
+      ],
+      "beat": "THE TEMPTATION. Dolly tests the new lights across the bakery counter—'Idiot-proof. Even you could hang them, hat and all.' She laughs. Pickles doesn't. Dolly, kind: 'The Line needs a carrier, not a hero.' Pickles knocks a cupcake off the case with one flick—catches it. Dolly: 'And that's why you're not on the wire.' Handoff: wound salted, scheme sprouting."
+    },
+    {
+      "set": "kitchen",
+      "players": [
+        "pickles",
+        "tinsel"
+      ],
+      "beat": "THE LIE. Pickles tells Tinsel Smoke changed the plan: she must fetch the bulb from the attic across town tonight, alone; the walk's postponed till late. Tinsel, suspicious—'He said night of the walk'—but Pickles produces a smooth, terrible sincerity: 'You want to be ready, don't you? Three checks.' Tinsel goes. Handoff: betrayal in motion."
+    },
+    {
+      "set": "attic",
+      "players": [
+        "pickles",
+        "tinsel"
+      ],
+      "beat": "THE DOOR. Tinsel finds the bulb box exactly where Smoke left it—and the attic door swings shut behind her. Jammed. Pickles' voice through the wood: 'Wind. Honest.' Then his footsteps, going downstairs, going out. Tinsel throws herself at the door, once, twice. Then stops. Looks at the round window. Handoff: locked, but small."
+    },
+    {
+      "set": "square",
+      "players": [
+        "smoke",
+        "pickles"
+      ],
+      "beat": "THE THEFT. Dusk. Pickles presents himself as leader of the Long Line. Smoke sniffs the wind, the lie, the missing heir: 'Where is she?' Pickles: 'Safe.' Smoke is too old to search and walk; he hands over the pouch. 'Then carry it like one.' Power shift: Pickles has what he wanted and hates the weight. Handoff: the walk begins wrong."
+    },
+    {
+      "set": "rink",
+      "players": [
+        "slip",
+        "tinsel"
+      ],
+      "beat": "OUT THE ROUND WINDOW. Tinsel, dusted and furious, has dropped from the attic window and crossed town. She begs Slip for a lift. Slip can't climb wires but knows every berg on the pond. Then, sniffing: 'Orange. He went. He went THAT way.' Knowledge lands: the walk has already started without her. Handoff: pursuit."
+    },
+    {
+      "set": "ridge",
+      "players": [
+        "pickles",
+        "smoke"
+      ],
+      "beat": "WIND. Pickles walks the high ridge strand, wind shoving. Smoke follows below, slower each step, refusing to stop. Pickles: 'Go home!' Smoke: 'Home is dark till you're done.' Pickles, privately rattled, bats a trail flag off its pole—flick—the wire snaps sideways. He catches it. Barely. Handoff: the strand is weakened where he touched it."
+    },
+    {
+      "set": "fireside",
+      "players": [
+        "gus",
+        "dolly"
+      ],
+      "beat": "THE TEST. The new lights come on: half of them, then fewer. Dolly clicks the switch twice. Gus: 'Idiot-proof.' Dolly stares out the window at the dark old String still strung along the square. 'One more night. If the old string burns true tonight, it stays. Deal.' Gus shakes on it. Handoff: the clock is now official."
+    },
+    {
+      "set": "square",
+      "players": [
+        "pickles",
+        "gus"
+      ],
+      "beat": "SOLO, ALMOST. Pickles walks the square strand alone, crowd of nobody. Gus, below with cocoa, cheers him on, assuming Smoke arranged it all. Pickles preens—and, out of pure habit, bats a bauble off the fir. It strikes the strand. A sag. A spark. Gus stops cheering. Handoff: visible damage, first crack in Pickles' certainty."
+    },
+    {
+      "set": "ice",
+      "players": [
+        "tinsel",
+        "slip"
+      ],
+      "beat": "THE CROSSING. Tinsel must cut across the pond. Slip launches her berg to berg—'Jump! Jump jump!'—one throw lands her in freezing water up to the bow. She climbs out smaller, soaked, shivering, still coming. Slip, uncharacteristically quiet, wraps himself around her. Handoff: cold, and slower."
+    },
+    {
+      "set": "ridge",
+      "players": [
+        "pickles",
+        "smoke"
+      ],
+      "beat": "THE BULB LOSES. At the ridge's far edge the jammed connector waits—but wind slams Pickles; the pouch strap snags a flag bracket; the bulb drops, bounces twice, rolls down the ice slope toward the pond. Smoke lunges to chase it, and his legs go. He sits down hard in the snow, an old cat finally out of steps. Handoff: Smoke stranded."
+    },
+    {
+      "set": "ice",
+      "players": [
+        "tinsel",
+        "slip",
+        "pickles"
+      ],
+      "beat": "THE CONFESSION. Tinsel and Slip have reached Smoke; Pickles skids in after the vanished bulb. Tinsel, teeth chattering: 'You locked me in an attic.' Pickles, no excuse ready: 'Yes.' Slip positions himself under Smoke like a raft. Tinsel takes charge—the carrier becomes the leader. Handoff: power shifted for good; the bulb is somewhere below."
+    },
+    {
+      "set": "cave",
+      "players": [
+        "tinsel",
+        "pickles",
+        "slip"
+      ],
+      "beat": "THE CRYSTAL LEDGE. Under the ridge: glowing crystals, and on a high smooth ledge—the bulb, whole. Too high for Tinsel. Pickles sizes the throw, flicks a loose shard off the wall first (out of habit), watches its arc, then flicks the bulb clean into Slip's waiting flippers. Somebody's eyes blink from a far tunnel and are gone. Handoff: bulb recovered; flick honored."
+    },
+    {
+      "set": "kitchen",
+      "players": [
+        "gus",
+        "dolly"
+      ],
+      "beat": "MIDNIGHT COCOA. Pot rattling. Dolly, unasked: 'I never liked the new ones' color. Like a dentist's waiting room.' Through the window, the square is black. Gus: 'The old string's got till dawn.' Dolly turns the saucer of cream back over, full. 'Somebody usually drinks this.' Handoff: the humans wait; the cats are out of time."
+    },
+    {
+      "set": "aurora",
+      "players": [
+        "smoke",
+        "tinsel"
+      ],
+      "beat": "WHAT MATTERS. In the igloo, wrapped in Slip-found kelp, Smoke tells Tinsel the last secret: at the far pole, past the NORTH ENOUGH sign, the String's connector jams every year—too high, too icy, one precise flick is the only fix. 'Smoke,' Tinsel says, 'you did it every year?' Smoke: 'Every year. Alone.' She touches her nose to his ear. Handoff: the plan, and forgiveness warming."
+    },
+    {
+      "set": "rink",
+      "players": [
+        "slip",
+        "pickles",
+        "tinsel"
+      ],
+      "beat": "THE ROUTE. Slip maps it: across the pond, up the ridge, along the String to the pole. Pickles volunteers to walk it alone—Tinsel: 'No. You carry. I walk. You flick.' Pickles opens his mouth, closes it, nods. Slip: 'Bounce! Bounce bounce bounce.' Handoff: roles finally right."
+    },
+    {
+      "set": "ice",
+      "players": [
+        "tinsel",
+        "pickles",
+        "slip"
+      ],
+      "beat": "THE LAUNCH. Slip catapults the cats berg to berg—Pickles flat on his back, yowling dignity; Tinsel riding like she was born there. Mid-pond, Slip dives, surfaces under a cracking floe, and shoulders it steady while both cats sprint his spine to shore. Handoff: land. The ridge next."
+    },
+    {
+      "set": "ridge",
+      "players": [
+        "tinsel",
+        "pickles"
+      ],
+      "beat": "THE ANCHOR. Wind like a wall. Tinsel walks the wire; Pickles, below, anchors the sagging strand in his teeth. 'I'm scared,' he says through the metal. Tinsel, steady above him: 'Three steps. Two. One.' Not a speech—a count. He follows it. Handoff: the pole in sight, both cats shaking."
+    },
+    {
+      "set": "square",
+      "players": [
+        "gus",
+        "dolly"
+      ],
+      "beat": "THE HAND ON THE SWITCH. Pre-dawn. Gus and Dolly at the square's old switch, breath fogging. Dolly: 'If it lights, it stays. Forty years of some cat's knees, Gus.' Gus: 'And the fish?' Dolly: 'The fish is for whoever did it.' She puts her hand on the switch and waits for a sign. Handoff: one flick away, somewhere north."
+    },
+    {
+      "set": "northpole",
+      "players": [
+        "tinsel",
+        "pickles"
+      ],
+      "beat": "THE FLICK. At the candy-striped pole, the connector gleams, jammed with ice. Tinsel walks the last strand and sets it swinging with the whisker-rhythm wiggle—ice cracks loose (scene 3 pays). Pickles climbs the gold ball, sizes it, flicks. The connector seats. The String ignites north to south. Star burst. Handoff: light, running home over their heads."
+    },
+    {
+      "set": "square",
+      "players": [
+        "gus",
+        "dolly"
+      ],
+      "beat": "IT STAYS. The old String blazes alive, strand by strand, better than new. Dolly clicks off the new lights and hands the switch to Gus like a medal. 'It stays.' She looks up at the wire and, for one second, two small shapes cross it. She says nothing. Gus quietly starts crying into his cocoa. Handoff: the town kept."
+    },
+    {
+      "set": "fireside",
+      "players": [
+        "smoke",
+        "tinsel",
+        "pickles"
+      ],
+      "beat": "THE SAUCER. Three cats collapse by the fire in a heap. The saucer of cream is drained. Smoke, half asleep: 'Who drank it?' Tinsel and Pickles, simultaneously: 'Him.' Silence. Smoke's scarf rises and falls. Pickles puts his flicked-off ornament back on the tree—deliberately, upside down. Handoff: home, warm, unhurried."
+    },
+    {
+      "set": "bakery",
+      "players": [
+        "dolly",
+        "pickles"
+      ],
+      "beat": "THE KEEPER. Morning. Dolly sets down a plate: 'Fish for the fir had to come from somewhere, and the fir doesn't eat.' Pickles eats. Dolly studies the Santa hat. 'Smoke's retired. Somebody keeps the wires.' Pickles sits up so fast the plate rattles. Dolly, deadpan: 'Carriers needn't apply.' Handoff: title earned, never spoken aloud."
+    },
+    {
+      "set": "attic",
+      "players": [
+        "tinsel",
+        "pickles",
+        "smoke"
+      ],
+      "beat": "REFILLED. Under the OLD HATS ONLY sign, the bulb box now holds a new spare, wrapped in tissue, and beside it Dolly's knitted stocking, mended, holding three catnip mice. Smoke: 'Humans know more than they say.' Tinsel: 'How much more?' Smoke: 'Enough to mend a stocking.' Dust settles. Handoff: the quiet answer to the whole mystery."
+    },
+    {
+      "set": "rink",
+      "players": [
+        "slip",
+        "pickles",
+        "tinsel"
+      ],
+      "beat": "THE GAME. Celebration, cat-shaped: chasing the snow-puffs off Slip's dives, sliding on purpose, Pickles flicking a frozen cherry across the ice for Tinsel to stop with one paw. Slip: 'Again! Again again!' They do it eleven times. Nobody keeps score, which is the point. Handoff: evening coming, one more place to be."
+    },
+    {
+      "set": "aurora",
+      "players": [
+        "smoke",
+        "tinsel",
+        "pickles"
+      ],
+      "beat": "THE LAST QUIET. Three cats on the igloo roof. The String glows far behind them, all the way to the square. Aurora shimmer. Smoke: 'Long Line's yours now.' Tinsel: 'Ours.' Pickles: 'Mine. But they can visit.' Nobody argues. The wind moves the wires somewhere below, and the lights hold. End."
+    }
+  ]
+}

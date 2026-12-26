@@ -1,0 +1,330 @@
+{
+  "format": "mangosteen-show/1",
+  "title": "DOGS AND BUGS",
+  "episode": "S1E9 Christmas Is Cancelled",
+  "seed": 1225,
+  "channel": 45,
+  "set": "fireside",
+  "cast": {
+    "biscuit": {
+      "name": "Biscuit",
+      "look": "dog",
+      "color": "#d9a24a",
+      "accent": "#f6e3b4",
+      "scale": 1.15,
+      "wear": [
+        "santahat"
+      ],
+      "voice": {
+        "voice": "am_adam",
+        "style": {
+          "happy": 0.8,
+          "loud": 0.5
+        },
+        "pitch": -1,
+        "speed": 1.02,
+        "range": 1.5
+      }
+    },
+    "mortimer": {
+      "name": "Mortimer",
+      "look": "dog",
+      "color": "#8a8f98",
+      "accent": "#d7d9de",
+      "scale": 1,
+      "wear": [
+        "scarf"
+      ],
+      "voice": {
+        "voice": "bm_lewis",
+        "style": {
+          "tired": 0.45,
+          "sad": 0.3
+        },
+        "pitch": -5,
+        "speed": 0.98,
+        "range": 0.6
+      }
+    },
+    "pip": {
+      "name": "Pip",
+      "look": "bug",
+      "color": "#d6322f",
+      "accent": "#f4f0e6",
+      "scale": 0.8,
+      "wear": [
+        "partyhat"
+      ],
+      "voice": {
+        "voice": "af_bella",
+        "style": {
+          "excited": 0.9,
+          "happy": 0.3
+        },
+        "pitch": 6,
+        "speed": 1.04,
+        "range": 1.7
+      }
+    },
+    "beatrice": {
+      "name": "Lady Beatrice",
+      "look": "bug",
+      "color": "#2f6f4e",
+      "accent": "#bfe6a8",
+      "scale": 1,
+      "wear": [
+        "crown"
+      ],
+      "voice": {
+        "voice": "bf_emma",
+        "style": {
+          "tender": 0.7,
+          "angry": 0.3
+        },
+        "pitch": -1.5,
+        "speed": 0.97,
+        "range": 1.1
+      }
+    }
+  },
+  "cues": [
+    {
+      "do": "title",
+      "text": "DOGS AND BUGS",
+      "sub": "S1E9  CHRISTMAS IS CANCELLED",
+      "hold": 3
+    },
+    {
+      "do": "cam",
+      "shot": "auto"
+    },
+    {
+      "do": "say",
+      "who": "biscuit",
+      "text": "Good news, everyone! I ate the pointy yellow cheese off the top of the indoor bush!",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "biscuit",
+      "anim": "hop",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "mortimer",
+      "text": "Biscuit, that was the Christmas star, and it was made of tin and extension cords.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "say",
+      "who": "pip",
+      "text": "That explains why the tree just made a toaster noise and filed for bankruptcy!",
+      "emote": "panicked"
+    },
+    {
+      "do": "act",
+      "who": "pip",
+      "anim": "wiggle",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "beatrice",
+      "text": "Calm yourselves. I have already ruined the holiday through proper legal channels.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "mortimer",
+      "text": "Beatrice, why is there wet cement pouring out of the fireplace?",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "beatrice",
+      "text": "A bearded stranger threatened to enter my flue without an appointment.",
+      "emote": "furious"
+    },
+    {
+      "do": "act",
+      "who": "beatrice",
+      "anim": "nod",
+      "hold": 0.7
+    },
+    {
+      "do": "say",
+      "who": "biscuit",
+      "text": "Was it the fat mailman with the roof goats? I barked his hat into a puddle!",
+      "emote": "excited"
+    },
+    {
+      "do": "say",
+      "who": "pip",
+      "text": "Wait! His sleigh is double-parked on the gutter and leaking gravy!",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "beatrice",
+      "text": "Not anymore. I had the city tow his reindeer to the impound lot.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "face",
+      "who": "mortimer",
+      "emote": "gloomy",
+      "hold": 1.1
+    },
+    {
+      "do": "cam",
+      "shot": "auto"
+    },
+    {
+      "do": "say",
+      "who": "mortimer",
+      "text": "What about the presents under the tree? Somebody wrapped a bowling ball in bacon.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "biscuit",
+      "text": "That was my gift to myself, and update, I have already licked it clean!",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "biscuit",
+      "anim": "spin",
+      "hold": 0.9
+    },
+    {
+      "do": "say",
+      "who": "pip",
+      "text": "I unplugged the wall clock to warm up a walnut, and now December is blinking zero!",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "mortimer",
+      "text": "If the clock blinks zero on Christmas Eve, the whole month reverts to November.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "say",
+      "who": "pip",
+      "text": "We cannot go back to November! I still owe November three acorns!",
+      "emote": "shout"
+    },
+    {
+      "do": "act",
+      "who": "pip",
+      "anim": "bonk",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "beatrice",
+      "text": "Even better. I replaced all the stockings with damp socks full of parking tickets.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "biscuit",
+      "text": "Ooh, crunchy paper! Every flavor of crime in one convenient tube!",
+      "emote": "excited"
+    },
+    {
+      "do": "say",
+      "who": "mortimer",
+      "text": "And what did you tell the carolers on the porch?",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "beatrice",
+      "text": "I charged them an acoustics fee and confiscated their mittens as collateral.",
+      "emote": "neutral"
+    },
+    {
+      "do": "act",
+      "who": "beatrice",
+      "anim": "wave",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "pip",
+      "text": "Look out the window! Santa is walking home in crocs with a plastic grocery bag!",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "biscuit",
+      "text": "I traded him half a cabbage for his sack! Turns out toys taste terrible!",
+      "emote": "shout"
+    },
+    {
+      "do": "act",
+      "who": "biscuit",
+      "anim": "dance",
+      "hold": 1
+    },
+    {
+      "do": "say",
+      "who": "mortimer",
+      "text": "Let the record show the tree is bald, the chimney is bricked, and Santa is barefoot.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "say",
+      "who": "beatrice",
+      "text": "Motion to cancel Christmas forever and declare tomorrow Tax Audit Wednesday.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "pip",
+      "text": "Seconded! Does Tax Audit Wednesday come with eggnog?",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "mortimer",
+      "text": "It comes with warm tap water and a folder of receipts.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "act",
+      "who": "biscuit",
+      "anim": "clap",
+      "hold": 0.9
+    },
+    {
+      "do": "say",
+      "who": "biscuit",
+      "text": "Worst holiday ever! Same time tomorrow so we can ruin New Years!",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "mortimer",
+      "anim": "shrug",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "mortimer",
+      "text": "Merry nothing. Please take your wet tin star off the rug.",
+      "emote": "sleepy"
+    }
+  ]
+}

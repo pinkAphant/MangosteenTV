@@ -1,0 +1,48 @@
+{
+  "format": "mangosteen-show/1",
+  "title": "MOSS RADIO",
+  "episode": "S1E2 Night Walk News",
+  "seed": 83,
+  "channel": 65,
+  "set": "alley",
+  "cast": {
+    "howl": {
+      "name": "Howl",
+      "look": "wolf",
+      "color": "#7a8494",
+      "accent": "#e8edf2",
+      "wear": ["scarf"],
+      "voice": { "voice": "EN_M1", "style": { "tired": 0.35, "soft": 0.3 }, "pitch": -4, "speed": 0.98, "range": 0.8 }
+    },
+    "nutmeg": {
+      "name": "Nutmeg",
+      "look": "squirrel",
+      "color": "#c4783a",
+      "accent": "#f3d7b0",
+      "scale": 0.84,
+      "voice": { "voice": "EN_F2", "style": { "excited": 0.8, "happy": 0.3 }, "pitch": 5, "speed": 1.04, "range": 1.6 }
+    }
+  },
+  "cues": [
+    { "do": "title", "text": "MOSS RADIO", "sub": "S1E2  NIGHT WALK NEWS", "hold": 3 },
+    { "do": "cam", "shot": "wide" },
+    { "do": "say", "who": "howl", "text": "This is Moss Radio. The sidewalk is broadcasting again.", "emote": "sleepy" },
+    { "do": "cam", "shot": "nutmeg" },
+    { "do": "say", "who": "nutmeg", "text": "I heard the sidewalk. It asked for a smaller moon.", "emote": "panicked" },
+    { "do": "say", "who": "howl", "text": "Moons do not take requests. Moons take naps.", "emote": "smug" },
+    { "do": "act", "who": "howl", "anim": "shrug", "hold": 0.8 },
+    { "do": "cam", "shot": "wide" },
+    { "do": "say", "who": "nutmeg", "text": "Then I will hide a nut in the request and call it weather.", "emote": "giddy" },
+    { "do": "say", "who": "howl", "text": "Weather is just a nut with better lighting.", "emote": "neutral" },
+    { "do": "cam", "shot": "nutmeg" },
+    { "do": "say", "who": "nutmeg", "text": "Look! The lamp post is wearing my missing mitten!", "emote": "furious" },
+    { "do": "act", "who": "nutmeg", "anim": "hop", "hold": 0.8 },
+    { "do": "say", "who": "howl", "text": "The lamp post is cold, so leave the mitten and take the light.", "emote": "whisper" },
+    { "do": "cam", "shot": "howl" },
+    { "do": "say", "who": "howl", "text": "Tonight on Moss Radio, we walk until the street forgets us.", "emote": "gloomy" },
+    { "do": "cam", "shot": "wide" },
+    { "do": "say", "who": "nutmeg", "text": "If the street forgets us, I will remind it with a nut.", "emote": "shout" },
+    { "do": "act", "who": "howl", "anim": "wave", "hold": 0.8 },
+    { "do": "say", "who": "howl", "text": "Good night, woods. The mitten stays on duty.", "emote": "sleepy" }
+  ]
+}

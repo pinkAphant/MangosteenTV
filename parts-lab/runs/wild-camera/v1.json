@@ -1,0 +1,38 @@
+{
+  "prompt": "🐒📷 Make a Mangosteen TV Parts Lab JSON recipe with a puppet/1 host. Cast Mango the monkey in a bowtie for Canopy Cam. Build a mint camera with a red shutter and shiny blue lens. Display it on a crate with forest scenery and flowers. Use a daytime sky, a tree on the left and a crate on the right.",
+  "recipe": {
+    "host": {
+      "version": "puppet/1",
+      "species": "monkey",
+      "name": "Mango",
+      "wear": "bowtie"
+    },
+    "set": {
+      "sign": "Canopy Cam",
+      "sky": "day",
+      "left": "tree",
+      "right": "crate",
+      "ground": "#9bbd59",
+      "hills": "#598a65",
+      "backdrop": "forest",
+      "trim": "flowers",
+      "pedestal": "crate",
+      "signInk": "#fff1b4",
+      "signBack": "#31234c",
+      "signEdge": "#f88549"
+    },
+    "prop": {
+      "name": "Camera",
+      "parts": [
+        {"id": "body", "color": "#45cfbe", "x": 0, "y": 195, "z": 0, "w": 580, "h": 390, "d": 255, "shape": "box"},
+        {"id": "band", "color": "#292447", "x": 0, "y": 166, "z": 129, "w": 580, "h": 190, "d": 14, "shape": "box"},
+        {"id": "finder", "color": "#292447", "x": 0, "y": 425, "z": 0, "w": 180, "h": 70, "d": 106, "shape": "box"},
+        {"id": "shutter", "color": "#e94755", "x": -185, "y": 411, "z": 0, "w": 86, "h": 42, "d": 74, "shape": "box"},
+        {"id": "rim", "color": "#fff2cd", "x": 0, "y": 173, "z": 150, "w": 292, "h": 292, "d": 48, "shape": "disc"},
+        {"id": "lens", "color": "#292447", "x": 0, "y": 173, "z": 184, "w": 240, "h": 240, "d": 38, "shape": "disc"},
+        {"id": "glass", "color": "#316399", "x": 0, "y": 173, "z": 208, "w": 176, "h": 176, "d": 22, "shape": "disc"},
+        {"id": "glint", "color": "#fff2cd", "x": -36, "y": 209, "z": 223, "w": 48, "h": 48, "d": 12, "shape": "disc"}
+      ]
+    }
+  }
+}

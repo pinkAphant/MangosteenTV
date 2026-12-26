@@ -1,0 +1,298 @@
+{
+  "format": "mangosteen-show/1",
+  "title": "THE TINY LIGHTHOUSE",
+  "episode": "S1E17 The Bill of Lading",
+  "seed": 417,
+  "channel": 60,
+  "set": "harbor",
+  "cast": {
+    "wick": {
+      "name": "Wick",
+      "look": "owl",
+      "color": "#8b6a4a",
+      "accent": "#f2e2c0",
+      "scale": 0.9,
+      "wear": [
+        "bowtie"
+      ],
+      "voice": {
+        "voice": "EN_F2",
+        "style": {
+          "excited": 0.6,
+          "soft": 0.4
+        },
+        "pitch": 4,
+        "speed": 1.04,
+        "range": 1.6
+      }
+    },
+    "marina": {
+      "name": "Marina",
+      "look": "seal",
+      "color": "#8e9aa8",
+      "accent": "#e9eef2",
+      "scale": 1.05,
+      "wear": [
+        "bow"
+      ],
+      "voice": {
+        "voice": "EN_F1",
+        "style": {
+          "tender": 0.7,
+          "happy": 0.4
+        },
+        "pitch": -2,
+        "speed": 0.98,
+        "range": 1.3
+      }
+    },
+    "ledger": {
+      "name": "Ledger",
+      "look": "raccoon",
+      "color": "#868a93",
+      "accent": "#e1e3e8",
+      "scale": 0.95,
+      "wear": [
+        "scarf"
+      ],
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "tired": 0.35,
+          "soft": 0.3
+        },
+        "pitch": -3,
+        "speed": 0.99,
+        "range": 0.7
+      }
+    }
+  },
+  "cues": [
+    {
+      "do": "title",
+      "text": "THE TINY LIGHTHOUSE",
+      "sub": "S1E17  THE BILL OF LADING",
+      "hold": 3
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "The green ship has sent a letter! It is small, official, and damp.",
+      "emote": "excited"
+    },
+    {
+      "do": "act",
+      "who": "wick",
+      "anim": "wave",
+      "hold": 0.9
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "Is it a love poem? It looks like a love poem shaped like paperwork.",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "ledger"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "It is a bill. For the light he borrowed in episode eleven.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "A love poem about our light! Listen. One lamp, one lens, one tender cleaning.",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "marina",
+      "anim": "nod",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "marina"
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "He has excellent taste and now he wants to settle accounts. Romantic.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "ledger"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "He wants four hundred sand dollars. Or the equivalent in actual sand.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "Perfect. I know a beach. We pay the whole bill in premium sand.",
+      "emote": "happy"
+    },
+    {
+      "do": "act",
+      "who": "marina",
+      "anim": "hop",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "We cannot pay a love poem in sand! It would ruin the rhyme scheme!",
+      "emote": "furious"
+    },
+    {
+      "do": "cam",
+      "shot": "ledger"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "There is fine print. There is always fine print. Here we go.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "Interest accrues at one blink per day, compounded, since the lamp left.",
+      "emote": "whisper"
+    },
+    {
+      "do": "act",
+      "who": "ledger",
+      "anim": "shrug",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "Blinks! He has been charging us in blinks! How many blinks do we owe?",
+      "emote": "panicked"
+    },
+    {
+      "do": "cam",
+      "shot": "marina"
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "Two hundred and four. I counted his face from the pier. It is a lovely face.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "marina",
+      "anim": "wiggle",
+      "hold": 0.9
+    },
+    {
+      "do": "cam",
+      "shot": "wick"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "Two hundred and four blinks! That is practically a sonnet! He loves us!",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "It is a late fee, Wick. The captain is billing us for staring at us.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "Then we pay it. Sand for the bill, blinks for the interest, dignity intact.",
+      "emote": "happy"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "And I shall pay my share in blinks! I have been practicing all winter!",
+      "emote": "excited"
+    },
+    {
+      "do": "act",
+      "who": "wick",
+      "anim": "spin",
+      "hold": 1
+    },
+    {
+      "do": "cam",
+      "shot": "ledger"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "You are an owl. You cannot blink on command. You are a staring bird.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "cam",
+      "shot": "wick"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "Then the debt is settled by staring! Tell the captain we accept his poem!",
+      "emote": "shout"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "I will deliver the sand at dawn. Ledger, bring the paperwork and a shovel.",
+      "emote": "happy"
+    },
+    {
+      "do": "act",
+      "who": "ledger",
+      "anim": "nod",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "Fine. But next episode, we charge him interest in yawns. We are not a charity.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "The lighthouse and the sea are in love, and I am the wedding registry!",
+      "emote": "giddy"
+    }
+  ]
+}

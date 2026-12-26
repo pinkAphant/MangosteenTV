@@ -1,0 +1,38 @@
+{
+  "prompt": "🫌🏮 Make a Mangosteen TV Parts Lab JSON recipe with a puppet/1 host. Cast Marigold the monarch in a bow for Light Flight. Stack a gold lantern between dark caps. Wrap it with four scarlet hoops. Display it on a table with forest scenery and mushrooms. Use a night sky, a mushroom on the left and a mushroom on the right.",
+  "recipe": {
+    "host": {
+      "version": "puppet/1",
+      "species": "monarch",
+      "name": "Marigold",
+      "wear": "bow"
+    },
+    "set": {
+      "sign": "Light Flight",
+      "sky": "night",
+      "left": "mushroom",
+      "right": "mushroom",
+      "ground": "#51628c",
+      "hills": "#363666",
+      "backdrop": "forest",
+      "trim": "mushrooms",
+      "pedestal": "table",
+      "signInk": "#fff1b4",
+      "signBack": "#31234c",
+      "signEdge": "#6eddd5"
+    },
+    "prop": {
+      "name": "Lantern",
+      "parts": [
+        {"id": "foot", "color": "#292447", "x": 0, "y": 37, "z": 0, "w": 360, "h": 74, "d": 360, "shape": "post"},
+        {"id": "light", "color": "#ffbd36", "x": 0, "y": 258, "z": 0, "w": 290, "h": 368, "d": 290, "shape": "post"},
+        {"id": "ring95", "color": "#e94755", "x": 0, "y": 95, "z": 0, "w": 320, "h": 28, "d": 320, "shape": "post"},
+        {"id": "ring229", "color": "#e94755", "x": 0, "y": 229, "z": 0, "w": 320, "h": 28, "d": 320, "shape": "post"},
+        {"id": "ring366", "color": "#e94755", "x": 0, "y": 366, "z": 0, "w": 320, "h": 28, "d": 320, "shape": "post"},
+        {"id": "ring433", "color": "#e94755", "x": 0, "y": 433, "z": 0, "w": 320, "h": 28, "d": 320, "shape": "post"},
+        {"id": "roof", "color": "#292447", "x": 0, "y": 470, "z": 0, "w": 368, "h": 48, "d": 368, "shape": "post"},
+        {"id": "knob", "color": "#ffbd36", "x": 0, "y": 524, "z": 0, "w": 86, "h": 60, "d": 86, "shape": "post"}
+      ]
+    }
+  }
+}

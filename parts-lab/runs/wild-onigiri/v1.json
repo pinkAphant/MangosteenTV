@@ -1,0 +1,40 @@
+{
+  "prompt": "🦑🍙 Make a Mangosteen TV Parts Lab JSON recipe with a puppet/1 host. Cast Quill the squid in a scarf for Rice Island. Build a stair stepped rice ball with a seaweed wrapper and black sesame. Display it on a crate with mountain scenery and stones. Use a dusk sky, a palm on the left and a rock on the right.",
+  "recipe": {
+    "host": {
+      "version": "puppet/1",
+      "species": "squid",
+      "name": "Quill",
+      "wear": "scarf"
+    },
+    "set": {
+      "sign": "Rice Island",
+      "sky": "dusk",
+      "left": "palm",
+      "right": "rock",
+      "ground": "#9b6881",
+      "hills": "#5e4570",
+      "backdrop": "mountains",
+      "trim": "stones",
+      "pedestal": "crate",
+      "signInk": "#fff1b4",
+      "signBack": "#31234c",
+      "signEdge": "#ff9266"
+    },
+    "prop": {
+      "name": "Onigiri",
+      "parts": [
+        {"id": "rice0", "color": "#fff2cd", "x": 0, "y": 54, "z": 0, "w": 524, "h": 108, "d": 255, "shape": "box"},
+        {"id": "rice1", "color": "#fff2cd", "x": 0, "y": 162, "z": 0, "w": 448, "h": 108, "d": 255, "shape": "box"},
+        {"id": "rice2", "color": "#fff2cd", "x": 0, "y": 270, "z": 0, "w": 362, "h": 108, "d": 255, "shape": "box"},
+        {"id": "rice3", "color": "#fff2cd", "x": 0, "y": 378, "z": 0, "w": 260, "h": 108, "d": 255, "shape": "box"},
+        {"id": "rice4", "color": "#fff2cd", "x": 0, "y": 486, "z": 0, "w": 148, "h": 108, "d": 255, "shape": "box"},
+        {"id": "nori", "color": "#214442", "x": 0, "y": 130, "z": 132, "w": 195, "h": 260, "d": 24, "shape": "box"},
+        {"id": "sesame0", "color": "#292447", "x": 65, "y": 303, "z": 131, "w": 16, "h": 16, "d": 12, "shape": "disc"},
+        {"id": "sesame1", "color": "#292447", "x": -77, "y": 331, "z": 131, "w": 16, "h": 16, "d": 12, "shape": "disc"},
+        {"id": "sesame2", "color": "#292447", "x": 89, "y": 359, "z": 131, "w": 16, "h": 16, "d": 12, "shape": "disc"},
+        {"id": "sesame3", "color": "#292447", "x": -101, "y": 387, "z": 131, "w": 16, "h": 16, "d": 12, "shape": "disc"}
+      ]
+    }
+  }
+}

@@ -1,0 +1,345 @@
+{
+  "format": "mangosteen-show/1",
+  "title": "PAPER WINGS AIRPORT",
+  "episode": "S1E4 Flight Tomorrow",
+  "seed": 404,
+  "channel": 68,
+  "set": "rooftop",
+  "cast": {
+    "trio": {
+      "name": "Three Penguins",
+      "look": "penguin",
+      "color": "#3f4a5c",
+      "accent": "#f4f4ee",
+      "scale": 1,
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "excited": 0.5,
+          "sad": 0.3
+        },
+        "pitch": 2,
+        "speed": 1.02,
+        "range": 1.3
+      }
+    },
+    "waddle": {
+      "name": "Waddle",
+      "look": "duck",
+      "color": "#f5d24a",
+      "accent": "#fff4c4",
+      "scale": 0.95,
+      "voice": {
+        "voice": "EN_F2",
+        "style": {
+          "happy": 0.7,
+          "loud": 0.3
+        },
+        "pitch": 3,
+        "speed": 1.03,
+        "range": 1.5
+      }
+    },
+    "russet": {
+      "name": "Russet",
+      "look": "fox",
+      "color": "#d9682f",
+      "accent": "#fff1dc",
+      "scale": 1.05,
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "soft": 0.5,
+          "happy": 0.4
+        },
+        "pitch": 0,
+        "speed": 1.01,
+        "range": 1.4
+      }
+    }
+  },
+  "cues": [
+    {
+      "do": "title",
+      "text": "PAPER WINGS AIRPORT",
+      "sub": "S1E4  FLIGHT TOMORROW",
+      "hold": 3
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "trio",
+      "text": "The map says our airport is beneath the water tower.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "It also says do not fold the map. I folded it into a hat.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Then the map is a hat now. Hats outrank maps.",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "russet",
+      "anim": "shrug",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "trio",
+      "text": "Beneath the tower is the lost-and-found. Nobody touch it.",
+      "emote": "shout"
+    },
+    {
+      "do": "cam",
+      "shot": "waddle"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "I touched it. It was lonely.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "waddle",
+      "anim": "hop",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "russet"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "Waddle, this box holds one paper plane marked TOMORROW.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Tomorrow was in the lost-and-found box all along! It is not a real day.",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "trio"
+    },
+    {
+      "do": "say",
+      "who": "trio",
+      "text": "Give it here. Tomorrow is our missing passenger.",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "russet"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "A passenger cannot be a plane. That is two jobs.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "It can be both. I am a duck and a pilot.",
+      "emote": "neutral"
+    },
+    {
+      "do": "act",
+      "who": "waddle",
+      "anim": "wave",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "trio",
+      "text": "You are not a pilot. You are a passenger with enthusiasm.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "The map says tomorrow must depart before yesterday.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Yesterday has already left. I watched it go.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "cam",
+      "shot": "trio"
+    },
+    {
+      "do": "say",
+      "who": "trio",
+      "text": "Then we need a plane large enough to carry a day.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "russet"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "We have paper, tape, and the blank seat from Gate Number Maybe.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "The boarding pass is a legal runway. I checked.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "russet",
+      "anim": "nod",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "trio",
+      "text": "Build it wing to wing. No more tiny planes.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "act",
+      "who": "trio",
+      "anim": "wave",
+      "hold": 1.1
+    },
+    {
+      "do": "cam",
+      "shot": "russet"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "This plane is enormous. It has three wings and a hat.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "The hat is the cockpit. I am sitting in it.",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "waddle",
+      "anim": "wiggle",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "trio"
+    },
+    {
+      "do": "say",
+      "who": "trio",
+      "text": "We cannot launch tomorrow from a hat.",
+      "emote": "furious"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Too late. Tomorrow is wearing the hat.",
+      "emote": "whisper"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "act",
+      "who": "trio",
+      "anim": "bonk",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "It is flying! It is flying toward next Tuesday!",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "trio",
+      "text": "Wait. We never wrote a departure date.",
+      "emote": "panicked"
+    },
+    {
+      "do": "cam",
+      "shot": "waddle"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "The stamp did. It says next week.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "russet"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "Then tomorrow has been rescheduled. How tidy.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "russet",
+      "anim": "shrug",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "trio",
+      "text": "Our airport is now departing next week.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Perfect. Tomorrow can wait in the hat.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "act",
+      "who": "waddle",
+      "anim": "dance",
+      "hold": 1.1
+    }
+  ]
+}

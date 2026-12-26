@@ -1,0 +1,1582 @@
+{
+  "format": "mangosteen-movie/1",
+  "title": "THE GREAT PRETZEL JOB",
+  "rating": "G",
+  "seed": 70214,
+  "sets": [
+    "square",
+    "hideout",
+    "market",
+    "office",
+    "courtroom"
+  ],
+  "cast": {
+    "bandit": {
+      "name": "BANDIT",
+      "look": "raccoon",
+      "color": "#8b8f99",
+      "wear": [
+        "shades"
+      ],
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "tired": 0.35,
+          "soft": 0.3
+        },
+        "pitch": -2,
+        "speed": 0.99,
+        "range": 1.1
+      }
+    },
+    "hex": {
+      "name": "HEX",
+      "look": "crow",
+      "color": "#282838",
+      "wear": [
+        "tophat"
+      ],
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "soft": 0.45,
+          "tired": 0.35
+        },
+        "pitch": -4,
+        "speed": 0.98,
+        "range": 0.9
+      }
+    },
+    "clamps": {
+      "name": "CLAMPS",
+      "look": "crab",
+      "color": "#e84838",
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "loud": 0.6,
+          "angry": 0.35
+        },
+        "pitch": 1,
+        "speed": 1.02,
+        "range": 1.35
+      }
+    },
+    "otis": {
+      "name": "OTIS",
+      "look": "otter",
+      "color": "#8a5a3a",
+      "wear": [
+        "scarf"
+      ],
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "excited": 0.5,
+          "happy": 0.4
+        },
+        "pitch": 0,
+        "speed": 1.02,
+        "range": 1.4
+      }
+    },
+    "crumb": {
+      "name": "CRUMB",
+      "look": "pigeon",
+      "color": "#8896ab",
+      "scale": 0.9,
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "tired": 0.4,
+          "excited": 0.4
+        },
+        "pitch": 3,
+        "speed": 1.03,
+        "range": 1.3
+      }
+    },
+    "mochi": {
+      "name": "MOCHI",
+      "look": "capybara",
+      "color": "#9e7248",
+      "scale": 1.06,
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "tired": 0.5,
+          "tender": 0.5
+        },
+        "pitch": -3,
+        "speed": 0.96,
+        "range": 0.65
+      }
+    }
+  },
+  "cues": [
+    {
+      "do": "title",
+      "text": "THE GREAT PRETZEL JOB",
+      "sub": "THE PRETZEL COMES HOME",
+      "hold": 3
+    },
+    {
+      "do": "cam",
+      "shot": "auto"
+    },
+    {
+      "do": "set",
+      "name": "square"
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "Citizens! The sixtieth Annual Soup Festival is open!",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "Behold the Great Pretzel of Gran Bess, founder of flavor!",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "There it is. Gran's pretzel. He wears it as a belt.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "hex",
+      "text": "Sixty years of soup fame, worn like a sash.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "otis",
+      "text": "I am not crying. My eyes are simply boiling.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "In eighteen ninety two, Gran Bess lent us this pretzel.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "She said borrow it for the fair. We are still at the fair.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "Sixty years is not a fair. It is a lifestyle.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "Bylaw Twelve! No citizen may touch, sniff, or hunger for it!",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "otis",
+      "text": "I hungered once. Am I in trouble?",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "Everyone is always in trouble. It keeps the line short.",
+      "emote": "smug"
+    },
+    {
+      "do": "face",
+      "who": "otis",
+      "emote": "gloomy",
+      "hold": 1.5
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "That is our gran, mayor. She turns one hundred four on Saturday.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "otis",
+      "text": "She wants to crack the pretzel with the good hammer.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "The pretzel cannot be cracked. It holds the town together.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "So do we. We are very dense.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "hex",
+      "text": "The belt is not the real pretzel. It is painted biscuit.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "Then where is the real one?",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "Safe. Somewhere dark. Somewhere dry. Somewhere humid.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "hex",
+      "text": "Humid. The sauna. Case closed.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "The Famous Soup needs no introduction! People faint at the smell!",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "otis",
+      "text": "People faint at the price. I have fainted twice.",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "otis",
+      "anim": "hop",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "The soup is mine, the festival is mine, the pretzel is mine.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "hex",
+      "text": "He said mine three times. Somebody write that down.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "Tonight we take Gran's pretzel back. Quietly.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "otis",
+      "text": "I have never stolen anything. How hard can it be?",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "hex",
+      "text": "We have a perfect record.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "We have never tried. That is what makes it perfect.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "Soup for everyone! Except bylaw violators!",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "otis",
+      "text": "I like him. I am still stealing from him.",
+      "emote": "giddy"
+    },
+    {
+      "do": "hold",
+      "hold": 2
+    },
+    {
+      "do": "title",
+      "text": "THE GREAT PRETZEL JOB",
+      "sub": "THE PLAN IS PERFECT",
+      "hold": 3
+    },
+    {
+      "do": "set",
+      "name": "hideout"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "Crew. Operation Warm Ladle starts now.",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "hex",
+      "text": "I still prefer Operation Quiet Belt.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "I named it. I am the Wind.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "otis",
+      "text": "I wanted to be the Wind.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "You are the Face. It is a bigger part.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "otis",
+      "text": "Bigger how?",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "More face.",
+      "emote": "smug"
+    },
+    {
+      "do": "face",
+      "who": "otis",
+      "emote": "neutral",
+      "hold": 1.5
+    },
+    {
+      "do": "say",
+      "who": "clamps",
+      "text": "I am the Scissors. I can open any lock.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "otis",
+      "text": "Not jars.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "clamps",
+      "text": "We agreed never to mention jars.",
+      "emote": "furious"
+    },
+    {
+      "do": "face",
+      "who": "clamps",
+      "emote": "furious",
+      "hold": 1.5
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "Rehearsal report. How did training go?",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "clamps",
+      "text": "We trained on a dinner roll.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "hex",
+      "text": "The roll defeated us.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "otis",
+      "text": "We do not discuss the roll.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "Tonight is different. Hex, the intel.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "hex",
+      "text": "The mayor naps at two. His vault key is a ladle.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "clamps",
+      "text": "A ladle. I can open a ladle.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "The plan. We enter, we acquire, we exit.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "otis",
+      "text": "And my part?",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "You stand in the square and be charming.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "otis",
+      "anim": "dance",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "otis",
+      "text": "Finally, a heist that uses my whole body.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "hex",
+      "text": "What is the big red button for?",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "Nothing. It says NO. We respect it.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "clamps",
+      "text": "What if it is load bearing?",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "Then we are all load bearing. Hands in.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "hex",
+      "text": "This plan has no flaws.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "otis",
+      "text": "It has several, but they are small and friendly.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "At two we strike. The pretzel comes home for Gran.",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "clamps",
+      "text": "For Gran. And for the hammer.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "otis",
+      "text": "For the roll. We finish what it started.",
+      "emote": "giddy"
+    },
+    {
+      "do": "hold",
+      "hold": 2
+    },
+    {
+      "do": "set",
+      "name": "market"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "Welcome to soup. I have two jobs. This is both.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "One soup, please. To go. For a crime.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "Crimes get the medium.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "clamps",
+      "text": "Do you have anything that is not soup?",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "It is a soup festival. There is soup, and soup water.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "hex",
+      "text": "We need the sauna. Is the sauna open?",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "The sauna is closed. Also it was never a sauna.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "hex",
+      "text": "It was never a sauna?",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "It is a pot shed. It holds the festival cauldron.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "The Famous Soup rests there?",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "The soup is resting. It has had a long sixty years.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "clamps",
+      "text": "The trail is soup.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "Sixty years of blue ribbons. The Famous Soup.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "What makes it famous?",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "Nobody knows. The mayor calls it a secret.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "hex",
+      "text": "I sell secrets. I have never been offered that one.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "clamps",
+      "text": "Do you ever stop being calm?",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "I practice. Mostly I am standing.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "Guard duty tonight?",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "I guard the square at two. I will be there.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "We will be elsewhere.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "You will be here. Everyone is always here.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "hex",
+      "text": "How does he keep doing that?",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "I see everything. I remember on Tuesdays.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "clamps",
+      "text": "Today is Tuesday.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "Then I remember nothing.",
+      "emote": "neutral"
+    },
+    {
+      "do": "face",
+      "who": "bandit",
+      "emote": "giddy",
+      "hold": 1.5
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "He is my favorite person we are robbing.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "Four soups. One is for the crime.",
+      "emote": "neutral"
+    },
+    {
+      "do": "act",
+      "who": "mochi",
+      "anim": "clap",
+      "hold": 0.8
+    },
+    {
+      "do": "hold",
+      "hold": 2
+    },
+    {
+      "do": "set",
+      "name": "office"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "Two o'clock. The mayor is napping.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "clamps",
+      "text": "Then who is that?",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "otis",
+      "text": "That is the mayor. Standing.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "I nap in disguise. It is called leadership.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "Nobody move. This is a robbery.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "Of what? Take the stapler.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "clamps",
+      "text": "I want the stapler.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "The pretzel, mayor. The real one.",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "The vault is behind you. It is unlocked.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "clamps",
+      "text": "Unlocked? I prepared a speech.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "Open it anyway, Scissors. For morale.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "clamps",
+      "text": "I open everything. Do not say jar.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "clamps",
+      "anim": "spin",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "clamps",
+      "text": "Done. It was barely a lock.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "It was locked. Emotionally.",
+      "emote": "smug"
+    },
+    {
+      "do": "fx",
+      "hold": 2
+    },
+    {
+      "do": "say",
+      "who": "otis",
+      "text": "The paperwork is escaping!",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "What is in the vault?",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "One boot. And a recipe for soup water.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "otis",
+      "text": "This is a bad vault.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "Where is the pretzel?",
+      "emote": "furious"
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "Somewhere humid. I announced it for free.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "otis",
+      "text": "The sauna is closed. We checked.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "Then you are out of leads. Enjoy the soup.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "clamps",
+      "text": "Then we take the belt.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "Not the belt! That is painted biscuit!",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "otis",
+      "text": "We know. It is for Gran. She likes decor.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "Put down the belt. I will call security.",
+      "emote": "furious"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "The guard is on our side.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "Mochi is on every side. It is his whole problem.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "otis",
+      "text": "Then who stops us?",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "Nobody. Enjoy the festival. It is all there is.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "That was too easy.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "Yes. Wasn't it.",
+      "emote": "smug"
+    },
+    {
+      "do": "face",
+      "who": "crumb",
+      "emote": "smug",
+      "hold": 1.5
+    },
+    {
+      "do": "hold",
+      "hold": 2
+    },
+    {
+      "do": "title",
+      "text": "THE GREAT PRETZEL JOB",
+      "sub": "THE PART WHERE EVERYTHING WORKS",
+      "hold": 3
+    },
+    {
+      "do": "set",
+      "name": "courtroom"
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "Court is open! I am the judge, the jury, and the case.",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "Who is the defense?",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "Also me. I am very fair to myself.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "otis",
+      "text": "We are doomed in a fun way.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "The charge: theft of one ceremonial belt, value priceless.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "It is a painted biscuit.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "It is priceless painted biscuit!",
+      "emote": "furious"
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "The belt was nothing. The principle was everything.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "First witness. The crow.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "hex",
+      "text": "I testify for two bread rolls. I am corrupt at market rate.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "hex",
+      "anim": "shrug",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "Tell the court what you saw.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "hex",
+      "text": "I saw the raccoon plan a heist in the open.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "We were extremely open.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "otis",
+      "text": "Ask her where the real pretzel is!",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "That testimony is unnecessary!",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "otis",
+      "text": "I would like to hear it.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "Strike it from the record!",
+      "emote": "furious"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "You are the record.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "As judge I find myself fascinating. As prosecutor I agree.",
+      "emote": "neutral"
+    },
+    {
+      "do": "face",
+      "who": "bandit",
+      "emote": "smug",
+      "hold": 1.5
+    },
+    {
+      "do": "say",
+      "who": "hex",
+      "text": "That secret costs two rolls. Cash. Bread. Same thing.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "Pay her before I change my mind.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "hex",
+      "text": "The real pretzel is in the Famous Soup.",
+      "emote": "smug"
+    },
+    {
+      "do": "hold",
+      "hold": 2
+    },
+    {
+      "do": "say",
+      "who": "otis",
+      "text": "The soup. The soup we have been praising.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "hex",
+      "text": "Sixty years, Gran's pretzel has boiled in the town pot.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "The secret ingredient is our inheritance!",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "It is not a secret if a crow says it in court.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "otis",
+      "text": "We have been eating Gran this whole time.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "Around Gran. Around her. Say around.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "Without it, the soup tastes like weather. I just tried.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "Then it is lucky my Scissors is not here.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "Where is your Scissors?",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "hex",
+      "text": "She sent a note. It says soup, and soon.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "Bailiff! Where is the bailiff?",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "The bailiff is also the soup. He has two jobs.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "This court is in shambles. Adjourned to the square.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "Phase two was getting arrested. I tell nobody phase two.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "otis",
+      "text": "There was a phase two?",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "There was a phase three. You will love it.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "You are sentenced to watch me drink soup!",
+      "emote": "furious"
+    },
+    {
+      "do": "hold",
+      "hold": 2
+    },
+    {
+      "do": "set",
+      "name": "square"
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "Citizens! The crowning of the soup is upon us!",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "clamps",
+      "text": "Citizens. Hello. I have a pretzel.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "Scissors! The real one! Where was it?",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "clamps",
+      "text": "The pot shed. It hung behind a locked lid.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "otis",
+      "text": "A locked lid?",
+      "emote": "excited"
+    },
+    {
+      "do": "say",
+      "who": "clamps",
+      "text": "A jar lid. I faced my fears.",
+      "emote": "smug"
+    },
+    {
+      "do": "face",
+      "who": "clamps",
+      "emote": "smug",
+      "hold": 1.5
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "Stop. Celebrate later. Stop now.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "What is wrong, mayor?",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "The Famous Soup. Taste it.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "otis",
+      "text": "It tastes like warm nothing.",
+      "emote": "neutral"
+    },
+    {
+      "do": "face",
+      "who": "crumb",
+      "emote": "gloomy",
+      "hold": 1.5
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "Sixty years of flavor. Gone in one afternoon.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "So the pretzel goes home to Gran.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "The soup needs it! The town needs it! I need it!",
+      "emote": "furious"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "Gran needs it more. She is one hundred and four.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "She is one hundred four and she eats here every Sunday.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "otis",
+      "text": "Wait. Gran eats here?",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "Every Sunday. She calls my soup adequate. It keeps me humble.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "Oh no. We are doing a nice thing.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "clamps",
+      "text": "It is a crime with extra steps.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "Phase three. New deal, mayor. The pretzel lives with Gran.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "otis",
+      "text": "It visits the soup one week a year.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "I will declare a holiday. Pretzel Custody Day.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "Sign here. In soup, if you must.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "I sign with a ladle. It is also my key.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "clamps",
+      "text": "Deal. But the soup keeps the belt.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "Keep it. It matched nothing I own.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "otis",
+      "text": "Group soup! On three!",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "otis",
+      "anim": "clap",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "For Gran. And for the roll that beat us.",
+      "emote": "giddy"
+    },
+    {
+      "do": "fx",
+      "hold": 2
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "The sixtieth Soup Festival is over! It was mostly pretzel!",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "crumb",
+      "text": "Tell Gran the soup is adequate. I will keep the ladle warm.",
+      "emote": "neutral"
+    },
+    {
+      "do": "hold",
+      "hold": 2
+    },
+    {
+      "do": "set",
+      "name": "hideout"
+    },
+    {
+      "do": "say",
+      "who": "otis",
+      "text": "One week until Pretzel Custody Day.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "The town sent us a plaque. It says sorry.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "otis",
+      "text": "Did Gran crack the pretzel?",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "The hammer cracked. The pretzel is fine.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "otis",
+      "text": "So the hammer is retired?",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "Gran says it was never food. It is family with a crust.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "hex",
+      "text": "I counted my bread. It is a lot.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "otis",
+      "text": "How much is a lot?",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "hex",
+      "text": "Three rolls and a half. The half was pre-bitten.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "Knock knock. It is mochi.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "The door was open.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "I know. I watched it be open.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "otis",
+      "text": "Did you report the crime?",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "I witnessed the whole crime. It was a lovely crime.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "Are you here to arrest us?",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "I quit the square. I hear this crew is hiring.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "hex",
+      "text": "We have one opening. It is for calm.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "I am mostly standing. Standing is my whole skill.",
+      "emote": "neutral"
+    },
+    {
+      "do": "act",
+      "who": "mochi",
+      "anim": "shrug",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "otis",
+      "text": "He is perfect.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "Welcome. Operation Warm Ladle is still hiring.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "mochi",
+      "text": "What is the next job?",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "Gran's other heirloom. The good hammer. It is missing.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "hex",
+      "text": "I know a crow who knows where it is.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "otis",
+      "text": "That crow is you.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "hex",
+      "text": "It costs bread.",
+      "emote": "smug"
+    },
+    {
+      "do": "hold",
+      "hold": 2
+    },
+    {
+      "do": "title",
+      "text": "THE GREAT PRETZEL JOB",
+      "sub": "SOUP: STILL FAMOUS",
+      "hold": 3
+    }
+  ]
+}

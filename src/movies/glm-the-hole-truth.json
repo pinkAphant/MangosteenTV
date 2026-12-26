@@ -1,0 +1,238 @@
+{
+  "format": "mangosteen-movie/1",
+  "title": "THE HOLE TRUTH",
+  "seed": 2,
+  "channel": 35,
+  "set": "museum",
+  "opening": [],
+  "cast": {
+    "fox": {
+      "name": "FOX",
+      "look": "fox",
+      "color": "#e2572b",
+      "scale": 1,
+      "glasses": false,
+      "voice": {
+        "voice": "af_nicole",
+        "style": {
+          "whisper": 0.63,
+          "loud": 0.74
+        },
+        "speed": 0.95,
+        "pitch": -3.1,
+        "range": 0.68
+      }
+    },
+    "bear": {
+      "name": "BEAR",
+      "look": "bear",
+      "color": "#9a5b32",
+      "scale": 1,
+      "glasses": false,
+      "voice": {
+        "voice": "bm_lewis",
+        "style": {
+          "angry": 0.83,
+          "excited": 1.74,
+          "whisper": 1.79
+        },
+        "speed": 1.07,
+        "pitch": -1.7,
+        "range": 0.7
+      }
+    }
+  },
+  "cues": [
+    {
+      "do": "title",
+      "text": "THE HOLE TRUTH",
+      "sub": "museum - cave - volcano",
+      "hold": 3
+    },
+    {
+      "do": "cam",
+      "shot": "auto"
+    },
+    {
+      "do": "set",
+      "name": "museum",
+      "cast": [
+        "fox",
+        "bear"
+      ]
+    },
+    {
+      "do": "hold",
+      "hold": 0.6
+    },
+    {
+      "do": "say",
+      "who": "fox",
+      "text": "Welcome to the museum. Tonight we auction the hole in our only donut.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "bear",
+      "text": "I have waited my whole life to own a hole. I brought a jar for it.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "fox",
+      "text": "The hole is priceless. It is also the only thing holding the donut together.",
+      "emote": "neutral"
+    },
+    {
+      "do": "act",
+      "who": "fox",
+      "anim": "wave",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "fox",
+      "text": "Bidding starts at one crumb. Do I hear two crumbs?",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "bear",
+      "text": "Two crumbs! I would pay three, but I only have two and a jar.",
+      "emote": "furious"
+    },
+    {
+      "do": "say",
+      "who": "fox",
+      "text": "Sold to the bear! Please do not shake the hole. It is load bearing.",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "bear",
+      "anim": "hop",
+      "hold": 0.8
+    },
+    {
+      "do": "set",
+      "name": "cave",
+      "cast": [
+        "fox",
+        "bear"
+      ]
+    },
+    {
+      "do": "hold",
+      "hold": 0.6
+    },
+    {
+      "do": "say",
+      "who": "bear",
+      "text": "I will keep it next to my other nothing. They can be nothing together.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "fox",
+      "text": "Wait. Without the hole, the donut is just a sad round brick.",
+      "emote": "panicked"
+    },
+    {
+      "do": "act",
+      "who": "fox",
+      "anim": "bonk",
+      "hold": 0.8
+    },
+    {
+      "do": "fx",
+      "hold": 2
+    },
+    {
+      "do": "say",
+      "who": "fox",
+      "text": "The donut has become a bagel with no destiny. Security, weep quietly.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "bear",
+      "text": "Do not worry. I am a professional. I will return the hole at once.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "bear",
+      "anim": "spin",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "bear",
+      "text": "I am reinstalling the hole! Everyone look away, it is shy!",
+      "emote": "shout"
+    },
+    {
+      "do": "set",
+      "name": "volcano",
+      "cast": [
+        "fox",
+        "bear"
+      ]
+    },
+    {
+      "do": "hold",
+      "hold": 0.6
+    },
+    {
+      "do": "say",
+      "who": "fox",
+      "text": "The hole is back. The donut is a donut. The museum remains open.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "say",
+      "who": "bear",
+      "text": "I would like to bid on the smell next. I have a jar for that too.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "fox",
+      "text": "The smell is not for sale. The smell is how we know the donut is loyal.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "fox",
+      "anim": "nod",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "fox",
+      "text": "Come back tomorrow, when we auction the shadow of a very good chair.",
+      "emote": "neutral"
+    },
+    {
+      "do": "act",
+      "who": "bear",
+      "anim": "dance",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "bear",
+      "text": "I will bring two jars. One for the shadow, one for my feelings.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "fox",
+      "text": "The museum thanks you. Please exit through the hole. It is a door now.",
+      "emote": "giddy"
+    }
+  ],
+  "food": [
+    "donut"
+  ]
+}

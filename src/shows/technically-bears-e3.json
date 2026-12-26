@@ -1,0 +1,292 @@
+{
+  "format": "mangosteen-show/1",
+  "title": "TECHNICALLY BEARS",
+  "episode": "S1E9 Bear Necessities",
+  "seed": 62,
+  "channel": 48,
+  "set": "camp",
+  "cast": {
+    "hank": {
+      "name": "Hank",
+      "look": "bear",
+      "color": "#9a5b32",
+      "scale": 1.12,
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "loud": 0.4,
+          "tender": 0.5
+        },
+        "pitch": -6,
+        "speed": 0.98,
+        "range": 1
+      },
+      "wear": [
+        "partyhat"
+      ]
+    },
+    "domino": {
+      "name": "Domino",
+      "look": "panda",
+      "color": "#f7f3ea",
+      "scale": 1.05,
+      "voice": {
+        "voice": "EN_F2",
+        "style": {
+          "tender": 0.6,
+          "sad": 0.4
+        },
+        "pitch": -2,
+        "speed": 0.99,
+        "range": 1.2
+      }
+    },
+    "kevin": {
+      "name": "Kevin",
+      "look": "koala",
+      "color": "#93a1b5",
+      "scale": 0.9,
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "excited": 0.8
+        },
+        "pitch": 4,
+        "speed": 1.03,
+        "range": 1.5
+      }
+    }
+  },
+  "cues": [
+    {
+      "do": "title",
+      "text": "TECHNICALLY BEARS",
+      "sub": "S1E9  BEAR NECESSITIES",
+      "hold": 3
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "kevin",
+      "text": "Alright bears, listen up! Today we learn the bare bear necessities!",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "kevin",
+      "anim": "hop",
+      "hold": 0.7
+    },
+    {
+      "do": "say",
+      "who": "hank",
+      "text": "Is napping on the schedule? I only packed my pillow.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "say",
+      "who": "domino",
+      "text": "I packed a questionable sandwich. It might be tuna.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "kevin"
+    },
+    {
+      "do": "say",
+      "who": "kevin",
+      "text": "First lesson: Bears must always carry a satchel of snacks!",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "hank"
+    },
+    {
+      "do": "say",
+      "who": "hank",
+      "text": "How many snacks are we talking? I need numbers.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "domino"
+    },
+    {
+      "do": "say",
+      "who": "domino",
+      "text": "I have one fishy sandwich and a sense of regret.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "cam",
+      "shot": "hank"
+    },
+    {
+      "do": "say",
+      "who": "hank",
+      "text": "Wait, satchels are just purses! I can't carry a purse!",
+      "emote": "panicked"
+    },
+    {
+      "do": "act",
+      "who": "hank",
+      "anim": "shrug",
+      "hold": 1.1
+    },
+    {
+      "do": "cam",
+      "shot": "kevin"
+    },
+    {
+      "do": "say",
+      "who": "kevin",
+      "text": "They're adventure bags! Indiana Jones had one!",
+      "emote": "shout"
+    },
+    {
+      "do": "cam",
+      "shot": "domino"
+    },
+    {
+      "do": "say",
+      "who": "domino",
+      "text": "I use my stomach as a snack satchel. Very convenient.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "domino"
+    },
+    {
+      "do": "say",
+      "who": "domino",
+      "text": "If I eat the sandwich, I can fit more snacks in my stomach.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "act",
+      "who": "domino",
+      "anim": "bonk",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "kevin"
+    },
+    {
+      "do": "say",
+      "who": "kevin",
+      "text": "No Domino, you're supposed to PACK snacks not BE a snack!",
+      "emote": "furious"
+    },
+    {
+      "do": "cam",
+      "shot": "hank"
+    },
+    {
+      "do": "say",
+      "who": "hank",
+      "text": "Ha, rookie mistake. This bear came prepared.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "hank"
+    },
+    {
+      "do": "say",
+      "who": "hank",
+      "text": "Behold, the ultimate snack satchel - cargo shorts!",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "hank",
+      "anim": "dance",
+      "hold": 1.2
+    },
+    {
+      "do": "cam",
+      "shot": "kevin"
+    },
+    {
+      "do": "say",
+      "who": "kevin",
+      "text": "Those aren't shorts, those are a pantry with a zipper!",
+      "emote": "panicked"
+    },
+    {
+      "do": "cam",
+      "shot": "domino"
+    },
+    {
+      "do": "say",
+      "who": "domino",
+      "text": "I bet I could fit in the pockets. Dare me.",
+      "emote": "whisper"
+    },
+    {
+      "do": "cam",
+      "shot": "kevin"
+    },
+    {
+      "do": "say",
+      "who": "kevin",
+      "text": "Order! No bears in pockets! Stick to the list!",
+      "emote": "shout"
+    },
+    {
+      "do": "cam",
+      "shot": "domino"
+    },
+    {
+      "do": "say",
+      "who": "domino",
+      "text": "The list won't fit in my stomach. I tried.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "cam",
+      "shot": "hank"
+    },
+    {
+      "do": "say",
+      "who": "hank",
+      "text": "If I can't nap in my satchel, this revolution is cancelled.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "kevin",
+      "text": "Okay new plan - let's all take a snack break.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "kevin",
+      "anim": "nod",
+      "hold": 0.9
+    },
+    {
+      "do": "say",
+      "who": "hank",
+      "text": "Finally, something we can agree on.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "domino",
+      "text": "I'll bring the sandwich. And the regret.",
+      "emote": "giddy"
+    }
+  ]
+}

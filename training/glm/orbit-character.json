@@ -1,0 +1,93 @@
+{
+  "settings": {
+    "model": "accounts/fireworks/models/glm-5p3-flash",
+    "temperature": 0.65,
+    "reasoning_effort": "low",
+    "max_tokens": 3500
+  },
+  "prompt": "Design an original adult zero-gravity orchard keeper for a silent sci-fi comic. Use a compact round silhouette. No hats, helmets, coats, wrapped legs or measuring tools. No compulsive fixer personality. Give 3 visual anchors, one habit readable without dialogue, a flaw with a plot consequence, one useful tool and a strict limitation. Height 1.4 to 2.0 meters and three #RRGGBB colors. Keep concise.",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "name": {
+        "type": "string"
+      },
+      "heightM": {
+        "type": "number"
+      },
+      "silhouette": {
+        "type": "string"
+      },
+      "anchors": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "colors": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "habit": {
+        "type": "string"
+      },
+      "flaw": {
+        "type": "string"
+      },
+      "tool": {
+        "type": "string"
+      },
+      "limit": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "name",
+      "heightM",
+      "silhouette",
+      "anchors",
+      "colors",
+      "habit",
+      "flaw",
+      "tool",
+      "limit"
+    ],
+    "additionalProperties": false
+  },
+  "returnedModel": "accounts/fireworks/models/glm-5p3-flash",
+  "ms": 3217,
+  "usage": {
+    "prompt_tokens": 105,
+    "completion_tokens": 248,
+    "total_tokens": 353,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    }
+  },
+  "answer": {
+    "name": "Vess of the Hollow Canopy",
+    "heightM": 1.7,
+    "silhouette": "compact round — a soft egg-shaped body, short limbs, no head/neck separation",
+    "colors": [
+      "#8FBFA0",
+      "#F2E8CF",
+      "#C1502E"
+    ],
+    "anchors": [
+      "Bioluminescent moss growing in a spiral on her back — glows brighter as fruit ripens nearby",
+      "A single large amber eye that dilates like a camera shutter",
+      "Three stubby root-like toes that anchor her to any surface, including hull plating"
+    ],
+    "habit": "She hums (shown as faint vibration lines) to coax fruit loose — orchard keeps its own silent rhythm through her",
+    "flaw": "Her moss siphons nutrients from the very fruit she tends; she's been secretly stunting the harvest to feed herself — a slow theft the orchard's logs will eventually expose",
+    "tool": "A grafting wand — a thin rod that splices alien branch tissue and seals wounds in seconds",
+    "limit": "She cannot survive more than a few hours in true gravity; her round body is a pressurized balloon, so she only works during the ship's spin-down windows — a ticking clock for every harvest scene"
+  }
+}

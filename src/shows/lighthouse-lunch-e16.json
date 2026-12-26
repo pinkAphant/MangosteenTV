@@ -1,0 +1,280 @@
+{
+  "format": "mangosteen-show/1",
+  "title": "THE TINY LIGHTHOUSE",
+  "episode": "S1E16 The Fog Committee",
+  "seed": 217,
+  "channel": 60,
+  "set": "harbor",
+  "cast": {
+    "wick": {
+      "name": "Wick",
+      "look": "owl",
+      "color": "#8b6a4a",
+      "accent": "#f2e2c0",
+      "scale": 0.9,
+      "wear": [
+        "bowtie"
+      ],
+      "voice": {
+        "voice": "EN_F2",
+        "style": {
+          "excited": 0.6,
+          "soft": 0.4
+        },
+        "pitch": 4,
+        "speed": 1.04,
+        "range": 1.6
+      }
+    },
+    "marina": {
+      "name": "Marina",
+      "look": "seal",
+      "color": "#8e9aa8",
+      "accent": "#e9eef2",
+      "scale": 1.05,
+      "wear": [
+        "bow"
+      ],
+      "voice": {
+        "voice": "EN_F1",
+        "style": {
+          "tender": 0.7,
+          "happy": 0.4
+        },
+        "pitch": -2,
+        "speed": 0.98,
+        "range": 1.3
+      }
+    },
+    "ledger": {
+      "name": "Ledger",
+      "look": "raccoon",
+      "color": "#868a93",
+      "accent": "#e1e3e8",
+      "scale": 0.95,
+      "wear": [
+        "scarf"
+      ],
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "tired": 0.35,
+          "soft": 0.3
+        },
+        "pitch": -3,
+        "speed": 0.99,
+        "range": 0.7
+      }
+    }
+  },
+  "cues": [
+    {
+      "do": "title",
+      "text": "THE TINY LIGHTHOUSE",
+      "sub": "S1E16  THE FOG COMMITTEE",
+      "hold": 3
+    },
+    {
+      "do": "cam",
+      "shot": "auto"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "Crew meeting! The fog has applied for formal membership. It is outside right now.",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "wick",
+      "anim": "wave",
+      "hold": 1
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "I know. I heard it knocking. It knocked on everything, very politely.",
+      "emote": "happy"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "I have the application. Every field says damp. Name, damp. Address, damp.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "wick"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "Emergency references say damp too. Damp, damp, and a third damp.",
+      "emote": "excited"
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "Consistency! That is the mark of a serious applicant. I am preparing a ceremony.",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "marina",
+      "anim": "dance",
+      "hold": 1.1
+    },
+    {
+      "do": "cam",
+      "shot": "ledger"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "Marina, we have not interviewed it. We do not know if the fog is trustworthy.",
+      "emote": "whisper"
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "Ledger, the fog once hid us from the green ship's bill. That is loyalty.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "ledger",
+      "anim": "shrug",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "I will conduct the interview. Fog! Please state your name for the committee.",
+      "emote": "shout"
+    },
+    {
+      "do": "cam",
+      "shot": "wick"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "It says damp. Moving on. Where do you see yourself in five years?",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "It said damp again. I want it on record that the form is all damp.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "act",
+      "who": "ledger",
+      "anim": "wiggle",
+      "hold": 0.9
+    },
+    {
+      "do": "cam",
+      "shot": "marina"
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "The ceremony is ready. I wrote a speech and a small song for the wet guest.",
+      "emote": "happy"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "One concern. If we admit the fog, it may bring its cousin, drizzle.",
+      "emote": "whisper"
+    },
+    {
+      "do": "cam",
+      "shot": "wick"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "Drizzle can apply in spring like everyone else. This is a fair committee.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "wick",
+      "anim": "nod",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "Final review. Skills: damp. Weaknesses: damp. Salary requested: damp.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "It asks for no lamp time and it already owns the whole harbor. Hired.",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "marina",
+      "anim": "clap",
+      "hold": 1
+    },
+    {
+      "do": "cam",
+      "shot": "ledger"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "Then the fog is admitted. Unanimously. I will stamp the form with damp.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "Welcome to the crew, fog! Your first duty is standing over there, being fog.",
+      "emote": "excited"
+    },
+    {
+      "do": "act",
+      "who": "wick",
+      "anim": "spin",
+      "hold": 1
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "The ceremony went perfectly. Nobody could see anything, but it went perfectly.",
+      "emote": "happy"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "Next week the tide applies. I have read its form. It is all wet.",
+      "emote": "tired"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "Committee adjourned! Somebody tell the fog it is promoted.",
+      "emote": "giddy"
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "title": "THE TINY LIGHTHOUSE",
+  "channel": 48,
+  "set": "harbor",
+  "cast": {
+    "wick": {
+      "name": "Wick",
+      "look": "owl",
+      "color": "#8b6a4a",
+      "accent": "#f2e2c0",
+      "scale": 0.9,
+      "wear": [
+        "bowtie"
+      ],
+      "voice": {
+        "voice": "EN_F2",
+        "style": {
+          "excited": 0.6,
+          "soft": 0.4
+        },
+        "pitch": 4,
+        "speed": 1.04,
+        "range": 1.6
+      }
+    },
+    "marina": {
+      "name": "Marina",
+      "look": "seal",
+      "color": "#8e9aa8",
+      "accent": "#e9eef2",
+      "scale": 1.05,
+      "wear": [
+        "bow"
+      ],
+      "voice": {
+        "voice": "EN_F1",
+        "style": {
+          "tender": 0.7,
+          "happy": 0.4
+        },
+        "pitch": -2,
+        "speed": 0.98,
+        "range": 1.3
+      }
+    },
+    "ledger": {
+      "name": "Ledger",
+      "look": "raccoon",
+      "color": "#868a93",
+      "accent": "#e1e3e8",
+      "scale": 0.95,
+      "wear": [
+        "scarf"
+      ],
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "tired": 0.35,
+          "soft": 0.3
+        },
+        "pitch": -3,
+        "speed": 0.99,
+        "range": 0.7
+      }
+    }
+  },
+  "episodes": [
+    {
+      "episode": "S1E1 Three Blinks",
+      "logline": "A green ship blinks three times at the lighthouse, and Wick decides it is a distress call while Marina decides it is a wink. Ledger writes down exactly what he saw, the only correct line in the logbook, and the crew answers with a signal that tells the ship the lighthouse is on fire."
+    },
+    {
+      "episode": "S1E2 The Kiss Signal",
+      "logline": "The same green ship flashes two long and one short, which Marina reads as a love letter and Wick reads as a warning about the lamp. Marina flirts back by lantern, the ship drifts closer, and Ledger records the whole romance as a weather report."
+    },
+    {
+      "episode": "S1E3 Fog Count",
+      "logline": "In fog, the green ship's bell rings and rings, and the crew argues over whether it is a greeting, a threat, or a bill. Ledger counts every ring, finds the pattern nobody else saw, and proves the ship has been asking for the harbor's name all along."
+    },
+    {
+      "episode": "S1E4 The Green Ship",
+      "logline": "The green ship finally docks, and the crew learns it is the supply boat carrying the new lamp they ordered months ago. Every signal they misread was the delivery notice, and the captain asks why the lighthouse has been flirting with him."
+    },
+    {
+      "episode": "S1E5 The Captain's Lunch",
+      "logline": "The green ship's captain sends a sandwich by buoy, and Wick declares it a formal treaty while Marina insists it is a marriage proposal. Ledger samples the evidence, then records the missing lunch as a mutiny."
+    },
+    {
+      "episode": "S1E6 The Wrong Bell",
+      "logline": "A new bell arrives with no label, so Wick rings it for emergencies and Marina rings it whenever she feels admired. Ledger studies the resulting complaints and concludes the harbor has become a very popular fire."
+    },
+    {
+      "episode": "S1E7 The Lamp Inspector",
+      "logline": "An inspector arrives to check the lighthouse lamp, but the crew hides it because they believe the green ship sent him to repossess their light. Their attempt to replace it with a candle causes a signal so bright the inspector writes them up for showing off."
+    },
+    {
+      "episode": "S1E8 Marina's Map",
+      "logline": "Marina draws a map to the green ship but labels every rock with an emotional problem, while Wick tries to navigate by smell and Ledger measures the paper. The map leads them in a circle, where they discover the ship has been waiting at the lighthouse for directions."
+    },
+    {
+      "episode": "S1E9 The Borrowed Boat",
+      "logline": "Wick borrows the green ship's rowboat without asking and returns it painted like a duck, prompting Marina to defend the artistic choice and Ledger to itemize the damages. The captain arrives to collect the boat and is offended that nobody borrowed his anchor."
+    },
+    {
+      "episode": "S1E10 The Storm Schedule",
+      "logline": "A storm warning arrives as a list of times, and Wick reads it as a dance invitation while Marina prepares for a glamorous evacuation. Ledger follows the schedule exactly, saving everyone by moving the entire lighthouse six inches to the left."
+    },
+    {
+      "episode": "S1E11 The Missing Lamp",
+      "logline": "The lamp vanishes overnight, leaving Wick certain it has eloped and Marina certain it was stolen by someone with excellent taste. Ledger tracks a trail of glowing crumbs to the green ship, where the captain admits he only wanted to clean the lens."
+    },
+    {
+      "episode": "S1E12 The Captain's Portrait",
+      "logline": "The green ship's captain sends a portrait of himself, which Wick treats as a wanted poster and Marina treats as a museum piece. Ledger notices the frame is the exact shape of the missing lamp, revealing the captain has been sending them furniture all along."
+    },
+    {
+      "episode": "S1E13 The Lighthouse Election",
+      "logline": "The lighthouse holds an election after Wick announces that the lamp has more leadership experience than anyone present. Marina campaigns on behalf of the fog, Ledger counts the ballots twice, and the green ship wins by one dramatic blink."
+    },
+    {
+      "episode": "S1E14 The Very Large Message",
+      "logline": "The green ship finally sends a message too large to fit through the lighthouse window, forcing the crew to unfold it across the harbor. It contains the captain's entire life story, but the final page is only a request for the lamp back."
+    },
+    {
+      "episode": "S1E15 The Captain's Chair",
+      "logline": "A chair arrives from the green ship, so Wick declares it a replacement lighthouse and Marina prepares to be seated as queen. Ledger discovers the chair is another piece of lamp furniture, but the captain has finally sent the bill for the missing light."
+    },
+    {
+      "episode": "S1E16 The Fog Committee",
+      "logline": "The fog applies for formal membership in the lighthouse crew, and Wick insists on interviewing it while Marina prepares a welcoming ceremony. Ledger reviews the application, finds every field says 'damp', and admits the fog unanimously."
+    },
+    {
+      "episode": "S1E17 The Bill of Lading",
+      "logline": "The captain's long-awaited bill for the missing light finally arrives, and Wick declares it a love poem while Marina plans to pay it in sand. Ledger reads the fine print and discovers the captain has been charging them interest in blinks."
+    },
+    {
+      "episode": "S1E18 The Anchor Election",
+      "logline": "The captain sends his anchor as a gift after being offended nobody borrowed it, and Wick crowns it the new lighthouse leader since it has more anchoring experience than the lamp. Marina campaigns for the anchor's opponent, a very committed rock, while Ledger counts the anchor's own votes and finds it keeps abstaining by drifting."
+    },
+    {
+      "episode": "S1E19 The Lighthouse Moves Away",
+      "logline": "Following the storm schedule's success, Ledger calculates the lighthouse should relocate six more inches for optimal signal, but the crew moves the entire building to the middle of the harbor. The green ship arrives to find the lighthouse waiting at its dock, and the captain asks if this counts as the light being returned."
+    }
+  ]
+}

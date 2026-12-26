@@ -1,0 +1,24 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kolmo · Site repair trials</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;padding:4vw;max-width:1240px;background:#f8f6ee;color:#142f36;font:16px/1.48 system-ui}
+small{font:700 12px monospace;letter-spacing:1.4px;color:#246b62}h1{font:700 clamp(32px,5vw,64px)/1 Georgia;margin:16px 0}h2{margin:0;font:700 22px Georgia}
+section,header{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}header{margin:25px 0}
+article{background:white;border:1px solid #d3dcd4;border-radius:14px;padding:18px}
+strong{font:700 32px Georgia}label{display:inline-block;margin:0 18px 8px 0}
+select{padding:9px;font:inherit;background:#fff;border:1px solid #9db6b3;border-radius:6px;color:inherit}
+svg{width:100%;display:block;margin:12px auto}b{color:#196758}.miss{color:#ad421c}footer{max-width:850px;margin:22px 0}
+@media(max-width:720px){section{grid-template-columns:1fr}header{gap:8px}article{padding:10px}}
+</style>
+<small>KOLMO WORKSHOP &nbsp; / &nbsp; GLM-5.3-FLASH</small>
+<h1>Can it fix the site plan?</h1>
+16 held-out scenes · Four attempts each · Exact nearest repair required
+<header></header>
+<label>Scene <select id="scene"></select></label>
+<label>Attempt <select id="draw"><option>1</option><option>2</option><option>3</option><option>4</option></select></label>
+<p id="brief"></p>
+<section></section>
+<footer>The blue band is the aisle. Gray shapes are locked. The dotted outline marks the original position and the dark outline marks the nearest correct position. The solid colored shape shows the model’s choice. All dimensions are meters. An exact answer must preserve every other field, maintain 0.5 m clearance, use the half-meter grid and break ties toward the lower coordinate.</footer>
+<script>/* DATA */</script>

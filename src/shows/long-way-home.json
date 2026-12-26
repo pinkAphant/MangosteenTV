@@ -1,0 +1,101 @@
+{
+  "format": "mangosteen-show/1",
+  "title": "ALLEY CATS",
+  "episode": "S1E5 The Long Way Home",
+  "seed": 136,
+  "channel": 49,
+  "set": "alley",
+  "cast": {
+    "pickles": {
+      "name": "Pickles",
+      "look": "cat",
+      "color": "#f28c38",
+      "voice": {
+        "voice": "EN_F1",
+        "style": {
+          "tired": 0.35,
+          "happy": 0.4
+        },
+        "pitch": -3,
+        "speed": 0.98,
+        "range": 0.9
+      }
+    },
+    "russet": {
+      "name": "Russet",
+      "look": "fox",
+      "color": "#e2572b",
+      "wear": [
+        "scarf",
+        "shades"
+      ],
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "soft": 0.5,
+          "happy": 0.4
+        },
+        "pitch": 0,
+        "speed": 1.01,
+        "range": 1.4
+      }
+    }
+  },
+  "cues": [
+    { "do": "title", "text": "ALLEY CATS", "sub": "S1E5  THE LONG WAY HOME", "hold": 3 },
+    { "do": "cam", "shot": "wide" },
+    { "do": "say", "who": "pickles", "text": "Normal way has the dog, so tonight we take the long way.", "emote": "sleepy" },
+    { "do": "say", "who": "russet", "text": "Nobody has ever seen the dog. That is its whole strategy.", "emote": "whisper" },
+    { "do": "act", "who": "russet", "anim": "bonk", "hold": 0.8 },
+    { "do": "cam", "shot": "pickles" },
+    { "do": "say", "who": "pickles", "text": "An unseen dog is still a dog with teeth somewhere, Russet.", "emote": "gloomy" },
+    { "do": "cam", "shot": "russet" },
+    { "do": "say", "who": "russet", "text": "Relax. I know a shortcut that adds zero dogs and one hour.", "emote": "smug" },
+    { "do": "cam", "shot": "pickles" },
+    { "do": "say", "who": "pickles", "text": "That is not what shortcut means, but my paws are listening.", "emote": "neutral" },
+    { "do": "cam", "shot": "russet" },
+    { "do": "say", "who": "russet", "text": "Follow me. I navigate by confidence and old birthday cakes.", "emote": "giddy" },
+    { "do": "act", "who": "russet", "anim": "nod", "hold": 0.7 },
+    { "do": "cam", "shot": "pickles" },
+    { "do": "say", "who": "pickles", "text": "We have passed this dumpster four times, Russet. Four.", "emote": "panicked" },
+    { "do": "cam", "shot": "russet" },
+    { "do": "say", "who": "russet", "text": "It is following us. Dumpsters do that when they like you.", "emote": "neutral" },
+    { "do": "act", "who": "russet", "anim": "shrug", "hold": 0.8 },
+    { "do": "cam", "shot": "pickles" },
+    { "do": "say", "who": "pickles", "text": "Stop navigating by vibes and admit we are going in circles!", "emote": "furious" },
+    { "do": "act", "who": "pickles", "anim": "spin", "hold": 0.9 },
+    { "do": "cam", "shot": "russet" },
+    { "do": "say", "who": "russet", "text": "Circles are just a very committed straight line, pal!", "emote": "shout" },
+    { "do": "cam", "shot": "pickles" },
+    { "do": "say", "who": "pickles", "text": "My tail has filed a complaint against your map.", "emote": "gloomy" },
+    { "do": "cam", "shot": "russet" },
+    { "do": "say", "who": "russet", "text": "Good maps make tails angry. That is how you know they work.", "emote": "smug" },
+    { "do": "act", "who": "russet", "anim": "wiggle", "hold": 0.8 },
+    { "do": "cam", "shot": "wide" },
+    { "do": "say", "who": "pickles", "text": "Russet. This is our street. The long way goes past the dog!", "emote": "panicked" },
+    { "do": "cam", "shot": "russet" },
+    { "do": "say", "who": "russet", "text": "Walk slower. Maybe we look like furniture. Furniture is safe.", "emote": "whisper" },
+    { "do": "cam", "shot": "pickles" },
+    { "do": "say", "who": "pickles", "text": "I am a cat, not an ottoman! My dignity has a limit!", "emote": "furious" },
+    { "do": "act", "who": "pickles", "anim": "bonk", "hold": 0.9 },
+    { "do": "cam", "shot": "russet" },
+    { "do": "say", "who": "russet", "text": "The dog is hypothetical. The limit is the dog. Keep rolling.", "emote": "neutral" },
+    { "do": "cam", "shot": "pickles" },
+    { "do": "say", "who": "pickles", "text": "I have walked farther than the world has sides, Russet.", "emote": "sleepy" },
+    { "do": "cam", "shot": "russet" },
+    { "do": "say", "who": "russet", "text": "That is the long way doing its job. It builds character.", "emote": "giddy" },
+    { "do": "cam", "shot": "wide" },
+    { "do": "say", "who": "pickles", "text": "Wait. Our door. We are home. We beat the long way.", "emote": "smug" },
+    { "do": "act", "who": "pickles", "anim": "hop", "hold": 0.8 },
+    { "do": "say", "who": "russet", "text": "We arrive home anyway. As planned. I never doubted, kid.", "emote": "smug" },
+    { "do": "cam", "shot": "pickles" },
+    { "do": "say", "who": "pickles", "text": "What did we learn about the dog, Russet? Anything?", "emote": "neutral" },
+    { "do": "cam", "shot": "russet" },
+    { "do": "say", "who": "russet", "text": "Nothing. We will forget it all again by tomorrow night.", "emote": "whisper" },
+    { "do": "cam", "shot": "pickles" },
+    { "do": "say", "who": "pickles", "text": "Next time, the pigeon files the minutes and names a price.", "emote": "whisper" },
+    { "do": "cam", "shot": "russet" },
+    { "do": "say", "who": "russet", "text": "Everyone in this town bills you, Pickles. Everyone.", "emote": "shout" },
+    { "do": "act", "who": "russet", "anim": "wave", "hold": 1.0 }
+  ]
+}

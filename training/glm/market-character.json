@@ -1,0 +1,93 @@
+{
+  "settings": {
+    "model": "accounts/fireworks/models/glm-5p3-flash",
+    "temperature": 0.65,
+    "reasoning_effort": "low",
+    "max_tokens": 3500
+  },
+  "prompt": "Design an original adult protagonist for an illustrated adventure in a mountain farmers market on the day all the shadows point uphill. Job: a traveling shadow tailor. No existing characters. Make a practical, drawable design recognizable in silhouette. Give 3 distinctive visual anchors, one physical habit, a flaw that creates plot, and a useful tool with a strict limitation. Specify height in meters (1.4 to 2.0) and three #RRGGBB colors. Keep concise.",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "name": {
+        "type": "string"
+      },
+      "heightM": {
+        "type": "number"
+      },
+      "silhouette": {
+        "type": "string"
+      },
+      "anchors": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "colors": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "habit": {
+        "type": "string"
+      },
+      "flaw": {
+        "type": "string"
+      },
+      "tool": {
+        "type": "string"
+      },
+      "limit": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "name",
+      "heightM",
+      "silhouette",
+      "anchors",
+      "colors",
+      "habit",
+      "flaw",
+      "tool",
+      "limit"
+    ],
+    "additionalProperties": false
+  },
+  "returnedModel": "accounts/fireworks/models/glm-5p3-flash",
+  "ms": 3418,
+  "usage": {
+    "prompt_tokens": 108,
+    "completion_tokens": 240,
+    "total_tokens": 348,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    }
+  },
+  "answer": {
+    "name": "Mirela Voss",
+    "heightM": 1.62,
+    "colors": [
+      "#2E4057",
+      "#D4A24C",
+      "#8C3B2E"
+    ],
+    "anchors": [
+      "Wide-brimmed hat with scissors-and-needle pin, casting her own shadow like a banner",
+      "Bandolier of numbered shadow-spool spools across a patchwork longcoat",
+      "One boot heel wrapped in pale cloth — a borrowed shadow she hasn't returned"
+    ],
+    "habit": "Turns her wrist to check the 'grain' of light before speaking, like reading a compass",
+    "flaw": "She's a compulsive mender — she alters shadows she thinks look 'wrong,' even when asked not to, which is how she re-stitched a shadow to point uphill and broke the market's morning",
+    "tool": "Shadow-snips: cut and reattach shadow seams, but only work on shadows freely given — never taken, never borrowed twice",
+    "silhouette": "Tall hat, angular bandolier hump, one trailing coat panel that reads like a shadow dragging a half-step behind her.",
+    "limit": "Snips cannot cut her own shadow — she can fix everyone but herself."
+  }
+}

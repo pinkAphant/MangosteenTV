@@ -1,0 +1,114 @@
+{
+  "format": "mangosteen-show/1",
+  "title": "TECHNICALLY BEARS",
+  "episode": "S1E2 The Honey Audit",
+  "seed": 113,
+  "channel": 48,
+  "set": "camp",
+  "cast": {
+    "hank": {
+      "name": "Hank",
+      "look": "bear",
+      "color": "#9a5b32",
+      "scale": 1.12,
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "loud": 0.4,
+          "tender": 0.5
+        },
+        "pitch": -6,
+        "speed": 0.98,
+        "range": 1
+      },
+      "wear": [
+        "partyhat"
+      ]
+    },
+    "domino": {
+      "name": "Domino",
+      "look": "panda",
+      "color": "#f7f3ea",
+      "scale": 1.05,
+      "voice": {
+        "voice": "EN_F2",
+        "style": {
+          "tender": 0.6,
+          "sad": 0.4
+        },
+        "pitch": -2,
+        "speed": 0.99,
+        "range": 1.2
+      }
+    },
+    "kevin": {
+      "name": "Kevin",
+      "look": "koala",
+      "color": "#93a1b5",
+      "scale": 0.9,
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "excited": 0.8
+        },
+        "pitch": 4,
+        "speed": 1.03,
+        "range": 1.5
+      }
+    }
+  },
+  "cues": [
+    { "do": "title", "text": "TECHNICALLY BEARS", "sub": "S1E2  THE HONEY AUDIT", "hold": 3 },
+    { "do": "cam", "shot": "wide" },
+    { "do": "say", "who": "hank", "text": "Bears, today is the annual honey audit. Please look honest.", "emote": "neutral" },
+    { "do": "act", "who": "hank", "anim": "nod", "hold": 0.8 },
+    { "do": "cam", "shot": "kevin" },
+    { "do": "say", "who": "kevin", "text": "I love audits! An audit is a snack hunt with extra math!", "emote": "giddy" },
+    { "do": "cam", "shot": "domino" },
+    { "do": "say", "who": "domino", "text": "The jar is empty, Kevin. It has been empty since Tuesday.", "emote": "gloomy" },
+    { "do": "cam", "shot": "kevin" },
+    { "do": "say", "who": "kevin", "text": "Empty how! I ate technically one bear of honey total!", "emote": "panicked" },
+    { "do": "act", "who": "kevin", "anim": "hop", "hold": 0.8 },
+    { "do": "cam", "shot": "hank" },
+    { "do": "say", "who": "hank", "text": "One bear of honey fed three bears and a visiting goose.", "emote": "furious" },
+    { "do": "cam", "shot": "kevin" },
+    { "do": "say", "who": "kevin", "text": "A bear of honey is a unit. I learned it from a raccoon.", "emote": "smug" },
+    { "do": "act", "who": "kevin", "anim": "wiggle", "hold": 0.8 },
+    { "do": "cam", "shot": "domino" },
+    { "do": "say", "who": "domino", "text": "Kevin, a raccoon sold me a rock once. It was also brave.", "emote": "neutral" },
+    { "do": "cam", "shot": "domino" },
+    { "do": "say", "who": "domino", "text": "I counted my tears as inventory. That is four jars of salt.", "emote": "whisper" },
+    { "do": "cam", "shot": "hank" },
+    { "do": "say", "who": "hank", "text": "Salt is not honey, but it is something. Write it down.", "emote": "sleepy" },
+    { "do": "cam", "shot": "kevin" },
+    { "do": "say", "who": "kevin", "text": "Then write down my fur! Some of it is honey flavored!", "emote": "shout" },
+    { "do": "cam", "shot": "kevin" },
+    { "do": "say", "who": "kevin", "text": "File my belly too! It remembers every snack personally!", "emote": "furious" },
+    { "do": "cam", "shot": "hank" },
+    { "do": "say", "who": "hank", "text": "The ledger says we own tears, fur, and one brave empty jar.", "emote": "gloomy" },
+    { "do": "act", "who": "hank", "anim": "shrug", "hold": 0.8 },
+    { "do": "cam", "shot": "domino" },
+    { "do": "say", "who": "domino", "text": "I will write that down in very sad but official ink.", "emote": "neutral" },
+    { "do": "cam", "shot": "kevin" },
+    { "do": "say", "who": "kevin", "text": "Then technically we are rich! Rich in salt and brave jars!", "emote": "giddy" },
+    { "do": "act", "who": "kevin", "anim": "dance", "hold": 1.1 },
+    { "do": "cam", "shot": "domino" },
+    { "do": "say", "who": "domino", "text": "The audit is closed. Everyone gets a nap as a dividend.", "emote": "smug" },
+    { "do": "cam", "shot": "hank" },
+    { "do": "say", "who": "hank", "text": "Agreed. And the jar gets a medal, for standing so bravely.", "emote": "smug" },
+    { "do": "act", "who": "hank", "anim": "wave", "hold": 0.9 },
+    { "do": "cam", "shot": "kevin" },
+    { "do": "say", "who": "kevin", "text": "Wait! Point of order! Where does the goose sign in?", "emote": "shout" },
+    { "do": "cam", "shot": "kevin" },
+    { "do": "say", "who": "kevin", "text": "The goose is outside and it heard everything I said!", "emote": "panicked" },
+    { "do": "cam", "shot": "domino" },
+    { "do": "say", "who": "domino", "text": "Geese do not sign. Geese honk, and the ledger honks back.", "emote": "sleepy" },
+    { "do": "cam", "shot": "hank" },
+    { "do": "say", "who": "hank", "text": "Then the audit passes. We are officially out of honey.", "emote": "neutral" },
+    { "do": "act", "who": "hank", "anim": "nod", "hold": 0.8 },
+    { "do": "cam", "shot": "kevin" },
+    { "do": "say", "who": "kevin", "text": "Nobody audit the medal drawer. It is empty too, technically.", "emote": "whisper" },
+    { "do": "cam", "shot": "domino" },
+    { "do": "say", "who": "domino", "text": "Then the drawer gets a medal too. Goodnight, brave furniture.", "emote": "gloomy" }
+  ]
+}

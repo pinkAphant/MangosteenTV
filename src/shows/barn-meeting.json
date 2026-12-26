@@ -1,0 +1,68 @@
+{
+  "format": "mangosteen-show/1",
+  "title": "BARN MEETING",
+  "episode": "S1E1 The Hay Has A Plan",
+  "seed": 80,
+  "channel": 52,
+  "set": "yard",
+  "cast": {
+    "nib": {
+      "name": "Nib",
+      "look": "goat",
+      "color": "#d9c4a0",
+      "accent": "#f6ead4",
+      "voice": { "voice": "EN_M1", "style": { "happy": 0.5, "loud": 0.3 }, "pitch": -2, "speed": 1.01, "range": 1.3 }
+    },
+    "fluff": {
+      "name": "Fluff",
+      "look": "sheep",
+      "color": "#f4efe6",
+      "accent": "#ffffff",
+      "wear": ["bow"],
+      "voice": { "voice": "EN_F2", "style": { "tender": 0.6, "happy": 0.3 }, "pitch": 3, "speed": 1.02, "range": 1.5 }
+    },
+    "daisy": {
+      "name": "Daisy",
+      "look": "cow",
+      "color": "#f7f3ea",
+      "accent": "#fff8ee",
+      "scale": 1.08,
+      "voice": { "voice": "EN_F1", "style": { "happy": 0.5, "tender": 0.4 }, "pitch": -1, "speed": 0.99, "range": 1.1 }
+    },
+    "cluck": {
+      "name": "Cluck",
+      "look": "chicken",
+      "color": "#f6f1e8",
+      "accent": "#fff8ee",
+      "wear": ["bow"],
+      "voice": { "voice": "EN_F1", "style": { "loud": 0.4, "excited": 0.4 }, "pitch": 2, "speed": 1.03, "range": 1.4 }
+    }
+  },
+  "cues": [
+    { "do": "title", "text": "BARN MEETING", "sub": "S1E1  THE HAY HAS A PLAN", "hold": 3 },
+    { "do": "cam", "shot": "wide" },
+    { "do": "say", "who": "cluck", "text": "Order in the barn! The hay has scheduled a meeting!", "emote": "shout" },
+    { "do": "act", "who": "cluck", "anim": "hop", "hold": 0.8 },
+    { "do": "cam", "shot": "nib" },
+    { "do": "say", "who": "nib", "text": "I already ate the agenda. It tasted like Tuesday.", "emote": "smug" },
+    { "do": "say", "who": "fluff", "text": "Then we will vote with our fluff. Mine is yes.", "emote": "giddy" },
+    { "do": "act", "who": "fluff", "anim": "wiggle", "hold": 0.8 },
+    { "do": "cam", "shot": "daisy" },
+    { "do": "say", "who": "daisy", "text": "The hay is not a mayor. The hay is a snack with opinions.", "emote": "neutral" },
+    { "do": "say", "who": "cluck", "text": "Snacks cannot hold office. I checked the nest rules.", "emote": "furious" },
+    { "do": "cam", "shot": "wide" },
+    { "do": "say", "who": "nib", "text": "If I eat the hay, the meeting is adjourned in my stomach.", "emote": "giddy" },
+    { "do": "act", "who": "nib", "anim": "nod", "hold": 0.8 },
+    { "do": "cam", "shot": "fluff" },
+    { "do": "say", "who": "fluff", "text": "Please do not eat the government. It is still damp.", "emote": "panicked" },
+    { "do": "say", "who": "daisy", "text": "Damp hay is just soup that forgot to be soup.", "emote": "smug" },
+    { "do": "act", "who": "daisy", "anim": "shrug", "hold": 0.8 },
+    { "do": "cam", "shot": "cluck" },
+    { "do": "say", "who": "cluck", "text": "Fine. The hay can be soup if it pays barn tax.", "emote": "sleepy" },
+    { "do": "say", "who": "nib", "text": "I will pay the tax in chewing. That is goat money.", "emote": "shout" },
+    { "do": "cam", "shot": "wide" },
+    { "do": "say", "who": "fluff", "text": "Meeting closed. Everyone wave at the leftover hay.", "emote": "whisper" },
+    { "do": "act", "who": "fluff", "anim": "wave", "hold": 0.9 },
+    { "do": "say", "who": "daisy", "text": "Tune in next time, when the barn asks for a receipt.", "emote": "neutral" }
+  ]
+}

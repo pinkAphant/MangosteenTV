@@ -1,0 +1,37 @@
+{
+  "prompt": "🦤🧃 Make a Mangosteen TV Parts Lab JSON recipe with a puppet/1 host. Cast Ditto the dodo in a party hat for Juice Jet. Make an orange juice box with a turquoise bendy straw and a citrus label. Display it on a podium with cloud scenery and flowers. Use a daytime sky, a palm on the left and a rock on the right.",
+  "recipe": {
+    "host": {
+      "version": "puppet/1",
+      "species": "dodo",
+      "name": "Ditto",
+      "wear": "partyhat"
+    },
+    "set": {
+      "sign": "Juice Jet",
+      "sky": "day",
+      "left": "palm",
+      "right": "rock",
+      "ground": "#9bbd59",
+      "hills": "#598a65",
+      "backdrop": "clouds",
+      "trim": "flowers",
+      "pedestal": "podium",
+      "signInk": "#fff1b4",
+      "signBack": "#31234c",
+      "signEdge": "#f88549"
+    },
+    "prop": {
+      "name": "Juice",
+      "parts": [
+        {"id": "box", "color": "#ffbd36", "x": 0, "y": 239, "z": 0, "w": 352, "h": 478, "d": 257, "shape": "box"},
+        {"id": "band", "color": "#e94755", "x": 0, "y": 94, "z": 0, "w": 356, "h": 72, "d": 260, "shape": "box"},
+        {"id": "orange", "color": "#e94755", "x": 0, "y": 278, "z": 134, "w": 213, "h": 213, "d": 21, "shape": "disc"},
+        {"id": "pulp", "color": "#ffdc8e", "x": 0, "y": 278, "z": 149, "w": 165, "h": 165, "d": 14, "shape": "disc"},
+        {"id": "leaf", "color": "#6cb140", "x": 62, "y": 391, "z": 135, "w": 104, "h": 44, "d": 20, "shape": "box"},
+        {"id": "straw", "color": "#45cfbe", "x": 96, "y": 542, "z": 0, "w": 44, "h": 128, "d": 44, "shape": "post"},
+        {"id": "bend", "color": "#45cfbe", "x": 157, "y": 606, "z": 0, "w": 158, "h": 40, "d": 40, "shape": "box"}
+      ]
+    }
+  }
+}

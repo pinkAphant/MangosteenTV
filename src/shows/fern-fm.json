@@ -1,0 +1,112 @@
+{
+  "format": "mangosteen-show/1",
+  "title": "FERN FM",
+  "episode": "S1E1 The Apology Line",
+  "seed": 2369,
+  "channel": 69,
+  "set": "aurora",
+  "cast": {
+    "hank": {
+      "name": "HANK",
+      "look": "bear",
+      "color": "#9a5b32",
+      "scale": 1.12,
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "loud": 0.4,
+          "tender": 0.5
+        },
+        "pitch": -6,
+        "speed": 0.98,
+        "range": 1
+      }
+    },
+    "fern": {
+      "name": "FERN",
+      "look": "deer",
+      "color": "#c48a52",
+      "voice": {
+        "voice": "EN_F1",
+        "style": {
+          "tender": 0.6,
+          "sad": 0.3
+        },
+        "pitch": 0,
+        "speed": 0.99,
+        "range": 1.2
+      }
+    },
+    "blitz": {
+      "name": "BLITZ",
+      "look": "reindeer",
+      "color": "#8a5a3a",
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "excited": 0.6,
+          "loud": 0.3
+        },
+        "pitch": 1,
+        "speed": 1.03,
+        "range": 1.4
+      }
+    }
+  },
+  "cues": [
+    {"do":"title","text":"FERN FM","sub":"S1E1  THE APOLOGY LINE","hold":2.6},
+    {"do":"cam","shot":"wide"},
+    {"do":"say","who":"fern","text":"You're listening to Fern F M. Please hold very still. I'm getting tomorrow.","emote":"whisper"},
+    {"do":"cam","shot":"hank"},
+    {"do":"say","who":"hank","text":"Is tomorrow getting us?","emote":"sleepy"},
+    {"do":"cam","shot":"fern"},
+    {"do":"say","who":"fern","text":"Just the bits where we apologize. Here's the first one.","emote":"neutral"},
+    {"do":"act","who":"fern","anim":"nod","hold":0.65},
+    {"do":"say","who":"fern","text":"Sorry about the soup, Hank.","emote":"gloomy"},
+    {"do":"cam","shot":"hank"},
+    {"do":"say","who":"hank","text":"What happens to my soup?","emote":"panicked"},
+    {"do":"cam","shot":"blitz"},
+    {"do":"say","who":"blitz","text":"Relax. That's tomorrow's soup.","emote":"smug"},
+    {"do":"cam","shot":"wide"},
+    {"do":"say","who":"hank","text":"I made tomorrow's soup yesterday!","emote":"furious"},
+    {"do":"act","who":"blitz","anim":"shrug","hold":0.8},
+    {"do":"say","who":"fern","text":"Wait. There's a caller on the left antler. Go ahead.","emote":"whisper"},
+    {"do":"cam","shot":"blitz"},
+    {"do":"say","who":"blitz","text":"Sorry about the second, much bigger soup.","emote":"gloomy"},
+    {"do":"cam","shot":"hank"},
+    {"do":"face","who":"hank","emote":"panicked","hold":1.1},
+    {"do":"say","who":"hank","text":"Blitz. Why is tomorrow using your voice?","emote":"whisper"},
+    {"do":"cam","shot":"blitz"},
+    {"do":"say","who":"blitz","text":"I'm leaning on antenna.","emote":"neutral"},
+    {"do":"cam","shot":"wide"},
+    {"do":"act","who":"blitz","anim":"hop","hold":0.8},
+    {"do":"say","who":"fern","text":"That's better. I'm getting a very small voice now.","emote":"excited"},
+    {"do":"cam","shot":"fern"},
+    {"do":"say","who":"fern","text":"Hello, Hank. It's the pea.","emote":"whisper"},
+    {"do":"cam","shot":"hank"},
+    {"do":"say","who":"hank","text":"Which pea?","emote":"neutral"},
+    {"do":"cam","shot":"fern"},
+    {"do":"say","who":"fern","text":"The one you pushed to the edge of the bowl.","emote":"gloomy"},
+    {"do":"say","who":"hank","text":"I was saving you for last.","emote":"whisper"},
+    {"do":"say","who":"fern","text":"Oh.","emote":"whisper"},
+    {"do":"cam","shot":"wide"},
+    {"do":"face","who":"fern","emote":"gloomy","hold":1},
+    {"do":"say","who":"blitz","text":"Is the pea still there?","emote":"whisper"},
+    {"do":"say","who":"fern","text":"He's gone to tell the carrots.","emote":"neutral"},
+    {"do":"cam","shot":"hank"},
+    {"do":"say","who":"hank","text":"Can you send something back?","emote":"gloomy"},
+    {"do":"cam","shot":"fern"},
+    {"do":"say","who":"fern","text":"Right antler. Close to the tip. After the little green light.","emote":"neutral"},
+    {"do":"cam","shot":"wide"},
+    {"do":"fx","hold":0.85},
+    {"do":"cam","shot":"hank"},
+    {"do":"say","who":"hank","text":"Dear soup. I'm sorry if I ever made any of you feel like leftovers.","emote":"whisper"},
+    {"do":"cam","shot":"wide"},
+    {"do":"face","who":"blitz","emote":"gloomy","hold":1},
+    {"do":"say","who":"fern","text":"Hank, the entire bowl is calling.","emote":"whisper"},
+    {"do":"cam","shot":"hank"},
+    {"do":"say","who":"hank","text":"What do they want?","emote":"panicked"},
+    {"do":"cam","shot":"fern"},
+    {"do":"say","who":"fern","text":"They want you to put them on speaker.","emote":"giddy"}
+  ]
+}

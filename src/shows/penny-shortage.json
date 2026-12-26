@@ -1,0 +1,124 @@
+{
+  "format": "mangosteen-show/1",
+  "title": "EXACT CHANGE",
+  "episode": "S1E5 The Penny Shortage",
+  "seed": 144,
+  "channel": 50,
+  "set": "counter",
+  "cast": {
+    "marge": {
+      "name": "Marge",
+      "look": "toad",
+      "color": "#a98a4b",
+      "wear": [
+        "bow"
+      ],
+      "voice": {
+        "voice": "EN_F1",
+        "style": {
+          "tired": 0.45,
+          "angry": 0.3
+        },
+        "pitch": -5,
+        "speed": 0.98,
+        "range": 0.7
+      }
+    },
+    "hank": {
+      "name": "Hank",
+      "look": "bear",
+      "color": "#9a5b32",
+      "scale": 1.12,
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "loud": 0.4,
+          "tender": 0.5
+        },
+        "pitch": -6,
+        "speed": 0.98,
+        "range": 1
+      },
+      "wear": [
+        "scarf"
+      ]
+    },
+    "dot": {
+      "name": "Dot",
+      "look": "bunny",
+      "color": "#f3e3ea",
+      "scale": 0.85,
+      "voice": {
+        "voice": "EN_F2",
+        "style": {
+          "excited": 0.9
+        },
+        "pitch": 5,
+        "speed": 1.04,
+        "range": 1.6
+      },
+      "wear": [
+        "bow"
+      ]
+    }
+  },
+  "cues": [
+    { "do": "title", "text": "EXACT CHANGE", "sub": "S1E5  THE PENNY SHORTAGE", "hold": 3 },
+    { "do": "cam", "shot": "wide" },
+    { "do": "say", "who": "marge", "text": "Attention. We are out of pennies. The register is honest.", "emote": "sleepy" },
+    { "do": "cam", "shot": "hank" },
+    { "do": "say", "who": "hank", "text": "No pennies? Then how will I pay for my one gum, Marge?", "emote": "panicked" },
+    { "do": "cam", "shot": "marge" },
+    { "do": "say", "who": "marge", "text": "New policy. Stories are legal tender. A story is a penny.", "emote": "smug" },
+    { "do": "cam", "shot": "dot" },
+    { "do": "say", "who": "dot", "text": "I have a story! It is short and it is about me! Pick me!", "emote": "shout" },
+    { "do": "act", "who": "dot", "anim": "wiggle", "hold": 0.8 },
+    { "do": "cam", "shot": "hank" },
+    { "do": "say", "who": "hank", "text": "Mine is long. It has a bear, a winter, and a small door.", "emote": "whisper" },
+    { "do": "cam", "shot": "marge" },
+    { "do": "say", "who": "marge", "text": "Stories are valued by brevity. Long ones are padding.", "emote": "neutral" },
+    { "do": "cam", "shot": "dot" },
+    { "do": "say", "who": "dot", "text": "Then I tell mine! Once, I was happy! The end! Pay me!", "emote": "giddy" },
+    { "do": "cam", "shot": "marge" },
+    { "do": "say", "who": "marge", "text": "Concise! That is worth one dollar. Buy the gum, get change.", "emote": "smug" },
+    { "do": "cam", "shot": "wide" },
+    { "do": "fx", "hold": 2.4 },
+    { "do": "cam", "shot": "dot" },
+    { "do": "say", "who": "dot", "text": "Change! I got change for a story! I am a professional!", "emote": "shout" },
+    { "do": "act", "who": "dot", "anim": "spin", "hold": 0.8 },
+    { "do": "cam", "shot": "hank" },
+    { "do": "say", "who": "hank", "text": "My story is one hundred pennies long. I rehearsed it.", "emote": "neutral" },
+    { "do": "cam", "shot": "marge" },
+    { "do": "say", "who": "marge", "text": "Begin. But if it has a sequel, I am banning sequels.", "emote": "sleepy" },
+    { "do": "cam", "shot": "hank" },
+    { "do": "say", "who": "hank", "text": "It was winter. The bear was cold. The door was small and...", "emote": "whisper" },
+    { "do": "cam", "shot": "dot" },
+    { "do": "say", "who": "dot", "text": "Wait! I heard this! It is the scarf origin story again!", "emote": "panicked" },
+    { "do": "cam", "shot": "marge" },
+    { "do": "say", "who": "marge", "text": "Banned. Sequels are banned. The story ends mid winter.", "emote": "furious" },
+    { "do": "act", "who": "marge", "anim": "bonk", "hold": 0.8 },
+    { "do": "cam", "shot": "hank" },
+    { "do": "say", "who": "hank", "text": "But the door! The small door! What was behind the door?", "emote": "panicked" },
+    { "do": "cam", "shot": "marge" },
+    { "do": "say", "who": "marge", "text": "Nothing. It was a drawer. This store only sells drawers.", "emote": "smug" },
+    { "do": "act", "who": "hank", "anim": "shrug", "hold": 0.8 },
+    { "do": "cam", "shot": "hank" },
+    { "do": "say", "who": "hank", "text": "Then I pay for the gum with the story anyway. Take it.", "emote": "neutral" },
+    { "do": "cam", "shot": "wide" },
+    { "do": "fx", "hold": 2.4 },
+    { "do": "cam", "shot": "hank" },
+    { "do": "say", "who": "hank", "text": "I have paid. I feel lighter. I no longer own a winter.", "emote": "gloomy" },
+    { "do": "act", "who": "hank", "anim": "bonk", "hold": 0.8 },
+    { "do": "cam", "shot": "marge" },
+    { "do": "say", "who": "marge", "text": "Registered. The register now contains folklore and one gum.", "emote": "sleepy" },
+    { "do": "cam", "shot": "dot" },
+    { "do": "say", "who": "dot", "text": "Then I will tell it again, but louder, with new endings!", "emote": "giddy" },
+    { "do": "cam", "shot": "marge" },
+    { "do": "say", "who": "marge", "text": "That is a sequel, Dot. Sequels are still banned. Next.", "emote": "furious" },
+    { "do": "cam", "shot": "hank" },
+    { "do": "say", "who": "hank", "text": "I sold my winter to a drawer and I have never felt taller.", "emote": "giddy" },
+    { "do": "act", "who": "hank", "anim": "spin", "hold": 0.8 },
+    { "do": "cam", "shot": "marge" },
+    { "do": "say", "who": "marge", "text": "We are rich in folklore. The pennies are somewhere too.", "emote": "whisper" }
+  ]
+}

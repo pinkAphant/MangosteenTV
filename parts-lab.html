@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="/mangosteen.svg" type="image/svg+xml" />
+    <title>Mangosteen TV · Parts lab</title>
+    <link rel="stylesheet" href="/parts-lab/base.css" />
+  </head>
+  <body>
+    <header><img src="/mangosteen.svg" width="37" alt="" />Mangosteen TV <span>PARTS LAB</span></header>
+    <main>
+      <section>
+        <canvas aria-label="3D studio preview"></canvas>
+        <nav class="tools" aria-label="Camera">
+          <button data-view="front">Front</button><button data-view="angle">Angle</button
+          ><button data-view="prop">Prop</button><button data-view="back">Back</button
+          ><button data-view="top">Top</button><button data-view="belly">Belly</button>
+          <button id="motion">Play</button>
+        </nav>
+        <footer id="stats"></footer>
+        <p id="error" role="alert"></p>
+      </section>
+      <aside>
+        <select aria-label="Choose design"></select>
+        <small id="byline"></small>
+        <h1></h1>
+        <p id="cast"></p>
+        <div id="notes"></div>
+        <details>
+          <summary>Recipe JSON</summary>
+          <pre></pre>
+        </details>
+      </aside>
+    </main>
+    <script type="module" src="/parts-lab/viewer.mjs"></script>
+  </body>
+</html>

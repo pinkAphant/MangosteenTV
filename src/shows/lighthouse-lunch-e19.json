@@ -1,0 +1,332 @@
+{
+  "format": "mangosteen-show/1",
+  "title": "THE TINY LIGHTHOUSE",
+  "episode": "S1E19 The Lighthouse Moves Away",
+  "seed": 214,
+  "channel": 60,
+  "set": "harbor",
+  "cast": {
+    "wick": {
+      "name": "Wick",
+      "look": "owl",
+      "color": "#8b6a4a",
+      "accent": "#f2e2c0",
+      "scale": 0.9,
+      "wear": [
+        "bowtie"
+      ],
+      "voice": {
+        "voice": "EN_F2",
+        "style": {
+          "excited": 0.6,
+          "soft": 0.4
+        },
+        "pitch": 4,
+        "speed": 1.04,
+        "range": 1.6
+      }
+    },
+    "marina": {
+      "name": "Marina",
+      "look": "seal",
+      "color": "#8e9aa8",
+      "accent": "#e9eef2",
+      "scale": 1.05,
+      "wear": [
+        "bow"
+      ],
+      "voice": {
+        "voice": "EN_F1",
+        "style": {
+          "tender": 0.7,
+          "happy": 0.4
+        },
+        "pitch": -2,
+        "speed": 0.98,
+        "range": 1.3
+      }
+    },
+    "ledger": {
+      "name": "Ledger",
+      "look": "raccoon",
+      "color": "#868a93",
+      "accent": "#e1e3e8",
+      "scale": 0.95,
+      "wear": [
+        "scarf"
+      ],
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "tired": 0.35,
+          "soft": 0.3
+        },
+        "pitch": -3,
+        "speed": 0.99,
+        "range": 0.7
+      }
+    }
+  },
+  "cues": [
+    {
+      "do": "title",
+      "text": "THE TINY LIGHTHOUSE",
+      "sub": "S1E19  THE LIGHTHOUSE MOVES AWAY",
+      "hold": 3
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "Morning report. The storm schedule worked, so I ran the numbers again.",
+      "emote": "neutral"
+    },
+    {
+      "do": "act",
+      "who": "ledger",
+      "anim": "nod",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "Numbers! My favorite damp little scrolls. What do they want?",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "The lighthouse should move six inches left for optimal signal.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "cam",
+      "shot": "marina"
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "Six inches? Ledger, that is practically a journey. Pack a lunch.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "marina",
+      "anim": "wiggle",
+      "hold": 0.9
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "Then we move it. All hands. Push with your whole owl.",
+      "emote": "excited"
+    },
+    {
+      "do": "act",
+      "who": "wick",
+      "anim": "hop",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "For the record, I pushed with my whole seal and also my opinion.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "That was not six inches. That was the middle of the harbor.",
+      "emote": "panicked"
+    },
+    {
+      "do": "cam",
+      "shot": "wick"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "Or the signal is optimal everywhere, and we simply stopped too soon.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "marina"
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "I love it here. The water comes right up to the lighthouse now.",
+      "emote": "happy"
+    },
+    {
+      "do": "act",
+      "who": "marina",
+      "anim": "spin",
+      "hold": 1
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "The water comes up to everything. That is what water does. That is boats.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "Boats! Which means the green ship will visit us first. We are the dock now.",
+      "emote": "excited"
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "Ships dock where the light is. Everyone knows ships follow lamps.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "ledger",
+      "anim": "shrug",
+      "hold": 0.9
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "That is backwards, but the fog agreed with you, so it is policy.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "cam",
+      "shot": "wick"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "I will blink the lamp politely until the captain arrives. Blink, blink.",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "wick",
+      "anim": "nod",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "Look! The green ship! And it is coming straight to us. To me. To the lamp.",
+      "emote": "excited"
+    },
+    {
+      "do": "act",
+      "who": "marina",
+      "anim": "dance",
+      "hold": 1.1
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "The captain is asking something. He wants to know if this counts.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "wick"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "Counts as what? Speak in harbor, captain, we are a lighthouse now.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "marina"
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "He asks if the light being returned counts, since it waited at his dock.",
+      "emote": "happy"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "Technically the light did not return. Technically the light is a building.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "Then it counts as a homecoming. Tell him yes, and bill him for parking.",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "ledger",
+      "anim": "wave",
+      "hold": 1
+    },
+    {
+      "do": "cam",
+      "shot": "ledger"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "He says the lighthouse can stay, if it promises to blink twice at dinner.",
+      "emote": "soft"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "marina",
+      "text": "The fog votes yes. The rock abstains. The anchor is weeping with joy.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "wick",
+      "text": "Then it is unanimous. Next week we move the harbor six inches left.",
+      "emote": "excited"
+    },
+    {
+      "do": "act",
+      "who": "wick",
+      "anim": "hop",
+      "hold": 0.9
+    },
+    {
+      "do": "cam",
+      "shot": "ledger"
+    },
+    {
+      "do": "say",
+      "who": "ledger",
+      "text": "I am going to write down the number zero and sleep in the ledger.",
+      "emote": "sleepy"
+    }
+  ]
+}

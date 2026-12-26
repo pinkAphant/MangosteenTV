@@ -1,0 +1,110 @@
+{
+  "theme": "low budget dating shows where the furniture gets a vote",
+  "cast": [
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
+  ],
+  "request": {
+    "model": "accounts/fireworks/models/glm-5p3-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Pitch eight different original MangosteenTV puppet shows on this theme: low budget dating shows where the furniture gets a vote. One per species in order: 2, 3, 4, 5, 6, 7, 8, 9. title is the TV sign (ASCII letters and spaces only, max 16 characters). host is a short name. Write a one sentence premise with real stakes, a machine description (a surprising physical tabletop prop with silhouette, parts, colors, buildable out of boxes and cylinders), coldOpen (one brutally funny spoken line in character), reveal (a silent visual punchline that changes what we just saw). Make it deranged, oddly specific, tactile, affectionate. No existing IP, no puns as substitutes for jokes. Each field under 28 words."
+      }
+    ],
+    "temperature": 0.94,
+    "max_tokens": 6000,
+    "reasoning_effort": "low",
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "pitches",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "shows": {
+              "type": "array",
+              "minItems": 8,
+              "maxItems": 8,
+              "items": {
+                "type": "object",
+                "properties": {
+                  "title": {
+                    "type": "string"
+                  },
+                  "host": {
+                    "type": "string"
+                  },
+                  "premise": {
+                    "type": "string"
+                  },
+                  "machine": {
+                    "type": "string"
+                  },
+                  "coldOpen": {
+                    "type": "string"
+                  },
+                  "reveal": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "title",
+                  "host",
+                  "premise",
+                  "machine",
+                  "coldOpen",
+                  "reveal"
+                ],
+                "additionalProperties": false
+              }
+            }
+          },
+          "required": [
+            "shows"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  },
+  "response": {
+    "id": "chatcmpl-250a247e",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "content": "\n{ \"shows\": [\n{\"title\":\"TWO HEARTS ONE CHAIR\",\"host\":\"Bibi\",\"premise\":\"A date must survive one dinner while the chair they share secretly votes by tilting; if it dumps both, the winner's rent doubles.\",\"machine\":\"A shoebox bistro table with a hinged plywood chair, red felt cushion, two soda-can hydraulics, and a silhouette dial behind that swings a felt thumb.\",\"coldOpen\":\"\\\"Sit anywhere you like\u2014just know the chair has already chosen, and it chose cruelly.\\\"\",\"reveal\":\"The silhouette dial's thumb is on a pencil eraser: the chair was voting with Bibi's own pencil the whole time.\"} ,\n{\"title\":\"THREE IS A CROWD\",\"host\":\"Dov\",\"premise\":\"Two suitors and one dater sit on a three-legged bench rigged to sag toward whoever it distrusts; the lowest seated butt loses their apartment key.\",\"machine\":\"A cereal-box bench on three paper-towel legs, one leg stuffed with loose dried beans that pour out through a straw when trust drops; navy felt, mustard trim.\",\"coldOpen\":\"\\\"Tonight the bench is judge, jury, and upholsterer\u2014and it's been drinking bean juice all day.\\\"\",\"reveal\":\"The beans pouring out spell nothing; the leg is hollow because Dov's sandwich was hidden in there since episode one.\"} ,\n{\"title\":\"LOVE ME FOUR WAYS\",\"host\":\"Rex\",\"premise\":\"A contestant speed-dates four suitors at four doors, but the doormat votes by lighting up; the rejected suitor keeps the contestant's toothbrush forever.\",\"machine\":\"A pizza-box hallway, four flap doors, four bottle-cap doormats wired with foil and a flashlight bulb behind each; teal cardboard, aluminum grout lines.\",\"coldOpen\":\"\\\"Kiss the mat goodbye, sweetheart\u2014the mats talk to me, and tonight they're gossiping.\\\"\",\"reveal\":\"Rex's own doormat, offstage, is lit too: he's been a contestant since the pilot and nobody mentioned it.\"} ,\n{\"title\":\"FIVE O CLOCK FEVER\",\"host\":\"Nia\",\"premise\":\"Daters bond over a sunset while a grandfather clock with five hands votes by striking; each chime erases one shared secret from the table. Last secret wins the house.\",\"machine\":\"A oatmeal-canister clock, five bent-wire hands, five washers on strings for chimes, painted eucalyptus green with a chalk-white face and a silhouette cat cut in the base.\",\"coldOpen\":\"\\\"The clock has five hands, none of which wash dishes, all of which hold grudges.\\\"\",\"reveal\":\"The silhouette cat in the base is holding the erased secrets, folded, and it blinks when the last washer falls.\"} ,\n{\"title\":\"SIX DEGREES OF IT\",\"host\":\"Pim\",\"premise\":\"Six blind dates sit at a hexagon table where each place card rotates to face the one it approves; the place card facing nobody eats alone, publicly, in debt.\",\"machine\":\"A lazy-susan from a jar lid and six box segments, six folded-paper place cards on brass fasteners, cream and brick red, with a silhouette couple cut where the hinges meet.\",\"coldOpen\":\"\\\"The cards can't lie. Well\u2014they can, but they're terrible at it and we dock their felt.\\\"\",\"reveal\":\"Two cards were facing each other the whole time under the table; the couple has been engaged since commercial one.\"} ,\n{\"title\":\"SEVEN MINUTES HEAVEN\",\"host\":\"Wren\",\"premise\":\"A closet date lasts seven minutes while the closet door votes by creaking open early; whoever's confession spills out first forfeits their dream job to the other.\",\"machine\":\"A fridge-box closet, one creaking hinge made from a bent coat hanger and candle wax, seven numbered coat hangers, dusty rose paint, a silhouette coat inside the door.\",\"coldOpen\":\"\\\"Seven minutes, one door, and the door has opinions stronger than either of you.\\\"\",\"reveal\":\"The silhouette coat isn't decoration\u2014it's a seventh contestant in a coat, and it has been holding the confessions.\"} ,\n{\"title\":\"EIGHT LEGS NO LIES\",\"host\":\"Coco\",\"premise\":\"A spider-themed speed date where an eight-legged ottoman votes by walking away; suitors it abandons must adopt the show's actual spider plant and keep it alive for a year.\",\"machine\":\"A tissue-box ottoman on eight dowel legs with wheel-bobbin feet, a pull-cord spine of buttons, moss-green chenille, and a silhouette web stenciled across its top.\",\"coldOpen\":\"\\\"The ottoman has eight legs and zero patience, and it has already left twice tonight.\\\"\",\"reveal\":\"The web silhouette is sticky\u2014it's a real glue-trap, and the ottoman has been collecting secrets under contestants all season.\"} ,\n{\"title\":\"NINE LIVES LEFT\",\"host\":\"Otto\",\"premise\":\"Nine dates, one cat-shaped sofa that votes by shedding; whoever collects the most felt fur by midnight wins marriage rights, loser shaves their head on camera at dawn.\",\"machine\":\"A long cat sofa from two mattress boxes, nine toilet-roll legs, a grater that sheds orange felt from a crank, chartreuse cushions, silhouette whiskers cut in the armrest.\",\"coldOpen\":\"\\\"The sofa sheds when it smells a lie, and someone at this table bathed in dishonesty this morning.\\\"\",\"reveal\":\"The shed felt, swept up, has been accumulating into a second sofa\u2014the real judge\u2014who has been watching from the dark the whole time.\"} ]}",
+          "role": "assistant"
+        },
+        "finish_reason": "stop",
+        "logprobs": null,
+        "raw_output": null
+      }
+    ],
+    "created": 1798070569,
+    "model": "accounts/fireworks/models/glm-5p3-flash",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "object": "chat.completion",
+    "usage": {
+      "prompt_tokens": 180,
+      "completion_tokens": 1256,
+      "total_tokens": 1436,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "reasoning_tokens": 82,
+        "rejected_prediction_tokens": null
+      }
+    }
+  }
+}

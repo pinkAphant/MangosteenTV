@@ -1,0 +1,298 @@
+{
+  "format": "mangosteen-movie/1",
+  "food": [
+    "sundae"
+  ],
+  "title": "THE CASE OF THE MELTED ALIBI",
+  "seed": 2,
+  "channel": 35,
+  "set": "radio",
+  "opening": [],
+  "cast": {
+    "a": {
+      "name": "FOX",
+      "look": "fox",
+      "color": "#e2572b",
+      "scale": 1,
+      "glasses": false,
+      "voice": {
+        "voice": "af_nicole",
+        "style": {
+          "whisper": 0.63,
+          "loud": 0.74
+        },
+        "speed": 0.95,
+        "pitch": -3.1,
+        "range": 0.68
+      }
+    },
+    "b": {
+      "name": "OWL",
+      "look": "owl",
+      "color": "#8a5a32",
+      "scale": 1,
+      "glasses": false,
+      "voice": {
+        "voice": "bm_lewis",
+        "style": {
+          "angry": 0.83,
+          "excited": 1.74,
+          "whisper": 1.79
+        },
+        "speed": 1.07,
+        "pitch": -1.7,
+        "range": 0.7
+      }
+    }
+  },
+  "cues": [
+    {
+      "do": "title",
+      "text": "THE CASE OF THE MELTED ALIBI",
+      "sub": "THE CASE OF THE MELTED ALIBI",
+      "hold": 3
+    },
+    {
+      "do": "set",
+      "name": "radio",
+      "cast": [
+        "a",
+        "b"
+      ]
+    },
+    {
+      "do": "title",
+      "text": "THE CASE OF THE MELTED ALIBI",
+      "sub": "NIGHT SIGNAL",
+      "hold": 3
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "a",
+      "text": "The sundae vanished at nine. I heard the spoon myself.",
+      "emote": "whisper"
+    },
+    {
+      "do": "cam",
+      "shot": "a"
+    },
+    {
+      "do": "cam",
+      "shot": "b"
+    },
+    {
+      "do": "say",
+      "who": "b",
+      "text": "I was on air then. My alibi is a recording of me.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "b"
+    },
+    {
+      "do": "cam",
+      "shot": "a"
+    },
+    {
+      "do": "say",
+      "who": "a",
+      "text": "A recording of you is the first thing I would fake.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "b",
+      "text": "Then we both have reasons to lie. How cozy.",
+      "emote": "whisper"
+    },
+    {
+      "do": "cam",
+      "shot": "a"
+    },
+    {
+      "do": "say",
+      "who": "a",
+      "text": "Cozy is a crime scene with better lighting.",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "title",
+      "text": "THE CASE OF THE MELTED ALIBI",
+      "sub": "follow the cherry",
+      "hold": 3
+    },
+    {
+      "do": "set",
+      "name": "bridge",
+      "cast": [
+        "a",
+        "b"
+      ]
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "a",
+      "text": "Cherry juice on the railing. Someone fled with dessert.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "a"
+    },
+    {
+      "do": "cam",
+      "shot": "b"
+    },
+    {
+      "do": "say",
+      "who": "b",
+      "text": "Or someone fled from dessert. Owls fear sprinkles.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "cam",
+      "shot": "b"
+    },
+    {
+      "do": "cam",
+      "shot": "a"
+    },
+    {
+      "do": "say",
+      "who": "a",
+      "text": "I fear sprinkles too. They hide under the fudge.",
+      "emote": "furious"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "b",
+      "text": "If we both fear sprinkles, who ate the evidence?",
+      "emote": "panicked"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "title",
+      "text": "THE CASE OF THE MELTED ALIBI",
+      "sub": "the last scoop",
+      "hold": 3
+    },
+    {
+      "do": "set",
+      "name": "nightcafe",
+      "cast": [
+        "a",
+        "b"
+      ]
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "a",
+      "text": "Confess. You ate it to protect your broadcast voice.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "a"
+    },
+    {
+      "do": "cam",
+      "shot": "b"
+    },
+    {
+      "do": "say",
+      "who": "b",
+      "text": "I confess to eating. The crime was committed by melty.",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "b"
+    },
+    {
+      "do": "cam",
+      "shot": "a"
+    },
+    {
+      "do": "say",
+      "who": "a",
+      "text": "Melty is not a suspect. Melty is a weather report.",
+      "emote": "shout"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "b",
+      "text": "Then the sundae melted before it could be stolen.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "cam",
+      "shot": "a"
+    },
+    {
+      "do": "say",
+      "who": "a",
+      "text": "So the case is a puddle with excellent manners.",
+      "emote": "panicked"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "fx",
+      "hold": 1.7
+    },
+    {
+      "do": "say",
+      "who": "b",
+      "text": "Case closed. The cherry was a period, not a clue.",
+      "emote": "whisper"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "a",
+      "text": "The spoon heard everything. It refuses to testify.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    }
+  ]
+}

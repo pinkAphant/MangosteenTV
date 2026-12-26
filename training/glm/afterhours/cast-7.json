@@ -1,0 +1,110 @@
+{
+  "theme": "low budget dating shows where the furniture gets a vote",
+  "cast": [
+    "panda",
+    "koala",
+    "frog",
+    "toad",
+    "bunny",
+    "fox",
+    "penguin",
+    "duck"
+  ],
+  "request": {
+    "model": "accounts/fireworks/models/glm-5p3-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Pitch eight different original MangosteenTV puppet shows on this theme: low budget dating shows where the furniture gets a vote. One per species in order: panda, koala, frog, toad, bunny, fox, penguin, duck. title is the TV sign (ASCII letters and spaces only, max 16 characters). host is a short name. Write a one sentence premise with real stakes, a machine description (a surprising physical tabletop prop with silhouette, parts, colors, buildable out of boxes and cylinders), coldOpen (one brutally funny spoken line in character), reveal (a silent visual punchline that changes what we just saw). Make it deranged, oddly specific, tactile, affectionate. No existing IP, no puns as substitutes for jokes. Each field under 28 words."
+      }
+    ],
+    "temperature": 0.94,
+    "max_tokens": 6000,
+    "reasoning_effort": "low",
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "pitches",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "shows": {
+              "type": "array",
+              "minItems": 8,
+              "maxItems": 8,
+              "items": {
+                "type": "object",
+                "properties": {
+                  "title": {
+                    "type": "string"
+                  },
+                  "host": {
+                    "type": "string"
+                  },
+                  "premise": {
+                    "type": "string"
+                  },
+                  "machine": {
+                    "type": "string"
+                  },
+                  "coldOpen": {
+                    "type": "string"
+                  },
+                  "reveal": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "title",
+                  "host",
+                  "premise",
+                  "machine",
+                  "coldOpen",
+                  "reveal"
+                ],
+                "additionalProperties": false
+              }
+            }
+          },
+          "required": [
+            "shows"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  },
+  "response": {
+    "id": "chatcmpl-2abe7591",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "content": "\n{\n\"shows\": [\n{\n\"host\": \"Pemba\",\n\"premise\": \"Bamboo heiress Panda dates three suitors for a shared rent-controlled bamboo grove; the furniture votes by tipping, and losing couples lose their current chairs to the winner.\",\n\"machine\": \"A cardboard cliff table with a paper waterfall; four felt bamboo stumps on lazy-susan bases, each stump tilts a spoon-scale that drops dried peas into red or green cylinders.\",\n\"coldOpen\": \"Pemba, licking a spoon-scale: \\\"My grandmother proposed over furniture that hated her. I promised myself I would never date anything the stools approved of.\\\"\",\n\"reveal\": \"The waterfall paper lifts: the \\\"cliff\\\" is a puppeteer's forehead, sweating; the peas were moving downhill the whole time, toward a tiny painted lake labeled RENT.\"\n,\n\"title\": \"LOVE ME EUCALYPT\"\n},\n{\n\"host\": \"Nina\",\n\"premise\": \"Insomniac koala Nina dates three koalas overnight; whoever is still leaf-clutching at dawn keeps the only shade tree on the block, and the armchairs cast the deciding doze.\",\n\"machine\": \"A tilted felt treetop tabletop; three foam branch arms hold beanbag \\\"leaves\\\" that slump over a colored card when they yawn, sliding it into a hollow log ballot box.\",\n\"coldOpen\": \"Nina, eyelids taped half-open with washi tape: \\\"Sleep is a dating strategy. My ottoman already left me once. I'm not losing twice.\\\"\",\n\"reveal\": \"The log box tips forward and spills out one card, already there before taping: a crayon drawing of Nina asleep, drawn by the ottoman, dated last Tuesday.\"\n,\n\"title\": \"HOP TO IT\"\n},\n{\n\"host\": \"Juno\",\n\"premise\": \"Frog Juno dates three suitors to win back his stolen lily pad deed; each date is scored by a jury of chairs on a floating dock that literally leans.\",\n\"machine\": \"A blue plastic-pond table, corks underneath so it rocks; three cylinder reeds hold paper ballots, and the dock tips ballot-corks into a pickle-jar lighthouse with a red cap beacon.\",\n\"coldOpen\": \"Juno, slapping the rocking dock: \\\"Steady, you tin nightlight. The last furniture that judged me was a folding chair and it folded under pressure.\\\"\",\n\"reveal\": \"The lighthouse beacon unscrews: inside sits the stolen deed, curled as a wick, burning very slowly; the flame is why the dock has been rocking all episode.\"\n,\n\"title\": \"WARTS AND DATE\"\n},\n{\n\"host\": \"Greta\",\n\"premise\": \"Toad Greta hosts dates inside her mud bunker to escape a landlord toad; the footstools decide who stays, and eviction means hibernating in the public compost bin.\",\n\"machine\": \"A lidded cardboard bunker split in half; tabletop mud is real potting soil over foil, and three spring-loaded footstools stomp brass grommets through paper leaf-ballots into a tin gutter.\",\n\"coldOpen\": \"Greta, patting the soil flat with her palm: \\\"Love is a load-bearing wart. Sit down. The stools already have opinions and they haven't eaten yet.\\\"\",\n\"reveal\": \"She lifts the bunker roof: the soil is a maze of worm-shaped tunnels, and one worm puppet holds a tiny sign that says CAST THE FIRST DIRT.\"\n,\n\"title\": \"HEART BURROW\"\n},\n{\n\"host\": \"Momo\",\n\"premise\": \"Bunny Momo must choose a warren co-signer by midnight or her burrow lease collapses; the furniture votes by nesting, and the winning chair moves in rent-free forever.\",\n\"machine\": \"A two-layer cardboard burrow table with a cloth root canopy; cotton-ball ballots roll down paper tunnels, and three upholstered cubes stamp them with felt paw-pads dipped in beet juice.\",\n\"coldOpen\": \"Momo, thumping the table twice: \\\"Two thumps means I'm nervous. Three means run. The ottoman just did three, and I haven't even introduced the guests.\\\"\",\n\"reveal\": \"The root canopy lifts: the ottoman's upholstery is unzipped and empty except for a second, smaller Momo, asleep, who has apparently been voting all along.\"\n,\n\"title\": \"TAIL SPIN\"\n},\n{\n\"host\": \"Rusty\",\n\"premise\": \"Fox Rusty, a reformed scammer, dates honestly for once to keep his den from being repossessed by the henhouse cooperative; the recliners vote and they remember everything.\",\n\"machine\": \"A corrugated den wall table with a hinge door; three recliner puppets made from cereal boxes and sock cushions each flick a wooden tongue depressor into a painted NO or YES slot.\",\n\"coldOpen\": \"Rusty, straightening a crooked picture frame: \\\"I sold a sofa a mirror once. Tonight the sofas judge me. Karma has excellent lumbar support.\\\"\",\n\"reveal\": \"The picture frame he straightened swings open: behind it, the henhouse cooperative has been watching through a peephole the entire episode, sharing one bag of popcorn.\"\n,\n\"title\": \"COLD FEET CLUB\"\n},\n{\n\"host\": \"Wanda\",\n\"premise\": \"Penguin Wanda runs blind dates on a melting iceberg she must sell by Friday; the furniture votes by sliding, and whichever couple wins buys the iceberg or nobody does.\",\n\"machine\": \"A white foam iceberg tilted on a cake pan of real water; paper-chair cutouts on wax-paper runners glide toward YES or NO portholes cut into a detergent-box aquarium.\",\n\"coldOpen\": \"Wanda, testing the tilt with a spoon: \\\"Buyer's market. Last week this iceberg was twice as big and the furniture still said no to everybody.\\\"\",\n\"reveal\": \"The aquarium box tips: the water pours out into the cake pan, raising the iceberg level; the whole date was slowly sinking the entire time, chairs first.\"\n,\n\"title\": \"QUACK OR NEVER\"\n},\n{\n\"host\": \"Dex\",\n\"premise\": \"Duck Dex, a divorced therapist, dates three applicants for co-ownership of his pond and his practice; the furniture votes by ripples, and losing means group therapy forever.\",\n\"machine\": \"A shallow tin pond table lined with blue cellophane; three cork armchairs bob on real water, and their ripples ring tiny cardboard bells hanging from a popsicle-pole gazebo.\",\n\"coldOpen\": \"Dex, dipping a wing to calm the water: \\\"Breathe. The chairs can smell fear. Also water. Mostly water.\\\"\",\n\"reveal\": \"He drains the pond through a hidden cork: under the cellophane, the tin bottom is a painting of his ex, and every ripple was just her, laughing in waves.\"\n,\n\"title\": \"FREE RANGE LOVE\"\n}\n]\n}",
+          "role": "assistant"
+        },
+        "finish_reason": "stop",
+        "logprobs": null,
+        "raw_output": null
+      }
+    ],
+    "created": 1798070610,
+    "model": "accounts/fireworks/models/glm-5p3-flash",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "object": "chat.completion",
+    "usage": {
+      "prompt_tokens": 175,
+      "completion_tokens": 1505,
+      "total_tokens": 1680,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "reasoning_tokens": 31,
+        "rejected_prediction_tokens": null
+      }
+    }
+  }
+}

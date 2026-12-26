@@ -1,0 +1,295 @@
+{
+  "format": "mangosteen-show/1",
+  "title": "PAPER WINGS AIRPORT",
+  "episode": "S1E18 Next Week Files a Complaint",
+  "seed": 318,
+  "channel": 68,
+  "set": "rooftop",
+  "cast": {
+    "trio": {
+      "name": "Three Penguins",
+      "look": "penguin",
+      "color": "#3f4a5c",
+      "accent": "#f4f4ee",
+      "scale": 1,
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "excited": 0.5,
+          "sad": 0.3
+        },
+        "pitch": 2,
+        "speed": 1.02,
+        "range": 1.3
+      }
+    },
+    "waddle": {
+      "name": "Waddle",
+      "look": "duck",
+      "color": "#f5d24a",
+      "accent": "#fff4c4",
+      "scale": 0.95,
+      "voice": {
+        "voice": "EN_F2",
+        "style": {
+          "happy": 0.7,
+          "loud": 0.3
+        },
+        "pitch": 3,
+        "speed": 1.03,
+        "range": 1.5
+      }
+    },
+    "russet": {
+      "name": "Russet",
+      "look": "fox",
+      "color": "#d9682f",
+      "accent": "#fff1dc",
+      "scale": 1.05,
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "soft": 0.5,
+          "happy": 0.4
+        },
+        "pitch": 0,
+        "speed": 1.01,
+        "range": 1.4
+      }
+    }
+  },
+  "cues": [
+    {
+      "do": "title",
+      "text": "PAPER WINGS AIRPORT",
+      "sub": "S1E18  NEXT WEEK FILES A COMPLAINT",
+      "hold": 3
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "trio",
+      "text": "Ground report. The water tower is calm, the puddle is licensed, and I feel watched.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "You are watched. That is the sky. It has been waiting for next week.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "trio",
+      "anim": "shrug",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Next week is here! It is wearing a very organized cloud.",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "trio"
+    },
+    {
+      "do": "say",
+      "who": "trio",
+      "text": "I am Next Week. I have an appointment to arrive, and this roof is in my gate.",
+      "emote": "furious"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "Welcome. Gate Number Maybe is currently a puddle with a passport.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "trio",
+      "text": "Then I will take my ruler back. The airport borrowed my ruler runway.",
+      "emote": "shout"
+    },
+    {
+      "do": "act",
+      "who": "waddle",
+      "anim": "bonk",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "The ruler flew away in the storm. It left a note. The note also flew away.",
+      "emote": "panicked"
+    },
+    {
+      "do": "cam",
+      "shot": "russet"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "In settlement law, a missing ruler is simply a flexible runway.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "trio"
+    },
+    {
+      "do": "say",
+      "who": "trio",
+      "text": "Fine. Then return my stamp. The one that says TOMORROW.",
+      "emote": "furious"
+    },
+    {
+      "do": "act",
+      "who": "trio",
+      "anim": "nod",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "We traded the stamp to the rain so it would agree to be a puddle.",
+      "emote": "whisper"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "trio",
+      "text": "You traded my calendar to the weather. What did the weather pay?",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "Wetness. It paid wetness. Honestly, a fair deal.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "waddle",
+      "anim": "spin",
+      "hold": 1
+    },
+    {
+      "do": "cam",
+      "shot": "waddle"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Do not worry, Next Week. I will fold your complaint into a paper airplane.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "There. Marked ARRIVED YESTERDAY. Now you are early and the complaint is late.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "trio"
+    },
+    {
+      "do": "say",
+      "who": "trio",
+      "text": "That is not how time works. That is barely how paper works.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "cam",
+      "shot": "russet"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "At this airport, next week is a suggestion and yesterday is a stamp.",
+      "emote": "happy"
+    },
+    {
+      "do": "act",
+      "who": "trio",
+      "anim": "wiggle",
+      "hold": 0.9
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "trio",
+      "text": "Very well. I accept one spoon, one cloud, and one blank seat as full payment.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Take the seat. It is blank because nobody ever sits before flying.",
+      "emote": "happy"
+    },
+    {
+      "do": "cam",
+      "shot": "trio"
+    },
+    {
+      "do": "say",
+      "who": "trio",
+      "text": "The spoon is warm. The cloud is damp. The seat is... polite. I am satisfied.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "russet",
+      "anim": "wave",
+      "hold": 1
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "russet",
+      "text": "Safe travels. Come back this week, or the one after, whichever folds first.",
+      "emote": "happy"
+    },
+    {
+      "do": "say",
+      "who": "trio",
+      "text": "I have become Tuesday. Tell nobody. Especially the pigeon.",
+      "emote": "whisper"
+    },
+    {
+      "do": "act",
+      "who": "waddle",
+      "anim": "dance",
+      "hold": 1.1
+    },
+    {
+      "do": "cam",
+      "shot": "waddle"
+    },
+    {
+      "do": "say",
+      "who": "waddle",
+      "text": "Next week on PAPER WINGS: the spoon demands a gate of its own!",
+      "emote": "excited"
+    }
+  ]
+}

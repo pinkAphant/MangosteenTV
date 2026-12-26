@@ -1,0 +1,110 @@
+{
+  "theme": "wildlife documentaries filmed by the prey",
+  "cast": [
+    "pigeon",
+    "crow",
+    "moose",
+    "shark",
+    "dragon",
+    "ghost",
+    "octopus",
+    "dino"
+  ],
+  "request": {
+    "model": "accounts/fireworks/models/glm-5p3-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Pitch eight different original MangosteenTV puppet shows on this theme: wildlife documentaries filmed by the prey. One per species in order: pigeon, crow, moose, shark, dragon, ghost, octopus, dino. title is the TV sign (ASCII letters and spaces only, max 16 characters). host is a short name. Write a one sentence premise with real stakes, a machine description (a surprising physical tabletop prop with silhouette, parts, colors, buildable out of boxes and cylinders), coldOpen (one brutally funny spoken line in character), reveal (a silent visual punchline that changes what we just saw). Make it deranged, oddly specific, tactile, affectionate. No existing IP, no puns as substitutes for jokes. Each field under 28 words."
+      }
+    ],
+    "temperature": 0.94,
+    "max_tokens": 6000,
+    "reasoning_effort": "low",
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "pitches",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "shows": {
+              "type": "array",
+              "minItems": 8,
+              "maxItems": 8,
+              "items": {
+                "type": "object",
+                "properties": {
+                  "title": {
+                    "type": "string"
+                  },
+                  "host": {
+                    "type": "string"
+                  },
+                  "premise": {
+                    "type": "string"
+                  },
+                  "machine": {
+                    "type": "string"
+                  },
+                  "coldOpen": {
+                    "type": "string"
+                  },
+                  "reveal": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "title",
+                  "host",
+                  "premise",
+                  "machine",
+                  "coldOpen",
+                  "reveal"
+                ],
+                "additionalProperties": false
+              }
+            }
+          },
+          "required": [
+            "shows"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  },
+  "response": {
+    "id": "chatcmpl-8a81f860",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "content": "\t{ \"shows\": [ { \"title\": \"COO CAM LIVE\", \"host\": \"Barnaby\", \"premise\": \"A pigeon films nature's apex predators from above, but the eagles have started following his drone home and he must lead them away from the nest by sunset.\", \"machine\": \"A cereal-box coop with a dowel perch; a paper-towel-roll periscope pokes up, painted pigeon-gray, topped with a bottle-cap lens and felt wings that flap when you crank a thread spool.\", \"coldOpen\": \"Eat bread, act dumb, film everything. That's the job, and today the job is a bald eagle named Susan.\", \"reveal\": \"The 'drone footage' grain resolves: Barnaby has been holding the camera in his own beak the whole time, sweating.\" }, { \"title\": \"CAW FIELD NOTES\", \"host\": \"Dr. Snatch\", \"premise\": \"A crow hosts a peer-reviewed documentary about stealing shiny things, but her academic rival is nominated for the same shiny thing and only one can keep it.\", \"machine\": \"A shoebox lectern wrapped in black felt, a paint-stirrer beak, and a working drawer that clicks open when you pull a yarn tail; the drawer holds one foil-wrapped marble, glowing.\", \"coldOpen\": \"Peer review is dead. I checked. I took the dead peer review. It's in my drawer.\", \"reveal\": \"The drawer holds a tiny mirror; the rival crow nominated was her reflection, and she respects it.\" }, { \"title\": \"MOOSE DOCS EH\", \"host\": \"Gilbert\", \"premise\": \"A moose documents loons at dawn, but the loons are unionizing and Gilbert's documentary is legally their evidence, so he must film without being subpoenaed.\", \"machine\": \"A large cardboard moose head, gray-brown, with palm-frond antlers holding four clothespin clipboards; a lake of blue cellophane ripples on a rotating lazy-Susan beneath.\", \"coldOpen\": \"Loons are beautiful, mysterious, and legally savvy. Do not sign anything they slide across the ice.\", \"reveal\": \"The loon 'witnesses' on film are all the same loon in a tiny different hat each time.\" }, { \"title\": \"FIN ON SCENE\", \"host\": \"Chumley\", \"premise\": \"A shark films a lionfish invasion documentary, but the lionfish have hired a lawyer cuttlefish and every clip Chumley shoots becomes inadmissible.\", \"machine\": \"A detergent-bottle shark head, blue-gray, with a sawtooth cardboard grin; a crank-operated paper scroll of ocean scrolls through a slot while a red tissue-paper lionfish bobs on a wire.\", \"coldOpen\": \"Everything I film is a crime scene. Everything. Even brunch. Especially brunch.\", \"reveal\": \"The lawyer cuttlefish flashes a ripple of color spelling VERDICT over the scroll: the lionfish are being deported, gently, by crab.\" }, { \"title\": \"HOARD AND SCALE\", \"host\": \"Emberly\", \"premise\": \"A dragon documentaries her own hoard for posterity, but the hoard keeps leaving one-star reviews and the insurance wizard is scheduled Tuesday.\", \"machine\": \"A giant egg-carton dragon snout, emerald and brass, breathes orange tissue paper when you squeeze a bike-horn; the hoard is a tray of beads, buttons, and one inexplicable wooden spoon.\", \"coldOpen\": \"People ask, 'Is it hard being a dragon?' Yes. The spoon is haunted and I love it.\", \"reveal\": \"The camera pans the hoard: every treasure is engraved with tiny thank-you notes from former knights.\" }, { \"title\": \"SPOOK NATURE\", \"host\": \"Wisp\", \"premise\": \"A ghost films the living for a series called Mortals At Home, but her favorite mortal is about to move out and ghosts cannot follow past the porch.\", \"machine\": \"A white bedsheet stretched over a lamp frame, glowing; a viewfinder of two embroidery hoops with gray cellophane; a wind-chime of keys jingles when you tilt the whole thing.\", \"coldOpen\": \"Tonight on Mortals At Home: Gary microwaves a pickle. I have waited eighty years for this.\", \"reveal\": \"Gary waves at the camera. He could always see her. He kept the porch light on for eighty years.\" }, { \"title\": \"INK DEEP NINE\", \"host\": \"Velma\", \"premise\": \"An octopus films anglerfish courtship, but the anglerfish have discovered cameras are delicious and Velma has only eight takes before she's filming with her remaining arms.\", \"machine\": \"A shoebox den draped in purple felt with eight ribbon arms emerging, each arm ending in a different googly 'lens'; a lightbulb lure on a coat-hanger wire dangles from above.\", \"coldOpen\": \"Take one: eaten. Take two: eaten. This is take three and I am filming with my elbows.\", \"reveal\": \"The anglerfish footage shows them posing, beaks aglow, deliberately arranging themselves for a portrait they've always wanted.\" }, { \"title\": \"FOSSIL LIVE 66\", \"host\": \"Duchess\", \"premise\": \"A velociraptor livestreams the meteor's final hours, but her documentary could cause the stampede that tramples her nest, so she must keep everyone calm and filming.\", \"machine\": \"A cardboard raptor bust, moss-green, with a spring-mounted feather crest; a rotating paper sky disc swings a foil meteor toward a volcano made of stacked paper cups trailing red yarn.\", \"coldOpen\": \"The sky is getting brighter, the birds are screaming, and we are doing a wellness check on the herbivores.\", \"reveal\": \"The meteor on the sky disc is a painted handprint; the young viewers' handprints, a class pet project.\" } ] }",
+          "role": "assistant"
+        },
+        "finish_reason": "stop",
+        "logprobs": null,
+        "raw_output": null
+      }
+    ],
+    "created": 1798070595,
+    "model": "accounts/fireworks/models/glm-5p3-flash",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "object": "chat.completion",
+    "usage": {
+      "prompt_tokens": 171,
+      "completion_tokens": 1303,
+      "total_tokens": 1474,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "reasoning_tokens": 31,
+        "rejected_prediction_tokens": null
+      }
+    }
+  }
+}

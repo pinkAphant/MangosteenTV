@@ -1,0 +1,340 @@
+{
+  "format": "mangosteen-show/1",
+  "title": "OPEN MIC AT THE DRY HAM",
+  "episode": "S1E1 Wallace Bombs",
+  "seed": 64,
+  "channel": 51,
+  "set": "club",
+  "cast": {
+    "wallace": {
+      "name": "Wallace",
+      "look": "penguin",
+      "color": "#2f4270",
+      "wear": [
+        "bowtie",
+        "tophat"
+      ],
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "excited": 0.5,
+          "sad": 0.3
+        },
+        "pitch": 2,
+        "speed": 1.02,
+        "range": 1.3
+      }
+    },
+    "pickles": {
+      "name": "Pickles",
+      "look": "cat",
+      "color": "#f28c38",
+      "voice": {
+        "voice": "EN_F1",
+        "style": {
+          "tired": 0.35,
+          "happy": 0.4
+        },
+        "pitch": -3,
+        "speed": 0.98,
+        "range": 0.9
+      }
+    },
+    "marge": {
+      "name": "Marge",
+      "look": "toad",
+      "color": "#a98a4b",
+      "wear": [
+        "bow"
+      ],
+      "voice": {
+        "voice": "EN_F1",
+        "style": {
+          "tired": 0.45,
+          "angry": 0.3
+        },
+        "pitch": -5,
+        "speed": 0.98,
+        "range": 0.7
+      }
+    }
+  },
+  "cues": [
+    {
+      "do": "title",
+      "text": "OPEN MIC AT THE DRY HAM",
+      "sub": "S1E1  WALLACE BOMBS",
+      "hold": 3
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "Hello, Dry Ham! Who here is from the bottom of the world?",
+      "emote": "shout"
+    },
+    {
+      "do": "act",
+      "who": "wallace",
+      "anim": "wave",
+      "hold": 1.1
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "Nobody, Wallace.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "cam",
+      "shot": "wallace"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "Great crowd. So I just flew in from the south pole.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "I did not, though. That is sort of my whole problem.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "fx",
+      "hold": 1.6
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "marge",
+      "text": "I do not get it. Is he a waiter?",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "wallace"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "I wore this suit to a wedding and they handed me the soup!",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "wallace",
+      "anim": "hop",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "marge"
+    },
+    {
+      "do": "say",
+      "who": "marge",
+      "text": "So he is a waiter.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "fx",
+      "hold": 1.6
+    },
+    {
+      "do": "cam",
+      "shot": "wallace"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "My wife says I never listen. At least I think it was my wife.",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "There were nine thousand of us and we were all dressed like this.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "fx",
+      "hold": 1.6
+    },
+    {
+      "do": "cam",
+      "shot": "pickles"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "I am going to knock his water off the stool.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "Please do not. That water is my closer.",
+      "emote": "panicked"
+    },
+    {
+      "do": "act",
+      "who": "pickles",
+      "anim": "nod",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "marge"
+    },
+    {
+      "do": "say",
+      "who": "marge",
+      "text": "I ordered fries an hour ago, waiter!",
+      "emote": "furious"
+    },
+    {
+      "do": "cam",
+      "shot": "wallace"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "Madam, I am an artist. Did you want the curly ones?",
+      "emote": "neutral"
+    },
+    {
+      "do": "fx",
+      "hold": 1.6
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "Do the one about the egg!",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "wallace"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "I do not do the egg anymore.",
+      "emote": "whisper"
+    },
+    {
+      "do": "cam",
+      "shot": "marge"
+    },
+    {
+      "do": "say",
+      "who": "marge",
+      "text": "Egg! Egg! Egg!",
+      "emote": "shout"
+    },
+    {
+      "do": "act",
+      "who": "marge",
+      "anim": "hop",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "wallace"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "Fine. I stood on an egg for two months in the dark.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "It hatched, looked up at me, and asked to speak to the manager.",
+      "emote": "neutral"
+    },
+    {
+      "do": "fx",
+      "hold": 2.0
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "act",
+      "who": "pickles",
+      "anim": "dance",
+      "hold": 1.1
+    },
+    {
+      "do": "say",
+      "who": "marge",
+      "text": "Now that is comedy! That is the best waiter I have ever had!",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "wallace"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "Thank you. I am here all week. Nobody has told me where the door is.",
+      "emote": "smug"
+    },
+    {
+      "do": "fx",
+      "hold": 1.6
+    },
+    {
+      "do": "cam",
+      "shot": "pickles"
+    },
+    {
+      "do": "say",
+      "who": "pickles",
+      "text": "And now, the water.",
+      "emote": "neutral"
+    },
+    {
+      "do": "act",
+      "who": "pickles",
+      "anim": "wiggle",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "wallace",
+      "text": "Good night, everybody! Mind the puddle!",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "marge",
+      "text": "He forgot the fries. Two stars.",
+      "emote": "whisper"
+    }
+  ]
+}

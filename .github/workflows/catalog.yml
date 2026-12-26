@@ -1,0 +1,50 @@
+name: Publish TV catalog
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'src/shows/*.json'
+      - 'src/movies/*.json'
+      - 'src/engine/**'
+      - 'scripts/build-catalog*.mjs'
+      - 'scripts/catalog-feed.test.mjs'
+      - 'scripts/picture-style.test.mjs'
+      - '.github/workflows/catalog.yml'
+
+permissions:
+  contents: write
+concurrency:
+  group: tv-catalog
+  cancel-in-progress: false
+
+jobs:
+  catalog:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm run test:tv
+      - run: node scripts/build-catalog.mjs "$RUNNER_TEMP/catalog.json" "$GITHUB_SHA"
+      - name: Publish validated JSON on its own branch
+        shell: bash
+        run: |
+          set -eu
+          export GIT_INDEX_FILE="$RUNNER_TEMP/catalog-index"
+          git read-tree --empty
+          blob=$(git hash-object -w "$RUNNER_TEMP/catalog.json")
+          git update-index --add --cacheinfo "100644,$blob,catalog.json"
+          tree=$(git write-tree)
+          parent=()
+          if git ls-remote --exit-code --heads origin refs/heads/tv-catalog > /dev/null; then
+            git fetch --depth=1 origin refs/heads/tv-catalog
+            parent=(-p FETCH_HEAD)
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          commit=$(git commit-tree "$tree" "${parent[@]}" -m "TV catalog for $GITHUB_SHA")
+          git push origin "$commit:refs/heads/tv-catalog"

@@ -1,0 +1,517 @@
+{
+  "format": "mangosteen-movie/1",
+  "title": "HOW TO RUIN CHRISTMAS",
+  "rating": "G",
+  "seed": 12242347,
+  "sets": [
+    "northpole",
+    "workshop",
+    "candyworks",
+    "snowtown",
+    "fireside",
+    "courtroom"
+  ],
+  "cast": {
+    "bandit": {
+      "name": "BANDIT",
+      "look": "raccoon",
+      "color": "#8b8f99",
+      "wear": [
+        "shades"
+      ],
+      "voice": {
+        "voice": "bm_lewis",
+        "style": {
+          "tired": 0.35,
+          "angry": 0.4
+        },
+        "pitch": -2,
+        "speed": 1,
+        "range": 1.1
+      }
+    },
+    "grumble": {
+      "name": "GRUMBLE",
+      "look": "badger",
+      "color": "#4f5460",
+      "scale": 1.04,
+      "wear": [
+        "tophat"
+      ],
+      "voice": {
+        "voice": "am_fenrir",
+        "style": {
+          "angry": 0.55,
+          "tired": 0.4
+        },
+        "pitch": -4.5,
+        "speed": 0.97,
+        "range": 0.75
+      }
+    },
+    "nick": {
+      "name": "NICK",
+      "look": "guy",
+      "color": "#c8283a",
+      "hair": "#f4f0ea",
+      "glasses": true,
+      "wear": [
+        "santahat"
+      ],
+      "voice": {
+        "voice": "am_michael",
+        "style": {
+          "tender": 0.5,
+          "tired": 0.35
+        },
+        "pitch": -3.5,
+        "speed": 0.98,
+        "range": 1
+      }
+    },
+    "twinkle": {
+      "name": "TWINKLE",
+      "look": "elf",
+      "color": "#ffd2b0",
+      "scale": 0.82,
+      "wear": [
+        "partyhat"
+      ],
+      "voice": {
+        "voice": "af_bella",
+        "style": {
+          "excited": 0.7,
+          "happy": 0.4
+        },
+        "pitch": 3,
+        "speed": 1.03,
+        "range": 1.5
+      }
+    },
+    "ginger": {
+      "name": "GINGER",
+      "look": "gingerbread",
+      "color": "#c2773a",
+      "scale": 0.86,
+      "wear": [
+        "chefhat"
+      ],
+      "voice": {
+        "voice": "af_nicole",
+        "style": {
+          "angry": 0.65,
+          "excited": 0.55
+        },
+        "pitch": 3.5,
+        "speed": 1.03,
+        "range": 1.55
+      }
+    },
+    "blitz": {
+      "name": "BLITZ",
+      "look": "reindeer",
+      "color": "#8a5a3a",
+      "wear": [
+        "scarf"
+      ],
+      "voice": {
+        "voice": "am_adam",
+        "style": {
+          "excited": 0.5,
+          "loud": 0.35
+        },
+        "pitch": 1,
+        "speed": 1.02,
+        "range": 1.35
+      }
+    }
+  },
+  "cues": [
+    {
+      "do": "title",
+      "text": "HOW TO RUIN CHRISTMAS",
+      "sub": "A Holiday Disaster in Six Violations",
+      "hold": 3.2
+    },
+    {
+      "do": "cam",
+      "shot": "auto"
+    },
+    {
+      "do": "set",
+      "name": "northpole"
+    },
+    {
+      "do": "hold",
+      "hold": 0.6
+    },
+    {
+      "do": "say",
+      "who": "nick",
+      "text": "Eleven minutes to liftoff! Why is there a yellow steel boot clamped to my sleigh?",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "grumble",
+      "text": "Unpaid snow-zone meter since nineteen aught-four. Plus your deer lacks mudflaps.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "grumble",
+      "anim": "nod",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "Relax, Santa. I already unscrewed the North Pole and sold it as scrap barber pipe.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "blitz",
+      "text": "Also, full disclosure, I traded the left sleigh runner for a lukewarm turnip.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "act",
+      "who": "nick",
+      "anim": "bonk",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "nick",
+      "text": "You traded flight capability for one root vegetable?!",
+      "emote": "furious"
+    },
+    {
+      "do": "say",
+      "who": "blitz",
+      "text": "It had a very persuasive bruise shaped like a cloud.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "fx",
+      "hold": 2
+    },
+    {
+      "do": "cam",
+      "shot": "auto"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "There goes the polar magnet! Compasses everywhere now point straight at a dumpster!",
+      "emote": "shout"
+    },
+    {
+      "do": "set",
+      "name": "workshop"
+    },
+    {
+      "do": "hold",
+      "hold": 0.6
+    },
+    {
+      "do": "say",
+      "who": "twinkle",
+      "text": "Boss! Somebody shredded the Nice List and loaded the wrapping machine with gravel!",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "Not just gravel! Each box also contains one loose battery that does not fit anything!",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "bandit",
+      "anim": "dance",
+      "hold": 0.9
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "Attention management! The baked goods are officially on strike!",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "nick",
+      "text": "Ginger, you cannot strike on Christmas Eve! Who will sit on the little plates?",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "Put your own knees in a glass of warm milk, big red! We locked the ovens!",
+      "emote": "furious"
+    },
+    {
+      "do": "act",
+      "who": "ginger",
+      "anim": "wave",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "twinkle",
+      "text": "Worse! Bandit swapped all the toy trains with tiny laminated tax forms!",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "Nothing teaches holiday wonder quite like Schedule C depreciation!",
+      "emote": "giddy"
+    },
+    {
+      "do": "set",
+      "name": "candyworks"
+    },
+    {
+      "do": "hold",
+      "hold": 0.6
+    },
+    {
+      "do": "say",
+      "who": "twinkle",
+      "text": "At least the peppermint vat is safe! Nobody could ruin ten thousand candy canes!",
+      "emote": "excited"
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "I poured twelve gallons of dill pickle brine and onion juice into the mixer.",
+      "emote": "smug"
+    },
+    {
+      "do": "face",
+      "who": "twinkle",
+      "emote": "panicked",
+      "hold": 1.1
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "We also bent the hooks straight so they just roll off the branches onto the dog!",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "bandit",
+      "anim": "clap",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "twinkle",
+      "text": "The whole factory smells like a submarine sandwich left on a radiator!",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "Call it artisanal winter tartar! No refunds!",
+      "emote": "giddy"
+    },
+    {
+      "do": "set",
+      "name": "snowtown"
+    },
+    {
+      "do": "hold",
+      "hold": 0.6
+    },
+    {
+      "do": "say",
+      "who": "grumble",
+      "text": "Phase four. Unplug every twinkle light on this block and issue glare citations.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "I rewired the town wreath speaker to blare dial-up modem screeches!",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "blitz",
+      "text": "Wait, wait! Rewire it to play a smoke-detector chirp every forty-seven seconds!",
+      "emote": "excited"
+    },
+    {
+      "do": "act",
+      "who": "blitz",
+      "anim": "hop",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "grumble",
+      "text": "Diabolical. Every household will spend all morning standing on chairs with a broom.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "And I put a parking ticket on that snowman for loitering without pants!",
+      "emote": "shout"
+    },
+    {
+      "do": "act",
+      "who": "bandit",
+      "anim": "spin",
+      "hold": 0.9
+    },
+    {
+      "do": "say",
+      "who": "blitz",
+      "text": "I ate his carrot nose too. Better than the turnip, honestly.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "set",
+      "name": "fireside"
+    },
+    {
+      "do": "hold",
+      "hold": 0.6
+    },
+    {
+      "do": "say",
+      "who": "nick",
+      "text": "Stop right there! I took the bus here with one last Emergency Joy Present!",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "twinkle",
+      "text": "Open it! Prove the spirit of Christmas cannot be towed or pickled!",
+      "emote": "excited"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "Go ahead, big guy. Check the ribbon.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "nick",
+      "anim": "shrug",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "nick",
+      "text": "It is an alarm clock ringing at four in the morning, glued inside a clam shell.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "And I filled all the stockings on the mantel with lukewarm coleslaw!",
+      "emote": "giddy"
+    },
+    {
+      "do": "face",
+      "who": "nick",
+      "emote": "sleepy",
+      "hold": 1.2
+    },
+    {
+      "do": "say",
+      "who": "twinkle",
+      "text": "Even the little sock for the cat?!",
+      "emote": "panicked"
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "Especially the cat! Extra cabbage, zero tinsel!",
+      "emote": "shout"
+    },
+    {
+      "do": "set",
+      "name": "courtroom"
+    },
+    {
+      "do": "hold",
+      "hold": 0.6
+    },
+    {
+      "do": "say",
+      "who": "grumble",
+      "text": "Order in the midnight court! Case forty-seven: the People versus December.",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "nick",
+      "text": "Your Honor, you are the badger who booted my sleigh twenty minutes ago.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "say",
+      "who": "grumble",
+      "text": "Overruled! Having read the evidence, this holiday lacks a valid chimney license.",
+      "emote": "furious"
+    },
+    {
+      "do": "act",
+      "who": "grumble",
+      "anim": "bonk",
+      "hold": 0.8
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "The prosecution moves to replace Christmas Day with Double Monday!",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "ginger",
+      "text": "Mandatory dentist appointments at dawn and onion candy canes for everybody!",
+      "emote": "excited"
+    },
+    {
+      "do": "say",
+      "who": "nick",
+      "text": "Fine. Keep the sleigh. I am moving to Florida to sell pool noodles.",
+      "emote": "sleepy"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "act",
+      "who": "bandit",
+      "anim": "dance",
+      "hold": 1
+    },
+    {
+      "do": "say",
+      "who": "grumble",
+      "text": "Judgment entered! Christmas is officially ruined, towed, and closed until never!",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "bandit",
+      "text": "Happy Double Monday, folks! Check your ceilings for that smoke-detector battery!",
+      "emote": "giddy"
+    }
+  ]
+}

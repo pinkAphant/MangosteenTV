@@ -1,0 +1,364 @@
+.skyline, .tuner { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.skyline { image-rendering: pixelated; background: #392b76; }
+.tuner {
+  --ink: #221b3d;
+  color: var(--ink);
+  font: bold 15px/1.25 "Avenir Next", "Trebuchet MS", sans-serif;
+  user-select: none;
+}
+.station-logo {
+  position: absolute;
+  top: 26px;
+  left: 28px;
+  display: flex;
+  align-items: center;
+  color: #fff8dd;
+  font: italic 1000 27px/1 "Arial Black", sans-serif;
+  letter-spacing: -1.6px;
+  text-shadow: 0 3px #261746;
+}
+.station-logo b { margin-left: 5px; color: #ffd35e; transform: rotate(-6deg); }
+.station-logo svg { width: 42px; margin-right: 7px; }
+.tuner .make-fab {
+  position: absolute;
+  top: max(18px, env(safe-area-inset-top));
+  right: max(18px, env(safe-area-inset-right));
+  height: 42px;
+  padding: 0 15px;
+  border-radius: 999px;
+  background: #ffde79;
+  color: #1b1631;
+  border: 2px solid #24163f;
+  box-shadow: 0 4px 12px #130d3555;
+  font-weight: 800;
+  z-index: 2;
+}
+.tuner .make-fab:hover { background: #ffeaa3; }
+.tuner.picture:has(nav[data-idle]:not(:focus-within)) .make-fab:not(:focus-visible) {
+  opacity: 0;
+  pointer-events: none;
+}
+.tuner button {
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: inherit;
+  font: inherit;
+  border: 0;
+  pointer-events: auto;
+  touch-action: manipulation;
+}
+.tuner button:focus-visible { outline: 2px solid #71ecde; outline-offset: -2px; z-index: 1; }
+.tuner nav, .view-options, .channel-guide > div {
+  color: #fff8ef;
+  background: #1b1631;
+  border: 1px solid #fff3;
+  box-shadow: 0 4px 12px #130d3540;
+  border-radius: 12px;
+}
+.tuner nav {
+  pointer-events: auto;
+  position: absolute;
+  bottom: max(3%, env(safe-area-inset-bottom));
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(494px, calc(100% - 16px));
+  display: flex;
+  align-items: center;
+  padding: 4px;
+}
+.tuner nav button, .channel-guide button {
+  border-radius: 8px;
+  background: transparent;
+  min-width: 44px;
+  height: 44px;
+}
+.tuner nav button:hover, .tuner nav button[aria-expanded=true], .channel-guide button:hover {
+  background: #ffffff1c;
+}
+.tuner nav button:active { background: #ffffff30; }
+.tuner nav .display {
+  flex: 1;
+  min-width: 0;
+  height: 46px;
+  justify-content: space-between;
+  text-align: left;
+  background: #100e22;
+  color: #9fffea;
+  padding: 0 12px;
+  font: bold 12px/1.3 Menlo, monospace;
+}
+.tuner nav .display:hover { background: #302649; }
+.display span { display: block; min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.display svg { width: 18px; flex: none; }
+.display b { font-size: 14px; color: #ffde79; letter-spacing: 1px; }
+.tuner nav .audio-key { color: #9fffea; }
+.tuner nav .audio-key[aria-label="Sound on"] { color: #ffacac; }
+.view-options {
+  position: absolute;
+  bottom: calc(100% + 6px);
+  right: 0;
+  padding: 4px;
+}
+.tuner .view-options button { display: flex; justify-content: start; width: 100%; padding: 0 12px; white-space: nowrap; }
+.tuner.picture nav { transition: opacity .18s; }
+.tuner nav[data-idle]:not(:focus-within),
+.tuner nav[data-idle]:not(:focus-within) button { opacity: 0; pointer-events: none; }
+
+.channel-guide {
+  background: transparent;
+  pointer-events: auto;
+  width: min(438px, 94vw);
+  margin: auto;
+  border: 0;
+  max-width: 100%;
+  max-height: 95%;
+}
+.channel-guide::backdrop { background: #130c3080; }
+.channel-guide > div {
+  max-height: 90dvh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+.channel-guide header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 6px 4px 14px;
+}
+.channel-guide input {
+  color: inherit;
+  background: #100e22;
+  border: 1px solid #82799c;
+  outline-color: #86efda;
+  padding: 10px 12px;
+  font: 16px sans-serif;
+  margin: 4px 14px 12px;
+  border-radius: 10px;
+}
+.channel-guide input::placeholder { color: #c0bad1; }
+/* Slim, gentle icons: thinner than the remote's own. */
+.tabs { display: flex; gap: 2px; padding: 3px; border-radius: 14px; background: #100e22; }
+.tuner .tabs button { height: 44px; gap: 6px; padding: 0 12px; border-radius: 11px; color: #c0bad1; transition: background .18s, color .18s; }
+.tabs svg { width: 20px; height: 20px; stroke-width: 1.6; }
+.tuner .tabs button[aria-pressed=true] { background: #433468; color: #ffde79; }
+.stations {
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  height: 230px; /* fixed, so the tabs stay put when a list is short */
+  scrollbar-color: #82799c transparent;
+  scrollbar-width: thin;
+}
+.stations:empty { display: none; }
+.channel-guide p { text-align: center; padding: 24px 0; }
+.stations [role=option] {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  min-height: 46px;
+  padding: 6px 16px;
+  font: bold 15px/1.35 system-ui;
+  border-top: 1px solid #ffffff15;
+}
+.stations b { color: #86efda; min-width: 70px; }
+.stations small { margin-left: auto; padding-left: 12px; white-space: nowrap; font-size: 11px; opacity: .75; }
+.stations [aria-current] b { font-size: 13px; }
+.channel-guide .restart {
+  flex-shrink: 0;
+  justify-content: start;
+  padding: 0 14px;
+  border-top: 1px solid #fff2;
+  border-radius: 0;
+  color: #ffde79;
+  background: #100e22;
+}
+.restart svg { flex: none; width: 18px; }
+.restart span { white-space: nowrap; text-overflow: ellipsis; overflow: hidden; font-size: 12px; color: #fff8ef; }
+.stations [role=option]:hover { background: #433468; }
+.stations [role=option][aria-selected=true] { background: #ffda68; color: var(--ink); }
+.stations [aria-selected=true] b { color: inherit; }
+@media (max-width: 705px) {
+  .station-logo { top: 18px; left: 12px; font-size: 21px; }
+  .station-logo svg { width: 34px; margin-right: 4px; }
+  .tuner nav .display { padding: 0 8px; font-size: 11px; }
+}
+@media (max-height: 560px) {
+  .tuner nav { bottom: 8px; }
+  .station-logo { display: none; }
+}
+.view-options { max-height: calc(100dvh - 90px); overflow-y: auto; }
+/* Games, Shows, Movies: three places for one soft knob to glide between. */
+.tuner-switches {
+  position: absolute;
+  bottom: calc(100% + 6px);
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  --input-width: 76px;
+}
+.input-switch, .picture-style {
+  position: relative;
+  display: flex;
+  padding: 3px;
+  border-radius: 999px;
+  background: #1b1631;
+  border: 1px solid #fff3;
+  box-shadow: 0 4px 12px #130d3540;
+}
+.input-switch::before {
+  content: "";
+  position: absolute;
+  inset: 3px auto 3px 3px;
+  width: var(--input-width);
+  border-radius: 999px;
+  background: #ffde79;
+  transition: transform .22s ease;
+}
+.input-switch[data-input=tv]::before { transform: translateX(100%); }
+.input-switch[data-input=vcr]::before { transform: translateX(200%); }
+.tuner nav .input-switch button, .tuner nav .picture-style button {
+  position: relative;
+  width: var(--input-width);
+  height: 44px;
+  padding: 0;
+  border-radius: 999px;
+  background: none;
+  color: #c0bad1;
+  font: bold 15px system-ui;
+  transition: color .22s;
+}
+.tuner nav .input-switch button[aria-pressed=true] { color: var(--ink); }
+.tuner nav .picture-style button { width: 56px; }
+.tuner nav .picture-style button[aria-pressed=true] { background: #9fffea; color: var(--ink); }
+.tuner nav .picture-style button[aria-pressed=false]:hover { color: #fff; }
+.tuner.picture .tuner-switches { transition: opacity .18s; }
+.tuner nav[data-idle]:not(:focus-within) .tuner-switches { opacity: 0; }
+@media (max-width: 390px) {
+  .tuner-switches { --input-width: max(58px, calc((100vw - 136px) / 3)); gap: 4px; }
+  .tuner nav .picture-style button { width: 48px; }
+  .tuner nav .tuner-switches button { font-size: 14px; }
+}
+@media (prefers-reduced-motion: reduce) { .input-switch::before { transition: none; } }
+.game-pad { display: flex; flex: 1; min-width: 0; }
+.tuner nav .game-pad button { flex: 1; min-width: 0; padding: 0; color: #9fffea; }
+.tuner nav .game-pad button:nth-last-child(-n+2) { color: #ffde79; font-size: 13px; }
+@media (max-width: 380px) {
+  .tuner nav:has(.game-pad) { flex-wrap: wrap; justify-content: center; }
+  .tuner nav .game-pad { flex-basis: 100%; }
+  .tuner nav:has(.game-pad) > button { flex: 1; }
+  .tuner nav:has(.game-pad) > button:not(.display) { flex-direction: row; height: 44px; }
+}
+
+.tuner nav > button:not(.display) {
+  flex-direction: column;
+  gap: 2px;
+  padding: 0 4px;
+  font: 700 12px system-ui;
+}
+.tuner nav > button { height: 56px; border-radius: 13px; }
+.tuner nav button.display { height: 56px; font: 600 14px/1.35 system-ui; }
+.display b { letter-spacing: 0; font: 800 15px system-ui; }
+@media (max-width: 390px) {
+  .display svg { display: none; }
+  .display b { font-size: 13px; white-space: normal; display: block; }
+  .display span span { font-size: 12px; }
+  .tuner nav button.display { padding: 0 5px; }
+}
+
+
+.playback {
+  position: absolute;
+  top: max(8%, 8px + env(safe-area-inset-top));
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(660px, calc(100% - 16px));
+  box-sizing: border-box;
+  display: grid;
+  grid-template-columns: repeat(3, 46px) minmax(0, 1fr) auto auto;
+  gap: 5px;
+  align-items: center;
+  padding: 8px 10px 2px;
+  pointer-events: auto;
+  border-radius: 16px;
+  background: #1b1631f5;
+  border: 1px solid #fff3;
+  box-shadow: 0 6px 20px #130d3555;
+  color: #fff8ef;
+  text-align: center;
+}
+.playback strong {
+  grid-area: 1 / 4;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  font-size: 14px;
+}
+.playback button { grid-row: 1; }
+.tuner .playback button {
+  height: 46px;
+  min-width: 44px;
+  padding: 0 4px;
+  background: #433468;
+  border-radius: 12px;
+  color: #ffde79;
+}
+.tuner .playback button:hover { background: #5c498c; }
+.tuner .playback button:active { transform: scale(.94); }
+.tuner .playback .fullscreen { font-size: 19px; }
+.tuner .playback .follow { font-size: 13px; gap: 5px; padding: 0 9px; }
+.tuner .playback .follow[aria-pressed=true] { background: #9fffea; color: #201932; }
+.seek {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font: bold 12px Menlo, monospace;
+  color: #9fffea;
+  white-space: nowrap;
+}
+.seek input { width: 100%; min-width: 0; height: 44px; margin: 0; touch-action: none; cursor: pointer; accent-color: #ffde79; }
+@media (max-width: 580px) {
+  .playback { grid-template-columns: repeat(3, 44px) minmax(0, 1fr) auto; padding-inline: 6px; }
+  .playback strong { grid-column: 1 / -1; }
+  .playback button { grid-row: 2; }
+}
+@media (max-width: 364px) {
+  .follow span span { display: none; }
+}
+@media (max-height: 560px) {
+  .playback { top: max(5px, env(safe-area-inset-top)); padding-block: 4px 0; gap: 2px 5px; }
+}
+/* Leave the 4:3 picture and captions clear when the side margin can hold the remote. */
+@media (min-aspect-ratio: 21/10) and (min-width: 760px) and (min-height: 320px) and (max-height: 560px) {
+  .tuner.picture nav:not(:has(.game-pad)) {
+    left: auto;
+    right: max(8px, env(safe-area-inset-right));
+    bottom: 50%;
+    transform: translateY(50%);
+    width: 128px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .tuner.picture nav:not(:has(.game-pad)) .input-switch {
+    position: static;
+    transform: none;
+    grid-column: 1 / -1;
+    flex-direction: column;
+    border-radius: 12px;
+    padding: 0;
+  }
+  .tuner.picture .input-switch::before { display: none; }
+  .tuner.picture nav:not(:has(.game-pad)) .input-switch button { width: 100%; border-radius: 10px; }
+  .tuner.picture .input-switch button[aria-pressed=true] { background: #ffde79; }
+  .tuner.picture nav .display { grid-area: 2 / 1 / 3 / -1; padding: 0 5px; }
+  .tuner.picture .display svg { display: none; }
+  .tuner.picture .display b { display: block; font-size: 12px; line-height: 1.1; white-space: normal; }
+  .tuner.picture .display span span { font-size: 12px; }
+  .tuner.picture nav > button { height: 48px; }
+  .tuner.picture .playback { max-width: calc(100% - 280px); }
+}

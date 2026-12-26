@@ -1,0 +1,150 @@
+{
+  "settings": {
+    "model": "accounts/fireworks/models/glm-5p3-flash",
+    "temperature": 0.65,
+    "reasoning_effort": "low",
+    "max_tokens": 3500
+  },
+  "prompt": "A maritime open-air museum on dry land. Include a cottage, two different vessels and a ticket register. Leave a two-meter visitor aisle between the vessels. Design a visually coherent original 3D environment, 4 to 6 placements. Catalog: {\"bay-cottage\":{\"domain\":\"architecture\",\"key\":\"buildings/bay-cottage\",\"size\":[11.268,4.9,3.235],\"field\":\"bayWidthM\",\"min\":2.25,\"max\":3.75,\"stock\":3},\"diner-loft\":{\"domain\":\"architecture\",\"key\":\"buildings/diner-loft\",\"size\":[8.673,6.456,9.046],\"field\":\"bayWidthM\",\"min\":2.25,\"max\":3.75,\"stock\":3},\"hex-lodge\":{\"domain\":\"architecture\",\"key\":\"buildings/hex-lodge\",\"size\":[6.062,4.9,8.36],\"field\":\"bayWidthM\",\"min\":2.25,\"max\":3.75,\"stock\":3},\"tug\":{\"domain\":\"marine\",\"key\":\"watercraft/tug\",\"size\":[6.896,10.434,17.938],\"field\":\"lengthScale\",\"min\":0.75,\"max\":1.25,\"stock\":1},\"canoe\":{\"domain\":\"marine\",\"key\":\"watercraft/canoe\",\"size\":[1.679,0.621,4.607],\"field\":\"lengthScale\",\"min\":0.75,\"max\":1.25,\"stock\":1},\"sailboat\":{\"domain\":\"marine\",\"key\":\"watercraft/sailboat\",\"size\":[2.508,11.638,7.016],\"field\":\"lengthScale\",\"min\":0.75,\"max\":1.25,\"stock\":1},\"led-marquee\":{\"domain\":\"screens\",\"key\":\"screens/led-marquee\",\"size\":[2.123,0.568,0.239],\"field\":\"widthScale\",\"min\":0.75,\"max\":1.25,\"stock\":1},\"arcade-cabinet\":{\"domain\":\"screens\",\"key\":\"screens/arcade-cabinet\",\"size\":[0.696,1.84,0.826],\"field\":\"widthScale\",\"min\":0.75,\"max\":1.25,\"stock\":1},\"cash-register\":{\"domain\":\"screens\",\"key\":\"screens/cash-register\",\"size\":[0.396,0.445,0.428],\"field\":\"widthScale\",\"min\":0.75,\"max\":1.25,\"stock\":1},\"jumbotron\":{\"domain\":\"screens\",\"key\":\"screens/jumbotron\",\"size\":[12.11,10.92,2.305],\"field\":\"widthScale\",\"min\":0.75,\"max\":1.25,\"stock\":1}}. SI meters. size is stock full XYZ dimensions. You control one construction field per asset via value, in min..max, use stock unless changing intentionally. Customize at least one asset. Center each footprint at (x,z) within a 46 x 36 m site centered at origin. yaw degrees about Y swaps X and Z extents at 90 or 270. No overlapping footprints; leave 0.6m extra clearance even after resizing. Camera from +Z above, put smaller items toward front. Sky and ground are #RRGGBB. Give each asset a specific role. No code.",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "title": {
+        "type": "string"
+      },
+      "concept": {
+        "type": "string"
+      },
+      "sky": {
+        "type": "string"
+      },
+      "ground": {
+        "type": "string"
+      },
+      "placements": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "asset": {
+              "type": "string",
+              "enum": [
+                "bay-cottage",
+                "diner-loft",
+                "hex-lodge",
+                "tug",
+                "canoe",
+                "sailboat",
+                "led-marquee",
+                "arcade-cabinet",
+                "cash-register",
+                "jumbotron"
+              ]
+            },
+            "x": {
+              "type": "number"
+            },
+            "z": {
+              "type": "number"
+            },
+            "yaw": {
+              "type": "integer",
+              "enum": [
+                0,
+                90,
+                180,
+                270
+              ]
+            },
+            "value": {
+              "type": "number"
+            },
+            "purpose": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "asset",
+            "x",
+            "z",
+            "yaw",
+            "value",
+            "purpose"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "required": [
+      "title",
+      "concept",
+      "sky",
+      "ground",
+      "placements"
+    ],
+    "additionalProperties": false
+  },
+  "returnedModel": "accounts/fireworks/models/glm-5p3-flash",
+  "ms": 7987,
+  "usage": {
+    "prompt_tokens": 718,
+    "completion_tokens": 905,
+    "total_tokens": 1623,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "reasoning_tokens": 474,
+      "rejected_prediction_tokens": null
+    }
+  },
+  "answer": {
+    "sky": "#bcd6e8",
+    "ground": "#8a9a7b",
+    "placements": [
+      {
+        "asset": "bay-cottage",
+        "x": 0,
+        "z": -13,
+        "yaw": 0,
+        "value": 3,
+        "purpose": "Keeper's cottage — ticket office and museum shop at the rear of the site"
+      },
+      {
+        "asset": "tug",
+        "x": -10,
+        "z": 2,
+        "yaw": 90,
+        "value": 1.15,
+        "purpose": "Restored harbor tug, dry-berthed on cradles as the centerpiece exhibit (lengthened 15%)"
+      },
+      {
+        "asset": "canoe",
+        "x": 10,
+        "z": 0,
+        "yaw": 0,
+        "value": 1,
+        "purpose": "Traditional birch-bark canoe on low trestles in the small-craft display"
+      },
+      {
+        "asset": "led-marquee",
+        "x": -4,
+        "z": 14,
+        "yaw": 0,
+        "value": 1,
+        "purpose": "Entrance marquee announcing today's exhibits and tour times"
+      },
+      {
+        "asset": "cash-register",
+        "x": 2,
+        "z": 14,
+        "yaw": 0,
+        "value": 1,
+        "purpose": "Vintage brass ticket register at the admission kiosk"
+      }
+    ],
+    "title": "Harborline Open-Air Maritime Museum",
+    "concept": "A dry-land maritime museum: the tug sits on keel blocks along the west side, the canoe anchors the small-craft court on the east, and a clear 2 m visitor aisle runs between them (tug east edge x≈0.32 m, canoe west edge x≈9.16 m — well over 2 m apart). The keeper's cottage serves as the ticket office behind the vessels, while the marquee and register form the admission kiosk at the front near the camera."
+  }
+}

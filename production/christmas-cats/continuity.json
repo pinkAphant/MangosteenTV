@@ -1,0 +1,214 @@
+[
+  {
+    "issues": [
+      {
+        "location": "8.32-8.33 vs 14.0",
+        "problem": "In 8, Tinsel says she is holding the empty box and Smoke tells her 'Take it down' — she carries it downstairs. But in 14.0 she finds the box 'right where Smoke left it' in the attic, and canon locks that only the empty box remains upstairs. By ear, the box teleports.",
+        "fix": "8.33 SMOKE: 'Set it back under the sign. Mind the leaning one. Leave it exactly so — then nobody knows we came.' (8.35 then lands as a natural follow-on; trim its overlap.)"
+      },
+      {
+        "location": "14.1-14.2",
+        "problem": "Tinsel sees 'One bulb in the tissue paper. Check one,' then one beat later the box is 'empty empty empty.' The box has been empty since Smoke pocketed the bulb in 8; a visible bulb that vanishes is confusing by ear and contradicts canon.",
+        "fix": "14.1 TINSEL: 'Tissue paper, folded neat. Check one. Careful, careful.' — delete the sighted bulb; 14.2 plays as the discovery."
+      },
+      {
+        "location": "10.30-10.31",
+        "problem": "Pickles accepts carrying: 'Then I'll carry your pouch. But I'm not happy.' Canon locks that Pickles does not accept carrying the spare until scene 15; scene 10's beat ends on 'Pickles, not.' This defuses the humiliation handoff and steals 15's turn.",
+        "fix": "10.30 PICKLES: 'Then find another pouch-bearer. I walk or nothing.' / 10.31 SMOKE: 'Then be at the square at dusk and we'll see which it is.' (Adjust 10.32-10.34 to close on the unaccepted assignment.)"
+      },
+      {
+        "location": "21.0-21.2",
+        "problem": "Pickles identifies 'that glint of brass' as 'the catch' and Smoke's 'Hm. Small, isn't it' treats it as the connector. Canon: the actual catch is farther north and never reached until 30; only the ridge flag snags in 21. As written, the finale pole is redundant.",
+        "fix": "21.0 PICKLES: 'There. Far edge. Brass glint on the flag bracket. That's the marker, isn't it?' / 21.1 SMOKE: 'Marker. The catch is still north of us.' / 21.2 PICKLES: 'Then I'll pass the marker and take the whole job.'"
+      },
+      {
+        "location": "22.28-22.29",
+        "problem": "Tinsel and Pickles head for the cave leaving Smoke on the ice with Slip. Canon: Smoke is taken to the igloo BEFORE the cave. As staged, an invalid cat lies on open ice through scene 23.",
+        "fix": "22.29 SLIP: 'Warm raft! Igloo first, drop the grey one, then I bounce. Go go go!' — Slip then arrives on cue at 23.1 ('How high? Somebody count how high')."
+      },
+      {
+        "location": "23.23",
+        "problem": "Accidental narration: 'She seats the bulb in the tissue and wraps the strap twice around her neck' is a stage direction spoken as a Tinsel line. Unattributable on audio.",
+        "fix": "Give it to Tinsel as action-in-speech: 23.23 TINSEL: 'In the tissue. Strap twice around. There.' (Or cut; 23.24 already claims the strap.)"
+      },
+      {
+        "location": "25.5-25.7",
+        "problem": "Tinsel says 'Pickles is out with an empty pouch' and 'the spare is gone' — but the bulb was recovered in 23 and secured in the pouch (canon-locked). Scene 25's whole plan depends on the bulb existing.",
+        "fix": "25.5 TINSEL: 'Pickles is out with the pouch and a full head.' / 25.7 TINSEL: 'So the spare is safe, the catch is still jammed, and the sky is thinking about morning.' (25.6 Smoke line stands — he watched it roll.)"
+      },
+      {
+        "location": "28.0-28.34 (whole scene)",
+        "problem": "Missing payoff: canon requires the recovered spare to be installed in the missing socket at the ridge flag in 28, vital to completing the String. The scene is only the anchor-and-count; the spare is never placed, so 31.23's 'Like it was mended' has no event behind it.",
+        "fix": "After 28.33 ('It held'), add: 28.33a TINSEL: 'The flag socket. While it's still. The spare — now.' / 28.33b PICKLES: 'Glass in. Seated. That strand's whole again.' Then the count resumes at 28.34."
+      },
+      {
+        "location": "30.8",
+        "problem": "Tinsel: 'Her feet listen. Smoke said that about me once.' Wrong pronoun — she is quoting Smoke's compliment about herself.",
+        "fix": "30.8 TINSEL: 'My feet listen. Smoke said that about me once.'"
+      },
+      {
+        "location": "12.19",
+        "problem": "Dolly: 'kind, isn't it, that he gave you the pouch at all.' Smoke never gave Pickles the pouch — Pickles refused it in 5 and Smoke kept it until 15. Dolly states a false fact (and shouldn't know attic business anyway).",
+        "fix": "12.19 DOLLY: 'Kind, isn't it, that he offered you the pouch at all.'"
+      },
+      {
+        "location": "15.20",
+        "problem": "Garbled speaker logic: 'Where is she really, Smoke. You know I can't say.' Pickles demands the answer then claims he can't give it, in one breath.",
+        "fix": "15.20 PICKLES: 'You know where she is, Smoke. I can't say.'"
+      },
+      {
+        "location": "2.6 (and scene 9 staging)",
+        "problem": "Timing: Gus defines the custom as one fish 'hung on Christmas Eve,' but the fish is hung in scene 9, which canon dates Dec 23. The custom is broken a day early without comment.",
+        "fix": "2.6 GUS: 'Forty years, one fish, hung the night before Christmas.' — or add 9.5a DOLLY: 'A day early, Gus.' / GUS: 'The fish won't tell.'"
+      },
+      {
+        "location": "2.39 vs 18.18",
+        "problem": "The central deal is struck twice. 2.39 Dolly: 'One night. If it glows true, it stays. If not, down it comes' — then 18.18 re-strikes the same deal as news ('One more night... it stays. Deal.'). Also 2.39 omits the locked before-sunrise term.",
+        "fix": "2.39 DOLLY: 'Tomorrow, then. A fair test, and nothing decided till it's done.' — keep the binding 'before sunrise' deal exclusive to 18.18."
+      },
+      {
+        "location": "9.14 vs 12.2",
+        "problem": "Sequence conflict: 9.14 Dolly announces 'New lights go up tomorrow morning. Every post in the square,' but 12.2 says 'Across the bakery first. Then the square, if they test well.' The square install can't both precede and follow the test.",
+        "fix": "9.14 DOLLY: 'New lights get tested tomorrow morning. Bakery first — and if they hold, every post in the square.'"
+      },
+      {
+        "location": "10.26 vs 11.27",
+        "problem": "Same speech repeated back-to-back: 'Somebody's window is dark otherwise. That's the whole speech.' verbatim in consecutive scenes (and a third variant at 36.34). Bible forbids repeating a speech across scenes.",
+        "fix": "11.27 SMOKE: 'Because a lit window is the only applause I ever needed.' — reserve the canonical line for 10.26 (and its inversion at 36.34)."
+      },
+      {
+        "location": "19.35",
+        "problem": "Gus: 'I saw a spark!' The String is wool and glass stars, never electric (locked canon). A spark reads as live current and muddies the no-electric rule by ear.",
+        "fix": "19.35 GUS: 'The strand. The strand's sagging. I heard it crack!'"
+      },
+      {
+        "location": "33.26 (and 31.12)",
+        "problem": "Repetition: 33.26 Dolly repeats 4.14 verbatim ('Somebody small has to learn before his knees quit'), and 31.12 is the third outing of 'Forty years of some cat's knees' (18.28, 29.12).",
+        "fix": "33.26 DOLLY: 'Smoke's knees retired before Smoke did. Somebody keeps the string now.' / 31.12 GUS: 'Forty years of some cat's knees — your words, and tonight they were true.'"
+      },
+      {
+        "location": "35.18-35.30",
+        "problem": "Score count skips: 'That's two' (35.18) jumps to 'Seven' (35.27) with three uncounted flick-stops between (35.23-24, 35.26-27), then 'Eight. Nine.' crammed into one line. Confusing by ear against the beat's 'eleven times.'",
+        "fix": "35.24 TINSEL: 'Stopped. Three.' / 35.27 TINSEL: 'Stopped. Four.' / 35.30 TINSEL: 'Stopped. Five.' ... continue incrementing one per stop so 35.36 lands on 'Eleven.'"
+      },
+      {
+        "location": "14.8",
+        "problem": "Pickles: 'I've known since the pond.' His actual knowledge of the box comes from hearing it rattle at the square (9.11); the pond (scene 6) taught him nothing about it.",
+        "fix": "14.8 PICKLES: 'I know what the box is. I've known since I heard it rattle under the fir.'"
+      },
+      {
+        "location": "1.17",
+        "problem": "Borderline accidental narration: Tinsel narrates Smoke's visible action ('He's tapping the window') for an audience that can't see it.",
+        "fix": "1.17 TINSEL: 'Smoke — the square. The glass stars are dark.' (Let the tap exist as sound effect.)"
+      }
+    ]
+  },
+  {
+    "issues": [
+      {
+        "location": "Scene 13, lines 13.0 / 13.28",
+        "problem": "Pickles' lie is impossible on its face. Per locked canon (and scene 8 dialogue, 8.17–8.21, 8.32), the glass spare has lived in Smoke's pouch since the attic trip, and Tinsel herself carried the empty box downstairs. She cannot be sent to 'fetch the bulb from the attic' — she knows better than anyone there is no bulb there. The betrayal beat still works, but the errand as written collapses the moment she thinks about it.",
+        "fix": "Change the errand to the pouch, not the bulb. 13.0: 'Change of plan. Smoke forgot the pouch — it's on the attic hook. Go now, alone.' 13.28: 'Attic. Pouch. Alone. Tonight. Back before the walk. Which is late.'"
+      },
+      {
+        "location": "Scene 14, lines 14.1 / 14.2",
+        "problem": "Direct self-contradiction inside the scene, and confusing by ear: 14.1 'One bulb in the tissue paper. Check one.' followed two lines later by 14.2 'The box is empty.' Also contradicts the corrected lie above.",
+        "fix": "14.1: 'The box is right where he said. But the hook where the pouch hangs — bare. Check one.' 14.2: 'No pouch. No bulb. Empty empty empty. Where is it?'"
+      },
+      {
+        "location": "Scene 15, line 15.20",
+        "problem": "Broken speaker logic: Pickles says 'Where is she really, Smoke. You know I can't say.' He is asking Smoke where she is, then claiming he can't say — he's the one hiding her. Reads as a line assigned to the wrong cat.",
+        "fix": "15.20: 'Don't ask where she is, Smoke. I'm not saying.' (Keeps the deflection Smoke then punctures in 15.21.)"
+      },
+      {
+        "location": "Scene 16, line 16.16",
+        "problem": "Pronoun error, confusing by ear: Slip says 'He sat on your back at the pond earlier.' Pickles sat on Slip's back in scene 6, not Tinsel's.",
+        "fix": "16.16: 'He sat on my back at the pond earlier. He smelled like attic dust and lies.'"
+      },
+      {
+        "location": "Scene 20, line 20.30",
+        "problem": "Misquoted antecedent: Tinsel says 'Climb on the raft, you said,' but Slip never said that — in this scene he explicitly says the opposite (20.29: 'that is not a raft. That is me.').",
+        "fix": "Either give Slip the line — 20.29: '...that is not a raft. That is me. ...Fine! Raft! Climb on the raft!' — or change Tinsel's 20.30 to 'You offered a ferry. This is a ferry. I'm boarding.'"
+      },
+      {
+        "location": "Scene 21, lines 21.0–21.2",
+        "problem": "Continuity-rule violation: Pickles calls the brass glint 'the catch' and Smoke's 'Small, isn't it' plays along, but canon locks that the actual connector is farther north and is never reached until scene 30. As written, Pickles believes he's at the finish line, which the rules forbid.",
+        "fix": "21.0: 'There. Far edge. Brass glint. That's the flag bracket.' 21.1 (Smoke): 'That's a bracket, boy. The catch is farther north. Past the last flag.' Pickles' overconfidence (21.2) still lands — he thinks a flick at the bracket counts."
+      },
+      {
+        "location": "Scene 22, lines 22.28–22.29 vs Scene 23, line 23.1",
+        "problem": "Impossible staging: Tinsel asks Slip to 'keep him warm till we're back' and Slip agrees ('I am a warm raft'), yet Slip is present in the crystal cave in scene 23 ('How high?'). Smoke is also never moved, though canon requires he be taken to the igloo before the cave.",
+        "fix": "22.28: 'Slip, get him to the igloo, then catch up. We're going under the ridge.' 22.29: 'Warm! Igloo! Then fast fast fast!' Add Slip's arrival at 23.1: 'Slip! Smoke is warm! I ran! How high is the shiny?'"
+      },
+      {
+        "location": "Scene 23, line 23.23",
+        "problem": "Accidental narration in the dialogue track: 'She seats the bulb in the tissue and wraps the strap twice around her neck' is a stage direction sitting among spoken lines. Unplayable by ear.",
+        "fix": "Cut the narration; let the following line carry it. 23.23 becomes Tinsel, off-mic rustle then: 'Strap's mine. Twice around. That's the job. That's the whole job.' (23.24 already supports this — merge if needed.)"
+      },
+      {
+        "location": "Scene 24, line 24.27",
+        "problem": "Timing error: Dolly says the cream's been drunk 'since October,' but the saucer was only set out in scene 7 (Dec 23) and 7.25 establishes 'every night this week.'",
+        "fix": "24.27: 'Then who's been drinking the cream all week?'"
+      },
+      {
+        "location": "Scenes 10–11, lines 10.26 / 11.27 / 11.41",
+        "problem": "Repetition: 'Somebody's window is dark otherwise. That's the whole speech.' appears verbatim three times in three scenes. The bible allows the quoted line but forbids repeating the same speech across scenes; by ear it sounds like a skipped record.",
+        "fix": "Keep 10.26 intact. 11.27: 'You know the speech.' 11.41: 'I'll walk it slow. You know why.'"
+      },
+      {
+        "location": "Scene 31, line 31.23 (payoff for 19.30–19.35)",
+        "problem": "Missing payoff: the bauble strike at 19.32 sags and sparks the square strand, and Gus saw it (31.20–31.21), but nothing ever repairs it — the scene 30 flick fixes only the far-pole connector. Dolly's 'Like it was mended' has no mending event behind it.",
+        "fix": "Add the payoff at the ignition, 30.19: 'It's running! The light's running south — and the sag at the square snapped taut behind it, pulled square by the surge.' Alternatively soften 31.23 to 'Like it forgave us' and cut 'mended.'"
+      },
+      {
+        "location": "Scene 14, line 14.16 (minor)",
+        "problem": "Term collision: the attic door's 'brass catch' uses the exact phrase locked for the String's frozen connector. By ear, audiences will think the connector has appeared in the attic.",
+        "fix": "14.16: 'The latch didn't even rattle. Two tries. One attempt and a half. Waste of a half.'"
+      }
+    ]
+  },
+  {
+    "issues": [
+      {
+        "location": "25.5–25.7",
+        "problem": "Bulb status contradiction. Tinsel recovered the bulb in the cave (23.16–23.24) and secured it in the pouch; she is carrying it into scene 25. Yet she says 'Pickles is out with an empty pouch' and 'the spare is gone,' and Smoke discusses the bulb as still lost. By ear, the audience thinks the MacGuffin is gone again.",
+        "fix": "25.5 → 'Pickles is out with a full pouch and a full head.' 25.7 → 'So the spare is safe on my neck, the catch is still jammed north, and the sky is thinking about morning.' Adjust Smoke's 25.6 to past tense recall ('The bulb bounced... and she got it back') or cut."
+      },
+      {
+        "location": "22.28 / 23 / 25.0–25.2",
+        "problem": "Dropped action: Smoke's rescue and transport. Tinsel leaves Slip 'keeping him warm till we're back'; Slip then appears in the cave (23) and Smoke is somehow in the igloo with kelp 'Slip found it' by 25. Nobody ever moves Smoke, and Slip can't be in two places. Confusing by ear.",
+        "fix": "Add a short bridge at the top of 25 (or tail of 23): Slip ferries Smoke off the ridge to the igloo before joining the cave run — e.g., 25.0 stage line from Smoke: 'Slip rafted me here before the ice softened. He's gone ahead with you two.' Or have Slip exit 23 early with a line about delivering Smoke first."
+      },
+      {
+        "location": "28 (whole scene) vs. canon",
+        "problem": "Missing payoff: locked canon requires the spare bulb installed in a missing socket at the ridge flag in 28, 'vital to completing the String.' Scene 28 contains no socket, no spare, no installation. The bulb is then never used at all — 30 lights the String by seating the brass catch alone — so the entire pouch/bulb plot resolves into nothing.",
+        "fix": "Insert into 28, after 28.16 (the flag ripped loose down-slope): Tinsel seats the spare in the flag's empty socket before the final count — e.g., new 28.17 tinsel: 'The flag took a socket with it. Spare. Tissue off. In. Turn.' Then the count resumes. Optionally echo it in 31.23 ('Like it was mended' → 'Mended. A new star where the flag tore.')."
+      },
+      {
+        "location": "31.7–31.9",
+        "problem": "Impossible staging: the new lights were tested only 'across the bakery' (12.2) and failed, so they never went up in the square — yet at the square's old switch Dolly 'Click[s]' the new lights off and there's a switch to hand Gus. Nothing electrical should be on that pole.",
+        "fix": "31.7 → dolly 'Nothing. That was the problem with the new ones. They're still boxed in the bakery.' Move the 'Click' to Dolly switching OFF the square's old switch and back on — or cut 31.7–31.9 and let Gus's 31.8 realization go."
+      },
+      {
+        "location": "36.31 vs. 32.20",
+        "problem": "Contradiction: scene 32 establishes and Pickles confesses he drank the saucer ('It was me. The whole saucer'). In 36.31 Tinsel tells Smoke 'It was drained before we got home. We know it was you.' Both can't be true; by ear it undoes the scene 32 confession.",
+        "fix": "36.31 → tinsel 'He drained it before we got home. He confessed under torture.' pickles 'There was no torture.' Or assign the tease to Pickles about tomorrow's saucer."
+      },
+      {
+        "location": "10.26 / 11.27 / 36.34",
+        "problem": "Repetition: Smoke's 'Somebody's window is dark otherwise. That's the whole speech' is delivered verbatim in both 10 and 11, back to back. (30.27 and 36.34 are deliberate inversions and fine; the 10/11 doubling is not.)",
+        "fix": "Cut or vary 11.27 — e.g., smoke 'You know the speech.' pickles 'Window. Dark. Otherwise. Yes, I know the speech.'"
+      },
+      {
+        "location": "32.36",
+        "problem": "Unclear referent by ear: 'It goes back up. Upside down.' The scene-1 star was already returned in 1.31–1.32; the object Pickles actually flicked and never resolved is the scene-19 bauble that struck the strand. The audience can't tell which ornament is being replaced.",
+        "fix": "32.36 → pickles 'The bauble from the fir goes back up. Upside down. On purpose. That's the style now.' Optionally add tinsel 32.37 'The strand forgives you. The tree didn't.'"
+      },
+      {
+        "location": "23.23",
+        "problem": "Accidental narration (outside the 25–36 window but it causes the 25 confusion): 'She seats the bulb in the tissue and wraps the strap twice around her neck' is a third-person stage direction sitting in Tinsel's dialogue track — unplayable on audio.",
+        "fix": "Convert to Tinsel first person: 23.23 → tinsel 'Tissue. In. Strap twice around my neck. There.'"
+      }
+    ]
+  }
+]

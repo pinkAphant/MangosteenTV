@@ -1,0 +1,21 @@
+{
+  "format": "mangosteen-movie/1",
+  "title": "GATE TEST KNOWN",
+  "rating": "G",
+  "seed": 3,
+  "sets": ["pond"],
+  "cast": {
+    "wallace": {
+      "name": "Wallace",
+      "look": "penguin",
+      "color": "#2f4270",
+      "voice": { "voice": "EN_M1", "style": { "excited": 0.5, "sad": 0.3 }, "pitch": 2, "speed": 1.02, "range": 1.3 }
+    }
+  },
+  "cues": [
+    { "do": "title", "text": "GATE TEST KNOWN", "sub": "BUILT LOOK AND SET", "hold": 2 },
+    { "do": "set", "name": "pond" },
+    { "do": "cam", "shot": "wide" },
+    { "do": "say", "who": "wallace", "text": "I am a built penguin on a built pond.", "emote": "neutral" }
+  ]
+}

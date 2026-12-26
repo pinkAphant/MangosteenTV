@@ -1,0 +1,113 @@
+{
+  "format": "mangosteen-show/1",
+  "title": "TECHNICALLY BEARS",
+  "episode": "S1E4 Bear School",
+  "seed": 115,
+  "channel": 48,
+  "set": "camp",
+  "cast": {
+    "hank": {
+      "name": "Hank",
+      "look": "bear",
+      "color": "#9a5b32",
+      "scale": 1.12,
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "loud": 0.4,
+          "tender": 0.5
+        },
+        "pitch": -6,
+        "speed": 0.98,
+        "range": 1
+      },
+      "wear": [
+        "partyhat"
+      ]
+    },
+    "domino": {
+      "name": "Domino",
+      "look": "panda",
+      "color": "#f7f3ea",
+      "scale": 1.05,
+      "voice": {
+        "voice": "EN_F2",
+        "style": {
+          "tender": 0.6,
+          "sad": 0.4
+        },
+        "pitch": -2,
+        "speed": 0.99,
+        "range": 1.2
+      }
+    },
+    "kevin": {
+      "name": "Kevin",
+      "look": "koala",
+      "color": "#93a1b5",
+      "scale": 0.9,
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "excited": 0.8
+        },
+        "pitch": 4,
+        "speed": 1.03,
+        "range": 1.5
+      }
+    }
+  },
+  "cues": [
+    { "do": "title", "text": "TECHNICALLY BEARS", "sub": "S1E4  BEAR SCHOOL", "hold": 3 },
+    { "do": "cam", "shot": "wide" },
+    { "do": "say", "who": "kevin", "text": "Welcome to Bear Basics! I am the teacher and also a bear!", "emote": "giddy" },
+    { "do": "act", "who": "kevin", "anim": "hop", "hold": 0.8 },
+    { "do": "cam", "shot": "hank" },
+    { "do": "say", "who": "hank", "text": "Class is in session. I brought my own log to sit on.", "emote": "neutral" },
+    { "do": "cam", "shot": "domino" },
+    { "do": "say", "who": "domino", "text": "I brought two pencils, in case one pencil gets sad.", "emote": "whisper" },
+    { "do": "cam", "shot": "kevin" },
+    { "do": "say", "who": "kevin", "text": "Lesson one is fish. Lesson two is more fish, but bigger.", "emote": "smug" },
+    { "do": "cam", "shot": "hank" },
+    { "do": "say", "who": "hank", "text": "I know fish! Fish is the wet one! Did I pass already?", "emote": "shout" },
+    { "do": "act", "who": "hank", "anim": "bonk", "hold": 0.8 },
+    { "do": "cam", "shot": "domino" },
+    { "do": "say", "who": "domino", "text": "I wrote that fish is a rumor with fins, and underlined it.", "emote": "neutral" },
+    { "do": "cam", "shot": "domino" },
+    { "do": "say", "who": "domino", "text": "I already failed. I am holding my paper face down politely.", "emote": "gloomy" },
+    { "do": "cam", "shot": "kevin" },
+    { "do": "say", "who": "kevin", "text": "Domino, the exam is after lunch! Nothing is after lunch yet!", "emote": "panicked" },
+    { "do": "cam", "shot": "domino" },
+    { "do": "say", "who": "domino", "text": "Failing early is polite. It leaves room for your success.", "emote": "whisper" },
+    { "do": "cam", "shot": "kevin" },
+    { "do": "say", "who": "kevin", "text": "That is the saddest nice thing I have ever graded!", "emote": "giddy" },
+    { "do": "act", "who": "kevin", "anim": "wiggle", "hold": 0.8 },
+    { "do": "cam", "shot": "hank" },
+    { "do": "say", "who": "hank", "text": "Teacher, I have a question about nap fairness, from my log.", "emote": "sleepy" },
+    { "do": "cam", "shot": "kevin" },
+    { "do": "say", "who": "kevin", "text": "Naps are mandatory for bears. Skipping nap is advanced nap.", "emote": "neutral" },
+    { "do": "cam", "shot": "hank" },
+    { "do": "say", "who": "hank", "text": "Advanced nap is my major. I have a minor in snacks.", "emote": "smug" },
+    { "do": "act", "who": "hank", "anim": "nod", "hold": 0.8 },
+    { "do": "cam", "shot": "kevin" },
+    { "do": "say", "who": "kevin", "text": "Pop exam! Everyone describe a fish without using fish words!", "emote": "shout" },
+    { "do": "cam", "shot": "domino" },
+    { "do": "say", "who": "domino", "text": "I refuse! Fish words are all I have left after breakfast!", "emote": "furious" },
+    { "do": "cam", "shot": "hank" },
+    { "do": "say", "who": "hank", "text": "A fish is a wet neighbor with no opinions. I napped that.", "emote": "neutral" },
+    { "do": "cam", "shot": "kevin" },
+    { "do": "say", "who": "kevin", "text": "Correct! That is advanced fish! Napping is a study tool!", "emote": "giddy" },
+    { "do": "act", "who": "kevin", "anim": "dance", "hold": 1.1 },
+    { "do": "cam", "shot": "domino" },
+    { "do": "say", "who": "domino", "text": "I got zero on purpose, so the teacher feels very needed.", "emote": "smug" },
+    { "do": "cam", "shot": "kevin" },
+    { "do": "say", "who": "kevin", "text": "Then technically everyone graduates, even the log, even nap.", "emote": "whisper" },
+    { "do": "cam", "shot": "hank" },
+    { "do": "say", "who": "hank", "text": "I will frame my nap diploma next to my other four naps.", "emote": "sleepy" },
+    { "do": "act", "who": "hank", "anim": "wave", "hold": 0.9 },
+    { "do": "cam", "shot": "domino" },
+    { "do": "say", "who": "domino", "text": "Graduation always makes me cry. So does lunch, and ducks.", "emote": "gloomy" },
+    { "do": "cam", "shot": "kevin" },
+    { "do": "say", "who": "kevin", "text": "Class dismissed! Tomorrow we learn Bear Basics two, fish law!", "emote": "shout" }
+  ]
+}

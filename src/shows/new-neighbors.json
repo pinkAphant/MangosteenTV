@@ -1,0 +1,58 @@
+{
+  "format": "mangosteen-show/1",
+  "title": "NEW NEIGHBORS",
+  "episode": "A short yard hello",
+  "seed": 71,
+  "channel": 55,
+  "set": "yard",
+  "cast": {
+    "waddle": {
+      "name": "Waddle",
+      "look": "duck",
+      "color": "#f5d24a",
+      "accent": "#fff4c4",
+      "voice": { "voice": "EN_F2", "style": { "happy": 0.7, "loud": 0.3 }, "pitch": 3, "speed": 1.03, "range": 1.5 }
+    },
+    "hoot": {
+      "name": "Hoot",
+      "look": "owl",
+      "color": "#8a5a32",
+      "accent": "#f3e2c0",
+      "voice": { "voice": "EN_M1", "style": { "tired": 0.4, "tender": 0.4 }, "pitch": -4, "speed": 0.98, "range": 0.8 }
+    },
+    "truffle": {
+      "name": "Truffle",
+      "look": "pig",
+      "color": "#f4a0b5",
+      "accent": "#ffd5e0",
+      "voice": { "voice": "EN_F1", "style": { "happy": 0.6, "excited": 0.3 }, "pitch": 1, "speed": 1.01, "range": 1.3 }
+    },
+    "squeak": {
+      "name": "Squeak",
+      "look": "mouse",
+      "color": "#c5b7c8",
+      "accent": "#f6eef4",
+      "scale": 0.78,
+      "voice": { "voice": "EN_F2", "style": { "excited": 0.8, "soft": 0.3 }, "pitch": 6, "speed": 1.04, "range": 1.7 }
+    }
+  },
+  "cues": [
+    { "do": "title", "text": "NEW NEIGHBORS", "sub": "A SHORT YARD HELLO", "hold": 2.4 },
+    { "do": "cam", "shot": "wide" },
+    { "do": "say", "who": "waddle", "text": "Hello yard, I brought a puddle and I call it soup.", "emote": "giddy" },
+    { "do": "act", "who": "waddle", "anim": "wave", "hold": 0.8 },
+    { "do": "say", "who": "hoot", "text": "Soup is a night idea. I schedule soup after the moon.", "emote": "sleepy" },
+    { "do": "cam", "shot": "truffle" },
+    { "do": "say", "who": "truffle", "text": "If the puddle is soup, then mud is a salad.", "emote": "smug" },
+    { "do": "act", "who": "truffle", "anim": "nod", "hold": 0.7 },
+    { "do": "say", "who": "squeak", "text": "I hid a crumb in the salad and now the salad is rich.", "emote": "panicked" },
+    { "do": "act", "who": "squeak", "anim": "hop", "hold": 0.7 },
+    { "do": "cam", "shot": "wide" },
+    { "do": "say", "who": "waddle", "text": "Then we stir the yard and call the meeting delicious.", "emote": "shout" },
+    { "do": "act", "who": "hoot", "anim": "shrug", "hold": 0.8 },
+    { "do": "say", "who": "hoot", "text": "I will nap on the delicious meeting and guard it.", "emote": "neutral" },
+    { "do": "say", "who": "truffle", "text": "Please wave at the soup in case the soup is shy.", "emote": "whisper" },
+    { "do": "act", "who": "waddle", "anim": "wave", "hold": 0.8 },
+    { "do": "say", "who": "squeak", "text": "Yard meeting adjourned, and the crumb stays mayor.", "emote": "giddy" }
+  ]
+}

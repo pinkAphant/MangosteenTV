@@ -1,0 +1,110 @@
+{
+  "theme": "pirate call-in shows with a practical effect gone horribly right",
+  "cast": [
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+  ],
+  "request": {
+    "model": "accounts/fireworks/models/glm-5p3-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Pitch eight different original MangosteenTV puppet shows on this theme: pirate call-in shows with a practical effect gone horribly right. One per species in order: 4, 5, 6, 7, 8, 9, 10, 11. title is the TV sign (ASCII letters and spaces only, max 16 characters). host is a short name. Write a one sentence premise with real stakes, a machine description (a surprising physical tabletop prop with silhouette, parts, colors, buildable out of boxes and cylinders), coldOpen (one brutally funny spoken line in character), reveal (a silent visual punchline that changes what we just saw). Make it deranged, oddly specific, tactile, affectionate. No existing IP, no puns as substitutes for jokes. Each field under 28 words."
+      }
+    ],
+    "temperature": 0.94,
+    "max_tokens": 6000,
+    "reasoning_effort": "low",
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "pitches",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "shows": {
+              "type": "array",
+              "minItems": 8,
+              "maxItems": 8,
+              "items": {
+                "type": "object",
+                "properties": {
+                  "title": {
+                    "type": "string"
+                  },
+                  "host": {
+                    "type": "string"
+                  },
+                  "premise": {
+                    "type": "string"
+                  },
+                  "machine": {
+                    "type": "string"
+                  },
+                  "coldOpen": {
+                    "type": "string"
+                  },
+                  "reveal": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "title",
+                  "host",
+                  "premise",
+                  "machine",
+                  "coldOpen",
+                  "reveal"
+                ],
+                "additionalProperties": false
+              }
+            }
+          },
+          "required": [
+            "shows"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  },
+  "response": {
+    "id": "chatcmpl-3d2b2eb0",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "content": "\n{ \"shows\": [\n{\n\"premise\": \"Species 4 \u2014 Captain Momo runs a lost-parrot locator line, but every call animated his navigational lobsters and now the lobsters navigate HIM toward buried debts.\",\n\"host\": \"Momo\",\n\"title\": \"SQUAWK BOX\",\n\"machine\": \"A shoebox lighthouse with a spinning oatmeal-canister lens; eight toilet-tube lobsters on dowel rods rotate on a turntable of stacked pizza circles, claws painted trembling red.\",\n\"coldOpen\": \"\\\"If your parrot whistles the funeral march, do NOT panic. Do NOT also panic if you hear knocking from inside the walls.\\\"\",\n\"reveal\": \"The lobsters stop spinning; all claws point at Momo's own desk drawer, which slowly opens to reveal one thousand tiny filed receipts.\"\n},\n{\n\"premise\": \"Species 5 \u2014 Tide-forecast pirate Nan takes listener humidity reports, but her felt anemone barometer starts predicting deaths, and tonight it predicts her sponsor's.\",\n\"host\": \"Nan\",\n\"title\": \"TIDE OR DIE\",\n\"machine\": \"A roasting-pan sea with blue cellophane waves; a pipe-cleaner anemone rises from a oatmeal-box reef on a string, petals opening like fingers, lit by a flashlight taped beneath.\",\n\"coldOpen\": \"\\\"Report your humidity. Unless you're the sponsor. Then report to a lawyer, you'll want one.\\\"\",\n\"reveal\": \"The anemone's petals fully open, revealing a tiny mirror at the center showing Nan's own silhouette hunched over the pan.\"\n},\n{\n\"premise\": \"Species 6 \u2014 Barnacle Bex hosts a show where callers confess mutinies, but her confession-absorbing sponge has grown a face and started judging the callers out loud.\",\n\"host\": \"Bex\",\n\"title\": \"DEAR BARNACLE\",\n\"machine\": \"A cut-away two-liter-bottle hull with a yellow sponge wedged in the mast; a puppet face made of buttons and felt slowly inflates through a bicycle pump hidden in a cereal-box crow's nest.\",\n\"coldOpen\": \"\\\"Confess your mutiny, callers. The sponge forgives. I keep the grudges in a jar.\\\"\",\n\"reveal\": \"The sponge's button eyes swivel to Bex; the jar labeled GRUDGES tips over and spills out receipts with her name on every one.\"\n},\n{\n\"premise\": \"Species 7 \u2014 Weather-guessing pirate Duk runs a storm-request hotline, but his thumbtack lightning map starts granting requests, sinking the ships of whoever calls twice.\",\n\"host\": \"Duk\",\n\"title\": \"STORM DIAL\",\n\"machine\": \"A corkboard ocean with pushpin islands; a bent fork lightning arm on a lazy-susan base swings and taps pins, crackling foil confetti drops from a tissue-box thundercloud above.\",\n\"coldOpen\": \"\\\"One storm per caller. The second storm is free but it lands on YOUR house, statistically, eventually, tonight.\\\"\",\n\"reveal\": \"The fork swings and taps the pushpin labeled HOME; the tissue box cloud drips one single drop onto Duk's hat.\"\n},\n{\n\"premise\": \"Species 8 \u2014 Chef-pirate Lam takes recipes for survival stew, but his ladle-powered taste-tester puppet begins approving dishes that predict which caller will become dinner.\",\n\"host\": \"Lam\",\n\"title\": \"STEW LINE\",\n\"machine\": \"A upside-down mixing-bowl cauldron with a cardboard chimney; a wooden-spoon puppet with felt lips rises on a chopstick elevator, tasting ping-pong-ball stew blobs that glow green from a hidden penlight.\",\n\"coldOpen\": \"\\\"Send me your stew. If the spoon cries, we eat something else. If the spoon laughs, we eat something else ENTIRELY.\\\"\",\n\"reveal\": \"The spoon laughs, then turns and points its handle at the phone \u2014 which rings \u2014 and Lam's apron reads TODAY'S SPECIAL: HOST.\"\n},\n{\n\"premise\": \"Species 9 \u2014 Ghostly quartermaster Onn reads wills on air, but her smoke-machine heir detector starts identifying callers as her own descendants, and the ship sails only if she claims one.\",\n\"host\": \"Onn\",\n\"title\": \"LAST WILL WAVE\",\n\"machine\": \"A tissue-box crypt with dry-ice fog pouring from a toilet-tube chimney; a clothespin hand puppet emerges holding a rolled receipt, silhouette lit amber through orange cellophane windows, wobbling on rubber bands.\",\n\"coldOpen\": \"\\\"Tonight's will leaves everything to a stranger. Callers, describe your grandmother's cough. Impress me. Inherit everything.\\\"\",\n\"reveal\": \"The fog clears; behind Onn, the crypt wall is a mirror, and the reflection holds the will while she holds nothing.\"\n},\n{\n\"premise\": \"Species 10 \u2014 Tiny puppet Dib runs a treasure-appraisal hotline, but his magnifying-glass truth scope starts showing treasure's memories, and one doubloon remembers being swallowed.\",\n\"host\": \"Dib\",\n\"title\": \"DOUBLOON DIAL\",\n\"machine\": \"A matchbox desk under a dollar-store magnifying glass on a bent-coat-hanger arm; the doubloon is a painted bottle cap on a thread, and behind it a shoebox diorama slowly slides, changing what the lens shows.\",\n\"coldOpen\": \"\\\"Hold your treasure to the phone. If it hums, it's cursed. If it SINGS, hang up and run, I'll hold your estate.\\\"\",\n\"reveal\": \"Through the lens we see a whale's throat; the lens pulls back and Dib's entire desk is sitting inside it, already swallowed.\"\n},\n{\n\"premise\": \"Species 11 \u2014 Ancient admiral Gru takes retirement advice calls, but her ship-in-a-bottle oracle starts sailing toward callers' futures, and the ship only stops if someone hangs up first.\",\n\"host\": \"Gru\",\n\"title\": \"BOTTLE HELM\",\n\"machine\": \"A two-liter bottle lying sideways as a glass sea; a folded-paper ship inside rides a pull-string across a salt-bank of flour, masts of toothpicks, sails of teabag paper, lit by birthday candles.\",\n\"coldOpen\": \"\\\"Ask about your future, but speak softly. The ship hears everything and the bottle only opens once, historically, for funerals.\\\"\",\n\"reveal\": \"The ship stops at a tiny port painted inside the bottle's neck \u2014 the port is a perfect miniature of the radio studio, audience and all.\"\n}\n]}",
+          "role": "assistant"
+        },
+        "finish_reason": "stop",
+        "logprobs": null,
+        "raw_output": null
+      }
+    ],
+    "created": 1798070541,
+    "model": "accounts/fireworks/models/glm-5p3-flash",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "object": "chat.completion",
+    "usage": {
+      "prompt_tokens": 181,
+      "completion_tokens": 1424,
+      "total_tokens": 1605,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "reasoning_tokens": 48,
+        "rejected_prediction_tokens": null
+      }
+    }
+  }
+}

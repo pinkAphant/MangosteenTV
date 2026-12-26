@@ -1,0 +1,42 @@
+{
+  "prompt": "🐯🏆 Make a Mangosteen TV Parts Lab JSON recipe with a puppet/1 host. Cast Marmalade the tiger in a crown for Stripe Cup. Give the gold trophy two open handles, a red medallion and a dark base. Display it on a podium with mountain scenery and stones. Use a daytime sky, a rock on the left and a lamp on the right.",
+  "recipe": {
+    "host": {
+      "version": "puppet/1",
+      "species": "tiger",
+      "name": "Marmalade",
+      "wear": "crown"
+    },
+    "set": {
+      "sign": "Stripe Cup",
+      "sky": "day",
+      "left": "rock",
+      "right": "lamp",
+      "ground": "#9bbd59",
+      "hills": "#598a65",
+      "backdrop": "mountains",
+      "trim": "stones",
+      "pedestal": "podium",
+      "signInk": "#fff1b4",
+      "signBack": "#31234c",
+      "signEdge": "#f88549"
+    },
+    "prop": {
+      "name": "Trophy",
+      "parts": [
+        {"id": "base", "color": "#292447", "x": 0, "y": 52, "z": 0, "w": 380, "h": 104, "d": 380, "shape": "post"},
+        {"id": "rim", "color": "#ffbd36", "x": 0, "y": 114, "z": 0, "w": 323, "h": 20, "d": 323, "shape": "post"},
+        {"id": "stem", "color": "#ffbd36", "x": 0, "y": 189, "z": 0, "w": 92, "h": 130, "d": 92, "shape": "post"},
+        {"id": "cup", "color": "#ffbd36", "x": 0, "y": 380, "z": 0, "w": 330, "h": 260, "d": 330, "shape": "post"},
+        {"id": "lip", "color": "#ffdc8e", "x": 0, "y": 506, "z": 0, "w": 354, "h": 34, "d": 354, "shape": "post"},
+        {"id": "badge", "color": "#e94755", "x": 0, "y": 384, "z": 168, "w": 117, "h": 117, "d": 22, "shape": "disc"},
+        {"id": "L308", "color": "#ffbd36", "x": -212, "y": 308, "z": 0, "w": 120, "h": 34, "d": 36, "shape": "box"},
+        {"id": "L460", "color": "#ffbd36", "x": -212, "y": 460, "z": 0, "w": 120, "h": 34, "d": 36, "shape": "box"},
+        {"id": "LGrip", "color": "#ffbd36", "x": -269, "y": 384, "z": 0, "w": 36, "h": 180, "d": 36, "shape": "box"},
+        {"id": "R308", "color": "#ffbd36", "x": 212, "y": 308, "z": 0, "w": 120, "h": 34, "d": 36, "shape": "box"},
+        {"id": "R460", "color": "#ffbd36", "x": 212, "y": 460, "z": 0, "w": 120, "h": 34, "d": 36, "shape": "box"},
+        {"id": "RGrip", "color": "#ffbd36", "x": 269, "y": 384, "z": 0, "w": 36, "h": 180, "d": 36, "shape": "box"}
+      ]
+    }
+  }
+}

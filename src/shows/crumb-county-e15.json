@@ -1,0 +1,327 @@
+{
+  "format": "mangosteen-show/1",
+  "title": "THE TINY CRUMB",
+  "episode": "S1E15 The Crumb's Vacation",
+  "seed": 115,
+  "channel": 64,
+  "set": "bakery",
+  "cast": {
+    "nib": {
+      "name": "Nib",
+      "look": "goat",
+      "color": "#b9a27c",
+      "accent": "#f1e2c4",
+      "scale": 0.95,
+      "wear": [
+        "chefhat"
+      ],
+      "voice": {
+        "voice": "EN_M1",
+        "style": {
+          "happy": 0.5,
+          "loud": 0.3
+        },
+        "pitch": -2,
+        "speed": 1.01,
+        "range": 1.3
+      }
+    },
+    "fluff": {
+      "name": "Fluff",
+      "look": "sheep",
+      "color": "#f3ead8",
+      "accent": "#d9c7b0",
+      "scale": 1,
+      "wear": [
+        "scarf"
+      ],
+      "voice": {
+        "voice": "EN_F2",
+        "style": {
+          "tender": 0.6,
+          "happy": 0.3
+        },
+        "pitch": 3,
+        "speed": 1.02,
+        "range": 1.5
+      }
+    },
+    "daisy": {
+      "name": "Daisy",
+      "look": "cow",
+      "color": "#f1e7d2",
+      "accent": "#6f5646",
+      "scale": 1.2,
+      "wear": [
+        "bowtie"
+      ],
+      "voice": {
+        "voice": "EN_F1",
+        "style": {
+          "happy": 0.5,
+          "tender": 0.4
+        },
+        "pitch": -1,
+        "speed": 0.99,
+        "range": 1.1
+      }
+    }
+  },
+  "cues": [
+    {
+      "do": "title",
+      "text": "THE TINY CRUMB",
+      "sub": "S1E15  THE CRUMB'S VACATION",
+      "hold": 3
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "fluff",
+      "text": "Everyone, the crumb has requested one full day off. It left a very tiny note.",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "fluff",
+      "anim": "wave",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "nib"
+    },
+    {
+      "do": "say",
+      "who": "nib",
+      "text": "A day off? Crumbs do not take days off. Crumbs get swept.",
+      "emote": "furious"
+    },
+    {
+      "do": "say",
+      "who": "nib",
+      "text": "Nobody rests in my bakery without a signed holiday form.",
+      "emote": "shout"
+    },
+    {
+      "do": "cam",
+      "shot": "fluff"
+    },
+    {
+      "do": "say",
+      "who": "fluff",
+      "text": "It is one crumb, Nib. The form is bigger than the crumb.",
+      "emote": "gloomy"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "nib",
+      "text": "Then we shrink the form. Daisy, fetch the tiny pen.",
+      "emote": "neutral"
+    },
+    {
+      "do": "say",
+      "who": "daisy",
+      "text": "I cannot, Nib. I am on security duty. Security does not fetch.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "daisy",
+      "anim": "nod",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "daisy"
+    },
+    {
+      "do": "say",
+      "who": "daisy",
+      "text": "I am guarding this photograph of the crumb. If the real one escapes, we still have proof.",
+      "emote": "neutral"
+    },
+    {
+      "do": "cam",
+      "shot": "fluff"
+    },
+    {
+      "do": "say",
+      "who": "fluff",
+      "text": "Meanwhile I packed its suitcase. It is made of crust, with a little butter handle.",
+      "emote": "giddy"
+    },
+    {
+      "do": "act",
+      "who": "fluff",
+      "anim": "hop",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "nib",
+      "text": "Butter? That butter belongs in the ledger, not on luggage.",
+      "emote": "furious"
+    },
+    {
+      "do": "say",
+      "who": "daisy",
+      "text": "Already logged. One butter, missing, presumed vacationing.",
+      "emote": "smug"
+    },
+    {
+      "do": "cam",
+      "shot": "nib"
+    },
+    {
+      "do": "say",
+      "who": "nib",
+      "text": "Fine. The crumb may go. But it must fill out form number one.",
+      "emote": "shout"
+    },
+    {
+      "do": "say",
+      "who": "nib",
+      "text": "Question one: are you a crumb, a loaf, or a very ambitious dust?",
+      "emote": "neutral"
+    },
+    {
+      "do": "act",
+      "who": "nib",
+      "anim": "wiggle",
+      "hold": 0.9
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "fluff",
+      "text": "It ticked the third box. It also ticked your name for some reason.",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "daisy"
+    },
+    {
+      "do": "say",
+      "who": "daisy",
+      "text": "That means you are legally traveling too, Nib. Enjoy the beach.",
+      "emote": "happy"
+    },
+    {
+      "do": "act",
+      "who": "nib",
+      "anim": "bonk",
+      "hold": 0.8
+    },
+    {
+      "do": "cam",
+      "shot": "nib"
+    },
+    {
+      "do": "say",
+      "who": "nib",
+      "text": "I am not going to the beach. I am going to stand here and worry loudly.",
+      "emote": "furious"
+    },
+    {
+      "do": "cam",
+      "shot": "fluff"
+    },
+    {
+      "do": "say",
+      "who": "fluff",
+      "text": "We will cover your shifts. Fluff becomes the bread, Daisy becomes the counter.",
+      "emote": "happy"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "daisy",
+      "text": "And the ledger says the bakery earned one loaf of nothing today.",
+      "emote": "giddy"
+    },
+    {
+      "do": "say",
+      "who": "daisy",
+      "text": "First paid loaf of nothing in bakery history. I am so proud.",
+      "emote": "tender"
+    },
+    {
+      "do": "act",
+      "who": "fluff",
+      "anim": "dance",
+      "hold": 1.1
+    },
+    {
+      "do": "cam",
+      "shot": "nib"
+    },
+    {
+      "do": "say",
+      "who": "nib",
+      "text": "Wait. If the crumb is on vacation, who is eating the orders?",
+      "emote": "panicked"
+    },
+    {
+      "do": "cam",
+      "shot": "wide"
+    },
+    {
+      "do": "say",
+      "who": "fluff",
+      "text": "Relax, Nib. Every customer only orders the same crumb anyway.",
+      "emote": "smug"
+    },
+    {
+      "do": "say",
+      "who": "nib",
+      "text": "Then the crumb is not on vacation. The crumb is on a delivery.",
+      "emote": "smug"
+    },
+    {
+      "do": "act",
+      "who": "daisy",
+      "anim": "clap",
+      "hold": 0.9
+    },
+    {
+      "do": "cam",
+      "shot": "daisy",
+      "hold": 0.5
+    },
+    {
+      "do": "say",
+      "who": "daisy",
+      "text": "Business trip. I am billing it as a business trip.",
+      "emote": "giddy"
+    },
+    {
+      "do": "cam",
+      "shot": "nib"
+    },
+    {
+      "do": "say",
+      "who": "nib",
+      "text": "Approved. Next week, the muffin requests a funeral.",
+      "emote": "neutral"
+    }
+  ]
+}
