@@ -1,0 +1,48 @@
+TITLE: THE TINY LIGHTHOUSE
+EP: S1E16 The Fog Committee
+CHANNEL: 60
+SET: harbor
+SEED: 217
+CAST: wick=owl, marina=seal, ledger=raccoon
+ACTOR wick: color=#8b6a4a accent=#f2e2c0 scale=0.9 wear=bowtie voice=EN_F2 speed=1.04 pitch=4 range=1.6 style=excited:0.6+soft:0.4
+ACTOR marina: color=#8e9aa8 accent=#e9eef2 scale=1.05 wear=bow voice=EN_F1 speed=0.98 pitch=-2 range=1.3 style=tender:0.7+happy:0.4
+ACTOR ledger: color=#868a93 accent=#e1e3e8 scale=0.95 wear=scarf voice=EN_M1 speed=0.99 pitch=-3 range=0.7 style=tired:0.35+soft:0.3
+
+[title S1E16  THE FOG COMMITTEE]
+[cam auto]
+wick (giddy): Crew meeting! The fog has applied for formal membership. It is outside right now.
+[act wick wave 1]
+marina (giddy): I know. I heard it knocking. It knocked on everything, very politely.
+ledger (neutral): I have the application. Every field says damp. Name, damp. Address, damp.
+[cam wick]
+wick (excited): Emergency references say damp too. Damp, damp, and a third damp.
+marina (giddy): Consistency! That is the mark of a serious applicant. I am preparing a ceremony.
+[act marina dance 1.1]
+[cam ledger]
+ledger (whisper): Marina, we have not interviewed it. We do not know if the fog is trustworthy.
+marina (smug): Ledger, the fog once hid us from the green ship's bill. That is loyalty.
+[act ledger shrug 0.8]
+[cam wide]
+wick (shout): I will conduct the interview. Fog! Please state your name for the committee.
+[cam wick]
+wick (neutral): It says damp. Moving on. Where do you see yourself in five years?
+ledger (gloomy): It said damp again. I want it on record that the form is all damp.
+[act ledger wiggle 0.9]
+[cam marina]
+marina (giddy): The ceremony is ready. I wrote a speech and a small song for the wet guest.
+ledger (whisper): One concern. If we admit the fog, it may bring its cousin, drizzle.
+[cam wick]
+wick (smug): Drizzle can apply in spring like everyone else. This is a fair committee.
+[act wick nod 0.8]
+[cam wide]
+ledger (sleepy): Final review. Skills: damp. Weaknesses: damp. Salary requested: damp.
+marina (giddy): It asks for no lamp time and it already owns the whole harbor. Hired.
+[act marina clap 1]
+[cam ledger]
+ledger (neutral): Then the fog is admitted. Unanimously. I will stamp the form with damp.
+wick (excited): Welcome to the crew, fog! Your first duty is standing over there, being fog.
+[act wick spin 1]
+[cam wide]
+marina (giddy): The ceremony went perfectly. Nobody could see anything, but it went perfectly.
+ledger (sleepy): Next week the tide applies. I have read its form. It is all wet.
+wick (giddy): Committee adjourned! Somebody tell the fog it is promoted.

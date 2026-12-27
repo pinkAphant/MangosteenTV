@@ -1,10 +1,15 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { readFileSync } from 'node:fs'
+import { existsSync, readFileSync } from 'node:fs'
 import { buildCatalog } from './build-catalog.mjs'
+import { parseScript } from '../src/engine/screenplay.ts'
 import { isCatalog, loadCatalog, CATALOG_URL } from '../src/engine/catalogFeed.ts'
 
-const read = path => JSON.parse(readFileSync(new URL('../src/' + path + '.json', import.meta.url)))
+const read = path => {
+  const scriptUrl = new URL('../src/' + path + '.script', import.meta.url)
+  if (existsSync(scriptUrl)) return parseScript(readFileSync(scriptUrl, 'utf8')).show
+  return JSON.parse(readFileSync(new URL('../src/' + path + '.json', import.meta.url), 'utf8'))
+}
 const feed = buildCatalog([
   { slug: 'bone-election', json: read('shows/bone-election') },
   { slug: 'a-quiet-march', movie: true, json: read('movies/a-quiet-march') },

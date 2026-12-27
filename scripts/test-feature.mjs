@@ -2,10 +2,12 @@ import {chromium} from 'playwright-core'
 import fs from 'node:fs'
 import assert from 'node:assert/strict'
 import {validateMovie} from '../src/engine/showScript.ts'
+import {parseScript} from '../src/engine/screenplay.ts'
 import {shotsOf} from '../src/engine/camera.ts'
 import {timeline,locate} from '../src/engine/timeline.ts'
 const slug=process.env.FEATURE??'christmas-cats'
-const m=validateMovie(JSON.parse(fs.readFileSync('src/movies/'+slug+'.json')))
+const rawFile=fs.existsSync('src/movies/'+slug+'.json')?'src/movies/'+slug+'.json':'src/movies/'+slug+'.script'
+const m=validateMovie(rawFile.endsWith('.script')?parseScript(fs.readFileSync(rawFile,'utf8')).show:JSON.parse(fs.readFileSync(rawFile,'utf8')))
 const t=timeline(m)
 const origin=process.env.TV_URL??'http://localhost:4448'
 const path='.zwork/cats/frames/'

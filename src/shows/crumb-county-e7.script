@@ -1,0 +1,70 @@
+TITLE: THE TINY CRUMB
+EP: S1E7 The Leaky Ledger
+CHANNEL: 64
+SET: bakery
+SEED: 707
+CAMERA: manual
+CAST: nib, fluff, daisy
+ACTOR nib: name=Nib color=#b9a27c accent=#f1e2c4 scale=0.95 wear=chefhat
+ACTOR fluff: name=Fluff color=#f3ead8 accent=#d9c7b0 scale=1 wear=scarf
+ACTOR daisy: name=Daisy color=#f1e7d2 accent=#6f5646 scale=1.2 wear=bowtie
+
+[title S1E7  THE LEAKY LEDGER]
+[cam wide]
+nib (panicked): The ledger is leaking ink. Tiny ledger, enormous puddle.
+[act nib hop 0.8]
+[cam fluff]
+fluff (gloomy): The pages are crying because somebody never paid for bread.
+[cam daisy]
+daisy (neutral): Which bread? The ledger has three hundred years of bread.
+[cam nib]
+nib (smug): It is not a crying page. It is a loose spine.
+[act fluff shrug 0.8]
+fluff (whisper): A loose spine is what sadness calls a symptom.
+[cam wide]
+daisy (giddy): I can fix it. I will read the repair order.
+[cam nib]
+nib (neutral): That is my order. It says, seal the leak.
+[cam daisy]
+daisy (smug): Seal the leak? I only know one seal, and it belongs on a pie.
+[act daisy nod 0.8]
+[cam fluff]
+fluff (giddy): A pie is a warm bath for paperwork.
+[cam nib]
+nib (shout): Fine. Put the ledger in one pie, but do not bake the accounts.
+[cam wide]
+daisy (neutral): Understood. I will bake only the parts with names.
+[cam nib]
+nib (gloomy): That is every part.
+[cam daisy]
+daisy (giddy): Then the oven is the right size for history.
+[cam wide]
+[fx 2]
+fluff (panicked): Wait. Tuesday is in the old accounts. He may become filling.
+[act fluff wiggle 0.8]
+[cam nib]
+nib (furious): Tuesday is a customer, not a raisin.
+[cam daisy]
+daisy (smug): The ledger says Tuesday owes one crumb.
+[cam fluff]
+fluff (neutral): The crumb has wages now. It can pay in bread.
+[cam nib]
+nib (sleepy): The crumb is assistant manager. It cannot fund its own debt.
+[cam daisy]
+daisy (whisper): Then I will enter the debt under Tuesday's pie.
+[act nib bonk 0.8]
+[cam wide]
+fluff (smug): The ink has stopped. The pie is listening.
+[cam nib]
+nib (neutral): It stopped because you put the cover on upside down.
+[cam daisy]
+daisy (smug): That is how pies keep secrets.
+[act daisy spin 0.9]
+[cam fluff]
+fluff (giddy): The pages are dry, but now they smell like Tuesday.
+[cam wide]
+nib (gloomy): Good. The next order is one honest slice.
+daisy (shout): I will bake the whole truth, with extra crust.
+[act nib shrug 0.8]
+[cam fluff]
+fluff (whisper): The receipt has requested a birthday.

@@ -1,0 +1,30 @@
+TITLE: MOSS RADIO
+EP: S1E2 Night Walk News
+CHANNEL: 65
+SET: alley
+SEED: 83
+CAMERA: manual
+CAST: howl, nutmeg
+ACTOR howl: name=Howl accent=#e8edf2
+ACTOR nutmeg: name=Nutmeg accent=#f3d7b0
+
+[title S1E2  NIGHT WALK NEWS]
+[cam wide]
+howl (sleepy): This is Moss Radio. The sidewalk is broadcasting again.
+[cam nutmeg]
+nutmeg (panicked): I heard the sidewalk. It asked for a smaller moon.
+howl (smug): Moons do not take requests. Moons take naps.
+[act howl shrug 0.8]
+[cam wide]
+nutmeg (giddy): Then I will hide a nut in the request and call it weather.
+howl (neutral): Weather is just a nut with better lighting.
+[cam nutmeg]
+nutmeg (furious): Look! The lamp post is wearing my missing mitten!
+[act nutmeg hop 0.8]
+howl (whisper): The lamp post is cold, so leave the mitten and take the light.
+[cam howl]
+howl (gloomy): Tonight on Moss Radio, we walk until the street forgets us.
+[cam wide]
+nutmeg (shout): If the street forgets us, I will remind it with a nut.
+[act howl wave 0.8]
+howl (sleepy): Good night, woods. The mitten stays on duty.

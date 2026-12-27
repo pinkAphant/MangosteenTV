@@ -1,0 +1,29 @@
+TITLE: NIGHT SHIFT
+EP: A short alley hello
+CHANNEL: 62
+SET: alley
+SEED: 72
+CAMERA: manual
+CAST: bandit, prickle, slip, otis
+ACTOR bandit: name=Bandit accent=#f2efe8
+ACTOR prickle: name=Prickle accent=#f0dcc4
+ACTOR slip: name=Slip accent=#eef3f7
+ACTOR otis: name=Otis accent=#f0d2a8
+
+[title | A SHORT ALLEY HELLO | 2.4]
+[cam wide]
+bandit (smug): Night shift is open, and the moon still owes me rent.
+[act bandit shrug 0.8]
+prickle (whisper): I brought my spines in case the rent gets loud.
+[cam slip]
+slip (giddy): I cannot climb the dumpster, so I applaud the dumpster.
+[act slip wave 0.8]
+otis (shout): I slid here on purpose, and the alley slid back.
+[act otis spin 0.9]
+[cam wide]
+bandit (sleepy): Then the dumpster is management, and we are the night.
+[act prickle nod 0.7]
+prickle (neutral): I will nap beside management and call it security.
+slip (whisper): Please clap softly, the moon is trying to hide.
+[act otis wave 0.8]
+otis (smug): Night shift adjourned, and nobody paid the moon.

@@ -1,0 +1,34 @@
+TITLE: TIDE CLUB
+EP: S1E1 The Shell Wants A Mic
+CHANNEL: 67
+SET: pond
+SEED: 84
+CAMERA: manual
+CAST: shelly, rio, slip
+ACTOR shelly: name=Shelly accent=#d4e88a
+ACTOR rio: name=Rio accent=#ffe14d
+ACTOR slip: name=Slip accent=#eef3f7
+
+[title S1E1  THE SHELL WANTS A MIC]
+[cam wide]
+rio (shout): Welcome to Tide Club! The pond has a talent show!
+[act rio wave 0.9]
+[cam shelly]
+shelly (sleepy): I brought my house. My house would like to sing.
+slip (smug): Houses cannot sing. Houses can only be damp.
+[cam rio]
+rio (giddy): Damp is a genre! I invented it on a Tuesday!
+[act rio dance 1]
+[cam wide]
+shelly (whisper): Then I will hum very slowly and call it a ballad.
+slip (panicked): I clapped, and the clap slipped into the water, sorry.
+[act slip wiggle 0.8]
+[cam rio]
+rio (smug): A lost clap is still applause if the lily pad heard it.
+shelly (neutral): The lily pad is my manager. It takes ten percent of naps.
+[cam slip]
+slip (giddy): I will pay the nap tax in bubbles. Bubbles are shiny money.
+[cam wide]
+rio (shout): Tide Club is closed. Please return your borrowed puddles.
+[act shelly nod 0.8]
+shelly (sleepy): Tune in next time, when the shell asks for an encore.

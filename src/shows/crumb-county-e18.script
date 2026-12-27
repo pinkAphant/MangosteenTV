@@ -1,0 +1,53 @@
+TITLE: THE TINY CRUMB
+EP: S1E18 The Bakery's Birthday
+CHANNEL: 64
+SET: bakery
+SEED: 118
+CAMERA: manual
+CAST: nib, fluff, daisy
+ACTOR nib: name=Nib color=#b9a27c accent=#f1e2c4 scale=0.95 wear=chefhat
+ACTOR fluff: name=Fluff color=#f3ead8 accent=#d9c7b0 scale=1 wear=scarf
+ACTOR daisy: name=Daisy color=#f1e7d2 accent=#6f5646 scale=1.2 wear=bowtie
+
+[title S1E18  THE BAKERY'S BIRTHDAY]
+[cam wide]
+fluff (giddy): Everybody stop kneading. The bakery is one year old today.
+[act fluff hop 0.9]
+[cam nib]
+nib (neutral): Fluff, this building predates calendars. It possibly predates bread.
+daisy (smug): The ledger says the bakery was born on a Tuesday. It is in the ledger.
+[cam fluff]
+fluff (giddy): Then we celebrate. I have already told the crumbs.
+[cam wide]
+nib (shout): Told them what, exactly? Crumbs do not have ears, Fluff.
+fluff (smug): They have corners, Nib. Corners hear everything.
+[act nib shrug 0.8]
+[cam daisy]
+daisy (giddy): I baked a cake shaped like the bakery. It has a tiny door you can eat.
+[cam nib]
+nib (neutral): A cake of the bakery, inside the bakery. That is how buildings are eaten.
+fluff (whisper): The crumbs have filed a request. They want the day off. All of them.
+[act nib bonk 0.8]
+[cam wide]
+nib (furious): They took one day off in episode fifteen! It goes to their heads.
+daisy (smug): It is a paid day off. The ledger logged it as a loaf of nothing.
+[cam fluff]
+fluff (neutral): Be gentle, Nib. One of the crumbs is wearing a tiny hat for the occasion.
+[act fluff nod 0.8]
+[cam wide]
+nib (sleepy): Fine. The crumbs may have the day off. But someone must run the register.
+daisy (giddy): The bakery itself can run it. Tuesday always said it was a hands-on building.
+[cam nib]
+nib (panicked): Tuesday buys the bakery? On its birthday? That is backwards paperwork.
+fluff (giddy): It is a gift, Nib. The building is buying itself a loving owner.
+[act daisy dance 1.1]
+[cam wide]
+[fx 2.4]
+daisy (smug): The flour settled into a signature. Tuesday signed in flour. It is official.
+nib (giddy): One form. Signed in flour. This is the greatest day in bread history.
+[cam fluff]
+fluff (neutral): Happy birthday, bakery. The crumbs send their corners as a hug.
+[act nib wave 1]
+[cam wide]
+nib (whisper): Next week we celebrate the ledger's birthday. It says it is four hundred.
+fluff (giddy): Then we shall need a much bigger cake, and possibly a new bakery.

@@ -1,0 +1,73 @@
+TITLE: THE TINY CRUMB
+EP: S1E4 The Great Flour Emergency
+CHANNEL: 64
+SET: bakery
+SEED: 204
+CAMERA: manual
+CAST: nib, fluff, daisy
+ACTOR nib: name=Nib color=#b9a27c accent=#f1e2c4 scale=0.95 wear=chefhat
+ACTOR fluff: name=Fluff color=#f3ead8 accent=#d9c7b0 scale=1 wear=scarf
+ACTOR daisy: name=Daisy color=#f1e7d2 accent=#6f5646 scale=1.2 wear=bowtie
+
+[title S1E4  THE GREAT FLOUR EMERGENCY]
+[cam wide]
+nib (neutral): We have no flour. This is a bakery. What do we bake?
+[cam fluff]
+fluff (giddy): I made a snowman. He was very quiet.
+[cam daisy]
+daisy (smug): He is our best employee.
+[act daisy nod 0.8]
+[cam nib]
+nib (furious): Fluff, did you use the flour?
+[cam fluff]
+fluff (neutral): Only the white part.
+[cam daisy]
+daisy (neutral): Fluff asked for extra flour. So I brought the entire sack.
+[cam nib]
+nib (shout): That was not what anyone meant!
+[cam daisy]
+daisy (sleepy): It was the smallest sack we had. It was also the only sack.
+[act daisy shrug 0.8]
+[cam wide]
+nib (panicked): This is officially a bakery emergency!
+[act nib hop 0.8]
+fluff (whisper): I am panicking politely.
+daisy (giddy): Should I put emergency on the menu?
+[cam nib]
+nib (neutral): No. Fetch the tiny ledger. We must account for every crumb.
+[cam daisy]
+daisy (neutral): Found it. It says Tuesday owns the missing crumb.
+[cam fluff]
+fluff (panicked): Tuesday came back? Is he still waiting outside?
+[cam nib]
+nib (smug): The ledger says paid. Tuesday owns one crumb and one mystery.
+[cam fluff]
+fluff (gloomy): The crumb is on my snowman. He was the nose.
+[act fluff wiggle 0.8]
+[cam daisy]
+daisy (smug): Then Tuesday owns a snowman nose. That is a lease.
+[cam nib]
+nib (gloomy): We cannot serve leased flour. We need a solution.
+[cam daisy]
+daisy (neutral): I could ask the snowman for his recipe.
+[cam fluff]
+fluff (whisper): He says flour, water, and a little courage.
+[cam nib]
+nib (shout): That is bread. Bake the snowman at once!
+[cam daisy]
+daisy (neutral): What about Tuesday's crumb?
+nib (smug): It is leased. Bake around it.
+[cam wide]
+[fx 2]
+[cam daisy]
+daisy (giddy): It is called Emergency Bread.
+[cam nib]
+nib (furious): We cannot sell panic by the loaf.
+[cam fluff]
+fluff (giddy): Tuesday ordered forty. It is our most popular order.
+[act fluff dance 1.1]
+[cam nib]
+nib (neutral): Then flour emergency is now a daily special.
+[cam wide]
+daisy (smug): I already sold tomorrow's water.
+[act nib bonk 0.8]

@@ -1,0 +1,66 @@
+TITLE: THE TINY QUEST
+EP: Chapter Six The Snow Mystery
+CHANNEL: 56
+SET: yard
+SEED: 111
+CAST: biscuit, dot=frog, clover=bunny, pickles
+ACTOR biscuit: name=Biscuit
+ACTOR dot: color=#3d9a45 accent=#c8e86a scale=1.05 voice=EN_F2 speed=1.02 pitch=4 range=1.4 style=happy:0.7+excited:0.4
+ACTOR clover: color=#e8d8c8 accent=#f6eee4 scale=1 voice=EN_F2 pitch=5 range=1.55 style=happy:0.8+excited:0.3
+ACTOR pickles: name=Pickles color=#c46a2a accent=#f0d0a0 scale=1.1 voice=EN_M1 pitch=-4 range=0.65 style=tired:0.3+soft:0.4
+
+[title CHAPTER SIX  THE SNOW MYSTERY]
+[cam wide]
+biscuit (panicked): Friends! The yard is gone! Someone painted the theft white!
+[act biscuit spin 1]
+[cam dot]
+dot (smug): Overnight, the whole yard turned white and slightly colder.
+[cam clover]
+clover (giddy): I packed a tiny scarf, in case the yard comes back cold.
+[cam pickles]
+pickles (sleepy): I slept through the theft. Being asleep is my legal alibi.
+[title | PART TWO  THE EVIDENCE | 2.2]
+[cam dot]
+dot (neutral): I will gather testimony. The fence saw everything, probably.
+[act dot wiggle 0.8]
+[cam wide]
+dot (whisper): The fence says white fell from the sky and did not steal.
+[cam pickles]
+pickles (gloomy): The fence once borrowed my nap spot and never returned it.
+[cam clover]
+clover (furious): The fence is protecting the sky! Fences love the sky!
+[act clover bonk 0.8]
+[cam biscuit]
+biscuit (shout): Then the sky stole our yard and wore it as a costume!
+[cam pickles]
+pickles (neutral): If the sky stole it, the sky has terrible taste in yards.
+[title | PART THREE  THE COLD TRUTH | 2.2]
+[cam wide]
+dot (shout): New evidence! The white stuff is cold, wet, and suspicious!
+[act dot hop 0.8]
+[cam clover]
+clover (smug): I tasted it. It is frozen sky juice, and I feel heroic.
+[cam pickles]
+pickles (sleepy): Tasting weather is brave. I support it from right here.
+[cam biscuit]
+biscuit (giddy): If it is sky juice, then we are drinking altitude, friends!
+[cam pickles]
+pickles (smug): I taste it too, from indoors, with my eyes closed, safely.
+[act pickles shrug 0.8]
+[cam biscuit]
+biscuit (gloomy): So the yard is under the white, and we cannot lift the sky.
+[cam dot]
+dot (giddy): Wrong, we lift it slowly, by rolling in it like experts.
+[act dot dance 1]
+[cam clover]
+clover (giddy): Snow is not a thief, snow is a blanket with excellent aim!
+[cam pickles]
+pickles (sleepy): Blankets are my field. This yard is now my second blanket.
+[act pickles nod 0.8]
+[cam biscuit]
+biscuit (neutral): Case closed! The yard was never stolen, just freshly painted!
+[act biscuit wave 0.9]
+[cam dot]
+dot (whisper): I will file the case under winter, which is a slow season.
+[cam clover]
+clover (whisper): Next chapter, the scarf gets a tiny hat, and I get a nap.

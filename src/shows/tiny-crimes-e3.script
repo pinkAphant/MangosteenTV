@@ -1,0 +1,75 @@
+TITLE: TINY FOREST DETECTIVES
+EP: S1E3 The Case of the Borrowed Moon
+CHANNEL: 66
+SET: forest
+SEED: 303
+CAMERA: manual
+CAST: truffle, squeak, prickle
+ACTOR truffle: name=Truffle color=#f2a6b3 accent=#ffd9df scale=1 wear=bowtie
+ACTOR squeak: name=Squeak color=#b9b4ad accent=#f3d6cf scale=0.82
+ACTOR prickle: name=Prickle color=#8a6a4a accent=#e8d2a8 scale=0.86 wear=shades
+
+[title S1E3  THE CASE OF THE BORROWED MOON]
+[cam wide]
+truffle (panicked): Detectives! The moon has fallen into a puddle.
+squeak (panicked): That means the sky is empty!
+[cam prickle]
+prickle (sleepy): It is a reflection, Truffle. The moon is still above us.
+[cam truffle]
+truffle (smug): A reflection needs a permit.
+[act prickle shrug 0.8]
+[cam squeak]
+squeak (giddy): Look closer. The puddle also contains a tree.
+[cam prickle]
+prickle (smug): Then the tree stole the moon and put it in water.
+[cam wide]
+truffle (shout): Freeze, tree! You are under arrest!
+[act truffle bonk 0.8]
+squeak (neutral): It has roots. It cannot freeze or leave.
+[cam prickle]
+prickle (neutral): That makes it a very cooperative suspect.
+[cam truffle]
+truffle (furious): I am placing the tree under arrest.
+[act squeak wiggle 0.8]
+squeak (gloomy): You cannot cuff a trunk. It has no wrists.
+[cam truffle]
+truffle (smug): I have a leaf. It is basically a warrant.
+[cam prickle]
+prickle (whisper): That leaf says "do not feed the tree."
+[act truffle shrug 0.8]
+[cam squeak]
+squeak (panicked): This is the missing acorn! It was filed under evidence.
+[cam prickle]
+prickle (gloomy): And the stolen echo is here too. Somebody put it in a jar.
+[cam wide]
+truffle (neutral): Why would a tree collect an acorn and an echo?
+prickle (whisper): They are hidden under its roots.
+[cam squeak]
+squeak (whisper): Someone is collecting pieces of the forest one by one.
+[act squeak hop 0.8]
+[cam truffle]
+truffle (shout): First the acorn. Then the echo. Now the moon.
+[cam prickle]
+prickle (neutral): The moon is only borrowed. The puddle has to give it back.
+[cam wide]
+squeak (giddy): The giant footprint from the acorn case points away from this tree.
+truffle (neutral): Then the tree is innocent. We must arrest the puddle.
+[act truffle nod 0.8]
+[cam squeak]
+squeak (panicked): Wait. The footprint ends at the puddle.
+[cam prickle]
+prickle (smug): That is not a footprint. It is a drain.
+[cam wide]
+truffle (furious): The puddle is taking the forest!
+[act squeak bonk 0.8]
+squeak (neutral): Acorn, echo, moon. It is building a tiny collection.
+[cam prickle]
+prickle (gloomy): Or the forest is draining itself into the dark.
+[cam truffle]
+truffle (smug): Case closed. The dark did it.
+[act truffle dance 1.1]
+[cam squeak]
+squeak (whisper): How do we arrest the dark?
+[cam prickle]
+prickle (sleepy): Turn on a lamp. Then it will have to leave.
+[act prickle nod 0.8]

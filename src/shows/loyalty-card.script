@@ -1,0 +1,72 @@
+TITLE: EXACT CHANGE
+EP: S1E3 The Loyalty Card
+CHANNEL: 50
+SET: counter
+SEED: 142
+CAST: marge, hank, dot
+ACTOR marge: name=Marge
+ACTOR hank: name=Hank wear=scarf
+ACTOR dot: name=Dot wear=bow
+
+[title S1E3  THE LOYALTY CARD]
+[cam wide]
+dot (giddy): Attention! I invented the loyalty card of the century!
+[cam marge]
+marge (sleepy): The store did not order an invention. Who allowed joy?
+[cam dot]
+dot (shout): Ten stamps earn a hug! It is on the card, so it is law!
+[act dot hop 0.8]
+[cam hank]
+hank (neutral): I would like a card. I have been loyal my whole life.
+[cam marge]
+marge (smug): Loyal to what? You have never bought anything here.
+[cam hank]
+hank (whisper): I am loyal to the building. I wave at it daily.
+[cam dot]
+dot (giddy): Stamp him! Stamps go on the card, or a lovely scarf!
+[cam marge]
+marge (neutral): Stamps are earned by purchases. That is the trick.
+[act marge shrug 0.8]
+[cam hank]
+hank (neutral): Then I will buy one thing. What is the cheapest thing?
+[cam marge]
+marge (smug): The gum. It is one dollar and it changed one life.
+[cam wide]
+[fx 2.4]
+[cam hank]
+hank (giddy): Paid. One stamp. Stamp the scarf, not the card.
+[cam marge]
+marge (sleepy): Nine more gums is nine dollars of pure joy, Hank.
+[cam hank]
+hank (gloomy): Money is no object. I have two dollars and a dream.
+[act hank shrug 0.8]
+[cam dot]
+dot (shout): Then buy two gums and dream the other seven! Genius!
+[cam marge]
+marge (smug): No dream gums. We barely stock the real ones.
+[cam wide]
+[fx 2.4]
+[cam hank]
+hank (giddy): Two gums, two stamps. My scarf is becoming art.
+[act hank spin 0.8]
+[cam marge]
+marge (furious): You have three stamps. Math is not emotional, Hank.
+[cam dot]
+dot (panicked): Round up! Math rounds up for bears in great scarves!
+[cam marge]
+marge (sleepy): You have nine stamps. I cannot fight the scarf.
+[cam dot]
+dot (shout): And the tenth stamp goes to me! For enthusiasm!
+[act dot hop 0.8]
+[cam marge]
+marge (neutral): Awarded. One hug, redeemed at the counter, tax free.
+[cam wide]
+[fx 2.4]
+[cam dot]
+dot (giddy): A hug from a cashier! I will frame this moment too!
+[act dot wiggle 0.8]
+[cam hank]
+hank (gloomy): I came in for a card. I am leaving with folklore.
+[act hank wave 0.8]
+[cam marge]
+marge (whisper): I invented nothing today. Tomorrow I invent refunds.

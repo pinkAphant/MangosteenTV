@@ -1,0 +1,87 @@
+TITLE: HOW TO RUIN CHRISTMAS
+RATING: G
+SEED: 12242347
+CAST: bandit, grumble, nick, twinkle, ginger, blitz
+ACTOR bandit: voice=bm_lewis speed=1 style=tired:0.35+angry:0.4
+ACTOR grumble: scale=1.04 wear=tophat voice=am_fenrir pitch=-4.5 style=angry:0.55+tired:0.4
+ACTOR nick: voice=am_michael pitch=-3.5
+ACTOR twinkle: wear=partyhat voice=af_bella style=excited:0.7+happy:0.4
+ACTOR ginger: wear=chefhat voice=af_nicole speed=1.03 pitch=3.5 range=1.55 style=angry:0.65+excited:0.55
+ACTOR blitz: wear=scarf voice=am_adam speed=1.02 range=1.35 style=excited:0.5+loud:0.35
+
+[title | A Holiday Disaster in Six Violations | 3.2]
+[cam auto]
+
+[set northpole]
+[hold 0.6]
+nick (panicked): Eleven minutes to liftoff! Why is there a yellow steel boot clamped to my sleigh?
+grumble (smug): Unpaid snow-zone meter since nineteen aught-four. Plus your deer lacks mudflaps.
+[act grumble nod 0.8]
+bandit (giddy): Relax, Santa. I already unscrewed the North Pole and sold it as scrap barber pipe.
+blitz (sleepy): Also, full disclosure, I traded the left sleigh runner for a lukewarm turnip.
+[act nick bonk 0.8]
+nick (furious): You traded flight capability for one root vegetable?!
+blitz (smug): It had a very persuasive bruise shaped like a cloud.
+[cam wide]
+[fx 2]
+[cam auto]
+bandit (shout): There goes the polar magnet! Compasses everywhere now point straight at a dumpster!
+
+[set workshop]
+[hold 0.6]
+twinkle (panicked): Boss! Somebody shredded the Nice List and loaded the wrapping machine with gravel!
+bandit (smug): Not just gravel! Each box also contains one loose battery that does not fit anything!
+[act bandit dance 0.9]
+ginger (shout): Attention management! The baked goods are officially on strike!
+nick (gloomy): Ginger, you cannot strike on Christmas Eve! Who will sit on the little plates?
+ginger (furious): Put your own knees in a glass of warm milk, big red! We locked the ovens!
+[act ginger wave 0.8]
+twinkle (panicked): Worse! Bandit swapped all the toy trains with tiny laminated tax forms!
+bandit (giddy): Nothing teaches holiday wonder quite like Schedule C depreciation!
+
+[set candyworks]
+[hold 0.6]
+twinkle (excited): At least the peppermint vat is safe! Nobody could ruin ten thousand candy canes!
+ginger (smug): I poured twelve gallons of dill pickle brine and onion juice into the mixer.
+[face twinkle panicked 1.1]
+bandit (giddy): We also bent the hooks straight so they just roll off the branches onto the dog!
+[act bandit clap 0.8]
+twinkle (shout): The whole factory smells like a submarine sandwich left on a radiator!
+ginger (giddy): Call it artisanal winter tartar! No refunds!
+
+[set snowtown]
+[hold 0.6]
+grumble (smug): Phase four. Unplug every twinkle light on this block and issue glare citations.
+bandit (giddy): I rewired the town wreath speaker to blare dial-up modem screeches!
+blitz (excited): Wait, wait! Rewire it to play a smoke-detector chirp every forty-seven seconds!
+[act blitz hop 0.8]
+grumble (smug): Diabolical. Every household will spend all morning standing on chairs with a broom.
+bandit (shout): And I put a parking ticket on that snowman for loitering without pants!
+[act bandit spin 0.9]
+blitz (sleepy): I ate his carrot nose too. Better than the turnip, honestly.
+
+[set fireside]
+[hold 0.6]
+nick (shout): Stop right there! I took the bus here with one last Emergency Joy Present!
+twinkle (excited): Open it! Prove the spirit of Christmas cannot be towed or pickled!
+bandit (smug): Go ahead, big guy. Check the ribbon.
+[act nick shrug 0.8]
+nick (gloomy): It is an alarm clock ringing at four in the morning, glued inside a clam shell.
+ginger (giddy): And I filled all the stockings on the mantel with lukewarm coleslaw!
+[face nick sleepy 1.2]
+twinkle (panicked): Even the little sock for the cat?!
+ginger (shout): Especially the cat! Extra cabbage, zero tinsel!
+
+[set courtroom]
+[hold 0.6]
+grumble (shout): Order in the midnight court! Case forty-seven: the People versus December.
+nick (gloomy): Your Honor, you are the badger who booted my sleigh twenty minutes ago.
+grumble (furious): Overruled! Having read the evidence, this holiday lacks a valid chimney license.
+[act grumble bonk 0.8]
+bandit (giddy): The prosecution moves to replace Christmas Day with Double Monday!
+ginger (excited): Mandatory dentist appointments at dawn and onion candy canes for everybody!
+nick (sleepy): Fine. Keep the sleigh. I am moving to Florida to sell pool noodles.
+[cam wide]
+[act bandit dance 1]
+grumble (smug): Judgment entered! Christmas is officially ruined, towed, and closed until never!
+bandit (giddy): Happy Double Monday, folks! Check your ceilings for that smoke-detector battery!

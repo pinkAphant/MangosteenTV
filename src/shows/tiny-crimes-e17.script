@@ -1,0 +1,54 @@
+TITLE: TINY FOREST DETECTIVES
+EP: S1E17 The Acorn Writes a Memoir
+CHANNEL: 66
+SET: forest
+SEED: 217
+CAST: truffle, squeak, prickle
+ACTOR truffle: name=Truffle color=#f2a6b3 accent=#ffd9df scale=1 wear=bowtie
+ACTOR squeak: name=Squeak color=#b9b4ad accent=#f3d6cf scale=0.82
+ACTOR prickle: name=Prickle color=#8a6a4a accent=#e8d2a8 scale=0.86 wear=shades
+
+[title S1E17  THE ACORN WRITES A MEMOIR]
+[cam wide]
+truffle (giddy): Case file, day sixty. The acorn has published a book. We are in chapter two.
+[act truffle wave 0.9]
+squeak (panicked): It is a memoir! Chapter one is called, I Was The Detective All Along.
+[cam prickle]
+prickle (neutral): Chapter two accuses Truffle of being the tiny suspect's fictional sidekick.
+[cam truffle]
+truffle (furious): Fictional? I have a badge. I am holding the badge right now. Read it, badge!
+[act truffle bonk 0.8]
+[cam squeak]
+squeak (gloomy): The badge says, property of a minor character. Truffle, your badge has opinions.
+[cam wide]
+truffle (shout): Then the badge is fired. The forest will hear my side of the story.
+prickle (sleepy): Careful. The memoir covers everything. Even the part where we arrested the luggage.
+[act squeak wiggle 0.8]
+[cam squeak]
+squeak (panicked): Wait. I examined the pages. This manuscript is printed on stolen Tuesday paper!
+[cam prickle]
+prickle (smug): Of course. Last week a Tuesday went missing. I filed it under Monday by mistake.
+[cam truffle]
+truffle (gloomy): So the acorn stole a day, dried it flat, and wrote lies on it. That is so organized.
+[act squeak spin 0.9]
+[cam wide]
+squeak (shout): There is worse. Page forty-one says the oldest tree is his mother and we owe her rent.
+prickle (neutral): Page forty-two says the echo wrote the foreword. The echo charges by the clue, not by the word.
+[act truffle shrug 0.9]
+[cam truffle]
+truffle (smug): Then we arrest the book. It has no legs, so this should be easy.
+[cam wide]
+squeak (gloomy): I already tried. The book asked me to leave a review. It was very polite. I gave it four stars.
+[act prickle nod 0.8]
+[cam prickle]
+prickle (neutral): I have my conclusion. The acorn has moved on from stealing the forest to editing its history.
+prickle (smug): You cannot arrest an editor. They only get sad, and then it becomes a second edition.
+[cam truffle]
+truffle (excited): Fine. Then I will write my own memoir. Chapter one, the pig who was definitely real.
+[act truffle dance 1.1]
+[cam squeak]
+squeak (giddy): Ooh! Can I be the villain? I have always wanted to be mysterious and damp.
+[cam wide]
+prickle (smug): You already are. I wrote it down last Tuesday. Before the paper went missing.
+truffle (whisper): Case closed. Nobody tell the acorn. Next week, the suitcase gets a podcast.
+[act squeak clap 1]

@@ -1,0 +1,73 @@
+TITLE: TINY FOREST DETECTIVES
+EP: S1E6 The Footprint That Went Walking
+CHANNEL: 66
+SET: forest
+SEED: 606
+CAST: truffle, squeak, prickle
+ACTOR truffle: name=Truffle color=#f2a6b3 accent=#ffd9df scale=1 wear=bowtie
+ACTOR squeak: name=Squeak color=#b9b4ad accent=#f3d6cf scale=0.82
+ACTOR prickle: name=Prickle color=#8a6a4a accent=#e8d2a8 scale=0.86 wear=shades
+
+[title S1E6  THE FOOTPRINT THAT WENT WALKING]
+[cam wide]
+truffle (neutral): Detectives, the giant footprint has escaped custody.
+squeak (panicked): It was here. Then there. Then it grew little legs and left.
+prickle (smug): Footprints do not travel. That is why they make dependable witnesses.
+[act prickle nod 0.8]
+[cam truffle]
+truffle (shout): Dust it for prints. We have a runaway witness.
+[cam prickle]
+prickle (neutral): This is no ordinary print. It has luggage wheels.
+[cam squeak]
+squeak (giddy): And a tiny tag. It says acorn, echo, moon, shadow, first class.
+[cam truffle]
+truffle (furious): The whole case! The footprint is our culprit!
+[cam prickle]
+prickle (smug): No. It is the luggage. The footprint is merely its chauffeur.
+[act truffle bonk 0.8]
+[cam wide]
+squeak (shout): The suitcase is riding the footprint! That is backwards!
+[act squeak spin 0.9]
+truffle (shout): Stop in the name of the Tiny Forest Detectives!
+[cam prickle]
+prickle (neutral): It cannot hear you. It has first class headphones.
+[act prickle shrug 0.8]
+[cam squeak]
+squeak (giddy): It is hiding behind the mushrooms. They are excellent at being mushrooms.
+[act squeak hop 0.8]
+[cam prickle]
+prickle (whisper): Wait. The footprint stopped. Something is humming inside that suitcase.
+[cam squeak]
+squeak (panicked): That is the stolen echo! It still has our voices!
+[cam truffle]
+truffle (furious): Suitcase, open up. You are under arrest for carrying a sound without a lid.
+[cam prickle]
+prickle (gloomy): It opened. One spoon, one tiny hat, and a very nervous silence.
+[cam squeak]
+squeak (giddy): The echo is under the spoon. It has been guarding the cutlery.
+[cam truffle]
+truffle (neutral): Why would an echo guard a spoon?
+[cam prickle]
+prickle (smug): So nobody can hear it eat.
+[act squeak bonk 0.8]
+[cam squeak]
+squeak (shout): I found the latch! The echo is getting away!
+[cam truffle]
+truffle (giddy): It is bouncing tree to tree. It sounds just like Squeak.
+[cam squeak]
+squeak (neutral): It sounds like Squeak too. That is how echoes work.
+[act truffle shrug 0.8]
+[cam wide]
+prickle (neutral): The forest has its echo back. The suitcase has been cleared.
+truffle (panicked): But the footprint is escaping with the spoon! After it!
+[cam squeak]
+squeak (whisper): It boarded a leaf. The leaf says it has a connecting flight.
+[act squeak wave 0.9]
+[cam prickle]
+prickle (smug): Then the lesson is clear. Footprints cannot be trusted when they travel first class.
+[act prickle nod 0.8]
+[cam truffle]
+truffle (neutral): Write that down, Squeak. Under shoes.
+[cam squeak]
+squeak (giddy): I did. The paper says it twice.
+[act squeak hop 0.8]

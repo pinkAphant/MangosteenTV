@@ -1,0 +1,27 @@
+TITLE: ALLEY CATS
+EP: A short alley hello
+CHANNEL: 49
+SET: alley
+SEED: 65
+CAST: pickles, miso=cat, crumb=cat
+ACTOR pickles: name=Pickles color=#c46a2a accent=#f0d0a0 scale=1.1 voice=EN_M1 pitch=-4 range=0.65 style=tired:0.3+soft:0.4
+ACTOR miso: color=#d8c8b0 accent=#fff4e8 scale=0.95 voice=EN_F1 speed=1 pitch=1 range=1.15 style=tender:0.7+happy:0.3
+ACTOR crumb: color=#6a6a72 accent=#d0d0d6 scale=0.85 voice=EN_F2 speed=1.02 pitch=4 range=1.45 style=excited:0.6+happy:0.4
+
+[title | A SHORT ALLEY HELLO | 2.4]
+[cam wide]
+pickles (sleepy): This dumpster is my sofa, so please bounce quietly.
+[act pickles hop 0.8]
+miso (smug): Hello alley, I waved first so I am winning manners.
+[act miso wave 0.9]
+[cam crumb]
+crumb (giddy): I found a bottle cap and I am keeping it as a moon!
+[act crumb spin 1]
+[cam wide]
+pickles (neutral): Fine, one hop for the bottle cap moon and then naps.
+[act miso hop 0.7]
+crumb (whisper): The moon is sticky and I love it more than naps.
+[act crumb wave 0.8]
+miso (whisper): Alley closed, and the dumpster thanks you for your quiet.
+crumb (giddy): I will guard the moon by sitting on it gently.
+pickles (sleepy): Goodnight bottle cap, please do not roll away.

@@ -1,0 +1,65 @@
+TITLE: NIGHT SHIFT
+EP: S1E4 The Early Bird
+CHANNEL: 62
+SET: alley
+SEED: 140
+CAST: bandit, prickle, slip, otis
+ACTOR bandit: name=Bandit accent=#f2efe8
+ACTOR prickle: name=Prickle accent=#f0dcc4
+ACTOR slip: name=Slip accent=#eef3f7
+ACTOR otis: name=Otis accent=#f0d2a8
+
+[title S1E4  THE EARLY BIRD]
+[cam wide]
+bandit (panicked): Emergency! Something bright is rising behind the buildings!
+slip (giddy): I know that bright thing! That is morning! She is early!
+[act slip hop 0.8]
+[cam bandit]
+bandit (furious): We cannot log morning! This is a night form, Slip! Night!
+[cam otis]
+otis (giddy): I will slide it back! Nobody outslides morning on my watch!
+[act otis spin 0.9]
+[cam prickle]
+prickle (whisper): I am guarding the darkness itself. It is heavy. I am brave.
+[cam bandit]
+bandit (neutral): How is it looking, Otis? Is the bright thing retreating?
+[cam otis]
+otis (panicked): It grew! I slid at it and it grew! Mornings slide back!
+[cam slip]
+slip (shout): Of course they do! Morning is the best slider of all!
+[act slip wave 0.8]
+[cam bandit]
+bandit (gloomy): The dark is losing and the form is still blank, crew.
+[cam prickle]
+prickle (furious): The darkness is not losing! I am holding it with my spines!
+[act prickle wiggle 0.9]
+[cam bandit]
+bandit (panicked): Prickle, the sky is pink! Pink is a morning color!
+[cam slip]
+slip (neutral): Technically pink is also a night color, if you believe hard.
+[cam bandit]
+bandit (smug): Then I believe hard. The night form stays blank and legal.
+[cam otis]
+otis (whisper): Boss, the birds started. Birds are morning's paperwork.
+[cam prickle]
+prickle (sleepy): Let them sing. I guard the dark, not the choir.
+[cam slip]
+slip (giddy): The birds applaud better than me! Hire the birds! Wait!
+[act slip dance 1]
+[cam bandit]
+bandit (neutral): Nobody hires morning staff on a night form. It is the rule.
+[cam otis]
+otis (smug): Rules say the form is for night. Morning is night's guest.
+[cam bandit]
+bandit (whisper): A guest! Guests get logged as visits, crew, not mornings.
+[cam wide]
+prickle (giddy): So we serve morning after hours! Technically it is a visit!
+slip (shout): Morning is served! Applause for the guest of honor, sky!
+[act slip spin 0.9]
+[cam bandit]
+bandit (smug): Logged. Morning, one visit, after hours. Paid in birdsong.
+[cam otis]
+otis (giddy): Best shift ever! I slid beside morning and only got warm!
+[cam prickle]
+prickle (sleepy): Next time, the banana goes on tour. The shoe comes too.
+[act prickle nod 0.7]

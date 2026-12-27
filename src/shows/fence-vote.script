@@ -1,0 +1,67 @@
+TITLE: BARN MEETING
+EP: S1E2 The Fence Vote
+CHANNEL: 52
+SET: yard
+SEED: 149
+CAST: nib, fluff, daisy, cluck
+ACTOR nib: name=Nib accent=#f6ead4
+ACTOR fluff: name=Fluff accent=#ffffff
+ACTOR daisy: name=Daisy accent=#fff8ee
+ACTOR cluck: name=Cluck accent=#fff8ee
+
+[title S1E2  THE FENCE VOTE]
+[cam wide]
+cluck (shout): Order! Today the barn votes on whether the fence exists!
+[cam nib]
+nib (giddy): I love this fence. It is the best thing I have not eaten.
+[act nib nod 0.8]
+[cam fluff]
+fluff (giddy): My fluff votes yes. It votes yes on everything today.
+[act fluff wiggle 0.8]
+[cam daisy]
+daisy (neutral): The fence is just weather that decided to have boards.
+[cam cluck]
+cluck (furious): Weather cannot hold property lines! I checked the nest rules!
+[cam nib]
+nib (smug): I checked too. Then I checked it into my second stomach.
+[act nib spin 1]
+[cam wide]
+cluck (shout): Roll call! Nib of the goats, does the fence exist?
+[cam nib]
+nib (giddy): The fence existed this morning. I saw it near my breakfast.
+[cam fluff]
+fluff (whisper): Careful. Ballots taste like paper, and Nib knows it.
+[cam nib]
+nib (smug): I ate the ballots. Democracy is now inside a goat.
+[act nib bonk 0.9]
+[cam daisy]
+daisy (smug): So the vote passed through him. That is technically turnout.
+[cam cluck]
+cluck (furious): Turnout requires ballots! Show me one surviving ballot!
+[cam wide]
+fluff (giddy): Look! The fence is voting! It stood extra straight!
+[act fluff hop 0.8]
+[cam daisy]
+daisy (gloomy): That is not a vote. That is a fence being weather.
+[cam nib]
+nib (shout): The fence abstains! I respect that. I abstain daily!
+[cam cluck]
+cluck (panicked): An abstaining fence still counts as a fence! Or does it!
+[cam daisy]
+daisy (neutral): It counts as lumber with a job. That is my whole point.
+[cam cluck]
+cluck (shout): Then we vote again, with a ballot Nib signed in spit!
+[cam nib]
+nib (sleepy): I chewed the results. The fence exists by one hiccup.
+[cam fluff]
+fluff (whisper): A hiccup is a very small yes. My fluff accepts it.
+[cam daisy]
+daisy (smug): Congratulations, fence. You are now weather with a title.
+[act daisy shrug 0.8]
+[cam cluck]
+cluck (neutral): Motion carried. The fence will be notified by standing.
+[act cluck nod 0.9]
+[cam nib]
+nib (giddy): Next meeting: the gate wants to know who is holding it.
+[cam daisy]
+daisy (whisper): The gate is just a fence that learned to swing. Goodnight.

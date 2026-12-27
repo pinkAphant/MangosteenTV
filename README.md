@@ -68,17 +68,20 @@ tun (giddy): Drop it on the bench and look.
 | `SET:` | Show | Single built scene from `SETS` (e.g. `workshop`, `counter`, `beigemansion`, `camp`). |
 | `RATING:` | Movie | `G` (default) or `PG`. |
 | `SEED:` | Show & Movie | Deterministic unsigned integer seed for camera, idle motion, and voice delivery. |
+| `FOOD:` | Show & Movie | Optional 1–2 snack/prop names (`pizza`, `fries`, `camera, onigiri`) dropped on `[fx]`. |
+| `CAMERA:` | Show & Movie | Optional `manual` (hold shots across speakers verbatim without auto-cuts) or `auto`. |
 | `CAST:` | Show & Movie | Comma-separated global preset IDs (`bobby, clod, ant, tun, hank, pickles`) or one-off characters as `id=look` (`gerald=frog`). |
+| `ACTOR <id>:` | Show & Movie | Optional diff-only overrides (`name="Lady Beatrice" color=#c46a2a accent=#f0d0a0 hair=#6b5137 scale=1.1 glasses=true wear=scarf+shades voice=EN_M1 native=true speed=0.98 pitch=-4 range=0.65 style=tired:0.3+soft:0.4`). |
 
 ### Cue Tags & Dialogue
 
 | Syntax | Meaning |
 |---|---|
 | `[title SUBTITLE]` | Title card using `TITLE:` as the headline and `SUBTITLE` underneath (3s hold). |
-| `[title HEADLINE \| SUBTITLE]` | Title card with a custom headline (use `[title HEADLINE \|]` for headline-only closing cards). |
-| `[set <scene>]` | Scene change (movies only). |
-| `[cam wide]` / `[cam <id>]` / `[cam auto]` | Hold a wide shot, cut to `<id>`, or hand framing to automatic camera cuts. Spoken lines automatically cut to their speaker unless the current shot is `wide` or `auto`. |
-| `<id> (<emote>): <text>` | Spoken dialogue line. `<emote>` may be an emote name or its emoji; omit `(<emote>)` for default delivery. |
+| `[title HEADLINE \| SUBTITLE]` | Title card with a custom headline (use `[title HEADLINE \|]` for headline-only closing cards, or `[title HEADLINE \| SUBTITLE \| 3.5]` for a custom hold). |
+| `[set <scene> <garland?> <#rrggbb?>]` | Scene change (movies only), with optional `dark`/`spark`/`lit` garland state and `#rrggbb` tint override. |
+| `[cam wide]` / `[cam <id> <hold?>]` / `[cam auto]` | Hold a wide shot, cut to `<id>` (with optional hold seconds), or hand framing to automatic camera cuts. Spoken lines automatically cut to their speaker unless the current shot is `wide`, `auto`, or `CAMERA: manual`. |
+| `<id> (<emote?> <2.34s?>): <text>` | Spoken dialogue line. `<emote>` may be an emote name or its emoji; measured speech duration (`2.34s`) is optional. |
 | `[act <id> <anim> <hold?>]` | Puppet animation (`0.8`s default hold). |
 | `[face <id> <emote> <hold?>]` | Silent reaction shot (`1.2`s default hold). |
 | `[fx <hold?>]` | Trigger the current set's procedural party trick (cash register bell, confetti burst, speed bump, brass doors). |
@@ -115,10 +118,10 @@ node --experimental-strip-types scripts/show-script.mjs cheatsheet
 node --experimental-strip-types scripts/validate-show.mjs src/shows/boring-bob-e1.script
 
 # Validate a movie draft or enforce the production asset gate (.script or .json)
-node --experimental-strip-types scripts/validate-movie.mjs --gate src/movies/bobby-orders-a-bagel.json
+node --experimental-strip-types scripts/validate-movie.mjs --gate src/movies/bobby-orders-a-bagel.script
 
 # Convert between .json and flat .script
-node --experimental-strip-types scripts/show-script.mjs to-script src/movies/bobby-orders-a-bagel.json
+node --experimental-strip-types scripts/show-script.mjs to-script src/movies/christmas-cats.json
 node --experimental-strip-types scripts/show-script.mjs to-json src/shows/boring-bob-e1.script --strict
 
 # Run catalog, manifest, and timeline verification tests

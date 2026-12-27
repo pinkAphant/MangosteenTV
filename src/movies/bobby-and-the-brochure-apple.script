@@ -1,0 +1,56 @@
+TITLE: BOBBY AND THE BROCHURE APPLE
+RATING: G
+SEED: 270
+CAMERA: manual
+CAST: bobby, clod, ant, tun
+
+[title Six Words In, One Hundred Out]
+
+[set orchard]
+[cam wide]
+bobby (neutral): One red apple, please. Six words. Nothing else.
+[cam clod]
+[act clod spin]
+clod (giddy): Say no more! I expanded your request into a studio hero brief.
+[cam bobby]
+bobby (neutral): Why did you carry a rustic butcher-block table into the orchard?
+[cam clod]
+clod (smug): Required element. Also I misted the skin with industrial glycerin.
+[cam bobby]
+[face bobby gloomy 1.4]
+bobby (neutral): The little yellow dots are printed in a square grid.
+[cam clod]
+clod (whisper): Symmetry is soothing. Real fruit is far too lopsided for your niece.
+[cam ant]
+ant (panicked): He glued a plastic leaf on at forty-five degrees. Look at the seam.
+
+[set workshop]
+[cam wide]
+tun (giddy): Put it on the bench. Let us test if it wobbles back up.
+[act tun bonk]
+[fx 1.5]
+[cam bobby]
+bobby (neutral): It clunked twice and died flat on its side.
+[cam tun]
+tun (smug): Thirty-two flat facets and a box inertia guess. Pure cardboard.
+ant (excited): Show him the real one under your top hat.
+[cam tun]
+[act tun wiggle]
+tun (giddy): Five crooked lobes, matte wax, one pale cheek where a leaf shaded it.
+[cam bobby]
+bobby (giddy): It rolled in a smooth arc and stood right back up.
+
+[set beigemansion]
+[cam clod]
+[face clod panicked 1.2]
+clod (whisper): It is past sunset, honey. Shut the lid. The orchard will keep.
+[cam bobby]
+bobby (neutral): I am eating my crooked apple. Also, I forgive you.
+[cam clod]
+[act clod bonk]
+[fx 1.4]
+clod (giddy): Wait. My clipboard fell off. Would you like the table removed?
+[cam wide]
+ant (smug): Keep the table. Put the bagel box on it. With the hole.
+[act tun hop]
+[title NO WOODEN TABLE | Grown, Not Sprayed. | 3.4]

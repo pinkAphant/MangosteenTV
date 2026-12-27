@@ -2,6 +2,7 @@
 //   node --experimental-strip-types scripts/m4-writer.mjs "<premise>" <slug> <episodes>
 // Needs FIREWORKS_API_KEY. Writes src/shows/<slug>-e<N>.json, validated, with retries.
 import { readFileSync, writeFileSync, existsSync } from 'node:fs'
+import { parseScript, toScript } from '../src/engine/screenplay.ts'
 import { validateShow } from '../src/engine/showScript.ts'
 
 const [premise, slug, nStr = '4'] = process.argv.slice(2)
@@ -14,7 +15,9 @@ const lines = readFileSync('EPISODE-HANDOFF.md', 'utf8').split('\n')
 const spec = [...lines.slice(0, 12), ...lines.slice(124, 353)].join('\n')
 const crit = readFileSync('CRITTERS.md', 'utf8')
 const scenes = readFileSync('SCENES.md', 'utf8')
-const example = readFileSync('src/shows/technically-bears.json', 'utf8')
+const example = existsSync('src/shows/technically-bears.json')
+  ? readFileSync('src/shows/technically-bears.json', 'utf8')
+  : JSON.stringify(parseScript(readFileSync('src/shows/technically-bears.script', 'utf8')).show, null, 2)
 const SYSTEM = `${spec}\n\n# CRITTERS.md\n${crit}\n\n# SCENES.md\n${scenes}\n\n# Complete example episode\n${example}\n\nIGNORE section 0/9/10 style tasks about 72 episodes. Your task is given by the user. Output ONLY one raw JSON object, no markdown fences, no commentary.`
 
 async function ask(user, tries = 3) {
@@ -50,8 +53,8 @@ if (EXTEND) {
 let ok = 0
 for (let i = 0; i < bible.episodes.length; i++) {
   const ep = bible.episodes[i]
-  const file = `src/shows/${slug}-e${i + 1}.json`
-  if (existsSync(file)) { console.log('skip', file); continue }
+  const file = `src/shows/${slug}-e${i + 1}.script`
+  if (existsSync(file) || existsSync(`src/shows/${slug}-e${i + 1}.json`)) { console.log('skip', file); continue }
   const prev = bible.episodes.slice(Math.max(0, i - 6), i).map((e) => `${e.episode}: ${e.logline}`).join('\n')
   let feedback = ''
   for (let attempt = 0; attempt < 3; attempt++) {
@@ -63,7 +66,7 @@ About 24 say lines, 60-120 seconds, G/PG, funny, with title cue first, cam cuts,
     try {
       const raw = parse(t)
       validateShow(raw)
-      writeFileSync(file, JSON.stringify(raw, null, 2) + '\n')
+      writeFileSync(file, toScript(raw))
       console.log('wrote', file); ok++; break
     } catch (e) { feedback = `\n\nYour previous attempt failed validation: ${e.message}. Fix it.`; console.log('retry', file, e.message.slice(0, 120)) }
   }

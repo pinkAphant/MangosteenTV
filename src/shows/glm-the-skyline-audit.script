@@ -1,0 +1,30 @@
+TITLE: THE SKYLINE AUDIT
+EP: S1E1 The Skyline Audit
+CHANNEL: 73
+SET: rooftop
+SEED: 2
+CAST: cat=cat, owl=owl
+ACTOR cat: name=CAT color=#f28c38 scale=1 glasses=false speed=0.95
+ACTOR owl: name=OWL color=#8a5a32 scale=1 glasses=false speed=1.06
+
+[title rooftop]
+[cam auto]
+owl (sleepy): Good evening. I audit the skyline from nine to dawn.
+cat (smug): Then audit this: one skyline, slightly used, no refunds.
+owl (neutral): I need an itemized receipt. Line one, please.
+cat (giddy): Line one: the moon, full, no dents, delivered on time.
+owl (neutral): The moon is not on the invoice. It is a fixture.
+cat (furious): Fixtures bill monthly. That moon has never paid rent.
+owl (sleepy): Line two, then. Keep it under one hoot.
+cat (smug): Line two: forty windows, lit, each one a small excuse.
+owl (neutral): Excuses are not taxable. I checked the night code.
+cat (giddy): Then line three: one crane, standing very still, suspicious.
+owl (whisper): The crane is a decoy. The real crane left at dusk.
+cat (panicked): A decoy crane? Who signed off on the decoy crane?
+owl (smug): The night shift. We decoy everything after midnight.
+cat (gloomy): Then the skyline is one hundred percent decoy by dawn.
+owl (neutral): Correct. I will write that down as a rounding error.
+cat (smug): Round it to one skyline. The city hates decimals.
+owl (giddy): Approved. One skyline, itemized, paid in quiet.
+cat (sleepy): Quiet is my favorite currency. It never bounces.
+owl (sleepy): Audit closed. The moon may stay, rent free, forever.

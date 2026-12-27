@@ -1,0 +1,70 @@
+TITLE: NEW NEIGHBORS
+EP: S1E2 The Fence Newsletter
+CHANNEL: 55
+SET: yard
+SEED: 106
+CAST: waddle, hoot, truffle, squeak
+ACTOR waddle: name=Waddle accent=#fff4c4
+ACTOR hoot: name=Hoot accent=#f3e2c0
+ACTOR truffle: name=Truffle accent=#ffd5e0
+ACTOR squeak: name=Squeak accent=#f6eef4
+
+[title S1E2  THE FENCE NEWSLETTER]
+[cam wide]
+waddle (giddy): Big news, yard! We are starting a fence newsletter!
+[cam hoot]
+hoot (sleepy): I can only publish at night. Night is when I shine.
+[cam truffle]
+truffle (smug): I take weather. My forecast is muddy, then muddier.
+[cam squeak]
+squeak (panicked): I print corrections! Correction one, this paper is wet!
+[act squeak hop 0.7]
+[cam wide]
+waddle (shout): And I cover sports! The crumb is undefeated again!
+[act waddle wave 0.8]
+[cam hoot]
+hoot (neutral): Front page tonight: the crumb glistened after dark.
+[cam squeak]
+squeak (giddy): Correction! The crumb glistened only from my drool!
+[act squeak wiggle 0.7]
+[cam truffle]
+truffle (whisper): The mud has moods, darlings, and today it is smug.
+[cam wide]
+waddle (panicked): Breaking! The crumb rolled toward the muddy zone!
+[act waddle bonk 0.9]
+[cam hoot]
+hoot (sleepy): I will nap on it and report at midnight, calmly.
+[cam squeak]
+squeak (shout): Correction! It did not roll! The mud moved it!
+[act squeak spin 0.8]
+[cam truffle]
+truffle (furious): My forecast warned of exactly this! Read page one!
+[cam wide]
+waddle (smug): Sports update: the crumb tied the mud, zero to zero.
+[cam hoot]
+hoot (gloomy): Zero to zero is my favorite score. It ends at nap.
+[cam squeak]
+squeak (panicked): The crumb is gone! Someone ate the entire story!
+[act squeak bonk 0.7]
+[cam truffle]
+truffle (neutral): I ate the crumb. Weather report: crumb clouds clear.
+[cam wide]
+waddle (shout): You ate the headline! That is a sports tragedy!
+[act waddle spin 0.9]
+[cam hoot]
+hoot (whisper): Every story ends eaten. That is the circle of ink.
+[cam squeak]
+squeak (giddy): Correction! The story continues! I found a new crumb!
+[act squeak hop 0.7]
+[cam truffle]
+truffle (smug): Then page one stays the same. Efficiency, darlings.
+[cam wide]
+waddle (giddy): Print it! The champion crumb returns for a rematch!
+[act waddle dance 1]
+[cam hoot]
+hoot (sleepy): I will frame the rematch and nap inside the frame.
+[cam squeak]
+squeak (panicked): Final correction! The new crumb is my old badge!
+[act squeak wiggle 0.7]
+[cam truffle]
+truffle (whisper): Next issue: Hoot posts an official nap schedule.

@@ -2,7 +2,7 @@
 // then convert it to mangosteen-movie/1 JSON with parseScript and validate it.
 //   node --experimental-strip-types scripts/kimi-movie.mjs <slug> "<creative brief>"
 // Needs FIREWORKS_API_KEY. Writes scripts/.kimi-<slug>.txt and src/movies/<slug>.json.
-import { readFileSync, writeFileSync } from 'node:fs'
+import { existsSync, readFileSync, writeFileSync } from 'node:fs'
 import { parseScript, toScript, writerPrompt } from '../src/engine/screenplay.ts'
 import { validateMovie } from '../src/engine/showScript.ts'
 import { gateMovie } from './movie-gate.mjs'
@@ -15,8 +15,12 @@ if (!KEY || !slug || !brief) { console.error('usage: kimi-movie.mjs <slug> "<bri
 const handoff = readFileSync('MOVIE-HANDOFF.md', 'utf8')
 const crit = readFileSync('CRITTERS.md', 'utf8')
 const scenes = readFileSync('SCENES.md', 'utf8')
-const bob = toScript(JSON.parse(readFileSync('src/movies/bobby-orders-a-bagel.json', 'utf8')))
-const ensemble = toScript(JSON.parse(readFileSync('src/movies/the-moon-in-the-mixing-bowl.json', 'utf8'))).split('\n').slice(0, 90).join('\n')
+const loadScriptRef = (slug) => {
+  const s = `src/movies/${slug}.script`
+  return existsSync(s) ? readFileSync(s, 'utf8') : toScript(JSON.parse(readFileSync(`src/movies/${slug}.json`, 'utf8')))
+}
+const bob = loadScriptRef('bobby-orders-a-bagel')
+const ensemble = loadScriptRef('the-moon-in-the-mixing-bowl').split('\n').slice(0, 90).join('\n')
 
 const SYSTEM = `You write feature-length puppet movies for MangosteenTV, a Y2K lo-fi puppet channel: chunky Dreamcast-era toon puppets on 480p tactile miniature sets.
 
@@ -94,8 +98,8 @@ for (let attempt = 1; attempt <= 3; attempt++) {
   if (report) console.log(`  ${report.says} lines, about ${report.seconds}s, cast ${report.cast}`)
   const short = report && report.says < 160
   if (!issues.length && !short) {
-    writeFileSync(`src/movies/${slug}.json`, JSON.stringify(show, null, 2) + '\n')
-    console.log(`wrote src/movies/${slug}.json`)
+    writeFileSync(`src/movies/${slug}.script`, toScript(show))
+    console.log(`wrote src/movies/${slug}.script`)
     for (const w of report.warnings) console.log('  warn: ' + w)
     process.exit(0)
   }

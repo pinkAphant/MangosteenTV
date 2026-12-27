@@ -1,0 +1,66 @@
+TITLE: BUNNY HELLO
+EP: S1E2 The Ear Parade
+CHANNEL: 58
+SET: yard
+SEED: 130
+CAST: clover=bunny, thump=bunny, nib=bunny
+ACTOR clover: color=#e8d8c8 accent=#f6eee4 scale=1 voice=EN_F2 speed=1.03 pitch=5 range=1.55 style=happy:0.8+excited:0.3
+ACTOR thump: color=#c4a888 accent=#f0e0c8 scale=1.1 voice=EN_M1 speed=1 pitch=-3 range=0.85 style=loud:0.5+happy:0.3
+ACTOR nib: color=#f0d8b0 accent=#fff4e4 scale=0.9 voice=EN_F1 speed=0.99 pitch=2 range=1.2 style=tender:0.5+happy:0.4
+
+[title S1E2  THE EAR PARADE]
+[cam wide]
+clover (giddy): Today we plan the ear parade, where the floats are ears!
+[cam thump]
+thump (shout): Ears do not float! Unless we believe, and we believe!
+[act thump hop 0.7]
+[cam nib]
+nib (whisper): My ears are small, but they have excellent posture today.
+[cam clover]
+clover (smug): I am the grand marshall of believing. That is a title.
+[cam thump]
+thump (neutral): And I am the drum section. The drum is my left foot.
+[cam clover]
+clover (giddy): The route goes past the stump, twice, for dramatic reasons.
+[cam thump]
+thump (furious): Twice past the stump? My foot gets tired just voting!
+[cam nib]
+nib (neutral): We could parade in place, and let the yard walk past.
+[cam wide]
+clover (shout): Yes! A stationary parade! Nobody has ever thought of it!
+[act clover spin 1]
+[cam thump]
+thump (giddy): My foot still drums! Stationary stomps are twice as loud!
+[cam nib]
+nib (giddy): I am waving with both ears at once. Watch, everyone.
+[act nib wave 0.9]
+[cam clover]
+clover (smug): The reviews are in! I wrote them! They are glowing!
+[cam nib]
+nib (smug): Glowing reviews? I have never been reviewed before!
+[cam clover]
+clover (giddy): Five ears out of five! One review is from a carrot!
+[cam thump]
+thump (neutral): The carrot reviewed us? Even vegetables respect drums.
+[act thump hop 0.7]
+[cam nib]
+nib (whisper): I hope the carrot liked the ear part specifically.
+[cam clover]
+clover (panicked): The drum stomps shook the whole yard! The ears wobbled!
+[cam thump]
+thump (furious): Wobbling is dancing! The ears loved it! Ask the ears!
+[act thump bonk 0.9]
+[cam nib]
+nib (sleepy): My ears are asleep now, but they were great earlier.
+[cam wide]
+clover (neutral): Then the parade is over, and history was made today.
+[act clover wave 0.8]
+[cam thump]
+thump (shout): Same time next week! Bring your own ears to wave!
+[cam clover]
+clover (whisper): Next time, Thump teaches advanced hopping to us all!
+[cam thump]
+thump (smug): My class has one rule: hop big, land louder, repeat.
+[cam nib]
+nib (giddy): I will take notes with both ears and grade fairly!
+[act nib nod 0.8]

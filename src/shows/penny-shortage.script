@@ -1,0 +1,67 @@
+TITLE: EXACT CHANGE
+EP: S1E5 The Penny Shortage
+CHANNEL: 50
+SET: counter
+SEED: 144
+CAST: marge, hank, dot
+ACTOR marge: name=Marge
+ACTOR hank: name=Hank wear=scarf
+ACTOR dot: name=Dot wear=bow
+
+[title S1E5  THE PENNY SHORTAGE]
+[cam wide]
+marge (sleepy): Attention. We are out of pennies. The register is honest.
+[cam hank]
+hank (panicked): No pennies? Then how will I pay for my one gum, Marge?
+[cam marge]
+marge (smug): New policy. Stories are legal tender. A story is a penny.
+[cam dot]
+dot (shout): I have a story! It is short and it is about me! Pick me!
+[act dot wiggle 0.8]
+[cam hank]
+hank (whisper): Mine is long. It has a bear, a winter, and a small door.
+[cam marge]
+marge (neutral): Stories are valued by brevity. Long ones are padding.
+[cam dot]
+dot (giddy): Then I tell mine! Once, I was happy! The end! Pay me!
+[cam marge]
+marge (smug): Concise! That is worth one dollar. Buy the gum, get change.
+[cam wide]
+[fx 2.4]
+[cam dot]
+dot (shout): Change! I got change for a story! I am a professional!
+[act dot spin 0.8]
+[cam hank]
+hank (neutral): My story is one hundred pennies long. I rehearsed it.
+[cam marge]
+marge (sleepy): Begin. But if it has a sequel, I am banning sequels.
+[cam hank]
+hank (whisper): It was winter. The bear was cold. The door was small and...
+[cam dot]
+dot (panicked): Wait! I heard this! It is the scarf origin story again!
+[cam marge]
+marge (furious): Banned. Sequels are banned. The story ends mid winter.
+[act marge bonk 0.8]
+[cam hank]
+hank (panicked): But the door! The small door! What was behind the door?
+[cam marge]
+marge (smug): Nothing. It was a drawer. This store only sells drawers.
+[act hank shrug 0.8]
+[cam hank]
+hank (neutral): Then I pay for the gum with the story anyway. Take it.
+[cam wide]
+[fx 2.4]
+[cam hank]
+hank (gloomy): I have paid. I feel lighter. I no longer own a winter.
+[act hank bonk 0.8]
+[cam marge]
+marge (sleepy): Registered. The register now contains folklore and one gum.
+[cam dot]
+dot (giddy): Then I will tell it again, but louder, with new endings!
+[cam marge]
+marge (furious): That is a sequel, Dot. Sequels are still banned. Next.
+[cam hank]
+hank (giddy): I sold my winter to a drawer and I have never felt taller.
+[act hank spin 0.8]
+[cam marge]
+marge (whisper): We are rich in folklore. The pennies are somewhere too.

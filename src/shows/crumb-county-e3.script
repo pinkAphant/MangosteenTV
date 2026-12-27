@@ -1,0 +1,88 @@
+TITLE: THE TINY CRUMB
+EP: S1E3 The Customer Named Tuesday
+CHANNEL: 64
+SET: bakery
+SEED: 523
+CAST: nib, fluff, daisy
+ACTOR nib: name=Nib color=#b9a27c accent=#f1e2c4 scale=0.95 wear=chefhat
+ACTOR fluff: name=Fluff color=#f3ead8 accent=#d9c7b0 scale=1 wear=scarf
+ACTOR daisy: name=Daisy color=#f1e7d2 accent=#6f5646 scale=1.2 wear=bowtie
+
+[title S1E3  THE CUSTOMER NAMED TUESDAY]
+[cam wide]
+nib (neutral): There is a letter here. It is addressed to Tuesday.
+[cam daisy]
+daisy (smug): Tuesday must be a person. A very punctual person.
+[act daisy nod 0.8]
+[cam fluff]
+fluff (giddy): No. Tuesday is a loaf. It always arrives on time.
+[act fluff hop 0.8]
+[cam nib]
+nib (shout): Nobody gets served without an order form. Not even a day.
+[act nib shrug 0.8]
+[cam wide]
+daisy (neutral): The ledger says Tuesday. Tuesday must be our customer.
+[cam fluff]
+fluff (gloomy): Our customer is a loaf. It has been waiting since yesterday.
+[cam nib]
+nib (smug): Yesterday's bread is resting. It is not a customer.
+[act nib nod 0.8]
+[cam wide]
+daisy (whisper): You gave tomorrow's bread away yesterday. Tuesday may be confused.
+[cam fluff]
+fluff (sleepy): I once dreamed I was a cloud. Nobody asked for my order form.
+[act fluff wiggle 0.9]
+[cam nib]
+nib (neutral): Clouds need forms too. Two clouds, one form.
+[act nib bonk 0.8]
+[cam daisy]
+daisy (giddy): Then we should open the letter. It may be an order form.
+[cam nib]
+nib (furious): We cannot open a customer's letter without an order form.
+[cam wide]
+[fx 1.6]
+[cam fluff]
+fluff (panicked): The missing crumb is back. It is carrying a tiny order form.
+[cam daisy]
+daisy (shout): It came back! It has been seeking a better life.
+[act daisy hop 0.8]
+[cam nib]
+nib (neutral): Now I can open the letter. It says one loaf, ready tomorrow, for Tuesday.
+[cam fluff]
+fluff (smug): The crumb is the messenger. It is a very loyal loaf.
+[act fluff nod 0.8]
+[cam daisy]
+daisy (whisper): No. The crumb was outside. Tuesday sent it in.
+[cam nib]
+nib (giddy): Then Tuesday has an order form and has been waiting outside all along.
+[act nib hop 0.8]
+[cam wide]
+fluff (gloomy): All along? That is a very long time to be a loaf.
+[cam daisy]
+daisy (furious): It is a person, Fluff. It has a name and a waiting problem.
+[act daisy bonk 0.8]
+[cam nib]
+nib (neutral): I will not serve a person without a form. We have a form.
+[cam wide]
+fluff (giddy): So the crumb was a tiny customer service officer.
+[cam daisy]
+daisy (smug): It was evidence. The crumb was carrying the order.
+[cam nib]
+nib (shout): Then the order is valid. Daisy, open the door for Tuesday.
+[act nib wave 0.9]
+[cam wide]
+daisy (neutral): The door is open. Tuesday, your loaf is resting.
+[act daisy wave 0.9]
+[cam fluff]
+fluff (panicked): Tuesday is here. It is much smaller than a loaf.
+[act fluff hop 0.8]
+[cam nib]
+nib (smug): No. That is the crumb. Tuesday is still outside.
+[act nib shrug 0.8]
+[cam wide]
+daisy (whisper): Then Tuesday has been waiting beside the crumb all along.
+fluff (sleepy): Tuesday is a person. The crumb was its tiny witness.
+[act fluff nod 0.8]
+[cam nib]
+nib (neutral): Fine. One loaf for Tuesday. Wednesday will need a form.
+[act nib nod 0.8]

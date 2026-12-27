@@ -1,0 +1,33 @@
+TITLE: NEST NEWS
+EP: S1E2 The Egg Filed A Report
+CHANNEL: 54
+SET: yard
+SEED: 85
+CAMERA: manual
+CAST: rio, cluck, waddle
+ACTOR rio: name=Rio accent=#ffe14d wear=bowtie
+ACTOR cluck: name=Cluck accent=#fff8ee
+ACTOR waddle: name=Waddle accent=#fff4c4
+
+[title S1E2  THE EGG FILED A REPORT]
+[cam wide]
+rio (smug): Good evening. An egg has filed a weather report.
+[cam cluck]
+cluck (panicked): The egg says it will rain feathers after lunch.
+waddle (giddy): Feathers are not weather. Feathers are fashion with opinions.
+[act waddle hop 0.8]
+[cam rio]
+rio (shout): In sports, the nest beat the mailbox by one twig.
+cluck (furious): The mailbox denies the twig. The mailbox is a rectangle.
+[cam wide]
+waddle (smug): Rectangles cannot testify. That is pond law.
+[act rio nod 0.8]
+[cam cluck]
+cluck (sleepy): Then I will sit on the evidence until it hatches a fact.
+rio (giddy): Breaking news: the fact is late and wearing a tiny hat.
+[cam waddle]
+waddle (whisper): I will interview the hat. Hats know where the crumbs go.
+[act waddle wave 0.8]
+[cam wide]
+rio (neutral): That is Nest News. Please keep your eggs indoors.
+cluck (shout): Tune in next time, when the desk lays an egg.

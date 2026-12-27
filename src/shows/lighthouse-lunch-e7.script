@@ -1,0 +1,77 @@
+TITLE: THE TINY LIGHTHOUSE
+EP: S1E7 The Lamp Inspector
+CHANNEL: 60
+SET: harbor
+SEED: 707
+CAMERA: manual
+CAST: wick=owl, marina=seal, ledger=raccoon
+ACTOR wick: color=#8b6a4a accent=#f2e2c0 scale=0.9 wear=bowtie voice=EN_F2 speed=1.04 pitch=4 range=1.6 style=excited:0.6+soft:0.4
+ACTOR marina: color=#8e9aa8 accent=#e9eef2 scale=1.05 wear=bow voice=EN_F1 speed=0.98 pitch=-2 range=1.3 style=tender:0.7+happy:0.4
+ACTOR ledger: color=#868a93 accent=#e1e3e8 scale=0.95 wear=scarf voice=EN_M1 speed=0.99 pitch=-3 range=0.7 style=tired:0.35+soft:0.3
+
+[title S1E7  THE LAMP INSPECTOR]
+[cam wide]
+wick (panicked): The green ship sent a lamp inspector. We must hide the lamp!
+marina (neutral): But the lamp is our light. What will we use?
+[cam ledger]
+ledger (neutral): The harbor office made me lamp inspector. Please show me the lamp.
+[act wick hop 0.8]
+[cam wick]
+wick (whisper): He knows. Hide the lamp in the bell.
+[cam marina]
+marina (sleepy): The new bell? It is still very popular with fires.
+[cam ledger]
+ledger (smug): Is that a bell-shaped lump? I must inspect it.
+marina (whisper): It is a shy clam. It has been under a lot of pressure.
+[act ledger bonk 0.8]
+[cam wide]
+wick (giddy): We must replace the lamp before he finds it.
+ledger (sleepy): The green ship delivered that lamp. Why would it want it back?
+[cam marina]
+marina (furious): Exactly. That is what a repossession man would say.
+[act wick nod 0.8]
+[cam ledger]
+ledger (neutral): I brought a form. It says lighthouse.
+[cam wick]
+wick (smug): We do not have one. This is a large candle holder.
+[cam ledger]
+ledger (whisper): Then where is the giant lens?
+[cam marina]
+marina (whisper): It is... the moon's suitcase.
+[act wick shrug 0.8]
+[cam ledger]
+ledger (gloomy): The moon does not travel.
+[cam wide]
+wick (shout): It does when it is being repossessed.
+[act ledger shrug 0.8]
+[cam marina]
+marina (giddy): I found a candle. It is small, but it has a brave wick.
+[cam wick]
+wick (giddy): My name is on it. That means it works.
+[act marina clap 0.8]
+[cam ledger]
+ledger (furious): That is not how names work.
+[cam wide]
+marina (smug): Light the wick. We will pass inspection by being less bright.
+[act wick spin 0.9]
+[cam ledger]
+ledger (panicked): Why is the harbor suddenly the color of noon?
+[cam wick]
+wick (smug): The tiny candle is being amplified by the moon suitcase.
+[cam marina]
+marina (shout): It is so bright the fish are wearing shades!
+[act marina wiggle 0.8]
+[cam ledger]
+ledger (shout): This is not a lamp. This is a boast.
+[cam wide]
+wick (gloomy): We hid it because the green ship wants our light.
+[cam ledger]
+ledger (neutral): The green ship only wants your sandwich.
+[cam marina]
+marina (gloomy): Then take the sandwich. It was a bad proposal.
+[act wick bonk 0.8]
+[cam ledger]
+ledger (smug): Violation. Lamp too bright. I am writing you up for showing off.
+[act ledger nod 0.8]
+[cam wide]
+marina (neutral): Next time, we hide a dimmer.

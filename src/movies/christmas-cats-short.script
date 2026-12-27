@@ -1,0 +1,389 @@
+TITLE: CHRISTMAS CATS
+RATING: G
+SEED: 1225
+CAST: pickles, tinsel=cat, smoke=cat, gus, dolly, slip
+ACTOR pickles: wear=santahat
+ACTOR tinsel: color=#fff1db accent=#ffbcc8 scale=0.84 wear=bow voice=af_bella speed=1.06 pitch=3 range=1.25 style=excited:0.7+happy:0.55
+ACTOR smoke: color=#737e96 accent=#d4dae4 scale=1.05 wear=scarf voice=bm_lewis speed=0.95 pitch=-3 range=0.75 style=tired:0.5+soft:0.4
+ACTOR dolly: voice=bf_emma
+ACTOR slip: voice=af_nicole
+
+[title It is 6:58 PM. The snow is on time.]
+
+[set snowtown]
+[cam wide]
+pickles (neutral): The lights are up. The snow is punctual. Excellent form.
+tinsel (excited): Everything shines! I tied my ribbon to a lamp post.
+smoke (sleepy): I have seen winters with less hurry. Good evening, cats.
+pickles (smug): A cat of no fixed address. I am Pickles. I am expected somewhere.
+tinsel (giddy): I am Tinsel! I am also expected! Probably the same somewhere!
+smoke (neutral): Unlikely. I am Smoke. I am expected at the forty-five.
+pickles (panicked): The forty-five? That is a time. Times have no addresses.
+smoke (smug): Mine does. Keep your evening small. I recommend it.
+tinsel (whisper): I have an appointment too. It is with a lap. The lap.
+pickles (furious): The lap is at Dolly's at eight. It is a private lap.
+tinsel (panicked): The lap is at Nick's at quarter past nine!
+smoke (neutral): You are both wrong. Continue. The snow is listening.
+pickles (smug): You got a rehearsal time. Rehearsals are not promises.
+tinsel (gloomy): I was not given a rehearsal. I was given a whole lap.
+smoke (sleepy): A quiet lap and no witnesses. Mine cannot be beaten.
+[face smoke smug 1.4]
+pickles (neutral): Note the confidence. Note the lack of paperwork.
+tinsel (whisper): I have a ribbon. That is my paperwork. Very official.
+smoke (smug): I have patience. It outlasts ribbon and paper both.
+pickles (neutral): I have it in writing. Laminate survives snow and doubt.
+tinsel (excited): This is my first Christmas! I am bringing my whole heart!
+smoke (sleepy): Bring less heart. It slips on the ice.
+pickles (furious): We are going to different laps. No need to bond.
+tinsel (giddy): We are all walking the same way though!
+smoke (neutral): The night is small. The directions are the same.
+pickles (neutral): I will walk ahead. I have seniority and a schedule.
+tinsel (whisper): I will take the middle. The middle is the warm part.
+smoke (sleepy): I will walk behind. Someone must watch the promises.
+[act tinsel hop 0.8]
+pickles (smug): Mine is laminated.
+tinsel (giddy): Mine has a ribbon!
+smoke (neutral): Mine has never once been late.
+[hold 2]
+
+[set fireside]
+[cam wide]
+dolly (giddy): Cocoa is poured. The fire is polite. Now we wait.
+pickles (neutral): I waited three hundred and sixty four days for this chair.
+dolly (neutral): It comes with the bus. Like a comet, but with whiskers.
+pickles (smug): I rehearsed sitting still in a laundry basket.
+dolly (giddy): Did the rehearsal go well?
+pickles (gloomy): The basket had opinions.
+gus (neutral): Evening. The bus is outside. The engine likes the carols.
+dolly (giddy): Gus! The lap itself! The chair has been dusted and praised.
+gus (neutral): Policy first. One cat per lap. Two if they are small.
+[cam gus]
+[cam pickles]
+pickles (smug): I am one cat of medium size. I am compliant.
+[cam gus]
+gus (neutral): The lap is in service. Mind the knee. It has seniority.
+[cam pickles]
+pickles (giddy): Warm. Warm and moving slightly. Everything promised.
+[face pickles giddy 1.5]
+[fx 2]
+[cam dolly]
+dolly (giddy): He told the whole street about tonight. He made a pamphlet.
+[cam pickles]
+pickles (neutral): There were complaints about the staple. The staple held.
+[cam gus]
+gus (neutral): Cocoa, please. The route runs on cocoa and stubbornness.
+[cam dolly]
+dolly (neutral): One sugar or two? The lap needs its strength.
+[cam gus]
+gus (neutral): Two. It is Christmas. The bus counts it as fuel.
+[cam pickles]
+pickles (whisper): I saw your timetable. There were words after eight.
+[cam gus]
+gus (neutral): The rest is menus. Drivers eat a lot of paperwork.
+[cam pickles]
+pickles (smug): Then I will not fret about the word that looked like Tinsel.
+[cam gus]
+gus (panicked): Menus have strange ingredients. Sit. Be eight o'clock.
+[cam pickles]
+pickles (neutral): I am being eight o'clock so hard right now.
+[cam dolly]
+dolly (gloomy): It is strange, the lap coming once a year. Other laps stay.
+[cam gus]
+gus (neutral): Other laps are furniture. This one commutes.
+[cam dolly]
+dolly (giddy): The difference is that we wait all year for it.
+[cam pickles]
+pickles (whisper): I would wait two years. Do not tell the lap. It gets ideas.
+[cam gus]
+gus (neutral): Take the cup for the road. And the lap for the evening.
+[cam pickles]
+pickles (giddy): I am staying on the lap. Where the lap goes, I go.
+[cam gus]
+gus (neutral): Policy allows one cat of medium size to ride with the lap.
+[cam dolly]
+dolly (neutral): Wave to the bus for me. Tell it that it did well.
+[cam gus]
+gus (neutral): The bus does not understand compliments. It runs on them.
+[act dolly wave 0.8]
+[hold 2]
+
+[set train]
+[cam wide]
+pickles (neutral): The bus has train seats. I am noting that in the pamphlet.
+gus (neutral): It works nights. Furniture gets reassigned. Do not tell.
+pickles (neutral): Noted. The seats are trains now. The lap is still a lap.
+gus (neutral): The lap is always a lap. That is the whole company motto.
+pickles (whisper): How many stops tonight? I like to know the competition.
+gus (neutral): Three with cocoa. One with quiet.
+pickles (panicked): Four? The pamphlet said three. The lap has a secret lap.
+gus (neutral): The fourth is not a lap for talking. It is a lap for being.
+pickles (neutral): That is the most words you have spent on anything.
+gus (neutral): It is the last stop. The last stop gets the good words.
+pickles (smug): I will be at the last stop too. I am with the lap.
+gus (neutral): The lap noticed. It is deciding how it feels about that.
+pickles (gloomy): The lap sounds like my aunt. She also decides slowly.
+gus (neutral): Next stop, Nick's house. One light on. That is the list.
+pickles (neutral): I will disembark with dignity and reboard with the lap.
+gus (neutral): Policy. The bus does not move while the lap is disputed.
+pickles (smug): Disputed? I have it in writing.
+gus (neutral): So does everyone. That is how disputes get started.
+pickles (panicked): Everyone? Whose everyone? How large is everyone?
+[face pickles panicked 1.5]
+gus (sleepy): The timetable is a wide book. The night is wider.
+pickles (gloomy): I suddenly need to sit on something and think.
+gus (neutral): The lap is right there. It is a thinking lap tonight.
+pickles (neutral): Then think, lap. Think warm thoughts about me only.
+[act pickles nod 0.8]
+gus (neutral): Approaching Nick's. Mind the snow. It has been drinking.
+pickles (giddy): I see the house. I see a silhouette of a rival!
+gus (neutral): Silhouettes are free. The lap will sort out the rest.
+[hold 2]
+
+[set cottage]
+[cam wide]
+tinsel (excited): The window was a suggestion and I am a cat. Hello, lap!
+smoke (sleepy): I used the chimney. It was on strike, but I insisted.
+pickles (furious): Intruders! This lap is occupied by prior arrangement!
+tinsel (giddy): The lap looks bigger than the pamphlet promised!
+gus (neutral): Policy check. One cat per lap. Two if they are small.
+pickles (furious): There are three of us and nobody is small enough!
+tinsel (giddy): I am small! I have a ribbon and everything!
+smoke (smug): I board here. Read the timetable out loud. End the rumors.
+gus (neutral): Eight, Dolly's, Pickles. Quarter past nine, Nick's, Tinsel.
+gus (neutral): The forty-five, my own house, Smoke. The quiet one.
+pickles (panicked): A quiet one? There is a quiet one? Nobody pamphleted me!
+tinsel (gloomy): We are not rivals. We are sharers. That word is heavy.
+smoke (smug): I knew. I sat with it all evening. Knowing is restful.
+gus (neutral): The lap is mine. I drive it. It is the only commuting lap.
+pickles (furious): Then the lap lied by timetable! It lied to Dolly!
+tinsel (shout): I want the warm middle! I waited a whole first Christmas!
+smoke (sleepy): Take the thigh. The thigh is a decent lap, low expectations.
+pickles (shout): Nobody takes the thigh on my watch!
+[act pickles bonk 0.8]
+gus (neutral): Policy. The bus does not move while the lap is disputed.
+tinsel (panicked): Why is the cocoa shaking? Is the lap trembling?
+gus (neutral): The lap has never been disputed. It is a gentle lap.
+smoke (neutral): Settle it the old way. Deepest purr takes the middle.
+pickles (neutral): I have a purr with references.
+tinsel (giddy): My purr is factory fresh! Never been used!
+[act pickles wiggle 0.8]
+[act tinsel wiggle 0.8]
+[cam wide]
+gus (neutral): The purring woke the cocoa. The cocoa woke nobody else.
+smoke (sleepy): Nick sleeps like a man with no appointments. Respect it.
+pickles (whisper): Then we settle it quietly. Rock, paper, laminated card.
+tinsel (whisper): My ribbon covers rock and paper both.
+smoke (smug): I brought the night itself. The night covers everything.
+gus (gloomy): It is ten past ten. We are twenty minutes late.
+gus (gloomy): When the route runs late, we skip the last run. Policy.
+[cam smoke]
+[face smoke gloomy 1.5]
+[cam pickles]
+pickles (panicked): You cannot skip a promise! Promises are the timetable!
+[cam gus]
+gus (gloomy): The quiet run never complains. That is why it gets skipped.
+[cam tinsel]
+tinsel (gloomy): I did not fight all night to make the night smaller.
+[cam pickles]
+pickles (gloomy): I rehearsed a year for a knee and argued away a promise.
+[cam gus]
+gus (neutral): The hill by the rink is the shortcut. The bus must be light.
+[cam smoke]
+smoke (sleepy): Then we are heavy with guilt. Guilt has a slushy stride.
+[fx 2]
+[hold 2]
+
+[set rink]
+[cam wide]
+slip (neutral): Evening. Rink toll. One secret each. The ice takes no cash.
+tinsel (excited): A talking seal! This Christmas keeps upgrading!
+slip (smug): I skate as nature intended. Badly, on my belly, fast.
+pickles (neutral): Very well. I pay first. My secret is procedural.
+pickles (whisper): I rehearsed sitting still. I am only good at pretending.
+slip (neutral): Accepted. The ice hears worse from the Zamboni.
+tinsel (whisper): This is my first Christmas. I did not want it to shrink.
+slip (neutral): Accepted. First Christmases are ice. They seem smaller later.
+slip (neutral): And you, grey one. You owe the ice a secret.
+[cam smoke]
+smoke (sleepy): My person drove this route for forty years.
+smoke (neutral): The last lap of his night was his own house. The forty-five.
+smoke (neutral): I keep his appointment. Do not spend it.
+[cam slip]
+slip (gloomy): The ice will hold it. It is good with cold things.
+slip (neutral): Toll refund. You are late. Late routes skip the last run.
+[cam pickles]
+pickles (panicked): We know. We are the reason. We disputed a lap for an hour.
+[cam slip]
+slip (neutral): There is a shortcut over the hill. The bus must be light.
+slip (neutral): Light means one cat, one thermos, and no guilt.
+[cam smoke]
+smoke (neutral): I have carried guilt uphill. It has a slushy stride.
+[cam tinsel]
+tinsel (giddy): Then we make the bus light! I am great at leaving rooms!
+[cam pickles]
+pickles (neutral): Wait. Leaving rooms is my talent and I have trained for it.
+[face pickles gloomy 1.4]
+[cam slip]
+slip (neutral): The quiet lap only ever needed one cat. It was never big.
+[cam smoke]
+smoke (sleepy): That is the correct size for a lap. I will tell mine.
+[cam slip]
+slip (giddy): Slide on something. It is Christmas. Even ice gets a wish.
+[cam pickles]
+pickles (neutral): I will slide with dignity. Dignity is a kind of sled.
+[cam tinsel]
+tinsel (excited): Whee is a word and I am using it!
+[act slip spin 0.8]
+[cam slip]
+slip (neutral): The toll is paid. Go be light. The hill is listening.
+[fx 2]
+[cam smoke]
+smoke (neutral): Thank you, seal. When I am an old lap, I will think of you.
+[cam slip]
+slip (smug): I will be an older seal. I will pretend not to hear. Goodbye.
+[hold 2]
+
+[set train]
+[cam wide]
+gus (neutral): The hill is ahead. The bus makes it light, with one cat.
+gus (neutral): With three cats and the cocoa urn, it is a coin flip.
+pickles (neutral): Then the math has a solution, and it has whiskers.
+tinsel (whisper): Say it, Pickles. I will hold your ribbon while you do.
+pickles (gloomy): We get off. We walk. The bus runs light and keeps the run.
+gus (neutral): The walk is long. The snow is deep. Think again.
+pickles (neutral): I have thought. It is my worst idea and my best one.
+tinsel (whisper): I will come too. I will carry the quiet for him.
+[cam pickles]
+[cam smoke]
+smoke (sleepy): You would give up the ride and the lap for an old cat?
+[cam pickles]
+pickles (smug): For your appointment. Yours is the truest on the timetable.
+[cam tinsel]
+tinsel (whisper): I had one lap tonight. Some cats had forty years of laps.
+[cam smoke]
+smoke (gloomy): Say the policy, driver. I want to argue with it and lose.
+[cam gus]
+gus (gloomy): The appointment stands. The bus runs light. We climb the hill.
+[cam pickles]
+pickles (neutral): Take my card. It is laminated. It survived a wedding.
+[cam smoke]
+smoke (sleepy): What does it say?
+[cam pickles]
+pickles (smug): It says I sit quietly. A small lie in a strong frame.
+[cam smoke]
+smoke (neutral): I will sit on it with honor. It can lie under me.
+[cam tinsel]
+tinsel (whisper): I am tying my ribbon to your tail. So the night knows you.
+[cam smoke]
+smoke (sleepy): The night knows me. Keep the ribbon. It is a fine touch.
+[cam gus]
+gus (neutral): Next stop, the snow. Step down gently. It is a nervous host.
+[cam pickles]
+pickles (gloomy): Goodbye, lap. You were everything the pamphlet promised.
+[face tinsel gloomy 1.5]
+[cam tinsel]
+tinsel (whisper): Goodbye, lap. I will come back bigger. Do not shrink.
+[cam gus]
+gus (neutral): The route comes back for people. It can come back for cats.
+[cam pickles]
+pickles (neutral): Then keep the engine warm. We will take you up on that.
+[cam smoke]
+smoke (sleepy): Walk well. Walk like the night owes you nothing.
+[cam tinsel]
+tinsel (whisper): Walk slowly so I can keep up. Walk quickly so I can chase.
+[cam pickles]
+pickles (neutral): Those are two contradictory instructions. Typical walking.
+[cam smoke]
+smoke (neutral): Do both at once. It is called wintertime.
+[act pickles wave 0.8]
+[cam gus]
+gus (neutral): Two cats down the steps. The bus is one promise lighter.
+[cam smoke]
+smoke (sleepy): Drive, driver. The forty-five does not wait for anyone.
+[cam gus]
+gus (neutral): It waits for you. That is the whole route. Hold on.
+[hold 2]
+
+[set snowtown]
+[cam wide]
+pickles (neutral): The emergency walk. I trained in a laundry basket.
+tinsel (whisper): I am whispering so the quiet stays safe for Smoke.
+pickles (whisper): My whisper is rusty. It has been stored since kittenhood.
+tinsel (whisper): The lights are pretty. The night is enormous.
+pickles (whisper): Count the lights. It keeps paws moving and worry still.
+tinsel (whisper): One, two, lots. I am excellent at the end of counting.
+pickles (whisper): I planned tonight for a year. I planned the wrong part.
+tinsel (whisper): Which part is the right part?
+pickles (whisper): I will know it when I sit in it. I hope it is a chair.
+tinsel (whisper): The right part might be the promising. Here we are.
+pickles (gloomy): That is close to a moral. Say something silly.
+tinsel (whisper): Your whiskers have a snowflake wearing a smaller snowflake.
+[cam tinsel]
+[cam pickles]
+pickles (whisper): Better. I feel de-moralized in the good way.
+[cam tinsel]
+tinsel (whisper): I tied a ribbon to your tail earlier. For safekeeping.
+[cam pickles]
+pickles (whisper): I know. I have been carrying it like a bright promise.
+[cam tinsel]
+tinsel (whisper): That is what ribbons are. Somebody holds the end.
+[cam pickles]
+pickles (whisper): There. The house with one light on. The last house.
+[cam tinsel]
+tinsel (whisper): It looks like every other house. It sounds like a chair.
+[cam pickles]
+pickles (whisper): Listen. Under the wind. That is a clock or a purr.
+[cam tinsel]
+tinsel (whisper): It is both! It is a clock purring! Christmas has upgrades!
+[cam pickles]
+pickles (whisper): Then we run. Quietly. The emergency walk of champions.
+[cam tinsel]
+tinsel (whisper): I never ran quietly. There is a first time for everything.
+[cam pickles]
+pickles (neutral): That is my line. I allow it once, as a Christmas gift.
+[face pickles smug 1.4]
+[act tinsel hop 0.8]
+[hold 2]
+
+[set fireside]
+[cam wide]
+gus (neutral): The forty-five. Right on time. The stove ticks. The lap is warm.
+smoke (sleepy): A good chair. It has his snoring shape in the cushion.
+gus (neutral): I kept the chair. I kept the stop. The rest was easier.
+smoke (sleepy): You kept the appointment too. Forty years of it. Then mine.
+gus (neutral): Timetables do not need a why. This one has one anyway.
+smoke (sleepy): Say the why. The quiet is not busy. It can listen.
+gus (neutral): Nobody should sit alone on the last lap of the year.
+smoke (sleepy): A small why. It fits the lap. Do not laminate it.
+[face smoke giddy 1.5]
+gus (neutral): The window. We have company. Two cats and a ribbon.
+pickles (whisper): We ran the emergency walk. The hill had opinions. We won.
+tinsel (whisper): Is the quiet still going? We brought extra. Barely used it.
+smoke (sleepy): The quiet has room. It always did. That was the design.
+pickles (giddy): May we come up? The card says I sit quietly. I will comply.
+gus (neutral): Policy check. One cat per lap. Two if they are small.
+pickles (panicked): There are three of us and it is the forty-five!
+[cam gus]
+gus (smug): Policy, amended for tonight. Three if it is Christmas.
+[cam tinsel]
+tinsel (whisper): I am the smallest. I will be the pause between your purrs.
+[cam wide]
+smoke (sleepy): Come up then. Mind the ribbon tail. It is load-bearing now.
+pickles (giddy): Warm and full. The pamphlet undersold this by a winter.
+pickles (neutral): Your house looks exactly like Dolly's house.
+gus (neutral): The houses on this route come flat-packed. It keeps cocoa honest.
+smoke (sleepy): I have sat on many laps. This is my top one.
+smoke (sleepy): Do not tell the other laps. They did their best.
+pickles (smug): I have it in writing. It finally came true tonight.
+tinsel (whisper): My first Christmas is not shrinking. It is growing.
+gus (neutral): They do that. Christmas grows when you carry someone.
+pickles (gloomy): That is nearly a moral. Say something about the bus.
+gus (smug): The bus is outside being warm and smug. It made the hill.
+smoke (sleepy): Top marks, bus. Top marks, driver. Top one, lap. Do not move.
+tinsel (whisper): I am going to sleep now. Wake me at the good part.
+[face tinsel sleepy 1.5]
+pickles (whisper): It is all the good part. That is the trouble with Christmas.
+gus (neutral): The forty-five. Right on time. Every year. Right on time.
+[fx 2]
+[hold 2]
+[title Do not tell the other laps.]

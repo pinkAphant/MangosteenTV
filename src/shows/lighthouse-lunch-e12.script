@@ -1,0 +1,68 @@
+TITLE: THE TINY LIGHTHOUSE
+EP: S1E12 The Captain's Portrait
+CHANNEL: 60
+SET: harbor
+SEED: 112
+CAST: wick=owl, marina=seal, ledger=raccoon
+ACTOR wick: color=#8b6a4a accent=#f2e2c0 scale=0.9 wear=bowtie voice=EN_F2 speed=1.04 pitch=4 range=1.6 style=excited:0.6+soft:0.4
+ACTOR marina: color=#8e9aa8 accent=#e9eef2 scale=1.05 wear=bow voice=EN_F1 speed=0.98 pitch=-2 range=1.3 style=tender:0.7+happy:0.4
+ACTOR ledger: color=#868a93 accent=#e1e3e8 scale=0.95 wear=scarf voice=EN_M1 pitch=-3 range=0.7 style=tired:0.35+soft:0.3
+
+[title S1E12  THE CAPTAIN'S PORTRAIT]
+[cam wide]
+wick (giddy): It has arrived! A crate from the green ship, and it is taller than me!
+[cam marina]
+marina (neutral): That is the captain's portrait. Stand back, Wick, this is culture.
+[cam ledger]
+ledger (sleepy): The tag says: Captain, for the empty spot. No other instructions.
+[cam wide]
+wick (smug): A portrait with no instructions is a wanted poster. He is wanted!
+[act wick hop 0.8]
+marina (smug): It is not a poster. It is a museum piece, and I am the museum.
+[act marina wave 0.9]
+[cam ledger]
+ledger (neutral): There is no wall hook, no nail, and no department for hanging things.
+[cam wick]
+wick (furious): He is wanted for stealing our lamp and borrowing his own boat back.
+[cam marina]
+marina (whisper): He is not a criminal. He is a sitter for a very handsome frame.
+[act marina shrug 0.8]
+[cam ledger]
+ledger (smug): This frame is not a frame. It is the exact shape of the missing lamp.
+[act ledger nod 0.8]
+[cam wide]
+wick (panicked): Missing lamp? Then the captain stole it and framed himself for the crime!
+[act wick bonk 0.8]
+marina (furious): He stole it with excellent taste. That almost makes it respectable.
+[cam ledger]
+ledger (gloomy): He did not steal it. He took it to clean the lens, as he told us.
+[cam wick]
+wick (neutral): Wait. He took the lamp, then sent us a portrait for the empty spot.
+[cam marina]
+marina (giddy): That is not a portrait. It is a replacement lamp with excellent posture.
+[act marina dance 1]
+[cam ledger]
+ledger (neutral): Look at the glass. It fits the lamp housing. The frame is the lamp.
+[cam wide]
+wick (giddy): Then the captain has sent us furniture all along!
+marina (smug): The bell was a side table. The rowboat made a lovely bench.
+[cam ledger]
+ledger (sleepy): The storm schedule was wrapped around a perfectly good stool.
+[act ledger shrug 0.8]
+[cam wick]
+wick (shout): He is not a captain. He is a decorator with a cannon!
+[act wick spin 0.9]
+[cam marina]
+marina (whisper): Then we should thank him for making the lighthouse so handsome.
+[cam ledger]
+ledger (gloomy): First we should get our lamp back. This one has a face.
+[act ledger shrug 0.8]
+[cam wide]
+wick (neutral): Put the portrait in the lamp housing. If it fits, we light the captain.
+marina (giddy): It fits! Turn him on. He has waited his whole career for this.
+[act marina dance 1]
+[cam ledger]
+ledger (neutral): The inspector will write us up for showing off again.
+[cam wick]
+wick (smug): Now the lighthouse is wanted in three oceans.
+[act wick wave 1]

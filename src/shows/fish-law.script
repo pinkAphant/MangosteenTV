@@ -1,0 +1,56 @@
+TITLE: TECHNICALLY BEARS
+EP: S1E6 Fish Law
+CHANNEL: 48
+SET: courtroom
+SEED: 116
+CAST: kevin, domino, hank, trout=duck
+ACTOR kevin: name=Kevin wear=bowtie
+ACTOR domino: name=Domino
+ACTOR hank: name=Hank wear=tophat
+ACTOR trout: color=#4a7e8c scale=0.8 wear=shades voice=EN_F1 speed=0.97 pitch=2 range=0.8 style=sad:0.6+soft:0.8
+
+[title S1E6  BEAR BASICS TWO: FISH LAW]
+[cam wide]
+kevin (giddy): Order in the court! Welcome to Bear Basics: Fish Law!
+[act kevin hop 0.8]
+[cam hank]
+hank (neutral): I object! Fish law is dry and I prefer my law soggy.
+[cam trout]
+trout (shout): I am Trout, a fish, and I demand fish justice.
+[cam domino]
+domino (gloomy): I will be your scales of justice. I weigh fish sadness.
+[cam kevin]
+kevin (neutral): First case: Trout v. Bear. Trout, state your grievance.
+[cam trout]
+trout (furious): I accuse Hank of eating my cousin, Trout Junior!
+[cam hank]
+hank (smug): Objection! That trout was delicious and had no diploma!
+[cam kevin]
+kevin (panicked): Order! Order a fish! I mean, order in the fish court!
+[act kevin bonk 0.8]
+[cam trout]
+trout (shout): Trout Junior was in law school! He had fish dreams!
+[cam domino]
+domino (smug): I weigh fish dreams as heavier than fish diplomas.
+[act domino nod 0.8]
+[cam hank]
+hank (whisper): But fish dreams taste like clouds! Clouds are friend nap.
+[cam kevin]
+kevin (neutral): Hank, did you ask Trout Junior about his dreams?
+[cam hank]
+hank (gloomy): I did not ask. I just assumed. Like a hungry jury.
+[cam kevin]
+kevin (giddy): Aha! Assuming is not justice! Justice is a fish diploma!
+[act kevin dance 1.1]
+[cam trout]
+trout (whisper): So true. Justice has gills, just like my Trout Junior.
+[cam domino]
+[face domino gloomy 1.4]
+[cam hank]
+hank (sleepy): I am sorry, Trout. I will dream of Trout Junior now.
+[cam kevin]
+kevin (shout): Case closed! Hank must dream of fish law every nap!
+[cam domino]
+domino (gloomy): I weep fish tears for Trout Junior. Class dismissed.
+[cam trout]
+trout (whisper): Swim in peace, Trout Junior. Swim in peace.

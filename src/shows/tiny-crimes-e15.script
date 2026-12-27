@@ -1,0 +1,54 @@
+TITLE: TINY FOREST DETECTIVES
+EP: S1E15 The Suitcase That Testified
+CHANNEL: 66
+SET: forest
+SEED: 115
+CAMERA: manual
+CAST: truffle, squeak, prickle
+ACTOR truffle: name=Truffle color=#f2a6b3 accent=#ffd9df scale=1 wear=bowtie
+ACTOR squeak: name=Squeak color=#b9b4ad accent=#f3d6cf scale=0.82
+ACTOR prickle: name=Prickle color=#8a6a4a accent=#e8d2a8 scale=0.86 wear=shades
+
+[title S1E15  THE SUITCASE THAT TESTIFIED]
+[cam wide]
+truffle (neutral): There it is, detectives. The acorn's suitcase, standing alone in the meadow.
+[act truffle wave 0.8]
+squeak (panicked): It is refusing to open! I knocked politely and it answered with silence!
+[cam prickle]
+prickle (smug): Silence is a legal answer. My lawyer told me that, right before he napped.
+[cam wide]
+truffle (shout): Then I have no choice. Suitcase, you are under arrest for contempt of luggage.
+[act truffle wave 1.1]
+[cam squeak]
+squeak (excited): Wait! Put your ear against it. I hear the stolen echo living inside, rent-free!
+[act squeak bonk 0.8]
+[cam prickle]
+prickle (neutral): Say something. The echo always answers before the question.
+squeak (whisper): Hello?
+squeak (panicked): It said hello back BEFORE I said it. That is either an echo or a very fast mouse.
+[cam wide]
+truffle (smug): The suitcase harbors a fugitive echo. That is two counts. Possibly three, if it counts well.
+[cam prickle]
+prickle (neutral): Hold on. There is a receipt taped to the handle. Read it and weep, gently.
+[act prickle nod 0.8]
+[cam squeak]
+squeak (shout): It says the suitcase has been paying the echo in borrowed moonlight!
+[cam wide]
+truffle (excited): Borrowed moonlight! Do you know what this means, detectives?
+prickle (smug): It means it pays its debts. This is the forest's first honest criminal.
+[act squeak spin 1]
+[cam truffle]
+truffle (gloomy): I cannot arrest someone with receipts. It ruins the whole ceremony of it.
+[cam squeak]
+squeak (giddy): Maybe the echo is not hiding. Maybe the suitcase is a house and the echo is a tenant!
+[cam wide]
+prickle (neutral): A tenant with a lamp, a floor of shadow, and a landlord the size of a thumb.
+truffle (gloomy): Then the case is not closed. The case is renting. I hate when cases pay rent.
+[act truffle shrug 0.9]
+[cam prickle]
+prickle (whisper): One more thing. The suitcase is locked from the inside. Whatever packed it is still unpacking.
+[act squeak hop 0.8]
+[cam wide]
+squeak (shout): Then we guard it! In shifts! I call the shift where we panic!
+truffle (smug): Case adjourned until the moonlight comes due. Bring a jar, detectives.
+[act prickle nod 0.8]

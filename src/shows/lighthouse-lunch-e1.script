@@ -1,0 +1,75 @@
+TITLE: THE TINY LIGHTHOUSE
+EP: S1E1 Three Blinks
+CHANNEL: 60
+SET: harbor
+SEED: 481
+CAST: wick=owl, marina=seal, ledger=raccoon
+ACTOR wick: color=#8b6a4a accent=#f2e2c0 scale=0.9 wear=bowtie voice=EN_F2 speed=1.04 pitch=4 range=1.6 style=excited:0.6+soft:0.4
+ACTOR marina: color=#8e9aa8 accent=#e9eef2 scale=1.05 wear=bow voice=EN_F1 speed=0.98 pitch=-2 range=1.3 style=tender:0.7+happy:0.4
+ACTOR ledger: color=#868a93 accent=#e1e3e8 scale=0.95 wear=scarf voice=EN_M1 speed=0.99 pitch=-3 range=0.7 style=tired:0.35+soft:0.3
+
+[title S1E1  THREE BLINKS]
+[cam wide]
+wick (panicked): A green ship just blinked at us three times!
+[cam marina]
+marina (smug): It was not blinking. It was winking. Ships do that when they like you.
+[act marina wiggle 0.9]
+[cam ledger]
+ledger (sleepy): I am writing down exactly what I saw.
+ledger (neutral): A green ship blinked three times.
+[act ledger nod 0.8]
+[cam wick]
+wick (shout): Three blinks is the international signal for emergency!
+[cam marina]
+marina (giddy): No, three blinks means I am a handsome lighthouse.
+[act wick bonk 0.8]
+[cam ledger]
+ledger (gloomy): That is not in the code book.
+[cam wide]
+wick (whisper): The code book is soaked. It says whatever the sea tells it.
+marina (smug): The sea says the ship is flirting.
+[cam ledger]
+ledger (sleepy): The sea is not a reliable witness. It changes its story every wave.
+[cam wick]
+wick (furious): Then the ship is sinking!
+[cam marina]
+marina (giddy): It is sailing closer!
+[act marina hop 0.8]
+[cam ledger]
+ledger (neutral): It is still blinking.
+[cam wide]
+wick (neutral): We must answer. Send three blinks back.
+marina (smug): A wink back? How romantic.
+[cam ledger]
+ledger (smug): I will answer with the fire code.
+[cam wick]
+wick (panicked): What does the fire code say?
+[cam ledger]
+ledger (neutral): The lighthouse is on fire.
+[act ledger wave 0.9]
+[cam wick]
+wick (shout): But it is not!
+[cam ledger]
+ledger (sleepy): It will be. I am blinking the lamp very fast.
+[act ledger spin 1]
+[cam wide]
+marina (neutral): Now smoke is coming out of the lighthouse.
+wick (giddy): The ship is turning around!
+[cam marina]
+marina (smug): It is coming to rescue us!
+[act wick hop 0.8]
+[cam ledger]
+ledger (neutral): I have added one line to the log.
+[cam marina]
+marina (neutral): Read it.
+[cam ledger]
+ledger (gloomy): A green ship blinked three times.
+[act ledger nod 0.8]
+[cam wick]
+wick (gloomy): Is that all?
+[cam ledger]
+ledger (smug): It is the only thing I saw.
+[cam wide]
+marina (giddy): Then it was a wink.
+wick (furious): Fine. But next time, wink back quietly.
+[act marina wave 1]

@@ -1,0 +1,262 @@
+TITLE: THE GREAT PRETZEL JOB
+RATING: G
+SEED: 70214
+CAST: bandit, hex, clamps, otis, crumb, mochi
+
+[title THE PRETZEL COMES HOME]
+[cam auto]
+
+[set square]
+crumb (shout): Citizens! The sixtieth Annual Soup Festival is open!
+crumb (smug): Behold the Great Pretzel of Gran Bess, founder of flavor!
+bandit (neutral): There it is. Gran's pretzel. He wears it as a belt.
+hex (whisper): Sixty years of soup fame, worn like a sash.
+otis (giddy): I am not crying. My eyes are simply boiling.
+crumb (neutral): In eighteen ninety two, Gran Bess lent us this pretzel.
+crumb (smug): She said borrow it for the fair. We are still at the fair.
+bandit (gloomy): Sixty years is not a fair. It is a lifestyle.
+crumb (shout): Bylaw Twelve! No citizen may touch, sniff, or hunger for it!
+otis (panicked): I hungered once. Am I in trouble?
+crumb (smug): Everyone is always in trouble. It keeps the line short.
+[face otis gloomy 1.5]
+bandit (neutral): That is our gran, mayor. She turns one hundred four on Saturday.
+otis (giddy): She wants to crack the pretzel with the good hammer.
+crumb (neutral): The pretzel cannot be cracked. It holds the town together.
+bandit (smug): So do we. We are very dense.
+hex (whisper): The belt is not the real pretzel. It is painted biscuit.
+bandit (neutral): Then where is the real one?
+crumb (smug): Safe. Somewhere dark. Somewhere dry. Somewhere humid.
+hex (whisper): Humid. The sauna. Case closed.
+crumb (shout): The Famous Soup needs no introduction! People faint at the smell!
+otis (giddy): People faint at the price. I have fainted twice.
+[act otis hop 0.8]
+crumb (smug): The soup is mine, the festival is mine, the pretzel is mine.
+hex (whisper): He said mine three times. Somebody write that down.
+bandit (neutral): Tonight we take Gran's pretzel back. Quietly.
+otis (giddy): I have never stolen anything. How hard can it be?
+hex (smug): We have a perfect record.
+bandit (neutral): We have never tried. That is what makes it perfect.
+crumb (shout): Soup for everyone! Except bylaw violators!
+otis (giddy): I like him. I am still stealing from him.
+[hold 2]
+[title THE PLAN IS PERFECT]
+
+[set hideout]
+bandit (shout): Crew. Operation Warm Ladle starts now.
+hex (neutral): I still prefer Operation Quiet Belt.
+bandit (smug): I named it. I am the Wind.
+otis (giddy): I wanted to be the Wind.
+bandit (neutral): You are the Face. It is a bigger part.
+otis (neutral): Bigger how?
+bandit (smug): More face.
+[face otis neutral 1.5]
+clamps (smug): I am the Scissors. I can open any lock.
+otis (neutral): Not jars.
+clamps (furious): We agreed never to mention jars.
+[face clamps furious 1.5]
+bandit (neutral): Rehearsal report. How did training go?
+clamps (gloomy): We trained on a dinner roll.
+hex (neutral): The roll defeated us.
+otis (giddy): We do not discuss the roll.
+bandit (neutral): Tonight is different. Hex, the intel.
+hex (smug): The mayor naps at two. His vault key is a ladle.
+clamps (neutral): A ladle. I can open a ladle.
+bandit (neutral): The plan. We enter, we acquire, we exit.
+otis (neutral): And my part?
+bandit (smug): You stand in the square and be charming.
+[act otis dance 0.8]
+otis (giddy): Finally, a heist that uses my whole body.
+hex (whisper): What is the big red button for?
+bandit (neutral): Nothing. It says NO. We respect it.
+clamps (whisper): What if it is load bearing?
+bandit (neutral): Then we are all load bearing. Hands in.
+hex (smug): This plan has no flaws.
+otis (neutral): It has several, but they are small and friendly.
+bandit (shout): At two we strike. The pretzel comes home for Gran.
+clamps (giddy): For Gran. And for the hammer.
+otis (giddy): For the roll. We finish what it started.
+[hold 2]
+
+[set market]
+mochi (neutral): Welcome to soup. I have two jobs. This is both.
+bandit (neutral): One soup, please. To go. For a crime.
+mochi (neutral): Crimes get the medium.
+clamps (neutral): Do you have anything that is not soup?
+mochi (neutral): It is a soup festival. There is soup, and soup water.
+hex (whisper): We need the sauna. Is the sauna open?
+mochi (neutral): The sauna is closed. Also it was never a sauna.
+hex (panicked): It was never a sauna?
+mochi (neutral): It is a pot shed. It holds the festival cauldron.
+bandit (neutral): The Famous Soup rests there?
+mochi (neutral): The soup is resting. It has had a long sixty years.
+clamps (neutral): The trail is soup.
+mochi (neutral): Sixty years of blue ribbons. The Famous Soup.
+bandit (neutral): What makes it famous?
+mochi (neutral): Nobody knows. The mayor calls it a secret.
+hex (whisper): I sell secrets. I have never been offered that one.
+clamps (neutral): Do you ever stop being calm?
+mochi (neutral): I practice. Mostly I am standing.
+bandit (neutral): Guard duty tonight?
+mochi (neutral): I guard the square at two. I will be there.
+bandit (smug): We will be elsewhere.
+mochi (neutral): You will be here. Everyone is always here.
+hex (panicked): How does he keep doing that?
+mochi (neutral): I see everything. I remember on Tuesdays.
+clamps (whisper): Today is Tuesday.
+mochi (neutral): Then I remember nothing.
+[face bandit giddy 1.5]
+bandit (giddy): He is my favorite person we are robbing.
+mochi (neutral): Four soups. One is for the crime.
+[act mochi clap 0.8]
+[hold 2]
+
+[set office]
+bandit (whisper): Two o'clock. The mayor is napping.
+clamps (whisper): Then who is that?
+otis (whisper): That is the mayor. Standing.
+crumb (smug): I nap in disguise. It is called leadership.
+bandit (neutral): Nobody move. This is a robbery.
+crumb (neutral): Of what? Take the stapler.
+clamps (whisper): I want the stapler.
+bandit (shout): The pretzel, mayor. The real one.
+crumb (smug): The vault is behind you. It is unlocked.
+clamps (giddy): Unlocked? I prepared a speech.
+bandit (neutral): Open it anyway, Scissors. For morale.
+clamps (smug): I open everything. Do not say jar.
+[act clamps spin 0.8]
+clamps (smug): Done. It was barely a lock.
+crumb (smug): It was locked. Emotionally.
+[fx 2]
+otis (panicked): The paperwork is escaping!
+bandit (neutral): What is in the vault?
+crumb (neutral): One boot. And a recipe for soup water.
+otis (gloomy): This is a bad vault.
+bandit (furious): Where is the pretzel?
+crumb (smug): Somewhere humid. I announced it for free.
+otis (neutral): The sauna is closed. We checked.
+crumb (smug): Then you are out of leads. Enjoy the soup.
+clamps (neutral): Then we take the belt.
+crumb (panicked): Not the belt! That is painted biscuit!
+otis (giddy): We know. It is for Gran. She likes decor.
+crumb (furious): Put down the belt. I will call security.
+bandit (smug): The guard is on our side.
+crumb (neutral): Mochi is on every side. It is his whole problem.
+otis (neutral): Then who stops us?
+crumb (smug): Nobody. Enjoy the festival. It is all there is.
+bandit (neutral): That was too easy.
+crumb (smug): Yes. Wasn't it.
+[face crumb smug 1.5]
+[hold 2]
+[title THE PART WHERE EVERYTHING WORKS]
+
+[set courtroom]
+crumb (shout): Court is open! I am the judge, the jury, and the case.
+bandit (neutral): Who is the defense?
+crumb (smug): Also me. I am very fair to myself.
+otis (whisper): We are doomed in a fun way.
+crumb (neutral): The charge: theft of one ceremonial belt, value priceless.
+bandit (neutral): It is a painted biscuit.
+crumb (furious): It is priceless painted biscuit!
+crumb (neutral): The belt was nothing. The principle was everything.
+crumb (neutral): First witness. The crow.
+hex (smug): I testify for two bread rolls. I am corrupt at market rate.
+[act hex shrug 0.8]
+crumb (neutral): Tell the court what you saw.
+hex (neutral): I saw the raccoon plan a heist in the open.
+bandit (gloomy): We were extremely open.
+otis (giddy): Ask her where the real pretzel is!
+crumb (panicked): That testimony is unnecessary!
+otis (giddy): I would like to hear it.
+crumb (furious): Strike it from the record!
+bandit (smug): You are the record.
+crumb (neutral): As judge I find myself fascinating. As prosecutor I agree.
+[face bandit smug 1.5]
+hex (smug): That secret costs two rolls. Cash. Bread. Same thing.
+bandit (neutral): Pay her before I change my mind.
+hex (smug): The real pretzel is in the Famous Soup.
+[hold 2]
+otis (neutral): The soup. The soup we have been praising.
+hex (whisper): Sixty years, Gran's pretzel has boiled in the town pot.
+bandit (shout): The secret ingredient is our inheritance!
+crumb (gloomy): It is not a secret if a crow says it in court.
+otis (neutral): We have been eating Gran this whole time.
+bandit (neutral): Around Gran. Around her. Say around.
+crumb (gloomy): Without it, the soup tastes like weather. I just tried.
+bandit (smug): Then it is lucky my Scissors is not here.
+crumb (panicked): Where is your Scissors?
+hex (smug): She sent a note. It says soup, and soon.
+crumb (shout): Bailiff! Where is the bailiff?
+bandit (giddy): The bailiff is also the soup. He has two jobs.
+crumb (gloomy): This court is in shambles. Adjourned to the square.
+bandit (smug): Phase two was getting arrested. I tell nobody phase two.
+otis (giddy): There was a phase two?
+bandit (smug): There was a phase three. You will love it.
+crumb (furious): You are sentenced to watch me drink soup!
+[hold 2]
+
+[set square]
+crumb (shout): Citizens! The crowning of the soup is upon us!
+clamps (smug): Citizens. Hello. I have a pretzel.
+bandit (giddy): Scissors! The real one! Where was it?
+clamps (neutral): The pot shed. It hung behind a locked lid.
+otis (excited): A locked lid?
+clamps (smug): A jar lid. I faced my fears.
+[face clamps smug 1.5]
+crumb (gloomy): Stop. Celebrate later. Stop now.
+bandit (neutral): What is wrong, mayor?
+crumb (gloomy): The Famous Soup. Taste it.
+otis (neutral): It tastes like warm nothing.
+[face crumb gloomy 1.5]
+crumb (gloomy): Sixty years of flavor. Gone in one afternoon.
+bandit (smug): So the pretzel goes home to Gran.
+crumb (furious): The soup needs it! The town needs it! I need it!
+bandit (neutral): Gran needs it more. She is one hundred and four.
+crumb (gloomy): She is one hundred four and she eats here every Sunday.
+otis (neutral): Wait. Gran eats here?
+crumb (neutral): Every Sunday. She calls my soup adequate. It keeps me humble.
+bandit (gloomy): Oh no. We are doing a nice thing.
+clamps (neutral): It is a crime with extra steps.
+bandit (neutral): Phase three. New deal, mayor. The pretzel lives with Gran.
+otis (giddy): It visits the soup one week a year.
+crumb (smug): I will declare a holiday. Pretzel Custody Day.
+bandit (neutral): Sign here. In soup, if you must.
+crumb (neutral): I sign with a ladle. It is also my key.
+clamps (neutral): Deal. But the soup keeps the belt.
+crumb (smug): Keep it. It matched nothing I own.
+otis (giddy): Group soup! On three!
+[act otis clap 0.8]
+bandit (giddy): For Gran. And for the roll that beat us.
+[fx 2]
+crumb (shout): The sixtieth Soup Festival is over! It was mostly pretzel!
+crumb (neutral): Tell Gran the soup is adequate. I will keep the ladle warm.
+[hold 2]
+
+[set hideout]
+otis (giddy): One week until Pretzel Custody Day.
+bandit (neutral): The town sent us a plaque. It says sorry.
+otis (gloomy): Did Gran crack the pretzel?
+bandit (neutral): The hammer cracked. The pretzel is fine.
+otis (gloomy): So the hammer is retired?
+bandit (neutral): Gran says it was never food. It is family with a crust.
+hex (smug): I counted my bread. It is a lot.
+otis (giddy): How much is a lot?
+hex (neutral): Three rolls and a half. The half was pre-bitten.
+mochi (neutral): Knock knock. It is mochi.
+bandit (neutral): The door was open.
+mochi (neutral): I know. I watched it be open.
+otis (neutral): Did you report the crime?
+mochi (neutral): I witnessed the whole crime. It was a lovely crime.
+bandit (smug): Are you here to arrest us?
+mochi (neutral): I quit the square. I hear this crew is hiring.
+hex (smug): We have one opening. It is for calm.
+mochi (neutral): I am mostly standing. Standing is my whole skill.
+[act mochi shrug 0.8]
+otis (giddy): He is perfect.
+bandit (neutral): Welcome. Operation Warm Ladle is still hiring.
+mochi (neutral): What is the next job?
+bandit (smug): Gran's other heirloom. The good hammer. It is missing.
+hex (whisper): I know a crow who knows where it is.
+otis (giddy): That crow is you.
+hex (smug): It costs bread.
+[hold 2]
+[title SOUP: STILL FAMOUS]

@@ -1,0 +1,70 @@
+TITLE: OPEN MIC AT THE DRY HAM
+EP: S1E2 The Two-Joke Set
+CHANNEL: 51
+SET: club
+SEED: 145
+CAST: wallace, pickles, marge
+ACTOR wallace: name=Wallace wear=bowtie+tophat
+ACTOR pickles: name=Pickles
+ACTOR marge: name=Marge
+
+[title S1E2  THE TWO-JOKE SET]
+[cam wide]
+wallace (shout): Dry Ham! Tonight I am doing my entire catalog! Both jokes!
+[cam pickles]
+pickles (sleepy): He has two jokes. I have counted. This will be a long night.
+[act pickles wiggle 0.8]
+[cam wallace]
+wallace (giddy): Joke one! I just flew in from the south pole. Boy, tired wings.
+[cam wide]
+[fx 1.6]
+[cam pickles]
+pickles (smug): One. I am keeping a tally. I brought a pencil for this.
+[cam wallace]
+wallace (neutral): Joke two! I stood on an egg for two months in the dark!
+[cam marge]
+marge (neutral): From an accounting view, two jokes is a very small asset.
+[act marge shrug 0.8]
+[cam wallace]
+wallace (shout): Joke one again! The wings are tired again! Timeless!
+[cam pickles]
+pickles (sleepy): Two. The pencil is wearing down faster than the material.
+[cam marge]
+marge (furious): Asset value is depreciating. The egg is worth four cents.
+[cam wallace]
+wallace (giddy): Joke one, number three! Flying! Tired! The crowd goes wild!
+[act wallace hop 0.8]
+[cam wide]
+[fx 1.6]
+[cam pickles]
+pickles (smug): Three. Sir, the crowd is two chairs and a raccoon.
+pickles (sleepy): Four. I am running out of pencil and out of patience.
+[cam marge]
+marge (sleepy): Depreciation continues. By joke nine this asset is dust.
+[act wallace bonk 0.8]
+[cam wallace]
+wallace (shout): Joke two, take six! The egg is angry and the shell is on!
+[cam pickles]
+pickles (smug): Six. The tally has become my entire personality.
+[cam wallace]
+wallace (giddy): Joke one, take seven! Same wings! Same pole! Same joy!
+[cam marge]
+marge (neutral): I am filing this set under losses. A clean round number.
+[cam wallace]
+wallace (smug): I know eleven. That is why I do the set eleven times!
+[act wallace spin 0.8]
+[cam wide]
+[fx 1.6]
+[cam marge]
+marge (gloomy): The books balance at eleven. Eleven jokes, eleven regrets.
+[cam pickles]
+pickles (whisper): Nine, ten. I am writing standing ovation under protest.
+[cam wallace]
+wallace (shout): Eleven! The full set! I am here all week, chairs!
+[act wallace dance 0.9]
+[cam wide]
+[fx 1.6]
+[cam marge]
+marge (neutral): I clapped with my wallet closed. That is my review.
+[cam pickles]
+pickles (smug): Standing ovation achieved. Nobody knows why. Good night.

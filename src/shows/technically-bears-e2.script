@@ -1,0 +1,55 @@
+TITLE: TECHNICALLY BEARS
+EP: S1E8 The Hibernate App
+CHANNEL: 48
+SET: camp
+SEED: 61
+CAST: hank, domino, kevin
+ACTOR hank: name=Hank wear=partyhat
+ACTOR domino: name=Domino
+ACTOR kevin: name=Kevin
+
+[title S1E8  THE HIBERNATE APP]
+[cam wide]
+kevin (smug): Order! As acting president of bears, I have made a spreadsheet.
+[act kevin wave 0.9]
+[cam hank]
+hank (neutral): Why is it just a green rectangle that says nap?
+[cam kevin]
+kevin (giddy): It is called optimization, Hank. You are thirty-two hours behind on lying down.
+[act kevin hop 0.8]
+[cam domino]
+domino (gloomy): I tried to open the spreadsheet. It tasted like a clipboard.
+[cam wide]
+hank (smug): I do not need an app to tell me how to be tired. I am a natural.
+[act hank shrug 0.8]
+kevin (shout): Then show me your streak! Zero days of horizontal commitment!
+[cam hank]
+hank (panicked): I sat on a log for six minutes on Tuesday!
+[cam domino]
+domino (whisper): That log was actually a sleeping badger. He was very polite about it.
+[act domino nod 0.8]
+[cam wide]
+kevin (giddy): Fine. I upgraded us to a premium plan. Unlimited snoring, zero meetings.
+hank (gloomy): Kevin, how are we paying for a premium plan? We are unemployed.
+[cam kevin]
+kevin (smug): With pinecones! I told the cloud it was artisanal currency!
+[act hank bonk 0.8]
+[cam wide]
+domino (giddy): Wait. If the cloud takes pinecones, does it also take bamboo?
+kevin (neutral): No, bamboo slows down the server. Too crunchy.
+[cam hank]
+hank (sleepy): Okay, let us test this app. Start the timer. I am closing one eye.
+[cam wide]
+kevin (panicked): Wait. It says you have a notification from the camp ranger.
+hank (furious): What does it say? Do not read it out loud.
+[cam domino]
+domino (neutral): It says our snoring just triggered a small avalanche near the bins.
+[act kevin dance 1]
+[cam kevin]
+kevin (shout): A badge! We unlocked a badge! Acoustic excellence!
+[cam hank]
+hank (sleepy): My party hat fell over. I think I am actually a bear again.
+[cam wide]
+domino (sleepy): Good. Because I just ate the charger. We are offline forever.
+[act hank nod 0.8]
+kevin (whisper): Best update ever. Five stars. Goodnight.

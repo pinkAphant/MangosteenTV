@@ -1,0 +1,63 @@
+TITLE: THE POND REPORT
+EP: S1E3 The Lily Cam
+CHANNEL: 59
+SET: pond
+SEED: 118
+CAST: gulp, marge, dot
+ACTOR gulp: name=Gulp wear=bowtie
+ACTOR marge: name=Marge
+ACTOR dot: name=Dot
+
+[title S1E3  THE LILY CAM]
+[cam wide]
+marge (neutral): I have installed pond security. It is a rock that watches.
+[cam gulp]
+gulp (shout): Breaking news! Crime wave! The ripples are disappearing!
+[act gulp bonk 0.9]
+[cam marge]
+marge (sleepy): Ripples are not property. Ripples are what water does.
+[cam gulp]
+gulp (furious): Then water is doing crime, and water must face the music!
+[cam dot]
+dot (giddy): I am the live rock cam! I will report what the rock sees!
+[act dot wiggle 0.8]
+dot (neutral): Rock cam update! The rock sees a pond. Still a pond.
+[cam gulp]
+gulp (panicked): Two ripples gone since Tuesday! This pond is not safe!
+[cam marge]
+marge (smug): You counted the ripples yourself, then counted again.
+[cam gulp]
+gulp (smug): Exactly! I am both the witness and the breaking news!
+[cam wide]
+dot (panicked): Rock cam update! Something is stealing a ripple right now!
+[act dot hop 0.8]
+[cam gulp]
+gulp (shout): Zoom in! Describe the crook! Was it slimy or rich?
+[cam dot]
+dot (whisper): It is invisible, bossy, and it smells like moving leaves.
+[cam marge]
+marge (neutral): That is the wind. The wind takes ripples. It is windy.
+[cam gulp]
+gulp (giddy): The thief confessed! Dot heard it with her bunny ears!
+[act gulp spin 1]
+[cam marge]
+marge (gloomy): We cannot arrest the wind. The wind has no fixed address.
+[cam gulp]
+gulp (furious): Then it is a fugitive! I will report it every hour!
+[cam dot]
+dot (smug): The rock saw everything. The rock is ready to testify.
+[cam marge]
+marge (sleepy): The rock will say a pond happened at it all afternoon.
+[act marge nod 0.8]
+[cam gulp]
+gulp (neutral): Fine. The wind settles out of court with one cool breeze.
+[cam wide]
+[act marge shrug 0.8]
+marge (whisper): Case closed. The rock gets a raise. The raise is moss.
+[cam dot]
+dot (giddy): Rock cam finale! The rock blinks! I saw the rock blink!
+[act dot dance 1]
+[cam marge]
+marge (furious): Rocks do not blink. That was a bug with excellent timing.
+[cam gulp]
+gulp (smug): Tomorrow, the Report expands. Gossip is just news faster.

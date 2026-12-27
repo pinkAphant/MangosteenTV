@@ -1,0 +1,66 @@
+TITLE: PAPER WINGS AIRPORT
+EP: S1E3 Lost Luggage
+CHANNEL: 68
+SET: rooftop
+SEED: 143
+CAST: trio=penguin, waddle, russet
+ACTOR trio: name="Three Penguins" color=#3f4a5c accent=#f4f4ee scale=1 voice=EN_M1 speed=1.02 pitch=2 range=1.3 style=excited:0.5+sad:0.3
+ACTOR waddle: name=Waddle accent=#fff4c4 scale=0.95
+ACTOR russet: name=Russet color=#d9682f accent=#fff1dc scale=1.05 wear=none
+
+[title S1E3  LOST LUGGAGE]
+[cam wide]
+trio (neutral): Attention, airport. We have one lost bag, and it is very flat.
+[cam waddle]
+waddle (smug): That is not a bag. That is the napkin from my lunch.
+[cam russet]
+russet (neutral): Anything with a tag is luggage. That is why I tagged the soup.
+[cam trio]
+trio (giddy): Then the napkin has been to catering. It is practically international.
+[act waddle bonk 0.8]
+[cam wide]
+waddle (furious): It held one sandwich! A sandwich cannot vanish at Gate Number Maybe!
+russet (smug): It can if the puddle claims it. The puddle has a strong customs office.
+[cam trio]
+trio (whisper): Look at the tag. It says TOMORROW in very fresh ink.
+[cam waddle]
+waddle (panicked): That is the stamp from our first plane! We never found the stamper!
+[cam russet]
+russet (giddy): No, but the napkin is unfolding itself. Nobody teach it how.
+[act trio hop 0.8]
+[cam wide]
+trio (panicked): It has lines! It has gates! It has our airport!
+waddle (shout): That is not our airport! Our airport was not here yesterday!
+[cam russet]
+russet (neutral): It is a map of an airport that was not here yesterday.
+[cam trio]
+trio (gloomy): The ruler runway is there. Gate Number Maybe is there. We are there.
+[cam waddle]
+waddle (whisper): And we are all looking at the map. Somebody drew us being nosy.
+[cam russet]
+russet (smug): That is not me. My nose is much more accurate.
+[act waddle shrug 0.8]
+[cam wide]
+trio (neutral): The map has an arrow. It points beneath the water tower.
+waddle (giddy): The water tower is our control tower! I knew it was doing something.
+[cam russet]
+russet (whisper): It also says, STAMP WAITING HERE. The letters are still wet.
+[cam trio]
+trio (shout): Then we must rescue the tomorrow stamp before it stamps something else!
+[cam wide]
+waddle (neutral): What else could it stamp?
+russet (gloomy): Us. I do not want to be due back yesterday.
+[cam trio]
+trio (smug): I would look excellent as a postcard.
+[act trio spin 1]
+[cam wide]
+waddle (panicked): The map is folding itself! It is putting the airport away!
+russet (giddy): Quick! Carry the napkin like luggage! It knows where to go!
+[act russet hop 0.8]
+[cam trio]
+trio (neutral): We found the stamp. It was under the tower beside one blank seat.
+[cam waddle]
+waddle (smug): Good. Now we have a stamp, a seat, and no passenger.
+[cam russet]
+russet (neutral): Excellent. Put the napkin in the seat. Tomorrow needs a pilot.
+[act waddle nod 0.9]

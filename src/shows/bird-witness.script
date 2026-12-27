@@ -1,0 +1,64 @@
+TITLE: NUT COURT
+EP: S1E3 The Bird Witness
+CHANNEL: 53
+SET: camp
+SEED: 158
+CAST: nutmeg, fern, howl, puff
+ACTOR nutmeg: name=Nutmeg accent=#f3d7b0
+ACTOR fern: name=Fern accent=#f0d8b0
+ACTOR howl: name=Howl accent=#e8edf2
+ACTOR puff: name=Puff accent=#fff1d4
+
+[title S1E3  THE BIRD WITNESS]
+[cam wide]
+nutmeg (shout): Court is open! Today a witness will testify in pure hoots!
+[cam fern]
+fern (neutral): Offstage testimony is suspicious. Even when it is adorable.
+[cam howl]
+howl (sleepy): I cannot see the witness. I choose to find that relaxing.
+[cam puff]
+puff (giddy): I am the translator! The owl says everything is nuts!
+[act puff hop 0.8]
+[cam nutmeg]
+nutmeg (furious): You cannot just guess! Hoots are legal documents!
+[cam puff]
+puff (smug): I speak fluent hoot. Every hoot means whatever I need.
+[cam fern]
+fern (furious): Objection! The translation keeps changing with the wind!
+[cam howl]
+howl (neutral): Overruled. The wind is a respected member of this court.
+[act howl shrug 0.8]
+[cam nutmeg]
+nutmeg (giddy): Then I enter the hoots as evidence! All nine of them!
+[act nutmeg hop 0.8]
+[cam puff]
+puff (panicked): Wait! One hoot was just me! I hooted by accident!
+[cam fern]
+fern (gloomy): So the evidence contains one hamster and eight mysteries.
+[cam howl]
+howl (sleepy): Classic. Most evidence is one hamster too round.
+[cam wide]
+puff (giddy): The owl hooted twice! The acorn case is solved at last!
+[cam nutmeg]
+nutmeg (smug): I always knew the moon moved it. Hoots cannot lie twice.
+[cam fern]
+fern (neutral): Hoots can lie twice. That is what double hooting is for.
+[cam howl]
+howl (gloomy): I once hooted back at the owl. We do not discuss that night.
+[act howl bonk 0.9]
+[cam wide]
+puff (whisper): The owl is hooting again. This one feels long and legal.
+[cam nutmeg]
+nutmeg (panicked): It is going on for hours! My cheeks are full of notes!
+[act nutmeg wiggle 0.8]
+[cam fern]
+fern (smug): Take them out and file them. Cheeks are the filing cabinet.
+[cam howl]
+howl (sleepy): Ruling: the hoots are admissible, but sadly inaudible.
+[act howl nod 0.8]
+[cam nutmeg]
+nutmeg (giddy): Admissible and inaudible! That is my favorite combination!
+[cam puff]
+puff (smug): So I may keep translating. The owl approves in hoot.
+[cam fern]
+fern (whisper): Adjourned. Tune in next time, when the tent appeals its case.

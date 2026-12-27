@@ -1,0 +1,88 @@
+TITLE: THE TINY CRUMB
+EP: S1E13 The Customer With No Name
+CHANNEL: 64
+SET: bakery
+SEED: 513
+CAST: nib, fluff, daisy
+ACTOR nib: name=Nib color=#b9a27c accent=#f1e2c4 scale=0.95 wear=chefhat
+ACTOR fluff: name=Fluff color=#f3ead8 accent=#d9c7b0 scale=1 wear=scarf
+ACTOR daisy: name=Daisy color=#f1e7d2 accent=#6f5646 scale=1.2 wear=bowtie
+
+[title S1E13  THE CUSTOMER WITH NO NAME]
+[cam wide]
+nib (neutral): A customer has arrived without a name. This is illegal in a bakery.
+fluff (giddy): Maybe they left it in a cloud. Clouds are excellent at names.
+[cam daisy]
+daisy (neutral): I will ask them. Customer, what is your name?
+[act daisy wave 0.9]
+[cam nib]
+nib (smug): They said nothing. Silence is not a name. It is not even a loaf.
+[act nib shrug 0.8]
+[cam fluff]
+fluff (whisper): Perhaps they are choosing a cloud. I can offer three.
+[cam daisy]
+daisy (giddy): One cloud is called Tuesday. The others are called bigger Tuesday.
+[act fluff nod 0.8]
+[cam wide]
+nib (shout): No. A form is required. It must include name, address, and favorite corner.
+fluff (neutral): I brought the form. It is a cloud with lines on it.
+daisy (smug): I will write on the cloud. Clouds are difficult to file.
+[act daisy wiggle 0.8]
+[cam nib]
+nib (gloomy): Use the ledger. It has been crying since the bread was unpaid.
+[cam fluff]
+fluff (gloomy): The ledger says the customer is a loaf. That feels unfair.
+[cam daisy]
+daisy (neutral): The receipt needs a name. I am writing Tuesday.
+[act daisy nod 0.8]
+[cam nib]
+nib (furious): You cannot name a stranger Tuesday. Tuesday already has a table.
+[cam fluff]
+fluff (giddy): The table is bread. Maybe the customer can sit on it.
+[cam daisy]
+daisy (smug): The letter is already seated. There is room if the bread behaves.
+[act nib bonk 0.8]
+[cam wide]
+nib (panicked): This is why forms have corners. Everyone stand in one.
+fluff (whisper): The customer has signed the form with a crumb.
+daisy (giddy): Good. The crumb is a witness. Put it beside the butter.
+[cam fluff]
+fluff (neutral): The crumb says the customer's name is a tiny hat.
+[cam nib]
+nib (smug): A tiny hat is not a name. It is a hat with ambitions.
+[act fluff hop 0.8]
+[cam daisy]
+daisy (neutral): Then the receipt says Tuesday, and the hat can be a witness.
+[cam wide]
+[fx 2]
+fluff (panicked): The crumb is returning. It has brought the hat to testify.
+[act daisy spin 0.9]
+[cam nib]
+nib (shout): State your name, crumb. And speak up, you are very small.
+[cam fluff]
+fluff (whisper): It says its name is Crumb. It says the hat is the customer.
+[cam daisy]
+daisy (giddy): That makes sense. The customer came in wearing a crumb.
+[act nib shrug 0.8]
+[cam nib]
+nib (furious): No. The customer came in without a name, and now the crumb has one.
+[cam fluff]
+fluff (gloomy): Perhaps the customer was a cloud all along.
+[cam daisy]
+daisy (smug): I will put Tuesday on the receipt anyway.
+[act daisy nod 0.8]
+[cam wide]
+nib (neutral): Fine. But the form requires a signature.
+fluff (giddy): The crumb has signed. It used butter.
+daisy (neutral): The ledger says the hat is a new employee.
+[act fluff dance 1]
+[cam nib]
+nib (sleepy): Then the customer is Tuesday, the crumb is Crumb, and the hat is staff.
+[cam fluff]
+fluff (whisper): Does the hat get a cloud?
+[cam daisy]
+daisy (smug): It gets Tuesday's table. The bread can stand.
+[act nib bonk 0.8]
+[cam wide]
+nib (smug): Next customer, please have a name ready. The form is watching.
+[act fluff wave 0.9]

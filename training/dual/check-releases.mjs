@@ -1,6 +1,8 @@
 import { chromium } from 'playwright-core'
 import fs from 'node:fs'
 import assert from 'node:assert/strict'
+import { parseScript } from '../../src/engine/screenplay.ts'
+import { validateMovie, validateShow } from '../../src/engine/showScript.ts'
 import { timeline } from '../../src/engine/timeline.ts'
 const browser = await chromium.launch({ channel: 'chrome', args: ['--enable-unsafe-swiftshader'] })
 try {
@@ -18,11 +20,15 @@ try {
   await p.getByRole('button', { name: '✨ Make' }).click({ timeout: 6000 })
   await p.getByRole('button', { name: 'GLM cuts' }).click()
   const urls = await p.locator('.glm-shelf a').evaluateAll((links) => links.map((l) => l.href))
-  assert.equal(urls.length, 8)
+  assert.equal(urls.length, 9)
   for (const url of urls) {
     const slug = new URL(url).searchParams.get('show')
     const movie = new URL(url).searchParams.get('channel') === '35'
-    const show = JSON.parse(fs.readFileSync('src/' + (movie ? 'movies' : 'shows') + '/' + slug + '.json'))
+    const base = 'src/' + (movie ? 'movies' : 'shows') + '/' + slug
+    const raw = fs.existsSync(base + '.script')
+      ? parseScript(fs.readFileSync(base + '.script', 'utf8')).show
+      : JSON.parse(fs.readFileSync(base + '.json', 'utf8'))
+    const show = (movie ? validateMovie : validateShow)(raw)
     await p.goto(url, { waitUntil: 'domcontentloaded' })
     await p.waitForFunction((title) => window.__puppetState?.show.startsWith(title), show.title, {
       timeout: 12000,

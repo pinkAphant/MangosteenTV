@@ -1,0 +1,82 @@
+TITLE: TINY FOREST DETECTIVES
+EP: S1E12 The Acorn Beneath the Oldest Tree
+CHANNEL: 66
+SET: forest
+SEED: 112
+CAST: truffle, squeak, prickle
+ACTOR truffle: name=Truffle color=#f2a6b3 accent=#ffd9df scale=1 wear=bowtie
+ACTOR squeak: name=Squeak color=#b9b4ad accent=#f3d6cf scale=0.82
+ACTOR prickle: name=Prickle color=#8a6a4a accent=#e8d2a8 scale=0.86 wear=shades
+
+[title S1E12  THE ACORN BENEATH THE OLDEST TREE]
+[cam wide]
+truffle (neutral): Detectives, there is a tiny door beneath the oldest tree. Case closed.
+[act truffle nod 0.8]
+[cam squeak]
+squeak (panicked): The door is breathing! It knows we are here!
+[act squeak hop 0.8]
+[cam prickle]
+prickle (smug): No. The knob is warm. Somebody has been doing paperwork.
+[cam wide]
+truffle (shout): Stand back! I am arresting the door for obstruction.
+[act truffle bonk 0.8]
+[cam squeak]
+squeak (giddy): It has a welcome mat! We are expected!
+[cam prickle]
+prickle (neutral): The sign says Acorn Office. Our tiny suspect has a desk.
+[cam truffle]
+truffle (smug): The acorn from the shell list? I knew that nut was hiding something.
+[cam squeak]
+squeak (panicked): Look! It built a tiny forest from all our missing pieces!
+[act squeak spin 0.9]
+[cam prickle]
+prickle (smug): Not stolen. Reorganized. Tuesday has been promoted to a rug.
+[cam wide]
+truffle (furious): I arrest the rug for receiving stolen Tuesday.
+[act truffle wave 0.8]
+[cam squeak]
+squeak (giddy): The moonlight is in a bottle! It is the office lamp!
+[cam prickle]
+prickle (neutral): It used to be packing material. Now it has a steady job.
+[cam truffle]
+truffle (neutral): And the missing shadow is the floor. Very tidy for a criminal.
+[cam squeak]
+squeak (shout): The stolen echo is hanging from a root! It is the alarm!
+[act squeak wiggle 0.8]
+[cam prickle]
+prickle (smug): Careful. That alarm charges extra after every clue.
+[cam wide]
+truffle (shout): Acorn! Come out with your shell up!
+[act truffle bonk 0.8]
+[cam squeak]
+squeak (whisper): The echo says nobody is here, and it said it before I asked.
+[cam prickle]
+prickle (gloomy): Then we are being billed for a clue we did not order.
+[cam truffle]
+truffle (furious): Find the acorn. Check every tiny drawer.
+[cam wide]
+squeak (panicked): There are tiny footprints leading toward the roots!
+[act squeak hop 0.8]
+[cam prickle]
+prickle (smug): Good. These footprints are staying put. I trust them.
+[cam truffle]
+truffle (neutral): The borrowed wind is still tied around those roots.
+[cam squeak]
+squeak (giddy): The tiny trees are folding! The whole forest is packing!
+[act squeak spin 0.9]
+[cam prickle]
+prickle (neutral): Of course. The shell was never an office. It was luggage.
+[cam wide]
+truffle (shout): Stop that acorn! It is leaving with the forest!
+[act truffle wave 0.9]
+[cam squeak]
+squeak (panicked): It rolled out through the roots! Do we chase it?
+[cam prickle]
+prickle (smug): No. The suspect is tiny, organized, and already checked out.
+[act prickle shrug 0.8]
+[cam truffle]
+truffle (smug): Case closed. I am arresting the empty desk.
+[cam squeak]
+squeak (neutral): It left a receipt. The next clue costs one crumb.
+[cam prickle]
+prickle (whisper): We are not paying. Put it on the echo's account.

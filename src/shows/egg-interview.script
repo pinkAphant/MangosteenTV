@@ -1,0 +1,61 @@
+TITLE: NEST NEWS
+EP: S1E6 The Egg Interview
+CHANNEL: 54
+SET: yard
+SEED: 172
+CAST: rio, cluck, waddle
+ACTOR rio: name=Rio accent=#ffe14d wear=bowtie
+ACTOR cluck: name=Cluck accent=#fff8ee
+ACTOR waddle: name=Waddle accent=#fff4c4
+
+[title S1E6  THE EGG INTERVIEW]
+[cam wide]
+rio (smug): Nest News exclusive! We sit down with the famous report egg!
+[cam cluck]
+cluck (giddy): I am bursting with pride! I sat near that egg for a week!
+[cam waddle]
+waddle (panicked): I prepared forty questions and a very tiny chair for it.
+[cam rio]
+rio (neutral): Egg, how does it feel to be the story? Take your time.
+[cam cluck]
+cluck (panicked): The egg said soon! That is an answer! Write it down twice!
+[act cluck hop 0.8]
+[cam waddle]
+waddle (smug): Question two, egg: when does the report actually happen?
+[cam cluck]
+cluck (shout): Soon again! The egg is consistent! Consistency is trust!
+[cam rio]
+rio (giddy): Two scoops in one sitting! This desk has never been richer!
+[act rio spin 1]
+[cam waddle]
+waddle (neutral): The egg is blinking at me. I am calling that a statement.
+[cam cluck]
+cluck (furious): Do not paraphrase the egg! The egg speaks only one word!
+[act cluck wiggle 0.8]
+[cam wide]
+rio (panicked): If it only says soon, how will we fill the whole hour?
+[cam waddle]
+waddle (smug): We ask about plans. Eggs are mostly plans with a shell on.
+[cam cluck]
+cluck (whisper): The egg looks very calm for someone with a deadline.
+[cam rio]
+rio (furious): Egg! Your plans! Go! The nation is leaning toward you!
+[act rio dance 1]
+[cam cluck]
+cluck (shout): It said soon! Same scoop! I am crying into my bow!
+[cam waddle]
+waddle (giddy): The scoop is a loop! Journalism has achieved ornament status!
+[act waddle hop 0.8]
+[cam rio]
+rio (smug): A loop is the strongest shape for a story. Ask any hoop.
+[cam cluck]
+cluck (panicked): The egg is wobbling! Is that a scoop or a nest emergency?
+[cam waddle]
+waddle (whisper): It is settling. Eggs settle. That is how legends begin.
+[cam wide]
+rio (neutral): The interview is over. The egg answers to no one but soon.
+[cam cluck]
+cluck (smug): Best interview I ever sat through. Nothing was learned.
+[act cluck nod 0.7]
+[cam waddle]
+waddle (giddy): Tune in next time, when the egg hatches on live television!

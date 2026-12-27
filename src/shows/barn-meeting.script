@@ -1,0 +1,37 @@
+TITLE: BARN MEETING
+EP: S1E1 The Hay Has A Plan
+CHANNEL: 52
+SET: yard
+SEED: 80
+CAMERA: manual
+CAST: nib, fluff, daisy, cluck
+ACTOR nib: name=Nib accent=#f6ead4
+ACTOR fluff: name=Fluff accent=#ffffff
+ACTOR daisy: name=Daisy accent=#fff8ee
+ACTOR cluck: name=Cluck accent=#fff8ee
+
+[title S1E1  THE HAY HAS A PLAN]
+[cam wide]
+cluck (shout): Order in the barn! The hay has scheduled a meeting!
+[act cluck hop 0.8]
+[cam nib]
+nib (smug): I already ate the agenda. It tasted like Tuesday.
+fluff (giddy): Then we will vote with our fluff. Mine is yes.
+[act fluff wiggle 0.8]
+[cam daisy]
+daisy (neutral): The hay is not a mayor. The hay is a snack with opinions.
+cluck (furious): Snacks cannot hold office. I checked the nest rules.
+[cam wide]
+nib (giddy): If I eat the hay, the meeting is adjourned in my stomach.
+[act nib nod 0.8]
+[cam fluff]
+fluff (panicked): Please do not eat the government. It is still damp.
+daisy (smug): Damp hay is just soup that forgot to be soup.
+[act daisy shrug 0.8]
+[cam cluck]
+cluck (sleepy): Fine. The hay can be soup if it pays barn tax.
+nib (shout): I will pay the tax in chewing. That is goat money.
+[cam wide]
+fluff (whisper): Meeting closed. Everyone wave at the leftover hay.
+[act fluff wave 0.9]
+daisy (neutral): Tune in next time, when the barn asks for a receipt.

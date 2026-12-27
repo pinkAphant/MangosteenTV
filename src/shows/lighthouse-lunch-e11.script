@@ -1,0 +1,75 @@
+TITLE: THE TINY LIGHTHOUSE
+EP: S1E11 The Missing Lamp
+CHANNEL: 60
+SET: harbor
+SEED: 111
+CAST: wick=owl, marina=seal, ledger=raccoon
+ACTOR wick: color=#8b6a4a accent=#f2e2c0 scale=0.9 wear=bowtie voice=EN_F2 speed=1.04 pitch=4 range=1.6 style=excited:0.6+soft:0.4
+ACTOR marina: color=#8e9aa8 accent=#e9eef2 scale=1.05 wear=bow voice=EN_F1 speed=0.98 pitch=-2 range=1.3 style=tender:0.7+happy:0.4
+ACTOR ledger: color=#868a93 accent=#e1e3e8 scale=0.95 wear=scarf voice=EN_M1 speed=0.99 pitch=-3 range=0.7 style=tired:0.35+soft:0.3
+
+[title S1E11  THE MISSING LAMP]
+[cam wide]
+wick (panicked): The lamp is gone! It must have eloped overnight.
+marina (smug): It was stolen. Only a thief with excellent taste could take it.
+[cam ledger]
+ledger (sleepy): It did not elope. There is no note, no luggage, and no tiny suitcase.
+[cam wick]
+wick (giddy): Love needs no suitcase.
+[act wick shrug 0.8]
+[cam wide]
+ledger (neutral): It did leave glowing crumbs along the pier.
+[cam marina]
+marina (shout): Evidence! The thief has a signature.
+[act marina wiggle 0.8]
+[cam wick]
+wick (smug): The lamp has a signature too. It is called light.
+[cam ledger]
+ledger (gloomy): I tasted one crumb. It is wax, salt, and lemon polish.
+[act ledger bonk 0.8]
+[cam marina]
+marina (smug): Then the thief is clean, handsome, and employed.
+[cam wide]
+wick (panicked): The green ship! It is wearing our light!
+[act wick hop 0.8]
+marina (furious): The captain stole our lamp to improve his complexion.
+[cam ledger]
+ledger (neutral): The trail ends at the green ship, beside the captain's bucket.
+[cam wick]
+wick (giddy): A bucket? The lamp has married a bucket!
+[act wick spin 0.9]
+[cam marina]
+marina (smug): A scandal, but the bucket does have lovely lines.
+[cam ledger]
+ledger (neutral): I will ask the captain. Nobody panic.
+[cam wick]
+wick (giddy): I am calm. I am simply arranging a wedding.
+[cam marina]
+marina (whisper): And I am composing a sternly worded compliment.
+[act marina nod 0.8]
+[cam wide]
+ledger (neutral): The captain admits it. He took the lamp aboard the green ship.
+[cam marina]
+marina (smug): A confession from a man with nautical shoulders.
+[act marina dance 1]
+[cam wick]
+wick (panicked): Why did he take our light?
+[cam ledger]
+ledger (sleepy): He said the lens was filthy. He only wanted to clean it.
+[cam wick]
+wick (furious): Then he borrowed our lamp without asking.
+[cam marina]
+marina (smug): Like the duck boat, but with considerably more romance.
+[cam ledger]
+ledger (neutral): He polished it all night. It refused to return until it was shiny.
+[cam wick]
+wick (smug): The lamp has standards. We should respect them.
+[act wick nod 0.8]
+[cam wide]
+marina (giddy): The lamp is back! Now the whole harbor can see my good side.
+[act marina spin 0.9]
+[cam ledger]
+ledger (sleepy): Your good side faces the sea. We moved the lighthouse six inches left.
+[cam wick]
+wick (shout): Then turn the lamp! The sea has seen enough.
+[act wick bonk 0.8]

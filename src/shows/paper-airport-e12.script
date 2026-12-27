@@ -1,0 +1,68 @@
+TITLE: PAPER WINGS AIRPORT
+EP: S1E12 Storm Warning
+CHANNEL: 68
+SET: rooftop
+SEED: 812
+CAST: trio=penguin, waddle, russet
+ACTOR trio: name="Three Penguins" color=#3f4a5c accent=#f4f4ee scale=1 voice=EN_M1 speed=1.02 pitch=2 range=1.3 style=excited:0.5+sad:0.3
+ACTOR waddle: name=Waddle accent=#fff4c4 scale=0.95
+ACTOR russet: name=Russet color=#d9682f accent=#fff1dc scale=1.05 wear=none
+
+[title S1E12  STORM WARNING]
+[cam wide]
+trio (panicked): Storm warning! The clouds have entered the airport without tickets.
+russet (smug): No identification, no entry. Show me your weather.
+[cam waddle]
+waddle (giddy): Can we cancel the storm? I brought a stamp and a very small apology.
+[cam trio]
+trio (giddy): Stamp every cloud TOMORROW. Then the rain will arrive late.
+[cam russet]
+russet (neutral): Tomorrow is not a valid day. I checked it at the security desk.
+[cam waddle]
+waddle (sleepy): I also folded myself into a hat, but that did not help.
+[act waddle shrug 0.8]
+[cam trio]
+trio (smug): The first cloud is stamped. It now looks like a calendar.
+[cam russet]
+russet (furious): The cloud is still raining. This is unauthorized moisture.
+[cam wide]
+waddle (panicked): The rain is folding itself! It has made a paper airplane!
+[act trio bonk 0.8]
+[cam trio]
+trio (shout): That is our runway! The rain plane has carried away the ruler.
+[cam russet]
+russet (shout): After it! That ruler is licensed for straight lines only.
+[cam waddle]
+waddle (giddy): It flew toward next week. The runway is already there.
+[act waddle wave 0.8]
+[cam wide]
+trio (gloomy): We cannot land a flight without a ruler. We will bounce into soup.
+[cam russet]
+russet (neutral): Then we need a flat thing. A receipt, a map, or a very calm duck.
+[cam waddle]
+waddle (smug): I am not calm, but I am extremely flat when I sit down.
+[act waddle hop 0.8]
+[cam trio]
+trio (giddy): The napkin map says there is a puddle beneath Gate Number Maybe.
+[cam russet]
+russet (furious): A puddle is not a runway. It has not shown identification.
+[cam waddle]
+waddle (giddy): It has a reflection. That is basically a passport.
+[cam wide]
+trio (shout): Prepare for landing! Fold your ears and assume the hat position.
+[cam russet]
+russet (panicked): The puddle is too small. It is a puddle for one.
+[cam waddle]
+waddle (smug): Then I will land first. I have the most experience being folded.
+[cam trio]
+trio (panicked): No! The last paper thing opened into a staircase!
+[cam russet]
+russet (whisper): And that staircase pointed down, straight toward the water tower.
+[cam waddle]
+waddle (neutral): Then the puddle is safe. It has nowhere left to go.
+[act waddle nod 0.8]
+[cam wide]
+trio (smug): Landing complete. Three penguins, one puddle, zero injuries.
+[act trio dance 1.1]
+[cam waddle]
+waddle (giddy): Attention, passengers. The storm has arrived, just not from anywhere.

@@ -1,0 +1,54 @@
+TITLE: TECHNICALLY BEARS
+EP: S1E9 Bear Necessities
+CHANNEL: 48
+SET: camp
+SEED: 62
+CAST: hank, domino, kevin
+ACTOR hank: name=Hank wear=partyhat
+ACTOR domino: name=Domino
+ACTOR kevin: name=Kevin
+
+[title S1E9  BEAR NECESSITIES]
+[cam wide]
+kevin (giddy): Alright bears, listen up! Today we learn the bare bear necessities!
+[act kevin hop 0.7]
+hank (sleepy): Is napping on the schedule? I only packed my pillow.
+domino (neutral): I packed a questionable sandwich. It might be tuna.
+[cam kevin]
+kevin (smug): First lesson: Bears must always carry a satchel of snacks!
+[cam hank]
+hank (neutral): How many snacks are we talking? I need numbers.
+[cam domino]
+domino (gloomy): I have one fishy sandwich and a sense of regret.
+[cam hank]
+hank (panicked): Wait, satchels are just purses! I can't carry a purse!
+[act hank shrug 1.1]
+[cam kevin]
+kevin (shout): They're adventure bags! Indiana Jones had one!
+[cam domino]
+domino (neutral): I use my stomach as a snack satchel. Very convenient.
+[cam domino]
+domino (sleepy): If I eat the sandwich, I can fit more snacks in my stomach.
+[act domino bonk 0.8]
+[cam kevin]
+kevin (furious): No Domino, you're supposed to PACK snacks not BE a snack!
+[cam hank]
+hank (smug): Ha, rookie mistake. This bear came prepared.
+[cam hank]
+hank (giddy): Behold, the ultimate snack satchel - cargo shorts!
+[act hank dance 1.2]
+[cam kevin]
+kevin (panicked): Those aren't shorts, those are a pantry with a zipper!
+[cam domino]
+domino (whisper): I bet I could fit in the pockets. Dare me.
+[cam kevin]
+kevin (shout): Order! No bears in pockets! Stick to the list!
+[cam domino]
+domino (gloomy): The list won't fit in my stomach. I tried.
+[cam hank]
+hank (sleepy): If I can't nap in my satchel, this revolution is cancelled.
+[cam wide]
+kevin (smug): Okay new plan - let's all take a snack break.
+[act kevin nod 0.9]
+hank (neutral): Finally, something we can agree on.
+domino (giddy): I'll bring the sandwich. And the regret.

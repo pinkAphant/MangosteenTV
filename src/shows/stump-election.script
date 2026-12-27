@@ -1,0 +1,66 @@
+TITLE: TOAD HELLO
+EP: S1E1 The Stump Election
+CHANNEL: 61
+SET: yard
+SEED: 125
+CAST: grumble=toad, pebble=toad, moss=toad
+ACTOR grumble: color=#7a6a38 accent=#c4b06a scale=1.15 voice=EN_M1 speed=0.97 pitch=-5 range=0.55 style=tired:0.4+sad:0.3
+ACTOR pebble: color=#8a7844 accent=#d8c888 scale=0.9 voice=EN_F2 speed=1.03 pitch=3 range=1.3 style=excited:0.5+happy:0.4
+ACTOR moss: color=#5e6a32 accent=#b7c46a scale=1.05 voice=EN_F1 speed=0.98 pitch=-2 range=0.8 style=soft:0.6+tender:0.4
+
+[title S1E1  THE STUMP ELECTION]
+[cam wide]
+grumble (sleepy): City hall is open, which means the stump has a problem.
+[cam pebble]
+pebble (giddy): The problem is that nobody has ever been elected here.
+[act pebble hop 0.8]
+[cam moss]
+moss (whisper): I agree with that problem, and also with the nobody.
+[cam grumble]
+grumble (neutral): So I called an election, and I am running on naps.
+[cam pebble]
+pebble (shout): Then I nominate my rock Tuesday for Stump Mayor!
+[act pebble spin 1]
+[cam grumble]
+grumble (gloomy): A rock cannot be mayor. A rock cannot even want things.
+[cam pebble]
+pebble (smug): Tuesday wants one thing: to keep being a rock, always.
+[cam moss]
+moss (sleepy): I will abstain softly, in a way that agrees with both.
+[cam grumble]
+grumble (smug): My campaign slogan is: vote Grumble, then stop talking.
+[cam pebble]
+pebble (giddy): Tuesday's slogan is silence, and the stump loves silence.
+[cam wide]
+grumble (furious): Then we vote! One hop for Grumble, one hop for the rock!
+[act grumble hop 0.7]
+[cam pebble]
+pebble (panicked): Wait, Tuesday hopped twice, and I only counted one of them.
+[act pebble wiggle 0.8]
+[cam moss]
+moss (neutral): The rock votes the way rocks vote, from deep inside.
+[cam grumble]
+grumble (gloomy): So the count is one to one to whatever the rock did.
+[cam pebble]
+pebble (shout): Announcing the result: Tuesday wins by one silent rock!
+[cam grumble]
+grumble (furious): Cheating! That rock bribed the whole stump by sitting there!
+[act grumble bonk 0.9]
+[cam pebble]
+pebble (smug): Tuesday did not bribe anyone. Tuesday simply refused to leave.
+[cam moss]
+moss (whisper): I find that very restful, and I vote with the restful.
+[cam grumble]
+grumble (sleepy): A rock mayor signs nothing and naps through everything.
+[cam pebble]
+pebble (giddy): Mayor Tuesday accepts, by remaining exactly where it was.
+[act pebble hop 0.8]
+[cam grumble]
+grumble (neutral): Fine. Nothing will change, which is my kind of government.
+[cam moss]
+moss (smug): Democracy worked, softly, and nobody had to move house.
+[cam pebble]
+pebble (whisper): Next time, the rain barrel claims the pond as a workspace.
+[cam grumble]
+grumble (gloomy): If the barrel wins, I am moving under the fence forever.
+[act grumble shrug 0.8]

@@ -1,7 +1,8 @@
 // Run with node --test scripts/picture-style.test.mjs. No WebGL context needed.
 import assert from 'node:assert/strict'
-import { readFileSync } from 'node:fs'
+import { existsSync, readFileSync } from 'node:fs'
 import { test } from 'node:test'
+import { parseScript } from '../src/engine/screenplay.ts'
 import { validateMovie, validateShow } from '../src/engine/showScript.ts'
 import { timeline, locate } from '../src/engine/timeline.ts'
 
@@ -56,7 +57,11 @@ test('pixel art paints episode and film cues from the studio stage without chang
   const { getPixelSets, paintPixel } = await import('../src/components/pixelArt.ts')
   const asset = readFileSync(new URL('../public' + getPixelSets().src, import.meta.url))
   assert.equal(asset.toString('ascii', 8, 12), 'WEBP')
-  const read = path => JSON.parse(readFileSync(new URL('../src/' + path + '.json', import.meta.url)))
+  const read = path => {
+    const scriptUrl = new URL('../src/' + path + '.script', import.meta.url)
+    if (existsSync(scriptUrl)) return parseScript(readFileSync(scriptUrl, 'utf8')).show
+    return JSON.parse(readFileSync(new URL('../src/' + path + '.json', import.meta.url), 'utf8'))
+  }
   for (const show of [validateShow(read('shows/bone-election')), validateMovie(read('movies/a-quiet-march'))]) {
     const before = structuredClone(show)
     const starts = timeline(show)

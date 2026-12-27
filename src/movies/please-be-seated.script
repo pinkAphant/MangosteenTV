@@ -1,0 +1,48 @@
+TITLE: PLEASE BE SEATED
+RATING: G
+SEED: 35
+CAMERA: manual
+CAST: wallace, peanut, marge
+ACTOR wallace: name=Wallace
+ACTOR peanut: name=Peanut color=#9aa3bd scale=1.15 voice=EN_M1 speed=0.98 pitch=-5 range=1.1 style=tender:0.6+soft:0.4
+ACTOR marge: name=Marge
+
+[title A short film about sitting]
+
+[set theater]
+[act wallace wave]
+wallace (giddy): Welcome to the matinee. I am Wallace, and I have a flashlight.
+marge (neutral): Is this seat free?
+wallace (panicked): Madam, that is the stage.
+[cam marge]
+marge (smug): It has a lovely view of the seats.
+[cam wallace]
+[face wallace gloomy 1.6]
+[cam wide]
+peanut (whisper): Excuse me. I am sitting behind somebody very tall.
+wallace (neutral): Peanut, there is nobody in front of you.
+[cam peanut]
+peanut (gloomy): Then it is me. I am the somebody.
+
+[set counter]
+wallace (giddy): One small popcorn. That is three forty seven.
+peanut (whisper): Do you have just the one? I only need a popcorn.
+[fx 2.4]
+marge (smug): I would like the butter. Only the butter.
+wallace (panicked): In a cup?
+[cam marge]
+marge (smug): In a chair. You told me to be seated.
+[cam wallace]
+[face wallace panicked 1.6]
+
+[set theater]
+wallace (whisper): The film is starting. Please hush.
+peanut (shout): I am hushing as hard as I can!
+marge (gloomy): Peanut. You sat in my butter.
+[cam peanut]
+[act peanut wiggle]
+peanut (giddy): It is a very comfortable film so far.
+[cam wide]
+wallace (smug): And now, our feature presentation.
+[fx 2.5]
+[title ENJOY THE SHOW | Please mind the butter | 3.5]

@@ -1,0 +1,64 @@
+TITLE: THE TINY QUEST
+EP: Chapter Five The Maple Leaf Map
+CHANNEL: 56
+SET: yard
+SEED: 110
+CAST: biscuit, dot=frog, clover=bunny, pickles
+ACTOR biscuit: name=Biscuit
+ACTOR dot: color=#3d9a45 accent=#c8e86a scale=1.05 voice=EN_F2 speed=1.02 pitch=4 range=1.4 style=happy:0.7+excited:0.4
+ACTOR clover: color=#e8d8c8 accent=#f6eee4 scale=1 voice=EN_F2 speed=1.03 pitch=5 range=1.55 style=happy:0.8+excited:0.3
+ACTOR pickles: name=Pickles color=#c46a2a accent=#f0d0a0 scale=1.1 voice=EN_M1 pitch=-4 range=0.65 style=tired:0.3+soft:0.4
+
+[title CHAPTER FIVE  THE MAPLE LEAF MAP]
+[cam wide]
+biscuit (giddy): Clover found a leaf that looks exactly like a map!
+[act biscuit wave 0.8]
+[cam clover]
+clover (giddy): It has a line, a corner, and one perfect X of spots.
+[cam dot]
+dot (smug): Maps do not grow on trees, which is why this one does.
+[cam wide]
+biscuit (shout): Then we march! The X marks the snack or trouble!
+[act biscuit bonk 0.9]
+pickles (sleepy): Do not march near my compost. That is my second address.
+[title | PART TWO  THE MARCH | 2.2]
+[cam dot]
+dot (neutral): Step one, hop the sprinkler. Step two, ask the fence.
+[act dot hop 0.8]
+[cam clover]
+clover (shout): I packed snacks, in case the quest tries to eat us.
+[cam wide]
+clover (whisper): The fence confirms the snack is real and Legendary.
+[cam biscuit]
+biscuit (furious): Legendary snacks need legendary salutes! Salute the leaf!
+[cam pickles]
+pickles (neutral): You saluted a leaf. It did not salute back, Biscuit.
+[cam dot]
+dot (giddy): The leaf salutes inward. We simply cannot see it yet.
+[act dot wiggle 0.8]
+[title | PART THREE  THE COMPOST | 2.2]
+[cam wide]
+clover (shout): There is the X! The spots match my leaf! Snack confirmed!
+[act clover hop 0.8]
+[cam pickles]
+pickles (smug): I live at the X. I have lived here since last autumn.
+[cam biscuit]
+biscuit (panicked): Then the treasure is Pickles? The map led to a Pickles!
+[act pickles shrug 0.8]
+[cam dot]
+dot (shout): Stop! The peels are historical! Nobody steps back!
+[cam wide]
+dot (gloomy): The X is a pile of old peels. The snack left long ago.
+[cam clover]
+clover (gloomy): The leaf lied. I believed a leaf, and the leaf knew that.
+[cam biscuit]
+biscuit (smug): Do not grieve. Great maps always test their readers.
+[act biscuit wave 0.9]
+[cam wide]
+biscuit (neutral): Then the treasure was the journey, and it is over.
+[cam pickles]
+pickles (sleepy): Good. Leave my pile alone. It is a landmark and a bed.
+[cam dot]
+dot (smug): I am updating the map. The X now stands for eXhausted.
+[cam clover]
+clover (giddy): Next quest, we follow a pebble. Pebbles never lie twice.

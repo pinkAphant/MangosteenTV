@@ -1,0 +1,38 @@
+TITLE: BOBBY AND THE BEIGE BUGATTI
+RATING: G
+SEED: 347
+CAST: bobby, ant, clod
+
+[title A Daydream in Ecru]
+
+[set beigecar]
+[cam wide]
+bobby (neutral): Watch the road? No. I am looking at my dream.
+ant (giddy): You are driving a beige Bugatti to Business Bagel Brunch.
+[cam bobby]
+bobby (smug): Unopened leftovers. Plain bagel. Plain cream cheese.
+[cam wide]
+[fx 1.4]
+ant (panicked): We just hit a beige speed bump. Look out the back.
+bobby (neutral): The parcel shelf bagel held. That is engineering.
+
+[set beigemansion]
+[cam wide]
+bobby (giddy): Home at last. Four beige columns and three unopened boxes.
+[cam clod]
+[face clod panicked 1.2]
+clod (whisper): I heard cream cheese can feel intense. I replaced it with air.
+[cam bobby]
+bobby (gloomy): I wanted the plain cream cheese.
+[cam ant]
+ant (smug): Ignore him. Here is the unopened box. Every bagel has a hole.
+[cam wide]
+[act bobby nod]
+[fx 1.6]
+
+[set car #3c8ce0]
+[cam wide]
+ant (panicked): Wait. Why is the car blue now?
+bobby (smug): Same car. Different hex code. Minimal complexity.
+[act ant hop]
+[title PLAIN. UNOPENED. | Beige Mansion & Driving Car | 3.2]

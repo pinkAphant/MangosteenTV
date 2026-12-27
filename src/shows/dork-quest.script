@@ -1,0 +1,35 @@
+TITLE: THE TINY QUEST
+EP: A short movie sketch
+CHANNEL: 56
+SET: yard
+SEED: 66
+CAMERA: manual
+CAST: biscuit, dot=frog, clover=bunny, pickles
+ACTOR biscuit: name=Biscuit
+ACTOR dot: color=#3d9a45 accent=#c8e86a scale=1.05 voice=EN_F2 speed=1.02 pitch=4 range=1.4 style=happy:0.7+excited:0.4
+ACTOR clover: color=#e8d8c8 accent=#f6eee4 scale=1 voice=EN_F2 pitch=5 range=1.55 style=happy:0.8+excited:0.3
+ACTOR pickles: name=Pickles color=#c46a2a accent=#f0d0a0 scale=1.1 voice=EN_M1 pitch=-4 range=0.65 style=tired:0.3+soft:0.4
+
+[title | CHAPTER ONE  THE YARD | 2.6]
+[cam wide]
+biscuit (giddy): Friends, a bottle cap has gone missing and I love quests!
+[act biscuit hop 0.8]
+dot (giddy): I will bounce to the pond and ask the lily pads.
+[act dot hop 0.8]
+[title | CHAPTER TWO  THE POND | 2.2]
+[cam dot]
+dot (smug): The pond says the cap is round, so it might be lunch.
+[act dot wave 0.8]
+clover (giddy): If the cap is money, I will buy a carrot with the cap.
+[act clover spin 1]
+[title | CHAPTER THREE  THE ALLEY | 2.2]
+[cam pickles]
+pickles (sleepy): I found a bottle cap that is my moon, so please do not quest it.
+[act pickles wave 0.8]
+[cam wide]
+biscuit (shout): Then the moon was never missing, it was napping in the alley!
+[act biscuit spin 1]
+clover (smug): We bounce because the quest is over and bouncing is free.
+[act dot hop 0.7]
+[act pickles hop 0.7]
+dot (whisper): To be continued, if anyone finds a bigger bottle cap.

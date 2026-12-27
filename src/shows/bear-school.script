@@ -1,0 +1,61 @@
+TITLE: TECHNICALLY BEARS
+EP: S1E4 Bear School
+CHANNEL: 48
+SET: camp
+SEED: 115
+CAST: hank, domino, kevin
+ACTOR hank: name=Hank wear=partyhat
+ACTOR domino: name=Domino
+ACTOR kevin: name=Kevin
+
+[title S1E4  BEAR SCHOOL]
+[cam wide]
+kevin (giddy): Welcome to Bear Basics! I am the teacher and also a bear!
+[act kevin hop 0.8]
+[cam hank]
+hank (neutral): Class is in session. I brought my own log to sit on.
+[cam domino]
+domino (whisper): I brought two pencils, in case one pencil gets sad.
+[cam kevin]
+kevin (smug): Lesson one is fish. Lesson two is more fish, but bigger.
+[cam hank]
+hank (shout): I know fish! Fish is the wet one! Did I pass already?
+[act hank bonk 0.8]
+[cam domino]
+domino (neutral): I wrote that fish is a rumor with fins, and underlined it.
+[cam domino]
+domino (gloomy): I already failed. I am holding my paper face down politely.
+[cam kevin]
+kevin (panicked): Domino, the exam is after lunch! Nothing is after lunch yet!
+[cam domino]
+domino (whisper): Failing early is polite. It leaves room for your success.
+[cam kevin]
+kevin (giddy): That is the saddest nice thing I have ever graded!
+[act kevin wiggle 0.8]
+[cam hank]
+hank (sleepy): Teacher, I have a question about nap fairness, from my log.
+[cam kevin]
+kevin (neutral): Naps are mandatory for bears. Skipping nap is advanced nap.
+[cam hank]
+hank (smug): Advanced nap is my major. I have a minor in snacks.
+[act hank nod 0.8]
+[cam kevin]
+kevin (shout): Pop exam! Everyone describe a fish without using fish words!
+[cam domino]
+domino (furious): I refuse! Fish words are all I have left after breakfast!
+[cam hank]
+hank (neutral): A fish is a wet neighbor with no opinions. I napped that.
+[cam kevin]
+kevin (giddy): Correct! That is advanced fish! Napping is a study tool!
+[act kevin dance 1.1]
+[cam domino]
+domino (smug): I got zero on purpose, so the teacher feels very needed.
+[cam kevin]
+kevin (whisper): Then technically everyone graduates, even the log, even nap.
+[cam hank]
+hank (sleepy): I will frame my nap diploma next to my other four naps.
+[act hank wave 0.9]
+[cam domino]
+domino (gloomy): Graduation always makes me cry. So does lunch, and ducks.
+[cam kevin]
+kevin (shout): Class dismissed! Tomorrow we learn Bear Basics two, fish law!

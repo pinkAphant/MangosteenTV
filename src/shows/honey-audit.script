@@ -1,0 +1,62 @@
+TITLE: TECHNICALLY BEARS
+EP: S1E2 The Honey Audit
+CHANNEL: 48
+SET: camp
+SEED: 113
+CAST: hank, domino, kevin
+ACTOR hank: name=Hank wear=partyhat
+ACTOR domino: name=Domino
+ACTOR kevin: name=Kevin
+
+[title S1E2  THE HONEY AUDIT]
+[cam wide]
+hank (neutral): Bears, today is the annual honey audit. Please look honest.
+[act hank nod 0.8]
+[cam kevin]
+kevin (giddy): I love audits! An audit is a snack hunt with extra math!
+[cam domino]
+domino (gloomy): The jar is empty, Kevin. It has been empty since Tuesday.
+[cam kevin]
+kevin (panicked): Empty how! I ate technically one bear of honey total!
+[act kevin hop 0.8]
+[cam hank]
+hank (furious): One bear of honey fed three bears and a visiting goose.
+[cam kevin]
+kevin (smug): A bear of honey is a unit. I learned it from a raccoon.
+[act kevin wiggle 0.8]
+[cam domino]
+domino (neutral): Kevin, a raccoon sold me a rock once. It was also brave.
+[cam domino]
+domino (whisper): I counted my tears as inventory. That is four jars of salt.
+[cam hank]
+hank (sleepy): Salt is not honey, but it is something. Write it down.
+[cam kevin]
+kevin (shout): Then write down my fur! Some of it is honey flavored!
+[cam kevin]
+kevin (furious): File my belly too! It remembers every snack personally!
+[cam hank]
+hank (gloomy): The ledger says we own tears, fur, and one brave empty jar.
+[act hank shrug 0.8]
+[cam domino]
+domino (neutral): I will write that down in very sad but official ink.
+[cam kevin]
+kevin (giddy): Then technically we are rich! Rich in salt and brave jars!
+[act kevin dance 1.1]
+[cam domino]
+domino (smug): The audit is closed. Everyone gets a nap as a dividend.
+[cam hank]
+hank (smug): Agreed. And the jar gets a medal, for standing so bravely.
+[act hank wave 0.9]
+[cam kevin]
+kevin (shout): Wait! Point of order! Where does the goose sign in?
+[cam kevin]
+kevin (panicked): The goose is outside and it heard everything I said!
+[cam domino]
+domino (sleepy): Geese do not sign. Geese honk, and the ledger honks back.
+[cam hank]
+hank (neutral): Then the audit passes. We are officially out of honey.
+[act hank nod 0.8]
+[cam kevin]
+kevin (whisper): Nobody audit the medal drawer. It is empty too, technically.
+[cam domino]
+domino (gloomy): Then the drawer gets a medal too. Goodnight, brave furniture.

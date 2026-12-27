@@ -1,0 +1,78 @@
+TITLE: THE TINY CRUMB
+EP: S1E10 The Bakery Is Moving
+CHANNEL: 64
+SET: bakery
+SEED: 1010
+CAST: nib, fluff, daisy
+ACTOR nib: name=Nib color=#b9a27c accent=#f1e2c4 scale=0.95 wear=chefhat
+ACTOR fluff: name=Fluff color=#f3ead8 accent=#d9c7b0 scale=1 wear=scarf
+ACTOR daisy: name=Daisy color=#f1e7d2 accent=#6f5646 scale=1.2 wear=bowtie
+
+[title S1E10  THE BAKERY IS MOVING]
+[cam wide]
+nib (neutral): Notice from the city. The bakery must move one inch to the left.
+[cam fluff]
+fluff (giddy): One inch? That is practically a pilgrimage.
+[act fluff hop 0.8]
+[cam daisy]
+daisy (neutral): Which side is left when the bakery is facing us?
+[cam nib]
+nib (smug): Left is the side indicated by the form. We must relocate with proper paperwork.
+[cam wide]
+fluff (smug): I shall move the building by becoming a cloud.
+[cam nib]
+nib (gloomy): Clouds do not have a street address, Fluff.
+[cam daisy]
+daisy (giddy): Then I will carry the counter away one crumb at a time.
+[cam wide]
+nib (furious): The counter is attached to the floor.
+[cam daisy]
+daisy (smug): Not anymore. That was the first crumb.
+[act daisy shrug 0.8]
+[cam fluff]
+fluff (neutral): I am practicing being weightless. Observe.
+[act fluff hop 0.9]
+[cam nib]
+nib (shout): You are a sheep in a scarf. The scarf is not weather.
+[cam wide]
+fluff (giddy): I am now a cloud. The bakery may follow me.
+[act fluff spin 1]
+[cam nib]
+nib (neutral): You are standing on the oven.
+[cam daisy]
+daisy (neutral): The counter has reached the door. It wants a passport.
+[act daisy nod 0.8]
+[cam nib]
+nib (furious): Nobody is stamping furniture.
+[cam fluff]
+fluff (whisper): Clouds do not need passports. We simply drizzle.
+[cam daisy]
+daisy (whisper): The crumb has a passport. Tuesday stamped it.
+[act daisy wave 0.8]
+[cam nib]
+nib (shout): Tuesday cannot authorize international counters.
+[cam wide]
+fluff (shout): I am raining. This is the moving part.
+[act fluff dance 1.1]
+[cam nib]
+nib (panicked): Rain on the flour and we will have another emergency.
+[cam daisy]
+daisy (giddy): Good. The cloud has delivered the entire sack.
+[act daisy shrug 0.8]
+[cam nib]
+nib (furious): That sack was supposed to be flour!
+[cam fluff]
+fluff (gloomy): It was. Now it is weather.
+[cam wide]
+daisy (smug): The counter is one inch left. I counted one very wide crumb.
+[act daisy nod 0.8]
+[cam nib]
+nib (smug): Then the bakery has moved. I will stamp the notice.
+[cam daisy]
+daisy (giddy): May I stamp it with the crumb?
+[cam nib]
+nib (neutral): The crumb is assistant manager. It may stamp in ink.
+[act nib shrug 0.8]
+[cam wide]
+fluff (smug): Next week, the oven applies for a zip code.
+[act fluff hop 0.8]

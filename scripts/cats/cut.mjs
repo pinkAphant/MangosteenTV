@@ -5,8 +5,10 @@ import assert from 'node:assert/strict'
 import {read,dir} from './fire.mjs'
 import {records,key} from './measure.mjs'
 import {delivery,validateMovie,cueSeconds} from '../../src/engine/showScript.ts'
+import {parseScript} from '../../src/engine/screenplay.ts'
 import {gateMovie} from '../movie-gate.mjs'
-const original=JSON.parse(fs.readFileSync('src/movies/christmas-cats-short.json'))
+const shortPath=fs.existsSync('src/movies/christmas-cats-short.script')?'src/movies/christmas-cats-short.script':'src/movies/christmas-cats-short.json'
+const original=shortPath.endsWith('.script')?parseScript(fs.readFileSync(shortPath,'utf8')).show:JSON.parse(fs.readFileSync(shortPath,'utf8'))
 const bible=read('bible')
 const {cast}=original
 castCats(cast)

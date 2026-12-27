@@ -1,0 +1,66 @@
+TITLE: BARN MEETING
+EP: S1E5 The Barn Olympics
+CHANNEL: 52
+SET: yard
+SEED: 152
+CAST: nib, fluff, daisy, cluck
+ACTOR nib: name=Nib accent=#f6ead4
+ACTOR fluff: name=Fluff accent=#ffffff
+ACTOR daisy: name=Daisy accent=#fff8ee
+ACTOR cluck: name=Cluck accent=#fff8ee
+
+[title S1E5  THE BARN OLYMPICS]
+[cam wide]
+cluck (shout): Welcome to the Barn Olympics! Today we stand still, hard!
+[cam daisy]
+daisy (neutral): Standing still is my event. I have trained my whole life.
+[cam nib]
+nib (giddy): I have trained too. I trained a fourth stomach for this.
+[act nib nod 0.8]
+[cam fluff]
+fluff (giddy): My fluff is stretched and limber. It is wearing its bow.
+[cam cluck]
+cluck (furious): Fluff, the bow is not Olympic equipment! Or is it! No!
+[cam wide]
+cluck (shout): First event! Nib versus his own chewing! Begin!
+[cam nib]
+nib (smug): I lost already. The chewing was ready before I was.
+[act nib bonk 0.8]
+[cam daisy]
+daisy (smug): The chewing trains at night. Nobody beats night chewing.
+[cam fluff]
+fluff (whisper): It has a little medal now. The chewing is so proud.
+[cam cluck]
+cluck (giddy): Next event! Fluff competes in standing, technically!
+[cam fluff]
+fluff (giddy): I am standing! The fluff is doing most of the work!
+[act fluff wiggle 0.8]
+[cam daisy]
+daisy (neutral): That is fluffing, not standing. But the fluff did stand.
+[cam cluck]
+cluck (panicked): Daisy has not moved since Tuesday! Is she winning or napping?
+[cam daisy]
+daisy (sleepy): Yes. That is my whole strategy and my whole biography.
+[cam nib]
+nib (giddy): Teach me! I want to be furniture with a nice coat!
+[cam fluff]
+fluff (panicked): You cannot! Furniture cannot chew, and you are chewing!
+[cam cluck]
+cluck (furious): The judges rule: standing still is disqualified as a sport!
+[act cluck spin 1]
+[cam daisy]
+daisy (smug): You cannot disqualify me. I have not moved to leave.
+[cam cluck]
+cluck (panicked): She is right! The disqualification cannot reach her!
+[cam nib]
+nib (shout): The gold medal is hay! Daisy, blink twice if it is hay!
+[act nib hop 0.8]
+[cam fluff]
+fluff (whisper): She blinked once. That means yes, or that means sleep.
+[cam wide]
+cluck (sleepy): All athletes win. The games are closed for snacks.
+[cam nib]
+nib (smug): Best games ever. I ate the scoreboard on the way out.
+[act nib spin 0.9]
+[cam daisy]
+daisy (whisper): Goodnight, barn. I never moved, and I regret nothing.

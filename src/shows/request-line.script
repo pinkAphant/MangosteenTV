@@ -1,0 +1,62 @@
+TITLE: MOSS RADIO
+EP: S1E4 The Request Line
+CHANNEL: 65
+SET: alley
+SEED: 162
+CAST: howl, nutmeg
+ACTOR howl: name=Howl accent=#e8edf2
+ACTOR nutmeg: name=Nutmeg accent=#f3d7b0
+
+[title S1E4  THE REQUEST LINE]
+[cam wide]
+howl (sleepy): This is Moss Radio. The request line is open all night.
+[cam nutmeg]
+nutmeg (giddy): First caller! A moth requests something with wings in it!
+[cam howl]
+howl (neutral): Declined. The moth may hum along to the street, for free.
+[cam nutmeg]
+nutmeg (furious): You cannot decline requests! That is the entire line!
+[cam howl]
+howl (smug): I can. It keeps the songs out of the show, where they belong.
+[act howl wave 0.8]
+[cam nutmeg]
+nutmeg (giddy): Second caller! The rain wants to sing its whole catalog!
+[cam howl]
+howl (sleepy): Declined. The rain performs nightly and never takes notes.
+[cam wide]
+nutmeg (panicked): Third caller is a lamp post! It hums when the wire is loose!
+[act nutmeg wiggle 0.8]
+[cam howl]
+howl (neutral): Declined. Loose wires are the backup band. Keep them loose.
+[cam nutmeg]
+nutmeg (smug): Meanwhile I accepted every request and sang none of them!
+[cam howl]
+howl (gloomy): That is the most honest radio ever broadcast on this street.
+[cam wide]
+nutmeg (giddy): Twelfth caller! A stump requests the sound of one nut cracking!
+[act nutmeg hop 0.8]
+[cam howl]
+howl (sleepy): Declined. But I accept the sound of the stump hanging up.
+[cam nutmeg]
+nutmeg (furious): You declined a stump! Stumps are our core audience!
+[act nutmeg bonk 0.9]
+[cam howl]
+howl (neutral): Stumps cannot change stations. They are loyal and grounded.
+[cam nutmeg]
+nutmeg (panicked): The line is ringing again! It is the whole forest at once!
+[cam howl]
+howl (gloomy): Everyone wants the same thing tonight. I can hear it coming.
+[cam wide]
+nutmeg (whisper): It is not a song. It is the sound of nothing at all!
+[cam howl]
+howl (smug): Silence. The most requested track of the season, again.
+[act howl shrug 0.8]
+[cam nutmeg]
+nutmeg (giddy): You perform silence every night! It is your number one!
+[cam howl]
+howl (sleepy): And the reviews are perfect. Nobody has ever complained.
+[act howl nod 0.8]
+[cam wide]
+nutmeg (shout): Next week: the midnight weather report for everyone asleep!
+[cam howl]
+howl (whisper): Good night. The request line is now accepting no calls.

@@ -1,0 +1,77 @@
+TITLE: TINY FOREST DETECTIVES
+EP: S1E8 The Stolen Tuesday
+CHANNEL: 66
+SET: forest
+SEED: 808
+CAST: truffle, squeak, prickle
+ACTOR truffle: name=Truffle color=#f2a6b3 accent=#ffd9df scale=1 wear=bowtie
+ACTOR squeak: name=Squeak color=#b9b4ad accent=#f3d6cf scale=0.82
+ACTOR prickle: name=Prickle color=#8a6a4a accent=#e8d2a8 scale=0.86 wear=shades
+
+[title S1E8  THE STOLEN TUESDAY]
+[cam wide]
+truffle (neutral): It is Wednesday. Yesterday was Monday. Tuesday has left the jurisdiction.
+[act truffle nod 0.8]
+[cam squeak]
+squeak (panicked): I remember Monday! Then I remember nothing! That is two memories!
+[cam prickle]
+prickle (smug): Wednesday is wearing Tuesday's crumbs. It also has Tuesday's smell.
+[cam wide]
+truffle (shout): Then Wednesday is an accomplice. I am charging the calendar with desertion.
+[act truffle bonk 0.8]
+[cam squeak]
+squeak (shout): The calendar says Wednesday, but there is a page-shaped hole where Tuesday was!
+[cam prickle]
+prickle (neutral): A missing page is not a crime. It is a bookmark with ambition.
+[cam wide]
+truffle (smug): The calendar has no alibi. It was hanging on the wall all day.
+[act prickle shrug 0.8]
+[cam squeak]
+squeak (whisper): I asked the mushroom. It said it was asleep, then it grew a rumor.
+[cam prickle]
+prickle (smug): Nobody forgets a whole day. A day can be folded, however.
+[cam truffle]
+truffle (shout): Paper cannot fold itself. It needs a lawyer and a permit.
+[act truffle bonk 0.8]
+[cam wide]
+squeak (giddy): Look! The stolen moonlight is in the old suitcase!
+[act squeak hop 0.8]
+[cam prickle]
+prickle (giddy): And Tuesday is folded inside it. The label says packing material.
+[cam truffle]
+truffle (furious): That is our missing day! Who packed it?
+[cam prickle]
+prickle (neutral): The same tiny traveler who packed the echo, the shadow, and the acorn.
+[cam wide]
+squeak (panicked): There is an acorn shell here. It is stamped FIRST CLASS!
+[act squeak hop 0.8]
+[cam truffle]
+truffle (shout): The acorn is a repeat offender. I knew it was too small to trust.
+[cam prickle]
+prickle (smug): The shell is not the culprit. It is the luggage.
+[cam squeak]
+squeak (whisper): The luggage tag says: TO THE OLDEST TREE. CONTENTS: ONE FOREST.
+[cam wide]
+truffle (gloomy): That is our address. The forest has been mailed to itself.
+[act truffle shrug 0.8]
+[cam prickle]
+prickle (neutral): Then Tuesday was not stolen. It was used to protect the moonlight.
+[cam squeak]
+squeak (shout): And Wednesday is the packing paper!
+[cam wide]
+truffle (furious): I charge Wednesday with being Thursday without a license.
+[act truffle bonk 0.8]
+[cam prickle]
+prickle (whisper): Unfold Tuesday. Put it between Monday and Wednesday. The calendar will heal.
+[cam squeak]
+squeak (smug): I remember Tuesday now! I was asleep, but I was asleep in a different place.
+[cam wide]
+truffle (smug): That is not an alibi. That is a lifestyle.
+[act prickle nod 0.8]
+[cam wide]
+prickle (neutral): Case closed. The forest has its Tuesday back.
+[cam squeak]
+squeak (panicked): Then why does Thursday have our moon in its pocket?
+[cam truffle]
+truffle (neutral): Next case: the moon is a pickpocket.
+[act truffle shrug 0.8]

@@ -1,0 +1,68 @@
+TITLE: NEW NEIGHBORS
+EP: S1E1 The Welcome Committee
+CHANNEL: 55
+SET: yard
+SEED: 105
+CAST: waddle, hoot, truffle, squeak
+ACTOR waddle: name=Waddle accent=#fff4c4
+ACTOR hoot: name=Hoot accent=#f3e2c0
+ACTOR truffle: name=Truffle accent=#ffd5e0
+ACTOR squeak: name=Squeak accent=#f6eef4
+
+[title S1E1  THE WELCOME COMMITTEE]
+[cam wide]
+waddle (giddy): Welcome, everyone! We are the Welcome Committee of us!
+[cam hoot]
+hoot (sleepy): Hello, yard. I welcome you softly, from a warm nap.
+[cam truffle]
+truffle (smug): As chair of welcomes, I approve this welcome warmly.
+[cam squeak]
+squeak (giddy): I made badges out of leaves! Mine keeps running away!
+[act squeak hop 0.7]
+[cam wide]
+waddle (shout): Then we welcome ourselves, loudly, in matching leaves!
+[act waddle wave 0.8]
+[cam hoot]
+hoot (neutral): I scheduled the welcome for after my nap. It is firm.
+[cam truffle]
+truffle (whisper): I also vote myself chair of schedules, snacks, and me.
+[act truffle nod 0.8]
+[cam squeak]
+squeak (panicked): My badge blew onto the fence! Badge, come back here!
+[cam wide]
+waddle (gloomy): A committee without badges is just four friends. Sad.
+[cam hoot]
+hoot (sleepy): Four friends is the strongest committee I ever napped.
+[cam squeak]
+squeak (giddy): The badge returned! It brought a second, smaller leaf!
+[act squeak spin 0.8]
+[cam truffle]
+truffle (smug): That leaf is the vice badge. I appoint me to wear it.
+[cam waddle]
+waddle (panicked): Wait, who are we welcoming? I forgot the guest part!
+[cam hoot]
+hoot (whisper): I checked the yard. The only guest is the wind.
+[cam squeak]
+squeak (shout): Then we welcome the wind! It has never had a turn!
+[act squeak wiggle 0.7]
+[cam truffle]
+truffle (furious): The wind did not RSVP. That is frankly terrible form.
+[cam wide]
+waddle (smug): Motion! The wind is welcomed anyway, in absentia!
+[act waddle dance 1]
+[cam hoot]
+hoot (neutral): Passed by snoring. That counts as two votes here.
+[cam squeak]
+squeak (panicked): My speech is next but my badge blew away again!
+[act squeak bonk 0.7]
+[cam truffle]
+truffle (smug): I will read your speech. I read it best, being me.
+[cam wide]
+waddle (giddy): Speech delivered! Committee, we are extremely official!
+[act waddle wave 0.8]
+[cam hoot]
+hoot (sleepy): Official things get framed. I shall frame the nap.
+[cam squeak]
+squeak (giddy): The leaf badge framed itself! This committee is magic!
+[cam truffle]
+truffle (neutral): Meeting adjourned! Next, we publish a fence newsletter.

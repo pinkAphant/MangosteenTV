@@ -1,0 +1,64 @@
+TITLE: TIDE CLUB
+EP: S1E3 Bubble Night
+CHANNEL: 67
+SET: pond
+SEED: 166
+CAST: shelly, rio, slip
+ACTOR shelly: name=Shelly accent=#d4e88a
+ACTOR rio: name=Rio accent=#ffe14d
+ACTOR slip: name=Slip accent=#eef3f7
+
+[title S1E3  BUBBLE NIGHT]
+[cam wide]
+rio (shout): Welcome to Bubble Night! Tonight the pond sings in spheres!
+[act rio wave 0.9]
+[cam slip]
+slip (giddy): I blow the bubbles, and they pop exactly on the beat!
+[act slip wiggle 0.8]
+[cam rio]
+rio (smug): That is not talent, Slip. That is the beat liking you.
+[cam slip]
+slip (panicked): Do not tell the beat! It will stop liking us out of pride!
+[cam shelly]
+shelly (sleepy): My house is on backing vocals. It hums whenever it dries.
+[act shelly nod 0.7]
+[cam rio]
+rio (giddy): Bubbles are a genre now! I just declared it! Genre law!
+[act rio spin 1]
+[cam slip]
+slip (smug): Genre law says every bubble is a note, and notes are round.
+[cam wide]
+rio (shout): Admission is one nap per guest. Children pay half a nap.
+[cam shelly]
+shelly (neutral): I paid three naps and I was asleep for every single one.
+[cam slip]
+slip (giddy): The bubbles love that! They pop louder for paying snorers!
+[act slip hop 0.8]
+[cam wide]
+rio (panicked): The lily pad manager wants its usual ten percent again.
+[cam shelly]
+shelly (smug): It always takes ten percent. It is a very consistent plant.
+[cam slip]
+slip (neutral): Ten percent of a nap is one blink. The manager takes blinks.
+[cam rio]
+rio (gloomy): My whole genre pays rent in blinks. This is show business.
+[act rio dance 1]
+[cam slip]
+slip (giddy): Encore! I will blow the whole alphabet! It pops in order!
+[act slip spin 1]
+[cam shelly]
+shelly (whisper): My house only knows the vowels. It is a damp backup singer.
+[cam rio]
+rio (smug): Then the alphabet is ours, and the vowels are the chorus!
+[cam shelly]
+shelly (sleepy): The chorus fell asleep. The show succeeded without us.
+[cam wide]
+slip (panicked): The last bubble is trembling! It wants an encore contract!
+[cam rio]
+rio (neutral): Refuse it gently. Fame is heavy and bubbles are thin.
+[cam shelly]
+shelly (whisper): Manager update: it took its ten percent and left no note.
+[cam rio]
+rio (smug): Bubble Night is closed. Exhale responsibly on your way out.
+[cam slip]
+slip (giddy): Tune in next time, when the rock applies to join the club!

@@ -1,0 +1,62 @@
+TITLE: MOSS RADIO
+EP: S1E5 The Midnight Weather
+CHANNEL: 65
+SET: alley
+SEED: 163
+CAST: howl, nutmeg
+ACTOR howl: name=Howl accent=#e8edf2
+ACTOR nutmeg: name=Nutmeg accent=#f3d7b0
+
+[title S1E5  THE MIDNIGHT WEATHER]
+[cam wide]
+howl (sleepy): This is Moss Radio. Time for the weather, for everyone asleep.
+[cam nutmeg]
+nutmeg (giddy): Tonight's forecast is dark, then later, slightly less dark!
+[cam howl]
+howl (neutral): The dark holds until the moon shifts it around, as usual.
+[cam nutmeg]
+nutmeg (panicked): What if the dark gets heavy? Who measures dark weight?!
+[cam howl]
+howl (smug): I do. It weighs one blanket per sleeper, plus one shadow.
+[cam wide]
+nutmeg (furious): There is a nut advisory in effect for the whole forest!
+[act nutmeg wiggle 0.8]
+[cam howl]
+howl (gloomy): Level five. Avoid cheeks, drawers, and suspicious owls.
+[cam nutmeg]
+nutmeg (giddy): I buried three extras tonight! Call that a weather gift!
+[act nutmeg hop 0.8]
+[cam howl]
+howl (sleepy): By morning the ground will be one inch nuttier. A record.
+[cam nutmeg]
+nutmeg (smug): Now the grass report. I have always trusted the grass.
+[cam howl]
+howl (neutral): The grass is at low tide. It leans left, dreaming of dew.
+[cam nutmeg]
+nutmeg (panicked): Left? The grass leaned right yesterday! It is migrating!
+[act nutmeg bonk 0.9]
+[cam howl]
+howl (smug): Grass migrates nightly. It returns before anyone checks.
+[cam nutmeg]
+nutmeg (giddy): Then I will stay up and witness it! I love a stakeout!
+[act nutmeg spin 0.9]
+[cam howl]
+howl (gloomy): You fell asleep at the last stakeout, mid-sentence, standing.
+[cam wide]
+nutmeg (whisper): I was pretending. A squirrel has a reputation to protect.
+[cam howl]
+howl (sleepy): Next: the wind, at a whisper, because it is past bedtime.
+[cam nutmeg]
+nutmeg (sleepy): The wind says shhh. It learned that from us last spring.
+[cam howl]
+howl (neutral): Beautiful. The wind quotes the only show that never wakes up.
+[act howl nod 0.8]
+[cam wide]
+nutmeg (giddy): The sleepers give the report five stars by not waking up!
+[act nutmeg wave 0.8]
+[cam howl]
+howl (smug): Best audience in radio. They never skip a word of it.
+[cam nutmeg]
+nutmeg (shout): Next week: we sign off forever, for a whole three minutes!
+[cam wide]
+howl (whisper): Good night, sleepers. The forecast holds until you don't.

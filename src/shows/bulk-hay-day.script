@@ -1,0 +1,69 @@
+TITLE: HAY RECEIPT
+EP: S1E4 Bulk Hay Day
+CHANNEL: 63
+SET: counter
+SEED: 154
+CAST: daisy, nib, fluff
+ACTOR daisy: name=Daisy accent=#fff8ee wear=bowtie
+ACTOR nib: name=Nib accent=#f6ead4
+ACTOR fluff: name=Fluff accent=#ffffff
+
+[title S1E4  BULK HAY DAY]
+[cam wide]
+daisy (smug): Welcome back. You said bulk, so I stacked the bulk.
+[cam fluff]
+fluff (panicked): That is a beautiful pile. I brought no cart, though.
+[cam daisy]
+daisy (neutral): Carts are for shops that doubt their customers.
+[cam fluff]
+fluff (giddy): Then I will carry it! My fluff is mostly carrying!
+[act fluff wiggle 0.8]
+[cam nib]
+nib (giddy): Or the hay carries you! Bulk hay loves a passenger!
+[cam fluff]
+fluff (panicked): It is wobbling toward me! The pile has chosen a driver!
+[cam daisy]
+daisy (smug): Register says the pile is three bales and one wobble.
+[cam nib]
+nib (smug): I get a loyalty discount. I pay in pre-chewed hay.
+[cam daisy]
+daisy (neutral): Your loyalty is one long chew. That is the discount.
+[cam nib]
+nib (giddy): Best economy ever! Everything I own is already eaten!
+[act nib hop 0.8]
+[cam wide]
+[fx 2.4]
+[cam fluff]
+fluff (giddy): The pile is ringing me up! It made a little receipt!
+[cam daisy]
+daisy (sleepy): That is legal. Piles make excellent junior clerks.
+[cam nib]
+nib (smug): Junior clerks get hay. I volunteer to train it.
+[cam fluff]
+fluff (whisper): The receipt says I am store property until closing.
+[cam daisy]
+daisy (smug): Technically the shop owns a sheep. Nice acquisition.
+[act daisy shrug 0.8]
+[cam nib]
+nib (shout): Can I chew the paperwork? Owning is mostly paperwork!
+[act nib bonk 0.9]
+[cam daisy]
+daisy (neutral): You may not. The paperwork is load-bearing, Nib.
+[cam fluff]
+fluff (giddy): Being owned is not so bad. The shop is warm and sells hay.
+[cam daisy]
+daisy (sleepy): Hearing no objections, the sheep is returned at closing.
+[cam fluff]
+fluff (whisper): Returned! Like a lovely library sheep. I am a book.
+[cam nib]
+nib (giddy): I will borrow her! My library card is a chew mark!
+[act nib nod 0.8]
+[cam daisy]
+daisy (smug): Approved. Late fees are payable in quiet bleating.
+[cam wide]
+[fx 2.4]
+[cam fluff]
+fluff (giddy): Next time I am paying in hugs! Hugs are soft money!
+[cam nib]
+nib (smug): Soft money is my favorite. I will eat the exchange rate.
+[act nib spin 1]

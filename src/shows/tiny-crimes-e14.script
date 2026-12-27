@@ -1,0 +1,65 @@
+TITLE: TINY FOREST DETECTIVES
+EP: S1E14 The Forest That Packed Its Bags
+CHANNEL: 66
+SET: forest
+SEED: 1414
+CAST: truffle, squeak, prickle
+ACTOR truffle: name=Truffle color=#f2a6b3 accent=#ffd9df scale=1 wear=bowtie
+ACTOR squeak: name=Squeak color=#b9b4ad accent=#f3d6cf scale=0.82
+ACTOR prickle: name=Prickle color=#8a6a4a accent=#e8d2a8 scale=0.86 wear=shades
+
+[title S1E14  THE FOREST THAT PACKED ITS BAGS]
+[cam wide]
+truffle (neutral): Detectives, the forest is leaving. It has packed the mushrooms.
+squeak (panicked): Someone stole the mushrooms? The mushrooms stole themselves?
+[cam prickle]
+prickle (neutral): No. They are in a suitcase. It is labeled MUSHROOMS, with a little shirt.
+[act prickle shrug 0.8]
+[cam truffle]
+truffle (smug): A crime has occurred. I will arrest the suitcase.
+[act truffle hop 0.8]
+[cam squeak]
+squeak (shout): Wait! The acorn's inner forest has outgrown its shell!
+[cam prickle]
+prickle (smug): So the tiny forest has become a medium forest with travel plans.
+[cam wide]
+truffle (shout): That is not in the law. I am adding it.
+squeak (panicked): The trunks are folding! The branches are rolling up like socks!
+[act squeak spin 0.9]
+[cam prickle]
+prickle (sleepy): The oldest tree just zipped itself shut. That is impressive for a tree.
+[act prickle nod 0.8]
+[cam wide]
+truffle (neutral): Nobody move! Except the tree, which has already moved.
+squeak (gloomy): Our evidence is gone! The giant footprint was in the suitcase!
+[cam prickle]
+prickle (neutral): Also the stolen Tuesday, the moonlight, and the echo's bill.
+[cam truffle]
+truffle (gloomy): Then the acorn has taken the evidence and the witness.
+[cam squeak]
+squeak (whisper): We are the witnesses! We have been packed into the pocket!
+[cam prickle]
+prickle (smug): This is the inside of a suitcase. The lining is very committed.
+[cam wide]
+truffle (furious): I arrest this luggage for kidnapping the forest!
+[act truffle bonk 0.8]
+[cam squeak]
+squeak (panicked): Which luggage? There are twelve, and one of them is breathing!
+[cam prickle]
+prickle (gloomy): That one contains the echo. It is still charging us per clue.
+[cam squeak]
+squeak (giddy): The acorn is not in here! It has left a root trail!
+[act squeak hop 0.8]
+[cam truffle]
+truffle (smug): The root trail exits the forest. That is a legal loophole.
+[cam prickle]
+prickle (whisper): I spot one last enormous footprint. It leads straight out of the forest.
+[cam squeak]
+squeak (neutral): Is that our packed evidence?
+[cam prickle]
+prickle (smug): No. It has toes. Our evidence was much better behaved.
+[cam wide]
+truffle (shout): We must follow it before the forest reaches the border.
+squeak (gloomy): How will we carry all the other suitcases?
+prickle (neutral): We will not. The case has finally walked away.
+[act prickle shrug 1]

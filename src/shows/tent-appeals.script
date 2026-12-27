@@ -1,0 +1,64 @@
+TITLE: NUT COURT
+EP: S1E4 The Tent Appeals
+CHANNEL: 53
+SET: camp
+SEED: 159
+CAST: nutmeg, fern, howl, puff
+ACTOR nutmeg: name=Nutmeg accent=#f3d7b0
+ACTOR fern: name=Fern accent=#f0d8b0
+ACTOR howl: name=Howl accent=#e8edf2
+ACTOR puff: name=Puff accent=#fff1d4
+
+[title S1E4  THE TENT APPEALS]
+[cam wide]
+nutmeg (shout): Court is open! The tent is appealing its own dent case!
+[cam fern]
+fern (neutral): The plaintiff cannot attend. The tent is planted by design.
+[cam howl]
+howl (sleepy): Good. A walking tent would be a gazebo. I do not allow those.
+[cam puff]
+puff (panicked): Then who is on trial? Is the empty doorway the defendant?
+[act puff wiggle 0.8]
+[cam nutmeg]
+nutmeg (furious): Order! The doorway is part of the tent and part of the court!
+[cam fern]
+fern (smug): I have a statement from the poles. They stand by everything.
+[cam puff]
+puff (giddy): Read it out loud! Fabric statements are my favorite genre!
+[cam fern]
+fern (neutral): The poles say: we hold things up, and we saw nothing fall.
+[cam nutmeg]
+nutmeg (giddy): Then I swear in the stake! The stake was here all night!
+[act nutmeg hop 0.8]
+[cam puff]
+puff (smug): The stake is round at the bottom. That makes it credible.
+[cam howl]
+howl (gloomy): The stake says nothing. That is the best testimony today.
+[cam fern]
+fern (furious): Objection! The pinecone was blamed for the dent last time!
+[act fern wiggle 0.8]
+[cam nutmeg]
+nutmeg (panicked): But the pinecone was freed on its own gravity! It rolled!
+[cam howl]
+howl (neutral): Then who dented the tent? Ask the dent. It has opinions.
+[cam puff]
+puff (giddy): I asked the dent! It says it was always here, born this way!
+[act puff bonk 0.9]
+[cam fern]
+fern (smug): Then the tent was never dented. It is simply moody fabric.
+[cam nutmeg]
+nutmeg (furious): Then my whole case was a mood! I demand a moody retrial!
+[cam howl]
+howl (sleepy): Denied. Everyone is tired, including the concept of retrial.
+[cam puff]
+puff (panicked): The stake is trying to leave! Stakes do that when bored!
+[act puff hop 0.8]
+[cam wide]
+fern (neutral): Motion: the tent wins the right to remain a tent forever.
+[cam howl]
+howl (neutral): Granted. The tent shall remain a tent, and I shall lie down.
+[act howl nod 0.8]
+[cam nutmeg]
+nutmeg (giddy): Filed! The stake is released, and the doorway is dismissed!
+[cam puff]
+puff (whisper): Next time, the judge declares recess forever. Bring a pillow.

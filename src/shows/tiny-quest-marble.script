@@ -1,0 +1,68 @@
+TITLE: THE TINY QUEST
+EP: Chapter Four The Marble Heist
+CHANNEL: 56
+SET: yard
+SEED: 109
+CAST: biscuit, dot=frog, clover=bunny, pickles
+ACTOR biscuit: name=Biscuit
+ACTOR dot: color=#3d9a45 accent=#c8e86a scale=1.05 voice=EN_F2 speed=1.02 pitch=4 range=1.4 style=happy:0.7+excited:0.4
+ACTOR clover: color=#e8d8c8 accent=#f6eee4 scale=1 voice=EN_F2 speed=1.03 pitch=5 range=1.55 style=happy:0.8+excited:0.3
+ACTOR pickles: name=Pickles color=#c46a2a accent=#f0d0a0 scale=1.1 voice=EN_M1 pitch=-4 range=0.65 style=tired:0.3+soft:0.4
+
+[title CHAPTER FOUR  THE MARBLE HEIST]
+[cam wide]
+biscuit (giddy): A marble rolled under the porch and I love heists!
+[act biscuit hop 0.8]
+[cam dot]
+dot (smug): Under the porch is where the house keeps an eyeball.
+[cam clover]
+clover (giddy): An eyeball! We should buy it a tiny hat before it freezes.
+[cam wide]
+biscuit (shout): Then this is a quest! The quest of the weeping porch!
+[act biscuit spin 1]
+pickles (sleepy): I napped under that porch all night. One wet roll.
+[title | PART TWO  THE PORCH | 2.2]
+[cam dot]
+dot (neutral): I will interrogate the porch. It has been acting wooden.
+[act dot wiggle 0.8]
+[cam clover]
+clover (furious): The porch is hiding something! Its boards are sweating!
+[cam biscuit]
+biscuit (panicked): If the eyeball dries out, the house will blink at noon!
+[act biscuit bonk 0.9]
+[cam dot]
+dot (gloomy): The porch confessed nothing. It creaked twice, sadly.
+[cam pickles]
+pickles (neutral): Why does an eyeball need a hat, Clover. Explain slowly.
+[cam clover]
+clover (giddy): Cold eyes cry, and crying eyes cannot see the snack shelf.
+[title | PART THREE  THE PLANET | 2.2]
+[cam wide]
+dot (shout): The eyeball is gone! The porch is just a mouth now!
+[act dot hop 0.8]
+[cam pickles]
+pickles (smug): Do not worry. The eyeball is on my windowsill. It is mine.
+[act pickles nod 0.8]
+[cam biscuit]
+biscuit (furious): Pickles! That eyeball belongs to the porch and the quest!
+[cam pickles]
+pickles (sleepy): It rolled to me. That is how planets choose their cats.
+[act pickles wiggle 0.8]
+[cam dot]
+dot (giddy): Legally, any shiny ball on a windowsill is a small planet.
+[cam clover]
+clover (whisper): Then the porch is an eyeball short, and you are a moon.
+[act clover wave 0.8]
+[cam wide]
+biscuit (giddy): Every quest needs a planet. We finally have one to guard!
+[cam pickles]
+pickles (neutral): You may orbit me, but quiet orbits. I nap at three.
+[cam biscuit]
+biscuit (shout): Case closed! The porch donates its eye and gets a patch!
+[act biscuit wave 0.9]
+[cam dot]
+dot (smug): A patched porch will stand taller. I respect that.
+[cam clover]
+clover (giddy): I will knit the patch a tiny hat. It deserves one.
+[cam dot]
+dot (whisper): Next chapter, we quest for hat money. Bring acorns.

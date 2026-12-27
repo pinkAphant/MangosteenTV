@@ -1,0 +1,310 @@
+TITLE: THE CHRISTMAS TRAIN TO NOWHERE
+RATING: G
+SEED: 241225
+CAST: mochi, prickle, crumb, shelly, yodel
+
+[title A MIDNIGHT MYSTERY WITH EXTRA BUNS]
+
+[set station]
+[cam wide]
+mochi (neutral): Christmas Eve announcement, the last train is almost on time.
+prickle (panicked): Almost is a terrible temperature for a train and a bun.
+crumb (smug): Relax, because Detective Crumb has never missed a Christmas breakfast.
+shelly (neutral): You missed last year because you interrogated a mailbox.
+crumb (gloomy): The mailbox knew what it did.
+[act crumb bonk 0.8]
+mochi (neutral): Tonight we have weather, one blank ticket, and no actual crime.
+prickle (giddy): My buns are for the empty chair breakfast at the rink.
+prickle (neutral): One hundred buns, one chair, and absolutely no custard this year.
+crumb (whisper): That is what the custard wants you to think.
+shelly (neutral): The blank ticket was left beside the last train door.
+[cam mochi]
+mochi (neutral): The ticket says nowhere, the passenger is unknown, and the snow is extensive.
+[face mochi neutral 1.5]
+[cam wide]
+crumb (excited): A phantom passenger with cold feet and no itinerary.
+prickle (panicked): Is the phantom hungry? I only planned for one empty chair.
+shelly (neutral): The handwriting is extremely large.
+crumb (smug): Or a small passenger with excellent self esteem.
+mochi (neutral): There is also a footprint wider than the ticket window.
+prickle (gloomy): My largest bun is not wider than the ticket window.
+[cam prickle]
+[face prickle gloomy 1.5]
+[cam wide]
+crumb (neutral): Then the bun must come with us as a measuring tool.
+prickle (furious): No bun becomes evidence on my watch.
+shelly (neutral): The train can take us to Pine Ridge before the snow closes in.
+mochi (neutral): We return the ticket, find the passenger, and come home for breakfast.
+crumb (giddy): The case of the ticket to nowhere is officially open.
+[act crumb spin 0.8]
+mochi (neutral): The doors are officially open, so try to keep up.
+prickle (panicked): What if nowhere has no oven?
+shelly (neutral): Then we shall find the passenger and leave before brunch.
+crumb (whisper): Somewhere, a mailbox is feeling very nervous.
+[hold 2]
+
+[set train]
+[cam wide]
+shelly (neutral): This is the last stop before the ridge, so keep feet, feathers, and theories inside.
+crumb (smug): My theories prefer to roam free.
+mochi (sleepy): Your last theory bit the station clock.
+prickle (neutral): Why would anyone buy a ticket to nowhere on Christmas Eve?
+crumb (whisper): Perhaps nowhere is having a sale.
+shelly (neutral): There is writing on the back.
+[cam mochi]
+mochi (neutral): It says, somewhere I can stay until morning.
+[cam prickle]
+prickle (gloomy): That is not a destination, but a wish.
+[hold 2]
+[cam crumb]
+crumb (gloomy): I preferred the sale.
+[cam wide]
+shelly (neutral): The punch mark puts it on the Pine Ridge train last week.
+mochi (neutral): The passenger got off before anyone said good evening.
+prickle (panicked): Nobody should spend Christmas Eve avoiding a good evening.
+crumb (neutral): We need a profile. Tall, cold, and afraid of stationery.
+shelly (neutral): We need to listen.
+mochi (whisper): Somebody is humming above us.
+prickle (excited): That is the tune from the rink breakfast.
+[act crumb hop 0.8]
+crumb (panicked): The ceiling knows the tune, so I was right about the ceiling.
+shelly (neutral): That is the luggage vent.
+crumb (neutral): A vent can still have motives.
+mochi (neutral): The humming stopped when you accused it.
+[cam prickle]
+prickle (whisper): Perhaps our passenger is shy.
+[cam wide]
+shelly (neutral): This is Pine Ridge, so mind the snow and the detective.
+crumb (furious): I am a trained observer.
+mochi (neutral): Observe the open door.
+crumb (giddy): I saw it first.
+[act crumb hop 0.8]
+[hold 2]
+
+[set ridge]
+[cam wide]
+prickle (panicked): The snow has eaten the path.
+mochi (neutral): It has left the difficult bits.
+crumb (whisper): Follow me, because I have the instincts of a migratory bloodhound.
+mochi (neutral): You are a pigeon.
+crumb (smug): Exactly. Nobody suspects the pigeon.
+yodel (whisper): Excuse me, but you are standing on my scarf.
+[cam yodel]
+[face yodel whisper 1.5]
+[cam crumb]
+crumb (panicked): The snow has a scarf and a legal case.
+[cam wide]
+yodel (gloomy): Sorry, I was trying not to be noticed.
+prickle (giddy): You are doing a very interesting job of it.
+mochi (neutral): We found your ticket.
+yodel (panicked): Oh, I hoped nowhere would keep it.
+crumb (neutral): So you admit you are the phantom of the luggage vent.
+yodel (neutral): I am Yodel, and I am mostly a yeti.
+prickle (neutral): I am Prickle, and your humming improved my entire evening.
+yodel (gloomy): Please do not tell the vent. It gets embarrassed.
+mochi (neutral): Why did you leave before the town stop?
+yodel (gloomy): Towns have small chairs and large Christmas songs.
+yodel (whisper): I am the other way around.
+[hold 2]
+prickle (neutral): My buns are small, so you may have several.
+crumb (smug): I once ate six in a professional capacity.
+yodel (neutral): I do not want to break Christmas.
+mochi (neutral): Christmas is sturdier than it looks.
+yodel (panicked): Last time I said hello, the fire brigade arrived.
+prickle (panicked): Were you on fire?
+yodel (gloomy): No. They were singing too. Everyone stopped.
+[cam mochi]
+mochi (neutral): Come home with us, and we can begin with a very quiet hello.
+[act mochi wave 0.8]
+[hold 2]
+
+[set aurora]
+[cam wide]
+yodel (neutral): This is where I watch Christmas.
+prickle (neutral): From so far away?
+yodel (gloomy): The lights look friendly when they cannot see me.
+mochi (gloomy): That is a long way to come for a friendly light.
+[cam yodel]
+[face yodel gloomy 1.5]
+[cam wide]
+crumb (neutral): I have conducted a thorough review of your evidence.
+crumb (smug): You are enormous, musical, and bad at hiding.
+yodel (neutral): Those are also my three main features.
+prickle (giddy): Excellent. We can work with two of those.
+yodel (panicked): Which two?
+prickle (neutral): Musical and bad at hiding.
+mochi (neutral): At the rink, one chair is always left empty.
+prickle (neutral): It belongs to anyone who needs breakfast and a place to sit.
+yodel (whisper): What if nobody ever needs it?
+crumb (neutral): Then I sit there. It is a demanding public service.
+yodel (neutral): What if I need it?
+mochi (neutral): Then it has been waiting for you.
+[hold 2]
+yodel (gloomy): The fire brigade stopped singing when I joined in.
+prickle (neutral): They stop for every solo, even Crumb's.
+crumb (furious): My solo was described as legally interesting.
+yodel (neutral): They did not look angry?
+mochi (neutral): They looked surprised. Surprise is not the same as unwelcome.
+[cam wide]
+[fx 2]
+prickle (giddy): Come hear the difference over a warm bun.
+yodel (whisper): May I leave before the singing?
+mochi (neutral): You may leave whenever you like, and you may also stay.
+yodel (excited): Then I would like to try staying for one bun.
+[act yodel nod 0.8]
+[hold 2]
+
+[set ridge]
+[cam wide]
+mochi (neutral): The snow has covered our footprints.
+crumb (panicked): And the mountain has moved.
+yodel (neutral): Mountains do that when you watch them too hard.
+prickle (panicked): Please do not give the mountain ideas.
+mochi (neutral): The train whistle is somewhere beyond that ridge.
+crumb (smug): I shall triangulate it using my beak.
+[act crumb bonk 0.8]
+prickle (neutral): What did your beak find?
+crumb (gloomy): Snow.
+yodel (whisper): I know a way down, but it is narrow.
+prickle (giddy): I am narrow, so for once this is my moment.
+mochi (neutral): Yodel, lead, and we will follow your voice.
+yodel (panicked): My speaking voice?
+mochi (neutral): Your humming voice.
+[act yodel wiggle 0.8]
+yodel (gloomy): It may be too quiet in this wind.
+prickle (neutral): Then hum like a bun just came out of the oven.
+yodel (neutral): I do not know that feeling yet.
+prickle (giddy): Imagine a warm little cloud with raisins.
+yodel (excited): That is a very good feeling.
+[cam yodel]
+[face yodel excited 1.5]
+[cam wide]
+crumb (whisper): The humming is coming from everywhere.
+mochi (neutral): Then everywhere is going the right way.
+yodel (neutral): Stay close, and I will make the path wide enough.
+prickle (excited): You are not too much yeti for this path.
+mochi (neutral): Tonight, you are exactly loud enough.
+[hold 2]
+yodel (giddy): Please tell the mountain I said something useful.
+[act yodel hop 0.8]
+
+[set train]
+[cam wide]
+shelly (neutral): You found a yeti in the snow.
+mochi (neutral): He found us standing on his scarf.
+yodel (panicked): I can wait outside if yetis are not allowed.
+shelly (neutral): Yetis are allowed. Standing on scarves is discouraged.
+[act shelly nod 0.8]
+prickle (giddy): Shelly, Yodel is coming to the empty chair breakfast.
+shelly (neutral): Then his ticket has the wrong destination.
+yodel (whisper): I wrote nowhere because I did not know what else to write.
+shelly (neutral): Next time, write rink, because we have excellent soup there too.
+prickle (panicked): Who brought soup? This was supposed to be a bun year.
+mochi (sleepy): The soup has been with us all along.
+yodel (neutral): I can still get off before the town.
+shelly (neutral): You can, but the train will stop, and we will be sad.
+[hold 2]
+yodel (gloomy): You would be sad?
+prickle (neutral): I have already imagined you trying a cinnamon bun.
+prickle (gloomy): It was a very detailed imagination.
+mochi (neutral): There was icing.
+yodel (giddy): Was I any good at it?
+prickle (excited): You were excellent. You used both hands.
+[act prickle dance 0.8]
+shelly (neutral): No pressure, because breakfast is not an examination.
+yodel (whisper): What if everyone looks at me?
+mochi (neutral): They will, and then someone will ask you to pass the cocoa.
+shelly (neutral): Being included is mostly small jobs and warm drinks.
+[cam yodel]
+[face yodel neutral 1.5]
+yodel (neutral): I can pass cocoa.
+[cam wide]
+prickle (giddy): And I can finally stop describing icing to a train.
+yodel (excited): Rink, please, because I would like the small job.
+[act yodel nod 0.8]
+[hold 2]
+
+[set rink]
+[cam wide]
+prickle (panicked): We are late. The buns have entered their thoughtful phase.
+crumb (sleepy): I had a dream that a yeti ate my measuring bun.
+yodel (panicked): I did not eat any bun.
+mochi (neutral): Nobody has eaten anything, which is why Prickle is shaking.
+prickle (neutral): The empty chair is still here.
+yodel (whisper): It looks very empty.
+crumb (smug): It has been professionally guarded.
+mochi (neutral): You were asleep on the train.
+crumb (neutral): Guarding is mostly presence.
+yodel (gloomy): Perhaps it was meant for somebody else.
+prickle (neutral): It was meant for anybody. Tonight, anybody is you.
+[cam wide]
+yodel (neutral): Does anybody need a very large scarf?
+crumb (giddy): Absolutely. I am freezing in a detective sort of way.
+mochi (neutral): Sit down, Yodel.
+yodel (panicked): Is sitting the whole job?
+prickle (giddy): First bun, then sitting, then cocoa passing.
+yodel (neutral): That is more steps than I practiced.
+mochi (neutral): We can do them slowly.
+[hold 2]
+yodel (excited): This bun is warm.
+prickle (neutral): That is the cloud feeling.
+yodel (giddy): It has raisins, so the cloud has weather.
+[act yodel hop 0.8]
+crumb (whisper): I like him. He understands food.
+[cam yodel]
+yodel (gloomy): Everyone is singing now, so should I go?
+[face yodel gloomy 1.5]
+[cam mochi]
+mochi (neutral): Only if you want to.
+[cam prickle]
+prickle (neutral): Or you could hum with us.
+[cam yodel]
+yodel (whisper): I would like to try one line.
+[cam wide]
+yodel (neutral): The winter night is wide, but breakfast makes it home.
+[fx 2]
+[hold 2]
+crumb (excited): He rhymed, so somebody get this yeti a regular chair.
+[act crumb hop 0.8]
+
+[set bakery]
+[cam wide]
+prickle (giddy): Christmas morning inventory shows ninety nine buns served.
+crumb (smug): One bun remains under investigation.
+mochi (neutral): That bun is in your pocket.
+[cam crumb]
+crumb (neutral): It is a secure evidence pocket.
+[face crumb smug 1.5]
+[cam wide]
+yodel (neutral): Thank you for saving me a chair.
+prickle (neutral): Thank you for passing cocoa to everybody twice.
+yodel (giddy): The second time, somebody said good morning before I spoke.
+[cam yodel]
+[face yodel giddy 1.5]
+[cam mochi]
+mochi (neutral): That is a very advanced small job.
+[cam wide]
+yodel (neutral): I think I can do Christmas again next year.
+crumb (smug): I have availability, depending on mailbox activity.
+prickle (neutral): You could come before Christmas.
+yodel (panicked): Is coming before Christmas allowed?
+mochi (neutral): We have Tuesdays.
+yodel (excited): What happens on Tuesdays?
+prickle (giddy): We have buns, dishes, and Crumb making up mysteries.
+crumb (whisper): The flour bin has been avoiding me.
+[act crumb wiggle 0.8]
+yodel (neutral): I could help with the dishes.
+prickle (neutral): You could also just sit.
+yodel (neutral): Sitting without a holiday feels very daring.
+mochi (smug): Start with one Tuesday, then work up to a weekend.
+[hold 2]
+crumb (neutral): Your new ticket says destination, home.
+yodel (whisper): Does home have to be a place?
+mochi (neutral): Usually it is whoever saves you a chair.
+[cam wide]
+prickle (excited): Then home is about to get flour on its scarf.
+[fx 2]
+yodel (giddy): Good, because I would like to be easy to find.
+[act yodel wave 0.8]
+[hold 2]
+[title NEXT STOP, BREAKFAST.]

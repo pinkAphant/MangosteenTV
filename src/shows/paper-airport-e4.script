@@ -1,0 +1,63 @@
+TITLE: PAPER WINGS AIRPORT
+EP: S1E4 Flight Tomorrow
+CHANNEL: 68
+SET: rooftop
+SEED: 404
+CAMERA: manual
+CAST: trio=penguin, waddle, russet
+ACTOR trio: name="Three Penguins" color=#3f4a5c accent=#f4f4ee scale=1 voice=EN_M1 speed=1.02 pitch=2 range=1.3 style=excited:0.5+sad:0.3
+ACTOR waddle: name=Waddle accent=#fff4c4 scale=0.95
+ACTOR russet: name=Russet color=#d9682f accent=#fff1dc scale=1.05 wear=none
+
+[title S1E4  FLIGHT TOMORROW]
+[cam wide]
+trio (neutral): The map says our airport is beneath the water tower.
+russet (smug): It also says do not fold the map. I folded it into a hat.
+waddle (giddy): Then the map is a hat now. Hats outrank maps.
+[act russet shrug 0.8]
+trio (shout): Beneath the tower is the lost-and-found. Nobody touch it.
+[cam waddle]
+waddle (smug): I touched it. It was lonely.
+[act waddle hop 0.8]
+[cam russet]
+russet (neutral): Waddle, this box holds one paper plane marked TOMORROW.
+waddle (giddy): Tomorrow was in the lost-and-found box all along! It is not a real day.
+[cam trio]
+trio (giddy): Give it here. Tomorrow is our missing passenger.
+[cam russet]
+russet (gloomy): A passenger cannot be a plane. That is two jobs.
+waddle (neutral): It can be both. I am a duck and a pilot.
+[act waddle wave 0.8]
+[cam wide]
+trio (smug): You are not a pilot. You are a passenger with enthusiasm.
+russet (whisper): The map says tomorrow must depart before yesterday.
+waddle (sleepy): Yesterday has already left. I watched it go.
+[cam trio]
+trio (neutral): Then we need a plane large enough to carry a day.
+[cam russet]
+russet (neutral): We have paper, tape, and the blank seat from Gate Number Maybe.
+waddle (smug): The boarding pass is a legal runway. I checked.
+[act russet nod 0.8]
+[cam wide]
+trio (gloomy): Build it wing to wing. No more tiny planes.
+[act trio wave 1.1]
+[cam russet]
+russet (giddy): This plane is enormous. It has three wings and a hat.
+waddle (giddy): The hat is the cockpit. I am sitting in it.
+[act waddle wiggle 0.8]
+[cam trio]
+trio (furious): We cannot launch tomorrow from a hat.
+waddle (whisper): Too late. Tomorrow is wearing the hat.
+[cam wide]
+[act trio bonk 0.8]
+russet (shout): It is flying! It is flying toward next Tuesday!
+trio (panicked): Wait. We never wrote a departure date.
+[cam waddle]
+waddle (neutral): The stamp did. It says next week.
+[cam russet]
+russet (smug): Then tomorrow has been rescheduled. How tidy.
+[act russet shrug 0.8]
+[cam wide]
+trio (sleepy): Our airport is now departing next week.
+waddle (gloomy): Perfect. Tomorrow can wait in the hat.
+[act waddle dance 1.1]

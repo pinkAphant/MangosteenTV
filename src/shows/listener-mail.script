@@ -1,0 +1,62 @@
+TITLE: MOSS RADIO
+EP: S1E3 Listener Mail
+CHANNEL: 65
+SET: alley
+SEED: 161
+CAST: howl, nutmeg
+ACTOR howl: name=Howl accent=#e8edf2
+ACTOR nutmeg: name=Nutmeg accent=#f3d7b0
+
+[title S1E3  LISTENER MAIL]
+[cam wide]
+howl (sleepy): This is Moss Radio. Tonight we open the listener mail stump.
+[cam nutmeg]
+nutmeg (giddy): Mail! Three letters, one acorn shell, and something breathing!
+[cam howl]
+howl (neutral): The breathing one is a leaf. Leaves breathe on principle.
+[cam wide]
+nutmeg (panicked): It is a letter AND a leaf! That is a leaflet! Big scoop!
+[act nutmeg hop 0.8]
+[cam howl]
+howl (sleepy): Read it anyway. The leaf waited all winter to be news.
+[cam nutmeg]
+nutmeg (giddy): The leaf says: I fell from the oak. I regret nothing!
+[cam howl]
+howl (smug): Strong words. Answer: falling is just flying with an ending.
+[cam wide]
+nutmeg (furious): One sentence? The scoop deserves a whole hour and a drum!
+[cam howl]
+howl (neutral): Radio is one voice, one street, and zero drums. Read two.
+[cam nutmeg]
+nutmeg (panicked): Letter two is a pinecone! It wants a different show!
+[cam howl]
+howl (gloomy): Everyone wants a different show. The show wants a nap.
+[cam nutmeg]
+nutmeg (smug): Then I will host the different show inside your show!
+[act nutmeg spin 0.9]
+[cam howl]
+howl (sleepy): You already do. It is called shouting between songs.
+[cam nutmeg]
+nutmeg (giddy): Letter three is just the word hello, chewed into bark!
+[act nutmeg bonk 0.9]
+[cam howl]
+howl (neutral): A chewed hello is the deepest mail we will get all year.
+[cam nutmeg]
+nutmeg (whisper): Do you think the beaver meant hello, or goodbye nibbled?
+[cam wide]
+howl (gloomy): With beavers it is both. They build doors out of regret.
+[act howl shrug 0.8]
+[cam nutmeg]
+nutmeg (panicked): The stump is empty! The mail has stopped coming!
+[cam howl]
+howl (sleepy): Then we thank the stump. It held every word without judgment.
+[cam wide]
+nutmeg (giddy): Credit the stump as executive producer! It earned a title!
+[act nutmeg hop 0.8]
+[cam howl]
+howl (smug): Granted. The stump now outranks me, which feels accurate.
+[act howl nod 0.8]
+[cam nutmeg]
+nutmeg (shout): Next week: the request line opens and the forest calls in!
+[cam wide]
+howl (whisper): Good night, stump. Guard the leaf. It is still our scoop.

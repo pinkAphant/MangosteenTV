@@ -1,0 +1,64 @@
+TITLE: NIGHT SHIFT
+EP: S1E2 The Moonlight Audit
+CHANNEL: 62
+SET: alley
+SEED: 138
+CAST: bandit, prickle, slip, otis
+ACTOR bandit: name=Bandit accent=#f2efe8
+ACTOR prickle: name=Prickle accent=#f0dcc4
+ACTOR slip: name=Slip accent=#eef3f7
+ACTOR otis: name=Otis accent=#f0d2a8
+
+[title S1E2  THE MOONLIGHT AUDIT]
+[cam wide]
+bandit (smug): Audit night, crew. The moon keeps a ledger on us all.
+prickle (whisper): I was asleep all week, so I owe nothing. Strong case.
+bandit (neutral): Item one. Somebody borrowed the dark on Tuesday and ran.
+[cam otis]
+otis (panicked): That was me! I slid right through it! It looked free!
+[act otis bonk 0.8]
+[cam bandit]
+bandit (gloomy): The moon charges interest, Otis. One shadow per week.
+[cam otis]
+otis (giddy): Fine. I owe the moon one slide. It is my best currency.
+[cam slip]
+slip (giddy): I am paying my debt right now! Applause! More applause!
+[act slip wave 0.8]
+[cam bandit]
+bandit (neutral): The ledger says applause counts as a tip, Slip. Sorry.
+[cam slip]
+slip (furious): Then the moon can come down here and make me stop!
+[cam prickle]
+prickle (sleepy): The moon cannot come down. I checked while I was asleep.
+[act prickle nod 0.7]
+[cam otis]
+otis (smug): Prickle was asleep, so Prickle owes nothing. Rules rule.
+[cam bandit]
+bandit (smug): Sleeping through an audit is the best defense I allow.
+bandit (neutral): Item two. Who owes for the glow on the wet sidewalk?
+[cam wide]
+otis (whisper): That one is mine too. The glow followed me home, boss.
+[cam bandit]
+bandit (gloomy): Then your debt is two slides and one wet echo, kid.
+[cam otis]
+otis (panicked): A wet echo? I do not even know what that sounds like!
+[cam slip]
+slip (giddy): It sounds like this! I will demonstrate forever, free!
+[act slip dance 1]
+[cam bandit]
+bandit (whisper): Careful, crew. The moon writes down demonstrations too.
+[cam prickle]
+prickle (furious): Nobody audits me! I was unconscious! That is an alibi!
+[act prickle wiggle 0.9]
+[cam bandit]
+bandit (smug): Motion granted. The moon is hereby ruled paid in full.
+[cam slip]
+slip (shout): Paid in full! Applause! Wait, does applause cost extra?
+[act slip spin 0.9]
+[cam otis]
+otis (giddy): It does now. The moon just winked, and winks are pricey.
+[cam bandit]
+bandit (whisper): Next time, the streetlights flicker. I smell a deal.
+[cam prickle]
+prickle (whisper): I will bring the minutes and a very small pencil, boss.
+[act prickle wave 1]

@@ -1,0 +1,61 @@
+TITLE: ALLEY CATS
+EP: S1E4 The Loud Neighbor
+CHANNEL: 49
+SET: alley
+SEED: 135
+CAMERA: manual
+CAST: pickles, russet
+ACTOR pickles: name=Pickles
+ACTOR russet: name=Russet wear=scarf+shades
+
+[title S1E4  THE LOUD NEIGHBOR]
+[cam wide]
+pickles (gloomy): It is three in the morning and the cans are line dancing.
+russet (whisper): Those are new cans, Pickles. New money. Be very polite.
+[act russet bonk 0.8]
+[cam pickles]
+pickles (furious): Polite? They slammed a lid during my second dream!
+[cam russet]
+russet (smug): A slam is how cans say good evening. It is just their way.
+[cam pickles]
+pickles (panicked): It is how they say good evening at one hundred decibels!
+[act pickles wiggle 0.9]
+[cam russet]
+russet (neutral): We file a complaint. In this alley, complaints are yelled.
+[cam wide]
+pickles (neutral): Then I yell it formally. Dear cans, please lower your lids.
+[cam russet]
+russet (giddy): Beautiful. Very legal. The alley is taking it under review.
+[cam pickles]
+pickles (gloomy): The alley reviews nothing. The alley is a hallway with moss.
+[cam russet]
+russet (whisper): Do not insult the venue while it is deciding our case.
+[cam pickles]
+pickles (sleepy): A reply! The cans answered with one lid, half open.
+[cam russet]
+russet (smug): Half open is can for we are listening and we hate you.
+[cam pickles]
+pickles (neutral): Mediate, Russet. You are the fixer. Fix the noise.
+[act russet wave 0.8]
+russet (shout): Gentlemen! One side wants sleep, the other wants rhythm!
+[cam pickles]
+pickles (panicked): Do not call me gentleman and do not call them rhythm!
+[cam russet]
+russet (whisper): Negotiation is slow. Also I made that part up to seem busy.
+[cam pickles]
+pickles (gloomy): The cans just rolled a little closer, Russet. Look.
+[cam russet]
+russet (panicked): That is a warning shot! Cans only roll with intent!
+[act russet wiggle 0.9]
+[cam pickles]
+pickles (smug): Then they get our warning shot. One very disappointed look.
+[act pickles nod 1]
+[cam wide]
+russet (giddy): The look landed! The cans went quiet out of pure respect!
+[cam pickles]
+pickles (sleepy): One disappointed look, filed. The loudest case is closed.
+[cam russet]
+russet (whisper): Next time, we take the long way home to avoid a famous dog.
+[cam pickles]
+pickles (neutral): I have never seen the dog. That is what scares me most.
+[act pickles wave 1]

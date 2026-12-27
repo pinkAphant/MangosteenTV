@@ -1,0 +1,29 @@
+TITLE: NEW NEIGHBORS
+EP: A short yard hello
+CHANNEL: 55
+SET: yard
+SEED: 71
+CAMERA: manual
+CAST: waddle, hoot, truffle, squeak
+ACTOR waddle: name=Waddle accent=#fff4c4
+ACTOR hoot: name=Hoot accent=#f3e2c0
+ACTOR truffle: name=Truffle accent=#ffd5e0
+ACTOR squeak: name=Squeak accent=#f6eef4
+
+[title | A SHORT YARD HELLO | 2.4]
+[cam wide]
+waddle (giddy): Hello yard, I brought a puddle and I call it soup.
+[act waddle wave 0.8]
+hoot (sleepy): Soup is a night idea. I schedule soup after the moon.
+[cam truffle]
+truffle (smug): If the puddle is soup, then mud is a salad.
+[act truffle nod 0.7]
+squeak (panicked): I hid a crumb in the salad and now the salad is rich.
+[act squeak hop 0.7]
+[cam wide]
+waddle (shout): Then we stir the yard and call the meeting delicious.
+[act hoot shrug 0.8]
+hoot (neutral): I will nap on the delicious meeting and guard it.
+truffle (whisper): Please wave at the soup in case the soup is shy.
+[act waddle wave 0.8]
+squeak (giddy): Yard meeting adjourned, and the crumb stays mayor.

@@ -1,0 +1,62 @@
+TITLE: ALLEY CATS
+EP: S1E3 The Rooftop Meeting
+CHANNEL: 49
+SET: alley
+SEED: 134
+CAST: pickles, russet
+ACTOR pickles: name=Pickles
+ACTOR russet: name=Russet wear=scarf+shades
+
+[title S1E3  THE ROOFTOP MEETING]
+[cam wide]
+russet (whisper): The meeting is on the roof, Pickles. Top floor, no stairs.
+pickles (neutral): There is no top floor. This building has ambition instead.
+[act russet bonk 0.8]
+[cam russet]
+russet (panicked): The whole deal is up there! The chairs! The tiny water!
+[cam pickles]
+pickles (gloomy): You know a guy with a ladder. Say the word, fixer.
+[cam russet]
+russet (smug): I know a guy, but he is a ladder, and he is afraid of us.
+[cam pickles]
+pickles (neutral): A ladder afraid of cats. That explains the housing market.
+[act pickles shrug 0.8]
+[cam wide]
+russet (shout): Then we shout it up! Roofs hear everything, it is their job!
+[cam pickles]
+pickles (sleepy): Fine. Attention, roof. The meeting is now down here.
+[cam russet]
+russet (giddy): It worked! The gutter just said our words back to us!
+[act russet hop 0.8]
+[cam pickles]
+pickles (panicked): That is an echo, Russet. We are meeting with an echo.
+[cam russet]
+russet (smug): An echo never misses a meeting. Promote the echo to chair.
+[cam pickles]
+pickles (gloomy): The chair is a drip. This is the proudest day of my career.
+[act pickles bonk 0.9]
+[cam wide]
+russet (whisper): Keep your voice down. The minutes are being taken by a pigeon.
+[cam pickles]
+pickles (panicked): A pigeon is writing this down? What has it got so far?
+[cam russet]
+russet (neutral): Item one, the roof exists. Item two, we are angry about it.
+[cam pickles]
+pickles (furious): Table the whole agenda! Table it before the pigeon laughs!
+[act pickles spin 0.9]
+[cam russet]
+russet (giddy): The alley seconds the table! Everything is official now!
+[act russet dance 1]
+[cam pickles]
+pickles (sleepy): Good. I move we adjourn before the moon asks a question.
+[cam russet]
+russet (smug): Motion carried by one echo and a pigeon squint, kid.
+[cam pickles]
+pickles (neutral): Where do the minutes go now? Pigeons do not do filing.
+[cam russet]
+russet (whisper): They roost on them. The minutes hatch in spring, probably.
+[cam pickles]
+pickles (gloomy): Next time, we file a complaint about the cans. They dance.
+[cam russet]
+russet (giddy): Good. I will bring the chair a snack. It earned it.
+[act pickles wave 1]

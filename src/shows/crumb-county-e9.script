@@ -1,0 +1,73 @@
+TITLE: THE TINY CRUMB
+EP: S1E9 The Crumb's Birthday
+CHANNEL: 64
+SET: bakery
+SEED: 109
+CAST: nib, fluff, daisy
+ACTOR nib: name=Nib color=#b9a27c accent=#f1e2c4 scale=0.95 wear=chefhat
+ACTOR fluff: name=Fluff color=#f3ead8 accent=#d9c7b0 scale=1 wear=scarf
+ACTOR daisy: name=Daisy color=#f1e7d2 accent=#6f5646 scale=1.2 wear=bowtie
+
+[title S1E9  THE CRUMB'S BIRTHDAY]
+[cam wide]
+fluff (giddy): Attention, bakery! The crumb is one year old today!
+[cam nib]
+nib (smug): Crumbs do not keep birthdays. They keep on floors.
+[act nib shrug 0.8]
+[cam daisy]
+daisy (neutral): A birthday needs one year of cake. I am baking it now.
+[cam wide]
+nib (neutral): One year is not a cake size, Daisy.
+daisy (giddy): It is if you measure in ovens.
+[act daisy nod 0.8]
+[cam fluff]
+fluff (neutral): I invited Tuesday's letter. It RSVP'd by arriving.
+[act fluff wave 0.9]
+[cam nib]
+nib (furious): Fine. One candle, and absolutely no employees.
+[cam wide]
+daisy (smug): Good news. The cake is larger than the door.
+nib (panicked): Is it larger than the bakery?
+[cam daisy]
+daisy (giddy): Not yet. It is still rising.
+[act daisy hop 0.8]
+[cam fluff]
+fluff (sleepy): The ceiling is frosting now. That is normal.
+[cam nib]
+nib (shout): Get one candle before this becomes a building.
+[cam daisy]
+daisy (neutral): I got one. The tiny ledger has hired it.
+[act nib bonk 0.8]
+[cam nib]
+nib (furious): Why would a ledger hire a candle?
+[cam daisy]
+daisy (smug): It brings light to the accounts. Very qualified.
+[cam fluff]
+fluff (giddy): Does it earn one loaf per day, like security?
+[cam wide]
+nib (neutral): The crumb is security. The candle is equipment.
+fluff (smug): The crumb says equipment can be promoted.
+[cam daisy]
+daisy (giddy): Too late. The candle is assistant birthday manager.
+[act daisy dance 1.1]
+[cam nib]
+nib (panicked): Put the candle on the cake before the cake reaches the roof.
+[cam daisy]
+daisy (gloomy): I cannot. The cake has become load-bearing.
+[act nib bonk 0.8]
+[cam wide]
+fluff (neutral): The crumb wants a small party.
+nib (gloomy): The crumb is under the cake.
+fluff (whisper): Exactly. It is being celebrated aggressively.
+[act fluff shrug 0.8]
+[cam daisy]
+daisy (neutral): I lit the candle. The cake is a souffle now. It has sunk into the floor.
+[act daisy shrug 0.8]
+[cam nib]
+nib (sleepy): Good. The bakery is saved.
+[act nib nod 0.8]
+[cam wide]
+fluff (giddy): Happy birthday, crumb. You are one, and you employ a candle.
+[cam daisy]
+daisy (smug): The ledger says the oven turns one next week.
+[act daisy shrug 0.9]

@@ -1,0 +1,60 @@
+TITLE: ALLEY CATS
+EP: S1E1 The Quiet Job
+CHANNEL: 49
+SET: alley
+SEED: 62
+CAST: pickles, russet
+ACTOR pickles: name=Pickles
+ACTOR russet: name=Russet wear=scarf+shades
+
+[title S1E1  THE QUIET JOB]
+[cam wide]
+russet (whisper): Keep walking. Act natural. Nobody can know about the job.
+pickles (neutral): Russet, I put the job on my calendar. It is a shared calendar.
+[cam russet]
+russet (panicked): Shared with who?
+[cam pickles]
+pickles (smug): My dentist. Your mother. The bank.
+[cam wide]
+russet (gloomy): We are robbing the bank, Pickles.
+pickles (neutral): Yes, and they have a conflict at four. They asked about Friday.
+[act russet bonk 0.8]
+[cam russet]
+russet (furious): You do not schedule a robbery with the bank!
+[cam pickles]
+pickles (sleepy): They were very nice about it. They are putting out a cheese plate.
+[cam wide]
+russet (whisper): Fine. What kind of cheese?
+[act pickles shrug 0.8]
+pickles (neutral): Have we passed that dumpster before?
+russet (smug): It is an alley. They only make the one dumpster.
+[fx 1]
+[cam pickles]
+pickles (gloomy): We have been walking for an hour. The moon has not moved.
+[cam russet]
+russet (neutral): That is a professional moon. Do not look at it.
+[cam wide]
+pickles (sleepy): What do we even do with a million dollars?
+russet (giddy): I will buy a door! A real one! With an inside!
+[act russet hop 0.8]
+[cam pickles]
+pickles (neutral): I would push it off a table. Slowly. While it watched.
+[cam wide]
+russet (panicked): The whole million?
+pickles (smug): One dollar at a time, Russet. I am not an animal.
+[act russet nod 0.8]
+[cam russet]
+russet (whisper): Hold on. If the bank knows we are coming, is it still a robbery?
+[cam pickles]
+pickles (neutral): I asked. They said technically it is a withdrawal.
+[cam wide]
+russet (furious): I am a criminal! I will not be given my own money!
+pickles (sleepy): You have eleven dollars, Russet. They wanted you to know that.
+[act russet bonk 0.8]
+[cam russet]
+russet (gloomy): Does it at least come in a bag?
+[cam wide]
+pickles (smug): I told them you would want the bag.
+[act pickles wave 1.1]
+russet (giddy): Best heist ever. Which way is the bank?
+pickles (whisper): No idea. I have been following you.

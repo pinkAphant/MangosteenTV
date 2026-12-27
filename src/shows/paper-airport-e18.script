@@ -1,0 +1,54 @@
+TITLE: PAPER WINGS AIRPORT
+EP: S1E18 Next Week Files a Complaint
+CHANNEL: 68
+SET: rooftop
+SEED: 318
+CAMERA: manual
+CAST: trio=penguin, waddle, russet
+ACTOR trio: name="Three Penguins" color=#3f4a5c accent=#f4f4ee scale=1 voice=EN_M1 speed=1.02 pitch=2 range=1.3 style=excited:0.5+sad:0.3
+ACTOR waddle: name=Waddle accent=#fff4c4 scale=0.95
+ACTOR russet: name=Russet color=#d9682f accent=#fff1dc scale=1.05 wear=none
+
+[title S1E18  NEXT WEEK FILES A COMPLAINT]
+[cam wide]
+trio (neutral): Ground report. The water tower is calm, the puddle is licensed, and I feel watched.
+russet (smug): You are watched. That is the sky. It has been waiting for next week.
+[act trio shrug 0.8]
+waddle (giddy): Next week is here! It is wearing a very organized cloud.
+[cam trio]
+trio (furious): I am Next Week. I have an appointment to arrive, and this roof is in my gate.
+russet (neutral): Welcome. Gate Number Maybe is currently a puddle with a passport.
+[cam wide]
+trio (shout): Then I will take my ruler back. The airport borrowed my ruler runway.
+[act waddle bonk 0.8]
+waddle (panicked): The ruler flew away in the storm. It left a note. The note also flew away.
+[cam russet]
+russet (smug): In settlement law, a missing ruler is simply a flexible runway.
+[cam trio]
+trio (furious): Fine. Then return my stamp. The one that says TOMORROW.
+[act trio nod 0.8]
+waddle (whisper): We traded the stamp to the rain so it would agree to be a puddle.
+[cam wide]
+trio (gloomy): You traded my calendar to the weather. What did the weather pay?
+russet (smug): Wetness. It paid wetness. Honestly, a fair deal.
+[act waddle spin 1]
+[cam waddle]
+waddle (giddy): Do not worry, Next Week. I will fold your complaint into a paper airplane.
+waddle (smug): There. Marked ARRIVED YESTERDAY. Now you are early and the complaint is late.
+[cam trio]
+trio (gloomy): That is not how time works. That is barely how paper works.
+[cam russet]
+russet (giddy): At this airport, next week is a suggestion and yesterday is a stamp.
+[act trio wiggle 0.9]
+[cam wide]
+trio (neutral): Very well. I accept one spoon, one cloud, and one blank seat as full payment.
+waddle (giddy): Take the seat. It is blank because nobody ever sits before flying.
+[cam trio]
+trio (smug): The spoon is warm. The cloud is damp. The seat is... polite. I am satisfied.
+[act russet wave 1]
+[cam wide]
+russet (giddy): Safe travels. Come back this week, or the one after, whichever folds first.
+trio (whisper): I have become Tuesday. Tell nobody. Especially the pigeon.
+[act waddle dance 1.1]
+[cam waddle]
+waddle (excited): Next week on PAPER WINGS: the spoon demands a gate of its own!

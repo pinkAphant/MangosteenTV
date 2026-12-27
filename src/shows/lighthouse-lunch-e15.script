@@ -1,0 +1,70 @@
+TITLE: THE TINY LIGHTHOUSE
+EP: S1E15 The Captain's Chair
+CHANNEL: 60
+SET: harbor
+SEED: 715
+CAST: wick=owl, marina=seal, ledger=raccoon
+ACTOR wick: color=#8b6a4a accent=#f2e2c0 scale=0.9 wear=bowtie voice=EN_F2 speed=1.04 range=1.6 style=excited:0.6+soft:0.4
+ACTOR marina: color=#8e9aa8 accent=#e9eef2 scale=1.05 wear=bow voice=EN_F1 speed=0.98 pitch=-2 range=1.3 style=tender:0.7+happy:0.4
+ACTOR ledger: color=#868a93 accent=#e1e3e8 scale=0.95 wear=scarf voice=EN_M1 speed=0.99 pitch=-3 range=0.7 style=tired:0.35+soft:0.3
+
+[title S1E15  THE CAPTAIN'S CHAIR]
+[cam wide]
+wick (giddy): A chair has arrived! The harbor has finally sent us a seat.
+marina (smug): It has royal posture. I am preparing to be seated as queen.
+[act marina wiggle 0.9]
+[cam ledger]
+ledger (sleepy): The tag says property of the green ship. It also says do not sit.
+[cam wick]
+wick (neutral): Then it is the new lighthouse. We lost the lamp, but we gained a chair.
+[cam marina]
+marina (giddy): A queen needs a throne, and this one matches my bow.
+[act marina wave 0.9]
+[cam wide]
+ledger (neutral): The chair is not a lighthouse. It does not even have a lens.
+wick (smug): It has four legs. That is four beams of light.
+[act wick hop 0.8]
+[cam marina]
+marina (neutral): Excellent. I will govern from the cushion.
+[cam ledger]
+ledger (whisper): The captain's portrait frame was lamp-shaped. This chair is lamp furniture.
+[act ledger shrug 0.8]
+[cam wick]
+wick (panicked): The lamp had furniture? No wonder it left. It was tired of standing.
+[cam marina]
+marina (smug): Then the chair belongs to the lamp, and the lamp is my subject.
+[cam ledger]
+ledger (gloomy): The brass plate says captain's chair. The captain sits beside the lamp.
+[cam wide]
+wick (furious): So he stole our lamp and sent us the seat he used to watch it.
+marina (shout): That is not theft. That is a very thoughtful kidnapping.
+[act marina shrug 0.8]
+[cam ledger]
+ledger (neutral): The chair has a slot in the back. It held the lamp's spare lens.
+[cam wick]
+wick (shout): Then the chair is evidence. Arrest the chair!
+[cam marina]
+marina (furious): You cannot arrest furniture. It has not been elected.
+[act marina bonk 0.8]
+[cam ledger]
+ledger (smug): There is an envelope under the cushion. It is the captain's bill.
+[cam wick]
+wick (neutral): For the chair? We did not order a chair!
+[cam marina]
+marina (whisper): Read it gently. Bills are only polite when they are flattering.
+[cam ledger]
+ledger (sleepy): It says one missing light, plus chair rental, plus fog interest.
+[act ledger nod 0.8]
+[cam wide]
+wick (gloomy): How do we pay a light? We only have one chair.
+marina (giddy): We light the bill and call it a lamp.
+[act marina dance 1]
+[cam ledger]
+ledger (furious): That is fraud.
+[cam wick]
+wick (smug): No. It is a tiny lighthouse.
+[cam marina]
+marina (gloomy): Then I abdicate. The chair can be queen.
+[cam ledger]
+ledger (smug): The chair has already added a pillow tax.
+[act ledger shrug 0.9]

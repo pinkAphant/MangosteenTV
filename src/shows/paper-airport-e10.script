@@ -1,0 +1,80 @@
+TITLE: PAPER WINGS AIRPORT
+EP: S1E10 The Control Tower Is a Spoon
+CHANNEL: 68
+SET: rooftop
+SEED: 410
+CAST: trio=penguin, waddle, russet
+ACTOR trio: name="Three Penguins" color=#3f4a5c accent=#f4f4ee scale=1 voice=EN_M1 speed=1.02 pitch=2 range=1.3 style=excited:0.5+sad:0.3
+ACTOR waddle: name=Waddle accent=#fff4c4 scale=0.95
+ACTOR russet: name=Russet color=#d9682f accent=#fff1dc scale=1.05 wear=none
+
+[title S1E10  THE CONTROL TOWER IS A SPOON]
+[cam wide]
+trio (neutral): We have a control tower. It is a spoon.
+[cam waddle]
+waddle (giddy): It points at planes and soup with equal authority.
+[act waddle nod 0.8]
+[cam russet]
+russet (smug): That spoon has more authority than our last three maps.
+[cam trio]
+trio (giddy): Attention, all flights. Spoon says turn left.
+[act trio wave 0.9]
+[cam waddle]
+waddle (smug): Left is my favorite direction. It is where right keeps its spare.
+[cam russet]
+russet (panicked): The napkin map is turning left.
+[act russet spin 0.9]
+[cam trio]
+trio (smug): Good. Maps should exercise.
+[cam waddle]
+waddle (giddy): The tomorrow stamp is turning left too.
+[cam russet]
+russet (furious): Stamps cannot turn. They have corners.
+[cam trio]
+trio (neutral): The corners are doing their best.
+[act trio shrug 0.8]
+[cam wide]
+russet (gloomy): Where is this spoon sending us?
+waddle (shout): Gate Number Maybe.
+[act waddle hop 0.8]
+[cam trio]
+trio (giddy): Excellent. Maybe has no line, so we are first.
+[cam russet]
+russet (shout): I am holding the map. Why am I turning left?
+[cam waddle]
+waddle (neutral): Because the spoon pointed at you.
+[act waddle wiggle 0.8]
+[cam trio]
+trio (neutral): It also pointed at the soup.
+[cam russet]
+russet (neutral): That is not soup. That is the water tower.
+[act russet bonk 0.8]
+[cam waddle]
+waddle (giddy): Then the water tower is soup that needs a ladder.
+[cam trio]
+trio (shout): Soup is boarding. Please keep your ladles upright.
+[act trio dance 1]
+[cam russet]
+russet (furious): This is absurd. A spoon cannot command an airport.
+[cam trio]
+trio (smug): It can. It has a handle, a bowl, and no baggage.
+[act trio nod 0.8]
+[cam waddle]
+waddle (giddy): Look, the napkin map has reached Gate Number Maybe.
+[cam russet]
+russet (neutral): And the tomorrow stamp is right behind it.
+[cam waddle]
+waddle (smug): And I am right behind the stamp.
+[act waddle wave 0.8]
+[cam trio]
+trio (neutral): You are all right behind Russet.
+[cam russet]
+russet (panicked): Why am I suddenly leading this flight?
+[cam trio]
+trio (giddy): The spoon says you are the pilot.
+[act russet shrug 0.8]
+[cam waddle]
+waddle (neutral): Spoon is rarely wrong. It does not even have a wrong side.
+[cam wide]
+russet (smug): Fine. All aboard. Destination: maybe.
+[act trio hop 0.8]

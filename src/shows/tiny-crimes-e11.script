@@ -1,0 +1,77 @@
+TITLE: TINY FOREST DETECTIVES
+EP: S1E11 The Echo Who Knew Too Much
+CHANNEL: 66
+SET: forest
+SEED: 1111
+CAST: truffle, squeak, prickle
+ACTOR truffle: name=Truffle color=#f2a6b3 accent=#ffd9df scale=1 wear=bowtie
+ACTOR squeak: name=Squeak color=#b9b4ad accent=#f3d6cf scale=0.82
+ACTOR prickle: name=Prickle color=#8a6a4a accent=#e8d2a8 scale=0.86 wear=shades
+
+[title S1E11  THE ECHO WHO KNEW TOO MUCH]
+[cam wide]
+truffle (neutral): Detectives, the stolen echo is back. It answered my question before I asked it.
+[cam squeak]
+squeak (neutral): What question?
+[cam truffle]
+truffle (smug): I was going to ask what question.
+[act squeak shrug 0.8]
+[cam prickle]
+prickle (neutral): The echo said, "You will ask what question." It is very good.
+[cam squeak]
+squeak (panicked): It knows the future! It knows my snacks!
+[act squeak hop 0.8]
+[cam truffle]
+truffle (giddy): Where are your snacks?
+[cam squeak]
+squeak (shout): I was going to ask that!
+[cam prickle]
+prickle (smug): The echo says they are under the leaf. Also, you dropped them.
+[act truffle spin 0.9]
+[cam wide]
+truffle (neutral): This is evidence. The echo is a witness, a thief, and probably a hat.
+squeak (furious): We must stop it before it answers the forest!
+[cam prickle]
+prickle (gloomy): Too late. It says the oldest tree is innocent.
+[cam truffle]
+truffle (shout): Then I arrest the echo for revealing the truth without a permit.
+[act prickle nod 0.8]
+[cam squeak]
+squeak (neutral): How do you handcuff a sound?
+[cam truffle]
+truffle (smug): With a very quiet bracelet.
+[act squeak bonk 0.8]
+[cam prickle]
+prickle (neutral): I recorded a new clue. The acorn is building a forest inside its shell.
+[cam wide]
+squeak (panicked): A tiny forest? Is it allowed to have trees in there?
+[cam prickle]
+prickle (smug): It says yes. The trees have already filed their leaves.
+[act truffle wave 0.9]
+[cam truffle]
+truffle (giddy): That acorn has a suitcase, roots, and now property. It is becoming a mayor.
+[cam squeak]
+squeak (whisper): What if the echo is helping it escape?
+[cam prickle]
+prickle (neutral): The echo says, "No comment." Then it billed me two acorns.
+[act squeak wiggle 0.8]
+[cam truffle]
+truffle (panicked): Two acorns? That is our suspect's entire family!
+[cam squeak]
+squeak (shout): We cannot pay a clue to tell us who stole it!
+[cam prickle]
+prickle (gloomy): Actually, the echo says the thief is my badge.
+[cam truffle]
+truffle (furious): My badge? I knew it looked guilty. It has been flashing at witnesses.
+[act truffle bonk 0.8]
+[cam squeak]
+squeak (smug): You are wearing the badge.
+[cam truffle]
+truffle (neutral): I arrest my badge. Officer Bowtie, take it away.
+[act truffle dance 1.1]
+[cam prickle]
+prickle (whisper): The badge says the echo has moved into the acorn.
+[cam wide]
+squeak (gloomy): Then the forest is inside the suspect, and the suspect is inside the case.
+[cam prickle]
+prickle (smug): Correct. The echo says our next case is a bill.

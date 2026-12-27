@@ -1,0 +1,62 @@
+TITLE: EXACT CHANGE
+EP: S1E1 One Winter Please
+CHANNEL: 50
+SET: counter
+SEED: 63
+CAST: marge, hank, dot
+ACTOR marge: name=Marge
+ACTOR hank: name=Hank wear=scarf
+ACTOR dot: name=Dot wear=bow
+
+[title S1E1  ONE WINTER, PLEASE]
+[cam wide]
+marge (sleepy): Next. Welcome to the store. We have things.
+hank (neutral): Hello. I would like enough snacks to be unconscious until April.
+[cam marge]
+marge (neutral): Is that for here or to go?
+[cam hank]
+hank (sleepy): I will be honest with you. I may not make it to the door.
+[cam wide]
+marge (neutral): One box of assorted. That will be three forty seven.
+[act hank nod 0.8]
+[fx 2.4]
+hank (gloomy): I have paid. I feel smaller.
+[cam dot]
+dot (panicked): Excuse me! I am in a hurry! I am buying one single carrot!
+[act dot hop 0.8]
+[cam marge]
+marge (smug): Carrots are in aisle nine. We have two aisles.
+[cam wide]
+hank (neutral): I wish to return this box. I have changed as a person.
+marge (furious): You bought it eight seconds ago!
+[cam hank]
+hank (gloomy): I was younger then.
+[cam marge]
+marge (sleepy): Do you have the receipt?
+[cam hank]
+hank (panicked): I ate the receipt. It was on top.
+[act hank shrug 0.8]
+[cam wide]
+dot (shout): I will buy his box! Then I will be next! Then I will be gone!
+marge (neutral): A used box is three forty seven.
+[fx 2.4]
+[cam dot]
+dot (giddy): I did it! I own a box! What is in the box?
+[cam wide]
+hank (whisper): It is empty. I was standing here for a while.
+[act dot bonk 0.8]
+[cam dot]
+dot (furious): Then I want my money back! And I want it in carrots!
+[cam marge]
+marge (smug): Store policy. Refunds are paid in the thing you are most afraid of.
+[cam wide]
+dot (panicked): Nobody needs to open that drawer!
+[fx 2.4]
+[cam marge]
+marge (sleepy): It was coins. Everyone is always so relieved.
+[cam wide]
+hank (giddy): I feel much better. Is it April yet?
+marge (neutral): It is Tuesday.
+[act hank bonk 0.8]
+hank (gloomy): Then I would like one more box, please.
+marge (whisper): I have sold that box nine hundred times.

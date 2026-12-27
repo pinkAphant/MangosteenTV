@@ -1,0 +1,63 @@
+TITLE: TIDE CLUB
+EP: S1E2 The Splash Contest
+CHANNEL: 67
+SET: pond
+SEED: 165
+CAST: shelly, rio, slip
+ACTOR shelly: name=Shelly accent=#d4e88a
+ACTOR rio: name=Rio accent=#ffe14d
+ACTOR slip: name=Slip accent=#eef3f7
+
+[title S1E2  THE SPLASH CONTEST]
+[cam wide]
+rio (shout): Welcome to Tide Club's Splash Contest! Points are fake!
+[act rio wave 0.9]
+[cam shelly]
+shelly (sleepy): I entered by blinking. Blinking is a splash of the face.
+[act shelly nod 0.7]
+[cam rio]
+rio (smug): Accepted. The judges are me in a slightly different mood.
+[cam slip]
+slip (giddy): I cannot enter. I have no knees, and knees start splashes.
+[act slip wiggle 0.8]
+[cam rio]
+rio (shout): Then you judge from the shore! Welcome to the bench, Slip!
+[cam slip]
+slip (neutral): Judging is like clapping, but with opinions for hands.
+[cam rio]
+rio (smug): The bench is also a category. I invented two genres today.
+[cam wide]
+shelly (whisper): My house wants in too. It splashes whenever I sigh on it.
+[cam rio]
+rio (shout): The house is in! New category: damp architecture! Points!
+[act rio spin 1]
+[cam wide]
+slip (panicked): The pond just splashed all by itself! That is not fair!
+[cam rio]
+rio (furious): The pond is disqualified! It splashes too professionally!
+[cam shelly]
+shelly (neutral): It trained since it was a puddle. It was born to win.
+[cam slip]
+slip (giddy): It even warmed up! That was rain! I saw the whole workout!
+[cam rio]
+rio (neutral): Warmups count for nothing! The pond is still disqualified!
+[cam slip]
+slip (smug): Then by default I win, because I did nothing legally.
+[cam shelly]
+shelly (sleepy): Then the trophy is a nap, and the nap belongs to my house.
+[cam rio]
+rio (giddy): Scores! Shelly gets ten blonks, in a genre I invented!
+[act rio dance 1]
+[cam shelly]
+shelly (whisper): Ten blonks. My house and I will split them into naps.
+[cam slip]
+slip (gloomy): I got zero, and I judged the whole thing. Math is damp.
+[cam wide]
+rio (panicked): Wait. If the pond is out, who holds the water for the show?
+[act rio bonk 0.9]
+[cam shelly]
+shelly (smug): The pond forgives us. It always does. It is deep about it.
+[cam rio]
+rio (neutral): Then the pond wins quietly, and nobody climbs anything.
+[cam slip]
+slip (giddy): Tune in next time, when the bubbles audition for the choir!

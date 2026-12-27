@@ -1,0 +1,47 @@
+TITLE: DOGS AND BUGS
+EP: S1E2 The Hose Has Feelings
+CHANNEL: 45
+SET: yard
+SEED: 48
+CAMERA: manual
+CAST: biscuit, mortimer, pip, beatrice
+ACTOR biscuit: name=Biscuit
+ACTOR mortimer: name=Mortimer
+ACTOR pip: name=Pip
+ACTOR beatrice: name="Lady Beatrice"
+
+[title S1E2  THE HOSE HAS FEELINGS]
+[cam wide]
+pip (panicked): Everybody stay calm! The hose is awake and it knows what we did!
+biscuit (giddy): I love the hose! It is a long wet friend who lives in the grass!
+[act biscuit hop 0.8]
+[cam mortimer]
+mortimer (sleepy): The hose has been awake since Thursday. It just does not talk about it.
+[cam beatrice]
+beatrice (smug): I have prepared a statement. It is mostly about my wings.
+beatrice (smug): We did not steal the crumb. We relocated it to a better future.
+[act beatrice nod 0.8]
+[cam wide]
+mortimer (gloomy): The crumb was my pillow. I am now a dog without a pillow.
+biscuit (shout): Then we shall build a new pillow out of sticks and legal paperwork!
+[act biscuit spin 1.1]
+pip (giddy): I will fetch the sticks! Also I found a button. The button is whispering.
+[cam pip]
+pip (whisper): It says the hose is not angry. It says the hose is just damp inside.
+[cam wide]
+beatrice (furious): Damp is no excuse! I was damp once and I wrote a very strong letter.
+mortimer (sleepy): I would like to be damp somewhere else. Possibly Canada.
+[act mortimer shrug 0.8]
+biscuit (panicked): Wait. Does anyone hear that? Something is coming through the fence.
+[cam biscuit]
+biscuit (giddy): It is the hose! It is wearing a tiny hat! This is the best day of my life!
+[act pip hop 0.8]
+pip (panicked): It wants to apologize! Nobody make eye contact with the hat!
+[cam beatrice]
+beatrice (smug): Hose, darling. You are only a tube, and yet somehow you have wronged us.
+[cam mortimer]
+mortimer (gloomy): I forgive the hose. I forgive everything. Please let me sleep now.
+[cam wide]
+[act biscuit bonk 0.9]
+biscuit (shout): Case closed again! The trumpet is still very small, but it is ours!
+pip (whisper): Next time on Dogs and Bugs, the moon evicts everybody.

@@ -1,0 +1,70 @@
+TITLE: PAPER WINGS AIRPORT
+EP: S1E8 Customs for Lost Things
+CHANNEL: 68
+SET: rooftop
+SEED: 808
+CAST: trio=penguin, waddle, russet
+ACTOR trio: name="Three Penguins" color=#3f4a5c accent=#f4f4ee scale=1 voice=EN_M1 speed=1.02 pitch=2 range=1.3 style=excited:0.5+sad:0.3
+ACTOR waddle: name=Waddle accent=#fff4c4 scale=0.95
+ACTOR russet: name=Russet color=#d9682f accent=#fff1dc scale=1.05 wear=none
+
+[title S1E8  CUSTOMS FOR LOST THINGS]
+[cam wide]
+waddle (giddy): Welcome to Paper Wings Customs. Declare all umbrellas, clouds, and suspicious napkins.
+[cam russet]
+russet (gloomy): This is a rooftop. We cannot inspect weather without a desk.
+[cam trio]
+trio (giddy): We brought a desk. It is a crate with confidence.
+[act trio shrug 0.8]
+[cam wide]
+waddle (shout): Attention, queue of lost umbrellas! State your purpose and your inside.
+[cam trio]
+trio (neutral): The first umbrella is here for the rain. It has no rain.
+[cam russet]
+russet (smug): An umbrella with nothing to protect is a hat on a stick. Contraband.
+[act russet shrug 0.8]
+[cam waddle]
+waddle (neutral): Next umbrella, please. Do not drip on the paperwork.
+[cam trio]
+trio (whisper): This one carries the tomorrow stamp. It is very wet about the future.
+[act trio hop 0.8]
+[cam russet]
+russet (panicked): Impossible! Tomorrow was due back last week.
+[cam waddle]
+waddle (smug): Why impossible? Tomorrow is our oldest employee.
+[act waddle nod 0.8]
+[cam trio]
+trio (neutral): It also has a blank seat and a napkin map. The map is upside down.
+[cam russet]
+russet (furious): Then the lost-and-found box is a country. I knew it.
+[cam waddle]
+waddle (neutral): What country? Does it have a puddle and a gate?
+[cam russet]
+russet (smug): Lost-and-Found. It has borders, a flag, and absolutely no permit.
+[cam trio]
+trio (panicked): Then we have been its customs officers all along. We should be paid.
+[act trio bonk 0.8]
+[cam waddle]
+waddle (neutral): Does the country have an umbrella? Every country needs rain.
+[cam russet]
+russet (neutral): It has one sock, the napkin map, and weather from Gate Number Maybe.
+[cam trio]
+trio (neutral): The umbrella requests asylum from Tuesday. It says Tuesday was too dry.
+[cam waddle]
+waddle (giddy): Granted. Tuesday has enough rain already.
+[act waddle dance 1.1]
+[cam russet]
+russet (gloomy): But the tomorrow stamp means it must depart yesterday.
+[cam trio]
+trio (smug): The ruler runway reaches next week. We can walk it backward.
+[act trio spin 1]
+[cam waddle]
+waddle (smug): Done. This umbrella is now a souvenir from last week.
+[cam russet]
+russet (neutral): An illegal country needs a president. I nominate the sock.
+[cam trio]
+trio (giddy): Motion passed. The sock will also handle lost luggage.
+[act trio dance 1.1]
+[cam wide]
+waddle (whisper): Customs is closed. Please take tomorrow to the exit. It is behind yesterday.
+[act waddle wave 1]

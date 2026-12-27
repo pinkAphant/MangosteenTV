@@ -1,0 +1,73 @@
+TITLE: TINY FOREST DETECTIVES
+EP: S1E4 The Very Small Mastermind
+CHANNEL: 66
+SET: forest
+SEED: 534
+CAST: truffle, squeak, prickle
+ACTOR truffle: name=Truffle color=#f2a6b3 accent=#ffd9df scale=1 wear=bowtie
+ACTOR squeak: name=Squeak color=#b9b4ad accent=#f3d6cf scale=0.82
+ACTOR prickle: name=Prickle color=#8a6a4a accent=#e8d2a8 scale=0.86 wear=shades
+
+[title S1E4  THE VERY SMALL MASTERMIND]
+[cam wide]
+truffle (neutral): The acorn, the echo and the moon all lead to this tree.
+squeak (panicked): The oldest tree! It has had time to plan everything.
+prickle (whisper): Quiet. The bark is listening.
+[cam truffle]
+truffle (smug): We are detectives. Bark cannot listen without a permit.
+[cam wide]
+squeak (giddy): There is a hollow under the roots!
+[cam prickle]
+prickle (neutral): And one enormous footprint beside it.
+[cam truffle]
+truffle (giddy): Just like the acorn case. The tiny culprit has returned!
+[cam squeak]
+squeak (shout): What tiny culprit? This footprint is bigger than my house!
+[cam prickle]
+prickle (smug): It is not a footprint. It is a shadow shaped like a footprint.
+[act prickle nod 0.8]
+[cam truffle]
+truffle (neutral): A shadow cannot be evidence. It is barely a suspect.
+[cam wide]
+squeak (panicked): The acorn is inside! It is sitting under a tiny desk lamp.
+[cam prickle]
+prickle (sleepy): That lamp is the moon puddle. The echo is in the acorn.
+[cam squeak]
+squeak (whisper): Hello! It says, the boss is tiny.
+[act squeak hop 0.8]
+[cam truffle]
+truffle (giddy): The stolen echo has turned informant!
+[cam prickle]
+prickle (neutral): It only repeats the truth. That is how echoes work.
+[cam squeak]
+squeak (giddy): There is a tiny ladder. There is a tiny safe. There is a tiny hat.
+[cam prickle]
+prickle (smug): The hat is for the mastermind. The safe is for the shadow.
+[cam truffle]
+truffle (smug): Then the acorn is a desk, the moon is a lamp, and the echo is a bell.
+[cam squeak]
+squeak (shout): Someone is building a tiny office for a very large crime!
+[cam prickle]
+prickle (whisper): Not large. Small. The culprit is under this leaf.
+[cam wide]
+truffle (furious): An ant! He has a desk, a lamp, a bell, and no permit.
+[act truffle bonk 0.8]
+[cam squeak]
+squeak (panicked): Where is the forest's shadow? The whole forest has gone bright!
+[cam prickle]
+prickle (gloomy): The ant stole it. Every shadow in the forest is in this hollow.
+[cam truffle]
+truffle (neutral): Why would one tiny ant need every shadow in the forest?
+[cam prickle]
+prickle (smug): To make one giant footprint. He wants us to blame something big.
+[cam squeak]
+squeak (giddy): The giant footprint from the acorn case was only a tiny ant's shadow!
+[act squeak spin 0.9]
+[cam wide]
+truffle (smug): Case solved. We return the shadow and confiscate the desk.
+[act truffle wave 0.9]
+[cam squeak]
+squeak (shout): The ant is escaping! He is carrying the moon!
+[cam prickle]
+prickle (sleepy): Let him go. The echo says, next time, bring snacks.
+[act prickle shrug 0.9]

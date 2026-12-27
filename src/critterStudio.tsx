@@ -17,7 +17,7 @@ import {
   type StudioDraft,
 } from './studio/studioData'
 import type { SetName } from './engine/showScript'
-import { toScript } from './engine/screenplay'
+import { toScript, type RawShow } from './engine/screenplay'
 import { movieLoaders, showLoaders } from './engine/repoScripts'
 import { StoryCard } from './studio/StoryCard'
 import { CritterModal } from './studio/CritterModal'
@@ -101,38 +101,42 @@ function App() {
     }
     const slug = slugifyTitle(draft.title)
     const kind = compiled.isMovie ? 'movie' : 'show'
+    const script = toScript(compiled.show as unknown as RawShow)
     try {
       const send = (overwrite: boolean) =>
         fetch('/__writers-room/save', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ kind, slug, json: compiled.show, overwrite }),
+          body: JSON.stringify({ kind, slug, script, json: compiled.show, overwrite }),
         })
       let res = await send(false)
-      if (res.status === 409 && window.confirm(`Replace "${slug}.json"?`)) {
-        res = await send(true)
+      if (res.status === 409) {
+        const conflict = await res.clone().json().catch(() => null)
+        if (window.confirm(`${conflict?.error ?? `Replace "${slug}.script"`}?`)) {
+          res = await send(true)
+        } else return
       }
       const body = await res.json().catch(() => null)
       if (res.ok && body?.saved) {
-        showToast('Saved!')
+        showToast(`Saved ${body.saved}`)
         return
       }
     } catch {
       // fall through to download
     }
-    const blob = new Blob([JSON.stringify(compiled.show, null, 2) + '\n'], { type: 'application/json' })
+    const blob = new Blob([script], { type: 'text/plain;charset=utf-8' })
     const url = URL.createObjectURL(blob)
     const a = document.createElement('a')
     a.href = url
-    a.download = `${slug}.json`
+    a.download = `${slug}.script`
     a.click()
     URL.revokeObjectURL(url)
-    showToast(`Downloaded ${slug}.json`)
+    showToast(`Downloaded ${slug}.script`)
   }
 
   const openProEditor = async () => {
     if (compiled.show) {
-      const script = toScript(compiled.show as unknown as Record<string, unknown>)
+      const script = toScript(compiled.show as unknown as RawShow)
       localStorage.setItem('mangosteen.writersRoom.text', script)
       try {
         await navigator.clipboard.writeText(script)

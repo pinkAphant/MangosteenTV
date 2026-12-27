@@ -1,0 +1,78 @@
+TITLE: THE TINY LIGHTHOUSE
+EP: S1E4 The Green Ship
+CHANNEL: 60
+SET: harbor
+SEED: 404
+CAST: wick=owl, marina=seal, ledger=raccoon
+ACTOR wick: color=#8b6a4a accent=#f2e2c0 scale=0.9 wear=bowtie voice=EN_F2 speed=1.04 pitch=4 range=1.6 style=excited:0.6+soft:0.4
+ACTOR marina: color=#8e9aa8 accent=#e9eef2 scale=1.05 wear=bow voice=EN_F1 speed=0.98 pitch=-2 range=1.3 style=tender:0.7+happy:0.4
+ACTOR ledger: color=#868a93 accent=#e1e3e8 scale=0.95 wear=scarf voice=EN_M1 speed=0.99 pitch=-3 range=0.7 style=tired:0.35+soft:0.3
+
+[title S1E4  THE GREEN SHIP]
+[cam wide]
+[fx 2]
+wick (giddy): The green ship is docking! The sea has returned our boyfriend!
+[cam marina]
+marina (neutral): Our boyfriend?
+[cam wick]
+wick (smug): Your boyfriend. I am the welcoming committee.
+[act wick shrug 0.8]
+[cam ledger]
+ledger (sleepy): It is not a boyfriend. It is the supply boat.
+[cam marina]
+marina (giddy): How can you be sure? It blinked at me.
+[cam ledger]
+ledger (neutral): Three blinks. That means delivery incoming.
+[cam wick]
+wick (panicked): It was a distress call! We told it the lighthouse was on fire!
+[cam ledger]
+ledger (smug): Yes. The captain thought we were flirting.
+[act marina bonk 0.8]
+[cam marina]
+marina (smug): Two long and one short was clearly a love letter.
+[cam ledger]
+ledger (neutral): It meant the new lamp is aboard.
+[cam marina]
+marina (gloomy): Then my lantern kiss was...
+[cam ledger]
+ledger (sleepy): Also flirting. The captain wrote it down.
+[act ledger shrug 0.8]
+[cam wick]
+wick (shout): The bell was asking for our harbor's name!
+[cam ledger]
+ledger (neutral): Correct. You counted every ring.
+[cam marina]
+marina (whisper): Then we gave it the wrong name.
+[cam ledger]
+ledger (gloomy): We spelled it with fog.
+[act marina wiggle 0.8]
+[cam wide]
+wick (panicked): So every signal was a delivery notice?
+[cam ledger]
+ledger (smug): Every one. We have been courted by paperwork.
+[act wick bonk 0.8]
+[cam marina]
+marina (neutral): Is the new lamp here? Our old one is getting smaller.
+[cam wick]
+wick (smug): It is not getting smaller. You are getting sleepier.
+[act marina nod 0.8]
+[cam ledger]
+ledger (neutral): The crate says TINY LIGHTHOUSE. Handle with care.
+[cam marina]
+marina (giddy): Does it say that on the crate, or on the captain?
+[cam ledger]
+ledger (sleepy): Both. He has been at sea for months.
+[act wick hop 0.8]
+[cam wide]
+wick (giddy): Open the crate! I want to meet our lamp!
+[cam marina]
+marina (whisper): Careful. It may be the pretty one.
+[cam ledger]
+ledger (neutral): The captain sent a note. He asks why the lighthouse has been flirting with him.
+[cam marina]
+marina (smug): Tell him it was a clerical error.
+[cam wick]
+wick (neutral): Should I blink three times?
+[cam ledger]
+ledger (smug): No. The captain has brought a plus one.
+[act ledger nod 0.8]

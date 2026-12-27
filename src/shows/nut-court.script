@@ -1,0 +1,35 @@
+TITLE: NUT COURT
+EP: S1E1 The Acorn Has Counsel
+CHANNEL: 53
+SET: camp
+SEED: 82
+CAMERA: manual
+CAST: nutmeg, fern, howl, puff
+ACTOR nutmeg: name=Nutmeg accent=#f3d7b0
+ACTOR fern: name=Fern accent=#f0d8b0
+ACTOR howl: name=Howl accent=#e8edf2
+ACTOR puff: name=Puff accent=#fff1d4
+
+[title S1E1  THE ACORN HAS COUNSEL]
+[cam wide]
+nutmeg (shout): Court is in session! The acorn has hired a lawyer!
+[act nutmeg hop 0.8]
+[cam fern]
+fern (neutral): I am the lawyer, and I have antlers and a very small briefcase.
+howl (sleepy): The woods already decided the acorn is guilty of being round.
+[cam puff]
+puff (panicked): Round is not a crime! I am round and I have cheeks!
+[act puff wiggle 0.8]
+[cam wide]
+nutmeg (furious): Objection! The moon hid the acorn in my cheek last night!
+fern (smug): Then the cheek is a vault, and the vault wants a snack.
+[act fern nod 0.8]
+[cam howl]
+howl (gloomy): I will howl the verdict. The verdict is nap.
+puff (giddy): If the verdict is nap, then I am the judge of pillows.
+[cam nutmeg]
+nutmeg (smug): Fine. The acorn is free, and my cheek is the courthouse.
+[act nutmeg spin 0.9]
+[cam wide]
+fern (whisper): Court adjourned. Please do not feed the briefcase.
+howl (neutral): Tune in next time, when the tent files an appeal.

@@ -1,0 +1,81 @@
+TITLE: TINY FOREST DETECTIVES
+EP: S1E7 The Wrong Tree Again
+CHANNEL: 66
+SET: forest
+SEED: 707
+CAST: truffle, squeak, prickle
+ACTOR truffle: name=Truffle color=#f2a6b3 accent=#ffd9df scale=1 wear=bowtie
+ACTOR squeak: name=Squeak color=#b9b4ad accent=#f3d6cf scale=0.82
+ACTOR prickle: name=Prickle color=#8a6a4a accent=#e8d2a8 scale=0.86 wear=shades
+
+[title S1E7  THE WRONG TREE AGAIN]
+[cam wide]
+truffle (neutral): The oldest tree is gone. This sapling is standing in its place. Arrest it.
+[cam squeak]
+squeak (neutral): It is three inches tall.
+[cam truffle]
+truffle (smug): Height is a disguise.
+[act truffle shrug 0.8]
+[cam prickle]
+prickle (sleepy): It has an alibi. It was an acorn last week.
+[cam wide]
+truffle (furious): Acorns are known liars.
+[act prickle bonk 0.8]
+squeak (panicked): Look! Every trunk has a shadow-shaped hole.
+[cam prickle]
+prickle (neutral): That is a knot.
+[cam squeak]
+squeak (shout): A knot with a shadow-shaped hole!
+[act squeak hop 0.8]
+[cam wide]
+truffle (shout): The trees are smuggling shadows.
+[act truffle wave 0.9]
+[cam prickle]
+prickle (smug): I found an acorn shell. It has a list inside.
+[cam squeak]
+squeak (giddy): A list of suspects?
+[cam prickle]
+prickle (neutral): A list of things the forest should not miss.
+[cam truffle]
+truffle (smug): Read the evidence.
+[cam prickle]
+prickle (whisper): Moon. Echo. Shadow. Acorn. Oldest tree.
+[act squeak bonk 0.8]
+[cam squeak]
+squeak (panicked): Those are all our old cases!
+[cam wide]
+truffle (furious): Then this sapling is the mastermind.
+[cam prickle]
+prickle (neutral): The list is written in bark.
+[cam squeak]
+squeak (whisper): The forest wrote it.
+[act prickle nod 0.8]
+[cam wide]
+truffle (shout): The forest is stealing from itself!
+[cam prickle]
+prickle (smug): No. It is packing.
+[cam squeak]
+squeak (giddy): The acorn shell is a suitcase!
+[act squeak spin 0.9]
+[cam truffle]
+truffle (neutral): Then where is the oldest tree?
+[cam prickle]
+prickle (sleepy): At the bottom of the shell, with the moon and the echo.
+[act prickle shrug 0.8]
+[cam squeak]
+squeak (gloomy): The forest is moving out.
+[cam wide]
+truffle (furious): I arrest the forest.
+[act truffle bonk 0.8]
+[cam prickle]
+prickle (gloomy): You cannot arrest a forest.
+[cam truffle]
+truffle (smug): It is standing very still.
+[cam squeak]
+squeak (smug): Too late. It has already left.
+[act squeak hop 0.8]
+[cam prickle]
+prickle (neutral): Then this sapling is the new oldest tree.
+[cam wide]
+truffle (neutral): Fine. Arrest it for being too small.
+[act truffle nod 0.9]

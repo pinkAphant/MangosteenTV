@@ -1,0 +1,27 @@
+TITLE: TOAD HELLO
+EP: A short stump scene
+CHANNEL: 61
+SET: yard
+SEED: 62
+CAST: grumble=toad, pebble=toad, moss=toad
+ACTOR grumble: color=#7a6a38 accent=#c4b06a scale=1.15 voice=EN_M1 speed=0.97 pitch=-5 range=0.55 style=tired:0.4+sad:0.3
+ACTOR pebble: color=#8a7844 accent=#d8c888 scale=0.9 voice=EN_F2 speed=1.03 pitch=3 range=1.3 style=excited:0.5+happy:0.4
+ACTOR moss: color=#5e6a32 accent=#b7c46a scale=1.05 voice=EN_F1 speed=0.98 pitch=-2 range=0.8 style=soft:0.6+tender:0.4
+
+[title | A SHORT STUMP SCENE | 2.4]
+[cam wide]
+grumble (sleepy): This stump is city hall because I sat on it.
+[act grumble nod 0.8]
+pebble (giddy): I brought a rock named Tuesday who would like to vote.
+[act pebble hop 0.8]
+[cam moss]
+moss (whisper): I agree with the stump, and also with the rock, softly.
+[act moss wave 0.9]
+[cam wide]
+grumble (neutral): Motion passed, so everyone bounce once for the stump.
+[act grumble hop 0.7]
+[act pebble spin 1]
+moss (smug): I bounced in my heart, which is the official toad method.
+pebble (smug): Tuesday says thank you by being a rock even harder.
+moss (sleepy): Goodnight stump, please remain a stump until morning.
+grumble (gloomy): City hall is closed until the stump sees you tomorrow.

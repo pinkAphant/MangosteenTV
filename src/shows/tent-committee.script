@@ -1,0 +1,61 @@
+TITLE: TECHNICALLY BEARS
+EP: S1E3 The Tent Committee
+CHANNEL: 48
+SET: camp
+SEED: 114
+CAST: hank, domino, kevin
+ACTOR hank: name=Hank wear=partyhat
+ACTOR domino: name=Domino
+ACTOR kevin: name=Kevin
+
+[title S1E3  THE TENT COMMITTEE]
+[cam wide]
+hank (neutral): Committee is in session. Tonight we vote on sleep physics.
+[act hank nod 0.8]
+[cam kevin]
+kevin (giddy): I vote we all sleep in the middle, together, forever, warm!
+[cam domino]
+domino (gloomy): The middle is where the snoring lives. I know that middle.
+[cam hank]
+hank (sleepy): I do not snore. I hum in bear, and bear is a low language.
+[cam kevin]
+kevin (smug): Hank, your hum moves the tent. The pegs filed a complaint.
+[act kevin wiggle 0.8]
+[cam domino]
+domino (sleepy): The pegs complain every night. I quiet them with apologies.
+[cam domino]
+domino (whisper): I want to sleep where the snoring is kindest. Is there a map?
+[cam hank]
+hank (furious): A map of kindness! I am too big to be anybody's middle!
+[act hank bonk 0.8]
+[cam kevin]
+kevin (panicked): Then who is the middle! A tent without a middle is two tents!
+[cam domino]
+domino (neutral): Two tents means two middles. I support this math deeply.
+[cam hank]
+hank (panicked): Two middles! This committee was not built for geometry!
+[cam kevin]
+kevin (giddy): I can be the middle! I am small, round, and famously squishy!
+[act kevin hop 0.8]
+[cam hank]
+hank (smug): Kevin, you would be a middle with a curfew. The tent voted.
+[cam domino]
+domino (shout): Order! The committee demands a softer snoring proposal!
+[cam kevin]
+kevin (neutral): Fine! Motion two: Hank becomes a wall, walls are load bearing!
+[act kevin bonk 0.8]
+[cam hank]
+hank (gloomy): A wall. I am a wall. Walls get no blanket and no blanket talk.
+[cam kevin]
+kevin (giddy): Cheer up, walls get to hear every secret the tent thinks!
+[cam domino]
+domino (giddy): Walls are the kindest snorers. They hum straight into bricks.
+[cam kevin]
+kevin (smug): Motion passes! Hank is a wall, and I am the middle, technically.
+[act kevin dance 1.1]
+[cam hank]
+hank (sleepy): Fine, I will hold up the roof, but nobody hangs hats on me.
+[cam domino]
+domino (whisper): I will hang one tiny hat on you, as a load bearing friendship.
+[cam kevin]
+kevin (whisper): Meeting adjourned. The wall votes present, technically asleep.

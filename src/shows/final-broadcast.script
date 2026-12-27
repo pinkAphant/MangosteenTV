@@ -1,0 +1,62 @@
+TITLE: MOSS RADIO
+EP: S1E6 The Final Broadcast
+CHANNEL: 65
+SET: alley
+SEED: 164
+CAST: howl, nutmeg
+ACTOR howl: name=Howl accent=#e8edf2
+ACTOR nutmeg: name=Nutmeg accent=#f3d7b0
+
+[title S1E6  THE FINAL BROADCAST]
+[cam wide]
+howl (sleepy): This is Moss Radio. We sign off forever, for three minutes.
+[cam nutmeg]
+nutmeg (panicked): Forever AND three minutes? Those are two different amounts!
+[cam howl]
+howl (neutral): We will be gone so long that the street will forget our song.
+[cam nutmeg]
+nutmeg (furious): The street cannot forget! It hums along under its breath!
+[act nutmeg wiggle 0.8]
+[cam howl]
+howl (gloomy): Then the street will have to hum alone. That is the plan.
+[cam nutmeg]
+nutmeg (whisper): Signing off in three, two, one. The lamp just dimmed politely.
+[cam wide]
+howl (sleepy): And now, silence. Our finest hour, rebroadcast nightly.
+[cam nutmeg]
+nutmeg (shout): EMERGENCY NUT BULLETIN! The silence has a hole, and it is me!
+[act nutmeg bonk 0.9]
+[cam howl]
+howl (smug): You are interrupting the silence. The silence has lawyers.
+[cam nutmeg]
+nutmeg (giddy): Then let it sue! I have been sued by rounder things!
+[cam howl]
+howl (neutral): Bulletin accepted. Continue with the emergency nut situation.
+[cam nutmeg]
+nutmeg (shout): Thank you! Three nuts found, two buried, one nut legal!
+[act nutmeg hop 0.8]
+[cam howl]
+howl (gloomy): One nut legal? That is my line. I was saving that nut.
+[cam nutmeg]
+nutmeg (smug): Possession is nine tenths. I am sitting on all nine!
+[cam howl]
+howl (sleepy): The minute is over. I feel the sign-off tugging my scarf.
+[cam nutmeg]
+nutmeg (panicked): Do not drift off! If you sign off, who signs us back on?!
+[cam wide]
+howl (neutral): Habit. Habit is the strongest employee at this station.
+[act howl shrug 0.8]
+[cam wide]
+nutmeg (giddy): Minute three! Our last second approaches like a slow moth!
+[act nutmeg spin 0.9]
+[cam howl]
+howl (sleepy): And it is gone. Moss Radio has officially ended forever.
+[cam nutmeg]
+nutmeg (panicked): Then why is the lamp still warm? Why is my tail still on?!
+[cam wide]
+howl (smug): Habit. This was the sign-off and the sign-on of next season.
+[act howl nod 0.8]
+[cam nutmeg]
+nutmeg (giddy): New season, same street! The stump is reading its contract!
+[cam howl]
+howl (whisper): Good night, woods. The broadcast never really left.

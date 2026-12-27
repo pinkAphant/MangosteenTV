@@ -1,0 +1,69 @@
+TITLE: DOGS AND BUGS
+EP: S1E6 The Bone Election
+CHANNEL: 45
+SET: yard
+SEED: 102
+CAST: biscuit, mortimer, pip, beatrice
+ACTOR biscuit: name=Biscuit
+ACTOR mortimer: name=Mortimer
+ACTOR pip: name=Pip
+ACTOR beatrice: name="Lady Beatrice"
+
+[title S1E6  THE BONE ELECTION]
+[cam wide]
+biscuit (giddy): Fellow critters! I am proudly running for Mayor!
+[cam mortimer]
+mortimer (neutral): Elections need voters. We are four, and one of us naps.
+[cam pip]
+pip (panicked): Who else is running? The fence looks very qualified!
+[cam beatrice]
+beatrice (furious): Campaigning without a debate is bad manners, darling.
+[cam biscuit]
+biscuit (shout): Then I nominate myself, my bone, and also my tail!
+[act biscuit bonk 0.9]
+[cam mortimer]
+mortimer (gloomy): You nominated your bone. Now you run against your bone.
+[cam pip]
+pip (giddy): The bone has my vote! It is solid, quiet, and chewable!
+[act pip hop 0.8]
+[cam beatrice]
+beatrice (smug): I will vote for whoever writes the nicest debate.
+[cam biscuit]
+biscuit (furious): My bone cannot write! This bone is a hollow fraud!
+[act biscuit wiggle 0.9]
+[cam mortimer]
+mortimer (neutral): You gave the bone your qualities. That is a compliment.
+[cam pip]
+pip (panicked): The bone is winning! I put its poster on the fence!
+[act pip spin 0.9]
+[cam beatrice]
+beatrice (whisper): I examined its platform. It is mostly drool and dust.
+[cam wide]
+biscuit (giddy): Debate time! I will debate my bone at sunset sharp!
+[act biscuit nod 0.8]
+[cam mortimer]
+mortimer (sleepy): I abstain loudly and often. It is my whole platform.
+[cam pip]
+pip (shout): The bone abstains too! See, you agree on everything!
+[act pip wiggle 0.8]
+[cam beatrice]
+beatrice (furious): This debate must be held in writing, immediately!
+[cam biscuit]
+biscuit (panicked): I wrote my argument. It is one word and it is mine!
+[cam pip]
+pip (giddy): The bone wrote back! It said nothing, very firmly!
+[act pip bonk 0.9]
+[cam beatrice]
+beatrice (smug): Nothing, delivered firmly, is a very strong platform.
+[cam mortimer]
+mortimer (gloomy): I abstain again. My campaign is going extremely well.
+[cam wide]
+biscuit (smug): Let the yard vote! Democracy will sort this bone out!
+[act biscuit dance 1]
+[cam pip]
+pip (shout): The votes are counted! The bone wins by two tails!
+[act pip hop 0.8]
+[cam beatrice]
+beatrice (gloomy): The bone cannot serve. It has no paw for the oath.
+[cam mortimer]
+mortimer (neutral): Then Biscuit serves both terms. Next week, the gate speaks.

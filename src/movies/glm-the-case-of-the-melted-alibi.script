@@ -1,0 +1,59 @@
+TITLE: THE CASE OF THE MELTED ALIBI
+SEED: 2
+FOOD: sundae
+CAST: a=fox, b=owl
+ACTOR a: name=FOX color=#e2572b scale=1 glasses=false speed=0.95
+ACTOR b: name=OWL color=#8a5a32 scale=1 glasses=false speed=1.06
+
+[title THE CASE OF THE MELTED ALIBI]
+
+[set radio]
+[title NIGHT SIGNAL]
+[cam wide]
+a (whisper): The sundae vanished at nine. I heard the spoon myself.
+[cam a]
+[cam b]
+b (smug): I was on air then. My alibi is a recording of me.
+[cam b]
+[cam a]
+a (neutral): A recording of you is the first thing I would fake.
+[cam wide]
+b (whisper): Then we both have reasons to lie. How cozy.
+[cam a]
+a (giddy): Cozy is a crime scene with better lighting.
+[cam wide]
+[title follow the cherry]
+
+[set bridge]
+[cam wide]
+a (neutral): Cherry juice on the railing. Someone fled with dessert.
+[cam a]
+[cam b]
+b (gloomy): Or someone fled from dessert. Owls fear sprinkles.
+[cam b]
+[cam a]
+a (furious): I fear sprinkles too. They hide under the fudge.
+[cam wide]
+b (panicked): If we both fear sprinkles, who ate the evidence?
+[cam wide]
+[title the last scoop]
+
+[set nightcafe]
+[cam wide]
+a (smug): Confess. You ate it to protect your broadcast voice.
+[cam a]
+[cam b]
+b (giddy): I confess to eating. The crime was committed by melty.
+[cam b]
+[cam a]
+a (shout): Melty is not a suspect. Melty is a weather report.
+[cam wide]
+b (sleepy): Then the sundae melted before it could be stolen.
+[cam a]
+a (panicked): So the case is a puddle with excellent manners.
+[cam wide]
+[fx 1.7]
+b (whisper): Case closed. The cherry was a period, not a clue.
+[cam wide]
+a (neutral): The spoon heard everything. It refuses to testify.
+[cam wide]

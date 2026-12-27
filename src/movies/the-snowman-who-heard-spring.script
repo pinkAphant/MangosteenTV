@@ -1,0 +1,413 @@
+TITLE: THE SNOWMAN WHO HEARD SPRING
+RATING: G
+SEED: 122425
+CAST: slush, yodel, ginger, wallace, puff
+
+[title A VERY COLD CHRISTMAS EVE]
+
+[set rink]
+[cam wide]
+puff (giddy): Christmas Eve at the rink is my favorite kind of cold.
+[fx 2]
+slush (giddy): The lights are on, the ice is hard, and nothing is different.
+yodel (shout): Fear not, citizens, the guardian of winter has arrived.
+[act yodel bonk 0.9]
+ginger (neutral): You tripped over your own foot.
+[cam yodel]
+[face yodel smug 1.5]
+yodel (smug): A terrifying entrance often begins with a humble foot.
+[cam wide]
+puff (giddy): Yodel, will you roar for Christmas?
+yodel (neutral): Stand back, because my roar has frightened whole icicles straight.
+[act yodel wiggle 0.8]
+yodel (shout): Achoo.
+puff (giddy): Bless you.
+[cam ginger]
+[face ginger smug 1.5]
+ginger (smug): The icicles must be trembling in their little ice beds.
+[cam wide]
+puff (giddy): After Christmas, we can have snow days until spring.
+slush (neutral): Until what?
+puff (neutral): Spring is when the snow melts and flowers clock in.
+[cam slush]
+slush (whisper): Melts?
+[face slush panicked 1.5]
+slush (gloomy): Nobody told me winter had an afterwards.
+[cam wide]
+ginger (neutral): Did you think the snow went on until it got promoted?
+slush (gloomy): I thought Christmas was the top of the calendar.
+yodel (neutral): Do not worry, because I shall stand at the edge of winter and look huge.
+ginger (smug): You look huge everywhere, and it has not stopped Tuesday.
+[cam slush]
+slush (whisper): What happens to a snowman when his snow melts?
+[cam puff]
+puff (neutral): You become water, and water gets to go everywhere.
+[cam ginger]
+ginger (neutral): I am supposed to become a snack, so we all have problems.
+[cam wide]
+puff (giddy): Not you, Ginger, because you are too bossy to dunk.
+ginger (smug): Correct, I am a cookie with a future.
+slush (gloomy): I would like a future with the same weather.
+puff (neutral): The aurora grants winter wishes, so you could ask for more time.
+yodel (giddy): A quest, and I shall terrify the sky into giving us extra December.
+[act yodel hop 0.9]
+slush (whisper): Only until I am ready.
+ginger (neutral): And how long will that take?
+[cam slush]
+slush (sleepy): Perhaps four hundred years.
+[face slush gloomy 1.5]
+[cam wide]
+puff (giddy): I will tell Wallace and guard the cocoa, because he loves maps and hates fun.
+ginger (neutral): I am coming, because somebody must keep you from wishing on a menu.
+[act ginger hop 0.8]
+[hold 2]
+
+[set snowtown]
+[cam wide]
+wallace (neutral): Puff said three puppets went looking for forever, and I found them.
+ginger (smug): You found us walking in a straight line.
+wallace (neutral): It was a difficult case.
+[act wallace shrug 0.8]
+slush (neutral): We are going to ask the aurora to keep winter here.
+wallace (gloomy): Of course you are, because my evening was going suspiciously well.
+yodel (shout): Do not fear the journey, for I shall clear the road with terror.
+wallace (neutral): Please clear it with walking, because terror has no insurance.
+[act yodel wiggle 0.8]
+yodel (shout): Achoo.
+wallace (neutral): Bless you.
+ginger (giddy): It is catching.
+slush (neutral): If winter stays, can Christmas stay too?
+wallace (neutral): Christmas is not a rug, so you cannot hold it by one corner.
+[cam slush]
+slush (gloomy): I only want one more cold morning.
+[cam wide]
+ginger (neutral): You asked for four hundred years of cold mornings.
+slush (whisper): I was rounding down.
+wallace (neutral): We visit the lights, ask politely, and come home before cocoa.
+yodel (giddy): I shall protect the small crunchy one.
+[cam ginger]
+ginger (furious): I am not crunchy, because I am structurally confident.
+[face ginger furious 1.5]
+[cam wide]
+slush (panicked): Did that roof just drip?
+wallace (neutral): It is melting snow, not a deadline.
+slush (gloomy): It sounded like a deadline.
+wallace (neutral): Keep strolling, because the aurora does not wait for nervous snowmen.
+slush (whisper): Perhaps I should not ask.
+[cam ginger]
+ginger (neutral): You can turn back, but that is different from making everyone else stop.
+[cam slush]
+[face slush gloomy 1.5]
+[hold 2]
+
+[set aurora]
+[cam wide]
+wallace (neutral): There it is, the sky wearing its good scarf.
+slush (giddy): It is beautiful.
+wallace (neutral): Make the wish before I become a penguin-shaped ice cube.
+[cam slush]
+slush (whisper): What if the lights say no?
+[cam wallace]
+wallace (neutral): Then we go home and have the same wonderful Christmas Eve.
+[cam slush]
+slush (gloomy): The same one cannot last.
+[face slush gloomy 1.5]
+slush (whisper): I wish winter would stay until I am ready.
+[cam wide]
+[fx 2]
+[hold 2]
+yodel (panicked): The sky flinched.
+wallace (neutral): My watch says eleven fifty nine.
+ginger (neutral): Watches do that, because it is their main trick.
+wallace (neutral): It said eleven fifty nine before the wish.
+slush (giddy): Then it worked, and tomorrow is waiting.
+[cam wallace]
+wallace (panicked): Tomorrow is stuck.
+[face wallace panicked 1.5]
+[cam wide]
+yodel (giddy): Excellent, I have defeated tomorrow.
+ginger (furious): You have trapped Christmas morning behind a door.
+slush (panicked): I did not wish for that.
+wallace (neutral): Wishes are very literal and badly supervised.
+yodel (neutral): I shall roar the door open.
+[act yodel spin 0.9]
+yodel (shout): Achoo.
+ginger (neutral): Bless you.
+wallace (gloomy): We are going to the North Pole, where the star unwinds wishes.
+slush (whisper): Can it unwind only the part I got wrong?
+wallace (neutral): It can, but you have to mean it.
+[cam slush]
+slush (gloomy): Oh.
+[cam ginger]
+ginger (neutral): That oh had luggage.
+[cam wide]
+wallace (neutral): Take the ridge path, and nobody improve the weather.
+slush (whisper): I still want winter to stay.
+ginger (neutral): Wanting is not the same as doing it again.
+[face ginger neutral 1.5]
+[hold 2]
+
+[set ridge]
+[cam wide]
+wallace (panicked): The ridge is getting steeper and my schedule is getting less religious.
+[act wallace wiggle 0.9]
+ginger (neutral): You scheduled a religion?
+wallace (neutral): I scheduled faith in the path, but the path has resigned.
+yodel (shout): Fear not, for I shall frighten the snow into lying flat.
+slush (neutral): Could you frighten it into being less slippery?
+[act yodel bonk 0.8]
+yodel (shout): Achoo.
+slush (neutral): Bless you.
+[cam slush]
+slush (gloomy): If we free tomorrow, spring gets one day closer.
+[cam wallace]
+wallace (neutral): Spring gets closer while we stand here too.
+[cam wide]
+slush (panicked): Then we should stand somewhere else.
+ginger (neutral): That is walking, and you invented it.
+yodel (giddy): I invented carrying cookies.
+[act yodel hop 0.8]
+ginger (shout): Put me down, because I am not hand luggage.
+[act ginger bonk 0.8]
+yodel (neutral): You were in a snowdrift.
+[cam ginger]
+ginger (smug): I was investigating it at close range.
+[cam wallace]
+wallace (smug): Her investigation had two little legs sticking out.
+[cam wide]
+slush (neutral): Are you hurt?
+ginger (gloomy): Only my icing, which has lost some swagger.
+yodel (neutral): I can be terrifying gently.
+ginger (neutral): You can be useful quietly, so try that.
+[cam yodel]
+[face yodel sleepy 1.5]
+[cam wide]
+wallace (neutral): Look, the North Star is blinking at us.
+ginger (giddy): Let us go un-ruin Christmas.
+slush (whisper): I am coming.
+yodel (neutral): I will carry your fear.
+slush (neutral): It is quite heavy.
+yodel (smug): Not to me, because I have enormous emotional pockets.
+[face yodel smug 1.5]
+[hold 2]
+
+[set northpole]
+[cam wide]
+wallace (neutral): North Pole, and please do not lick anything official.
+ginger (neutral): That rule feels aimed at me.
+[cam slush]
+slush (panicked): The sleigh is buried.
+[cam wide]
+wallace (neutral): The same minute keeps snowing, so midnight is buried with the sleigh.
+ginger (neutral): Then unwrap midnight, and I will supervise from behind your ankle.
+yodel (shout): Stand aside, for I shall terrify the star into cooperation.
+[act yodel wave 0.8]
+slush (whisper): What do I say?
+wallace (neutral): Say you let tomorrow come, because the tricky part is meaning it.
+[cam slush]
+slush (neutral): I let tomorrow come.
+[face slush neutral 1.5]
+[cam ginger]
+ginger (smug): You said that like tomorrow has your wallet.
+[cam slush]
+slush (gloomy): I let tomorrow come if it promises not to keep going.
+[cam wide]
+wallace (neutral): That is a meeting invitation, not a wish.
+ginger (neutral): Tomorrow needs a snowman to stop sitting on it.
+slush (furious): I am not sitting on it, because I am holding it very carefully.
+[act slush bonk 0.8]
+[cam wallace]
+wallace (gloomy): That is how I held my last holiday, and it never happened.
+[face wallace gloomy 1.5]
+[cam wide]
+slush (panicked): I can try again.
+ginger (neutral): Not while your voice has its arms crossed.
+wallace (neutral): There is a fireside room beyond the trees, so we regroup there.
+slush (gloomy): A warm room with my two favorite things, fire and decisions.
+ginger (neutral): I will stand by the window with you.
+slush (whisper): You hate cold.
+ginger (smug): I hate being told where to stand more.
+slush (neutral): One quiet minute, and then I will try again.
+[cam yodel]
+[face yodel gloomy 1.5]
+[hold 2]
+
+[set fireside]
+[cam wide]
+wallace (neutral): The fire is small and the window is open, so everyone remain calm-ish.
+ginger (neutral): Stop circling, all of you, and Slush can say the actual fear.
+[cam slush]
+slush (whisper): I am afraid of melting.
+[cam ginger]
+ginger (neutral): That was the public fear, so try the basement.
+[cam slush]
+slush (gloomy): I am afraid nobody will know I was here.
+[hold 2]
+[cam yodel]
+yodel (neutral): I know you are here.
+[cam slush]
+slush (gloomy): You do now, but spring makes everything sound like a long time ago.
+[cam wide]
+wallace (neutral): I keep lists because they make next week look like my idea.
+slush (neutral): Does that work?
+wallace (gloomy): Next week has never once read my list.
+[cam ginger]
+ginger (neutral): Everybody called me the best part of Christmas.
+ginger (furious): Then they brought out a plate.
+[face ginger gloomy 1.5]
+ginger (neutral): I ran before they could decide what I was for.
+[cam slush]
+slush (neutral): I am trying to stay before anyone decides I am gone.
+[cam ginger]
+ginger (neutral): Different running, same silly shoes.
+[cam yodel]
+yodel (gloomy): I say I am terrifying so nobody asks me to be anything else.
+[cam ginger]
+ginger (neutral): What else would you be?
+[cam yodel]
+yodel (whisper): Very large, often lonely, and excellent at reaching high shelves.
+[face yodel gloomy 1.5]
+[cam wide]
+wallace (neutral): You could be useful without being a nightmare.
+slush (gloomy): I thought holding still would keep everyone with me.
+wallace (gloomy): It only kept us all waiting in the same minute.
+[hold 2]
+slush (whisper): I do not want to be brave, because I want one more cold morning.
+yodel (neutral): Then wish for one cold morning, not all of them.
+ginger (neutral): When spring comes, I will visit your puddle and complain about the view.
+wallace (neutral): I will schedule an annual puddle inspection.
+slush (neutral): That is a ridiculous way to remember somebody.
+wallace (neutral): Most ways are.
+[cam slush]
+[face slush giddy 1.5]
+[cam wide]
+yodel (neutral): I will tell the flowers you were suspicious of them.
+slush (giddy): Please tell them I said good morning first.
+[cam slush]
+slush (gloomy): I am still afraid.
+[cam ginger]
+ginger (neutral): You can be afraid and take your hands off midnight.
+[cam slush]
+slush (neutral): Then let Christmas morning come, because I would like to meet it.
+[cam wide]
+[fx 2]
+ginger (neutral): Back to the star before I become emotionally toasted.
+[act ginger nod 0.8]
+[hold 2]
+
+[set northpole]
+[cam wide]
+wallace (neutral): Same star, same snow, and a slightly more honest snowman.
+[cam slush]
+slush (gloomy): I am still scared.
+[cam ginger]
+ginger (neutral): We know, so keep the honest part.
+[cam slush]
+slush (whisper): I let tomorrow come, even though I cannot keep it cold.
+[cam wide]
+[fx 2]
+[hold 2]
+yodel (giddy): The star unclenched.
+wallace (giddy): Midnight, actual midnight, and I could kiss a clock.
+slush (giddy): Christmas morning is coming.
+wallace (panicked): The sleigh is still snowed in.
+yodel (shout): At last, a problem with a shape I can shout at.
+ginger (neutral): Do not sneeze on Christmas.
+yodel (furious): I do not sneeze, because I preview terror.
+slush (neutral): You do not have to be scary to roar, because it is only snow.
+[cam yodel]
+yodel (giddy): I have waited my whole life for somebody to say that.
+[face yodel excited 1.5]
+[cam wide]
+[act yodel hop 1.2]
+yodel (shout): AWOOOO.
+[act yodel bonk 0.9]
+[hold 2]
+wallace (panicked): The runway is clear and my eyebrows are in Finland.
+ginger (giddy): You scared the snow off the sleigh.
+slush (giddy): Bless you.
+wallace (neutral): Bless you.
+ginger (neutral): Bless you, out of habit.
+[cam yodel]
+yodel (smug): That was not a sneeze.
+[cam ginger]
+ginger (smug): We know, and we are being supportive retroactively.
+[cam wide]
+slush (giddy): You were terrifying.
+[cam yodel]
+[face yodel giddy 1.5]
+[cam wide]
+wallace (neutral): The sleigh is moving, so we can walk home in the morning.
+yodel (neutral): I will carry the small crunchy friend.
+ginger (furious): I will walk.
+wallace (sleepy): Please carry me literally.
+[act wallace shrug 0.8]
+[hold 2]
+
+[set ridge]
+[cam wide]
+slush (giddy): The night is over and I am still here.
+wallace (neutral): That is usually how mornings work.
+slush (neutral): I thought tomorrow would steal today on its way in.
+ginger (neutral): Tomorrow is rude, but it does not take your seat.
+slush (giddy): I would like one more skate before winter ends.
+ginger (smug): Not four hundred years of skating?
+slush (smug): One very good skate, and then I will complain about the next thing.
+wallace (neutral): Growth is annoying when it uses your own voice.
+yodel (giddy): When spring comes, I shall scare the puddles into shape.
+slush (neutral): Please let the puddles choose their own shape.
+[cam yodel]
+[face yodel sleepy 1.5]
+[cam wide]
+wallace (neutral): Next Christmas Eve, same rink, same first song.
+slush (neutral): If I am smaller, use a shorter song.
+wallace (neutral): I will pencil in a shorter song.
+ginger (neutral): And a taller chair for me.
+yodel (neutral): I will roar at anyone who calls you a snack.
+ginger (smug): You may roar at anyone who calls me short.
+slush (giddy): Look, the whole sky is doing morning.
+[cam wallace]
+wallace (giddy): It is off schedule and completely beautiful.
+[face wallace giddy 1.5]
+[cam wide]
+yodel (neutral): I am going to hug tomorrow.
+ginger (panicked): Gently, because it has only just arrived.
+[act yodel wave 0.8]
+[hold 2]
+
+[set rink]
+[cam wide]
+puff (giddy): You came back, and midnight lasted so long I learned to knit.
+[act puff hop 0.8]
+ginger (neutral): You cannot knit.
+puff (neutral): That is why it took so long.
+slush (giddy): Merry Christmas, Puff.
+[fx 2]
+puff (giddy): I saved cocoa, snow, and a plate for Ginger.
+[cam ginger]
+ginger (furious): Why is there always a plate?
+[cam puff]
+puff (neutral): It is for standing on, because the table is full.
+[cam ginger]
+ginger (smug): A tiny throne, acceptable.
+[act ginger hop 0.8]
+[cam wide]
+yodel (neutral): I have discovered that I am genuinely terrifying.
+puff (giddy): Bless you.
+yodel (smug): That was not even the roar.
+puff (neutral): I know, and I am catching up on old blessings.
+slush (neutral): I also discovered something about spring.
+puff (giddy): Great, tomorrow I will teach you about summer.
+[cam slush]
+slush (panicked): One impossible season per Christmas, please.
+[face slush panicked 1.5]
+[cam wide]
+yodel (shout): Fear not, for I shall roar at July.
+puff (giddy): Bless you.
+ginger (neutral): He has not roared yet.
+puff (smug): I am preparing for the new year.
+[cam slush]
+slush (sleepy): Put me down for January, because January understands me.
+[face slush smug 1.5]
+[act slush wave 0.8]
+[title JANUARY UNDERSTANDS]

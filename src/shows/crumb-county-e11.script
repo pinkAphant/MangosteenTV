@@ -1,0 +1,79 @@
+TITLE: THE TINY CRUMB
+EP: S1E11 The Loaf That Wasn't There
+CHANNEL: 64
+SET: bakery
+SEED: 111
+CAST: nib, fluff, daisy
+ACTOR nib: name=Nib color=#b9a27c accent=#f1e2c4 scale=0.95 wear=chefhat
+ACTOR fluff: name=Fluff color=#f3ead8 accent=#d9c7b0 scale=1 wear=scarf
+ACTOR daisy: name=Daisy color=#f1e7d2 accent=#6f5646 scale=1.2 wear=bowtie
+
+[title S1E11  THE LOAF THAT WASN'T THERE]
+[cam wide]
+nib (neutral): A customer says the loaf she bought is missing.
+[cam fluff]
+fluff (giddy): That loaf? It is sitting right there on the counter.
+[cam daisy]
+daisy (smug): Then the customer is right. We have failed to deliver the counter.
+[act daisy shrug 0.8]
+[cam wide]
+nib (furious): She says the loaf is invisible. This is bread fraud.
+[cam fluff]
+fluff (whisper): It is not fraud. It is a ghost loaf.
+[act fluff hop 0.8]
+[cam daisy]
+daisy (neutral): I will file a report. The bread is absent without leave.
+[cam wide]
+nib (neutral): Did the customer pay?
+[cam daisy]
+daisy (whisper): One invisible coin.
+[cam fluff]
+fluff (panicked): Then the coin is haunting the register.
+[cam nib]
+nib (smug): No ghost may haunt the register without a form.
+[cam daisy]
+daisy (giddy): The tiny ledger says the loaf was promoted.
+[cam fluff]
+fluff (neutral): Promoted to what?
+[cam daisy]
+daisy (smug): Assistant manager of not being there.
+[act daisy nod 0.8]
+[cam wide]
+nib (shout): That crumb has gone too far.
+[cam fluff]
+fluff (gloomy): Maybe the loaf is homesick. It needs a bread passport.
+[cam nib]
+nib (neutral): It was baked here. It has never left the bakery.
+[cam daisy]
+daisy (shout): The bakery moved one inch left. That counts as travel.
+[act daisy spin 0.9]
+[cam fluff]
+fluff (gloomy): No. It is a ghost because nobody remembered its birthday.
+[cam nib]
+nib (panicked): We are not baking another cake that can crush the bakery.
+[cam wide]
+daisy (neutral): I questioned the counter. It claims it saw nothing.
+[cam wide]
+[fx 2]
+[cam fluff]
+fluff (smug): A likely story. The loaf is clearly sitting on it.
+[cam nib]
+nib (furious): Silence. The counter is under suspicion.
+[cam daisy]
+daisy (giddy): I will mark the loaf present on the report.
+[cam fluff]
+fluff (whisper): You cannot. It is wearing a sheet.
+[act fluff wave 0.9]
+[cam wide]
+nib (gloomy): Fine. We shall record it as a visible absence.
+[cam daisy]
+daisy (sleepy): Report complete. The missing loaf has been found missing.
+[act daisy nod 0.8]
+[cam fluff]
+fluff (giddy): Good. Now the crumb wants a raise.
+[cam nib]
+nib (neutral): One invisible loaf per day is plenty.
+[act nib shrug 0.8]
+[cam wide]
+daisy (smug): Next case: the invisible coin has gone missing.
+[act daisy shrug 0.9]

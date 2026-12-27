@@ -1,0 +1,59 @@
+TITLE: THE TINY LIGHTHOUSE
+EP: S1E19 The Lighthouse Moves Away
+CHANNEL: 60
+SET: harbor
+SEED: 214
+CAMERA: manual
+CAST: wick=owl, marina=seal, ledger=raccoon
+ACTOR wick: color=#8b6a4a accent=#f2e2c0 scale=0.9 wear=bowtie voice=EN_F2 speed=1.04 pitch=4 range=1.6 style=excited:0.6+soft:0.4
+ACTOR marina: color=#8e9aa8 accent=#e9eef2 scale=1.05 wear=bow voice=EN_F1 speed=0.98 pitch=-2 range=1.3 style=tender:0.7+happy:0.4
+ACTOR ledger: color=#868a93 accent=#e1e3e8 scale=0.95 wear=scarf voice=EN_M1 speed=0.99 pitch=-3 range=0.7 style=tired:0.35+soft:0.3
+
+[title S1E19  THE LIGHTHOUSE MOVES AWAY]
+[cam wide]
+ledger (neutral): Morning report. The storm schedule worked, so I ran the numbers again.
+[act ledger nod 0.8]
+wick (giddy): Numbers! My favorite damp little scrolls. What do they want?
+ledger (sleepy): The lighthouse should move six inches left for optimal signal.
+[cam marina]
+marina (smug): Six inches? Ledger, that is practically a journey. Pack a lunch.
+[act marina wiggle 0.9]
+[cam wide]
+wick (excited): Then we move it. All hands. Push with your whole owl.
+[act wick hop 0.8]
+marina (giddy): For the record, I pushed with my whole seal and also my opinion.
+ledger (panicked): That was not six inches. That was the middle of the harbor.
+[cam wick]
+wick (smug): Or the signal is optimal everywhere, and we simply stopped too soon.
+[cam marina]
+marina (giddy): I love it here. The water comes right up to the lighthouse now.
+[act marina spin 1]
+ledger (gloomy): The water comes up to everything. That is what water does. That is boats.
+[cam wide]
+wick (excited): Boats! Which means the green ship will visit us first. We are the dock now.
+marina (smug): Ships dock where the light is. Everyone knows ships follow lamps.
+[act ledger shrug 0.9]
+ledger (sleepy): That is backwards, but the fog agreed with you, so it is policy.
+[cam wick]
+wick (giddy): I will blink the lamp politely until the captain arrives. Blink, blink.
+[act wick nod 0.8]
+[cam wide]
+marina (excited): Look! The green ship! And it is coming straight to us. To me. To the lamp.
+[act marina dance 1.1]
+ledger (neutral): The captain is asking something. He wants to know if this counts.
+[cam wick]
+wick (smug): Counts as what? Speak in harbor, captain, we are a lighthouse now.
+[cam marina]
+marina (giddy): He asks if the light being returned counts, since it waited at his dock.
+[cam wide]
+ledger (smug): Technically the light did not return. Technically the light is a building.
+wick (giddy): Then it counts as a homecoming. Tell him yes, and bill him for parking.
+[act ledger wave 1]
+[cam ledger]
+ledger (whisper): He says the lighthouse can stay, if it promises to blink twice at dinner.
+[cam wide]
+marina (giddy): The fog votes yes. The rock abstains. The anchor is weeping with joy.
+wick (excited): Then it is unanimous. Next week we move the harbor six inches left.
+[act wick hop 0.9]
+[cam ledger]
+ledger (sleepy): I am going to write down the number zero and sleep in the ledger.

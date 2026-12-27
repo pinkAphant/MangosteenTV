@@ -1,0 +1,66 @@
+TITLE: THE TINY QUEST
+EP: Chapter Seven The Button Returns
+CHANNEL: 56
+SET: yard
+SEED: 112
+CAST: biscuit, dot=frog, clover=bunny, pickles
+ACTOR biscuit: name=Biscuit
+ACTOR dot: color=#3d9a45 accent=#c8e86a scale=1.05 voice=EN_F2 pitch=4 range=1.4 style=happy:0.7+excited:0.4
+ACTOR clover: color=#e8d8c8 accent=#f6eee4 scale=1 voice=EN_F2 speed=1.03 pitch=5 range=1.55 style=happy:0.8+excited:0.3
+ACTOR pickles: name=Pickles color=#c46a2a accent=#f0d0a0 scale=1.1 voice=EN_M1 pitch=-4 range=0.65 style=tired:0.3+soft:0.4
+
+[title CHAPTER SEVEN  THE BUTTON RETURNS]
+[cam wide]
+biscuit (shout): Friends! Mayor Button vanished on the eve of its big day!
+[act biscuit bonk 0.9]
+[cam dot]
+dot (neutral): A button is a small mayor, so this is a very large crime.
+[cam clover]
+clover (whisper): I think the moon took it. The moon collects shiny mayors.
+[cam dot]
+dot (smug): Clover, the moon is busy. It is holding up the whole night.
+[cam wide]
+biscuit (giddy): Then we quest tonight! Quests always start at dark thirty!
+[act biscuit hop 0.8]
+pickles (sleepy): Quest without me. Night is when I guard my chosen surfaces.
+[title | PART TWO  THE GRASS | 2.2]
+[cam dot]
+dot (neutral): I interrogated the grass. It said nothing, in every blade.
+[act dot wiggle 0.8]
+[cam pickles]
+pickles (gloomy): Grass is my rival. It grows while I sleep. Very suspicious.
+[cam clover]
+clover (furious): The grass is in on it! Grass always votes for the moon!
+[cam biscuit]
+biscuit (panicked): If the moon has Button, we cannot climb there before dawn!
+[act biscuit spin 1]
+[cam pickles]
+pickles (neutral): You cannot climb it anyway. I own the ladder, and I napped.
+[title | PART THREE  THE MEDAL | 2.2]
+[cam wide]
+clover (shout): Wait! Pickles is wearing the mayor! Around his neck! Shiny!
+[act clover hop 0.8]
+[cam pickles]
+pickles (smug): This is a medal now. I won it by being extremely round.
+[cam biscuit]
+biscuit (furious): Pickles, explain the medal! The inauguration is at dawn!
+[act pickles shrug 0.8]
+[cam dot]
+dot (giddy): Cats earn medals constantly. Mine is being charming, mostly.
+[cam wide]
+dot (gloomy): He will not explain. Cats explain nothing before breakfast.
+[cam clover]
+clover (whisper): Maybe the button chose him. Buttons love a warm pedestal.
+[act clover nod 0.8]
+[cam biscuit]
+biscuit (neutral): Case closed! A mayor on a medal is a mayor on duty!
+[cam clover]
+clover (smug): A medal mayor! I will plan the parade and invite the leaf.
+[cam pickles]
+pickles (sleepy): Fine, I accept the job, but the meetings happen on my rug.
+[act pickles wiggle 0.8]
+[cam dot]
+dot (giddy): Democracy works best when the winner is already asleep.
+[act dot spin 1]
+[cam clover]
+clover (giddy): Next chapter, we quest for a vice button, a very round one!

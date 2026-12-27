@@ -11,7 +11,7 @@ export function direct(text, { cast, sets, cuts, drop }) {
     .trim()
     .split(/\r?\n/)
     .map((x) => x.trim())
-    .filter((x) => x && !/^(?:TITLE|RATING|SET|EP|CAST|SEED|CHANNEL):|^\[(?:title|set|cam|fx)\b/i.test(x))
+    .filter((x) => x && !/^(?:TITLE|RATING|SET|EP|CAST|SEED|CHANNEL|FOOD|CAMERA|ACTOR\s+[\w-]+):|^\[(?:title|set|cam|fx)\b/i.test(x))
   const speech = /^[\w-]+(?:\s*\([^)]+\))?:\s*.+/
   const lines = body.filter((line) => speech.test(line)).length
   if (lines < sets.length) throw Error('Each set needs a spoken line')

@@ -1,0 +1,517 @@
+TITLE: THE MOON IN THE MIXING BOWL
+RATING: PG
+SEED: 481516
+CAST: biscuit, mortimer, pip, rumple, hex, chip, bandit, gulp, boo, ember, wallace, shelly
+ACTOR biscuit: voice=am_adam
+ACTOR mortimer: voice=bm_lewis
+ACTOR pip: voice=af_bella
+ACTOR rumple: voice=am_michael
+ACTOR hex: voice=am_fenrir
+ACTOR chip: voice=am_adam
+ACTOR bandit: voice=bm_lewis
+ACTOR gulp: voice=am_fenrir
+ACTOR boo: voice=af_heart
+ACTOR ember: voice=af_nicole
+ACTOR wallace: voice=bm_lewis
+ACTOR shelly: voice=bf_emma
+
+[title A FAIRY TALE WITH EXTRA CRUMBS]
+
+[set yard]
+[cam wide]
+biscuit (giddy): Royal picnic inspection complete. The grass is green and mostly dry.
+mortimer (sleepy): I inspected the picnic blanket by sleeping on it for three hours.
+pip (smug): I inspected the sandwiches. One was inspected more thoroughly than others.
+biscuit (neutral): Pip, you are not supposed to eat the evidence.
+[act pip shrug 0.9]
+rumple (shout): Subjects! Emergency! Somebody has stolen the moon!
+mortimer (panicked): I knew this blanket felt darker than usual.
+[fx 2]
+pip (neutral): Your Majesty, the moon is rather large for a pocket theft.
+rumple (furious): Then the thief has enormous pockets. Find them immediately.
+biscuit (neutral): Perhaps we should look for clues before arresting trousers.
+rumple (gloomy): Tonight was my Moonlight Muffin Picnic. I ordered tiny forks.
+mortimer (gloomy): Not the tiny forks. They make cake feel important.
+rumple (shout): Without moonlight, the muffins will be merely muffins!
+pip (whisper): The horror. Plain baked goods in attractive paper cups.
+[act rumple bonk 0.9]
+rumple (neutral): Biscuit, you are my official Keeper of Picnic Crumbs.
+biscuit (smug): I sweep with honor, sire.
+rumple (neutral): Take Mortimer and Pip. Bring back the moon before supper.
+mortimer (panicked): Supper today? That gives us almost no time for lunch.
+pip (giddy): Quest rules. We get a dramatic departure and matching hats.
+biscuit (neutral): We get a teaspoon and a note saying please hurry.
+[act biscuit wave 0.9]
+rumple (furious): Hex says a dragon took it. Dragons collect shiny things.
+mortimer (neutral): I collect spoons, but nobody calls me a spoon dragon.
+pip (smug): They call you Sir Drops Soup On Himself.
+biscuit (giddy): Come on, team. We have a moon to fetch.
+mortimer (sleepy): Can we fetch it after a small quest nap?
+[hold 2]
+
+[set square]
+[cam wide]
+rumple (neutral): Hex, tell them your completely reliable dragon evidence.
+hex (smug): A scorched leaf, a loud roar, and my extremely expensive hat.
+wallace (neutral): Sire, your advisor appears to be holding a shopping receipt.
+hex (furious): That is a confidential receipt for advisor supplies.
+[act wallace shrug 0.9]
+biscuit (neutral): What does a giant magnet have to do with advice?
+hex (panicked): It attracts good ideas. Also spoons. Mostly spoons.
+rumple (giddy): Excellent. My advisor attracts spoons. Case closed.
+biscuit (gloomy): Sire, perhaps we should question the dragon first.
+hex (shout): Question a dragon? Next you will ask soup for an alibi.
+wallace (whisper): I asked soup once. It was stew. Very awkward.
+[act hex spin 0.9]
+hex (neutral): The dragon lives in Mount Grumble. Bring handcuffs and marshmallows.
+biscuit (neutral): Why marshmallows?
+hex (smug): For evidence. Sticky, delicious evidence.
+rumple (furious): Do not return without my moon, my picnic, or my tiny forks.
+biscuit (giddy): We will find the truth, even if it is badly toasted.
+wallace (neutral): Please also find my left shoe. The geese have unionized.
+rumple (sleepy): Wallace, I am having a royal crisis.
+wallace (gloomy): So am I, sire. One of my feet is extremely rural.
+hex (whisper): Hurry along, little heroes. Do not inspect any magnets.
+biscuit (smug): You keep making magnets sound suspicious.
+hex (giddy): What? No. Magnets are the socks of science.
+rumple (neutral): I understood none of that, but I feel advised.
+wallace (panicked): Sire, the moonless pudding is wobbling toward the gate.
+rumple (shout): Save the pudding! I shall save myself!
+[act rumple hop 0.9]
+biscuit (neutral): Our quest begins with a lying crow and escaping dessert.
+[hold 2]
+
+[set kitchen]
+[cam wide]
+chip (panicked): No moon means no moonlight muffins! My career is crumbs!
+biscuit (neutral): Chip, we need supplies for a dragon mountain.
+mortimer (giddy): I packed lunch, second lunch, and a lunch for the lunches.
+pip (smug): He forgot water, but packed forty kinds of mustard.
+chip (neutral): Take this mixing bowl. It belonged to the first royal baker.
+biscuit (neutral): It has a dent shaped like a turnip.
+chip (gloomy): The first royal baker had difficult afternoons.
+[act chip bonk 0.9]
+chip (whisper): Listen. Moonlight is not an ingredient. It is a promise.
+mortimer (sleepy): I promise to eat your muffins. Is that helpful?
+chip (furious): Only if you promise with your mouth closed.
+pip (giddy): We could use the bowl to carry the moon home.
+biscuit (smug): A moon in a mixing bowl. That sounds almost sensible.
+chip (neutral): It is lined with silver. Silver remembers whatever light it holds.
+mortimer (neutral): My pockets remember biscuits. Usually by becoming crumbs.
+pip (neutral): What if the dragon does not want to give it back?
+chip (giddy): Offer dinner. Nobody negotiates well on an empty stomach.
+biscuit (neutral): And if the dragon wants to eat us?
+chip (smug): Serve yourselves with parsley. Presentation matters.
+[act mortimer wiggle 0.9]
+mortimer (panicked): I do not like being a garnish.
+pip (whisper): Relax. You are more of a side dish.
+biscuit (furious): Pip, no eating our friends before the dragon gets a chance.
+chip (neutral): Take this bag of flour too. Dragons hate dusty sneezes.
+biscuit (giddy): Bowl, flour, lunches, mustard. We are basically wizards.
+mortimer (giddy): I am Mustard, the Yellow and Mildly Lumpy.
+pip (shout): To Mount Grumble! And possibly a condiment museum!
+chip (shout): Bring back the moon, or breakfast becomes a rumor.
+[act chip wave 0.8]
+[hold 2]
+
+[set forest]
+[cam wide]
+bandit (smug): Stop! This forest has a toll for heroes on official business.
+biscuit (neutral): We have no money, only mustard and a heroic teaspoon.
+bandit (giddy): Mustard works. I am opening a very specific sandwich shop.
+mortimer (panicked): Do not take my mustard. We have built a life together.
+pip (smug): He means since breakfast.
+[act bandit wave 0.9]
+bandit (neutral): Fine. Answer my riddle and pass without paying.
+biscuit (giddy): We enjoy riddles almost as much as free passage.
+bandit (neutral): What gets bigger the more you take from it?
+mortimer (sleepy): A sandwich, if you take bites from someone else's.
+pip (neutral): A hole.
+bandit (furious): A hole. Yes. Obviously. Nobody likes a smart bug.
+biscuit (smug): You could charge people not to hear the riddle.
+bandit (giddy): I knew there was a business plan in here somewhere.
+mortimer (neutral): Did you see the moon fall out of the sky?
+bandit (whisper): I saw a bright thing roll toward the singing bridge.
+pip (neutral): Why does the bridge sing?
+bandit (gloomy): It went to theater school. We do not discuss it.
+biscuit (neutral): Was a dragon carrying the bright thing?
+bandit (neutral): No dragon. Just a black feather and a magnetized badger.
+mortimer (giddy): Grumble is going to be furious about the cutlery again.
+bandit (smug): Your advisor crow bought my spare net yesterday.
+biscuit (gloomy): Hex is looking less helpful by the minute.
+pip (shout): And more feathery, which I did not think was possible.
+bandit (neutral): Take this rope. It only tangles when it senses plot.
+mortimer (panicked): It just tied my ears together.
+biscuit (giddy): Perfect. We found a clue and a new hairstyle.
+[act biscuit hop 0.9]
+
+[set bridge]
+[cam wide]
+gulp (shout): Nobody crosses until somebody compliments my bridge!
+biscuit (neutral): It is very wooden and has an excellent bridge shape.
+gulp (smug): Accepted. You may cross while it performs its ballad.
+mortimer (sleepy): Does the ballad have a quiet verse for napping?
+pip (neutral): The rails are shaking. Is that part of the song?
+gulp (gloomy): The bridge gets nervous when people look down.
+[act gulp wiggle 0.9]
+biscuit (panicked): I looked down. There is a lot of down there.
+gulp (neutral): Hold hands, hop twice, and pretend you are confident laundry.
+mortimer (giddy): I am a brave sock with excellent mustard.
+pip (shout): I am a tiny napkin with no respect for gravity!
+[act biscuit hop 0.9]
+[act mortimer hop 0.9]
+[act pip hop 0.9]
+gulp (giddy): Beautiful! The bridge has stopped screaming in harmony.
+biscuit (neutral): Gulp, did you see anything fall from the sky?
+gulp (whisper): The moon bounced off my lily pad and rolled uphill.
+mortimer (neutral): The moon has no respect for frog property.
+gulp (furious): It cracked my favorite reflection. I looked extremely surprised.
+pip (smug): I have seen your face. That may be your normal reflection.
+biscuit (neutral): Did a dragon collect it?
+gulp (neutral): Ember carried it away before it sank. Looked worried, not wicked.
+biscuit (giddy): So Ember may have rescued the moon.
+gulp (neutral): Also, a crow dropped a net and shouted about retirement.
+mortimer (sleepy): I would like to retire too. Preferably into a hammock.
+pip (neutral): Hex pulled down the moon, then blamed Ember.
+biscuit (furious): We need proof, not just a frog with a broken reflection.
+gulp (smug): Take this silver scale. It glows near stolen moonlight.
+biscuit (neutral): Thank you. Your bridge is also surprisingly musical.
+gulp (giddy): Stop. You will make it do an encore.
+[hold 2]
+
+[set tower]
+[cam wide]
+boo (whisper): Welcome to the Tower of Mild Inconvenience.
+mortimer (panicked): A ghost! Please haunt somebody with less to live for!
+pip (smug): You live for naps and mustard. You will be fine.
+biscuit (neutral): We seek proof that Hex stole the moon.
+boo (gloomy): He rents the attic for suspicious hobbies and hat storage.
+[act boo spin 0.9]
+boo (neutral): He left a book called Pulling Down Moons For Beginners.
+biscuit (giddy): That is what adults call a clue with poor judgment.
+mortimer (neutral): Does it have pictures? I only read pictures of snacks.
+pip (neutral): Page one says aim magnet. Page two says deny everything.
+boo (smug): Page three is mostly soup stains and evil giggling.
+biscuit (neutral): Why would Hex want endless night?
+boo (whisper): He owns every candle shop in the kingdom.
+mortimer (gloomy): A bedtime that never ends sounds nice until breakfast stops.
+pip (furious): And he framed Ember to sell waxy sticks. Rude.
+boo (neutral): He also owes me rent. Haunting him is now personal.
+biscuit (smug): Will you testify before the king?
+boo (giddy): I love court. I can boo without being asked to leave.
+mortimer (panicked): The book just bit my nose.
+pip (neutral): Hold it shut. We will bring the whole rude library.
+biscuit (neutral): First we find Ember and return the moon safely.
+boo (whisper): Take the spiral stairs. The other stairs are emotionally unavailable.
+mortimer (sleepy): I relate to those stairs.
+boo (smug): If you meet a dragon, remember they hate being called lizards.
+pip (giddy): Noted. I will call Ember a large flammable customer.
+biscuit (furious): You will call Ember Ember.
+[act biscuit bonk 0.9]
+
+[set volcano]
+[cam wide]
+ember (panicked): Stay back! I am having a hiccup situation!
+biscuit (neutral): We are not here to fight. We brought mustard.
+mortimer (gloomy): Emotionally, I am not here to fight either.
+pip (giddy): Great cave. Cozy lava. Excellent dramatic cheekbones.
+ember (gloomy): Everyone assumes I stole the moon because I have a crown.
+[fx 2]
+ember (furious): This crown came with a cereal box!
+biscuit (smug): A very regal breakfast.
+mortimer (neutral): Can we see the moon? Our bowl feels empty and judged.
+ember (whisper): It fell into the pond. I kept it warm so it would not fade.
+pip (neutral): That is the brightest egg I have ever seen.
+ember (giddy): It purrs when you polish it. I named it Gerald.
+biscuit (neutral): Gerald needs to go back into the sky tonight.
+ember (gloomy): Will the king put me in a dungeon?
+mortimer (sleepy): Only if his dungeons have pillows. Otherwise, probably.
+pip (furious): Hex used a magnet, then blamed you for his candle scheme.
+ember (shout): I knew that crow was up to something feathery!
+[act ember bonk 0.9]
+biscuit (neutral): We have his book, but Rumple prefers dramatic evidence.
+ember (neutral): The moon can show what happened if somebody makes it laugh.
+mortimer (smug): Stand aside. I know jokes with no educational value.
+pip (whisper): This may be his greatest or worst moment.
+mortimer (giddy): Why did the cow become an astronaut? To visit the moooon!
+[hold 2]
+ember (sleepy): That was less a joke and more a livestock announcement.
+biscuit (neutral): Perhaps the moon needs physical comedy.
+[act biscuit spin 0.9]
+[act mortimer bonk 0.9]
+pip (giddy): It flickered! Bonk him again, but with artistic intention.
+ember (giddy): Wait. I feel another hiccup coming.
+biscuit (panicked): Everybody protect the mustard!
+[fx 2]
+
+[set keep]
+[cam wide]
+rumple (gloomy): No moon, no heroes, and my crown is full of pudding.
+wallace (neutral): On the bright side, sire, the pudding has stopped escaping.
+hex (smug): The dragon is clearly guilty. We should light more candles.
+shelly (neutral): Or we could consult the royal mirror of actual facts.
+rumple (giddy): I have a mirror of actual facts?
+wallace (whisper): You use it to check for spinach.
+[act shelly shrug 0.9]
+shelly (neutral): The mirror shows moonlight memories. It is older than your crown.
+hex (panicked): Old mirrors are unreliable. Especially honest ones.
+rumple (furious): Are you calling my royal mirror dishonest?
+hex (giddy): I am calling it vintage. Vintage things lie beautifully.
+wallace (neutral): Like your estimate for three thousand emergency candles.
+shelly (smug): The invoice says scented with victory and mild fraud.
+hex (shout): That scent was a limited edition!
+rumple (neutral): Why does endless night help you, Hex?
+hex (neutral): Candles, sire. People buy them when the sun stops working.
+wallace (gloomy): I knew capitalism would ruin the picnic.
+shelly (neutral): We still require proof before accusing the royal advisor.
+rumple (sleepy): Good. I was about to accuse a chair.
+hex (smug): The chair has always seemed shifty to me.
+wallace (furious): You sat on my lunch, you feathered candlestick.
+hex (panicked): I mean, let us remain calm and dragon focused.
+rumple (neutral): Where is the mirror?
+shelly (neutral): In the dungeon, behind the door marked definitely not mirror.
+rumple (shout): Then fetch it! And fetch my pudding spoon!
+wallace (whisper): Your Majesty, that is your crown.
+[hold 2]
+
+[set volcano]
+[cam wide]
+ember (panicked): Hiccup!
+[fx 2]
+biscuit (giddy): The moon is giggling! Keep being on fire!
+mortimer (panicked): Usually I object to that advice.
+pip (smug): Gerald likes sparks. Do the little spin again.
+[act ember spin 0.9]
+ember (giddy): I have not danced since somebody called me a flying barbecue.
+biscuit (neutral): Whoever said that lacked manners and good sauce.
+mortimer (giddy): I have sauce. We could fix one problem.
+pip (neutral): Look! The moon is showing the magnet above the pond.
+ember (furious): There is Hex, pulling the string with both wings.
+biscuit (smug): And there he is, dropping his candle invoice.
+mortimer (sleepy): Even the moon keeps receipts. I feel judged.
+pip (giddy): Gerald recorded the whole crime. Good moon. Excellent moon.
+ember (whisper): So you believe me?
+biscuit (giddy): We believed you before the evidence. The evidence just helps.
+mortimer (neutral): Also, villains rarely share their warm caves.
+ember (gloomy): I wanted friends, but visitors kept bringing nets.
+pip (neutral): Our net is for Hex. Our mustard is for friendship.
+biscuit (neutral): Help us return Gerald, then come to the picnic.
+ember (panicked): What if I hiccup and roast the tiny forks?
+mortimer (smug): Stand downwind of the king. He is mostly pudding anyway.
+ember (giddy): I could be the official marshmallow toaster.
+biscuit (neutral): Only if you promise not to toast Wallace.
+pip (whisper): He looks flammable in a formal way.
+ember (neutral): How do we carry the moon uphill?
+biscuit (smug): In the silver mixing bowl, with dragon steam for lift.
+mortimer (giddy): I knew cooking would save astronomy.
+pip (shout): Team Gerald, prepare for takeoff!
+[act biscuit hop 0.9]
+
+[set dungeon]
+[cam wide]
+hex (smug): Well, well. The crumb crew has brought me a mixing bowl.
+biscuit (furious): We brought proof, Hex. Your moon pulling book bit Mortimer.
+mortimer (gloomy): It has no respect for noses or personal boundaries.
+shelly (neutral): I have the mirror. Place the moon before it, please.
+hex (panicked): Nobody place anything! Placing things is how traps start!
+[act hex wiggle 0.9]
+biscuit (smug): You already confessed to the candle scheme upstairs.
+hex (giddy): That was an artistic confession. Not legally binding.
+mortimer (neutral): You also called Wallace a formal lunch.
+shelly (gloomy): That is not a crime, but it is very strange.
+hex (furious): Enough! With this magnet, I control the night!
+biscuit (neutral): It is pointed at your own hat.
+hex (panicked): That explains the spoons.
+[fx 2]
+mortimer (giddy): His hat is full of forks! The tiny forks!
+shelly (smug): Stolen cutlery. Now we have a charge everyone understands.
+hex (shout): You cannot stop me! I have read three chapters of a book!
+biscuit (neutral): And I have swept three kings out of a pudding.
+mortimer (sleepy): That sentence sounded more impressive in your head.
+hex (smug): Give me the moon, or I will lock you in here forever.
+shelly (neutral): You locked the door from the outside five minutes ago.
+hex (gloomy): I wondered why the cell had such excellent lighting.
+biscuit (giddy): Open up and we will ask Rumple for a reasonable sentence.
+hex (whisper): Will there be candles?
+mortimer (furious): No candles. No magnets. No biting books.
+shelly (neutral): There may be a strongly worded broom.
+hex (panicked): Fine. The door key is under the suspicious skull.
+biscuit (smug): Of course it is. Villains never use a bowl.
+[act biscuit wave 0.9]
+
+[set kitchen]
+[cam wide]
+chip (shout): Places, everybody! The moon is coming home and I am behind schedule!
+gulp (giddy): I brought pond salad. It is mostly pond.
+boo (whisper): I brought ghost toast. It goes straight through you.
+bandit (smug): I brought toll sandwiches. First bite free, rest negotiable.
+chip (furious): No tolls, no pond water, and no transparent toast!
+[act chip bonk 0.9]
+gulp (neutral): You are very bossy for a beaver in a soup stained hat.
+chip (giddy): This hat has seen things. Mostly chowder.
+boo (gloomy): Nobody appreciates my haunting until dessert disappears.
+bandit (neutral): Can I sell tickets to watch the king get exposed?
+chip (neutral): Only if proceeds buy new tiny forks.
+gulp (smug): Hex stole those too. His hat was a cutlery drawer.
+boo (giddy): I knew he had no respect for headwear.
+bandit (whisper): What is our part in Biscuit's plan?
+chip (neutral): When I ring the bell, wheel in the muffin mountain.
+gulp (neutral): I carry the moon scale and look official.
+boo (smug): I lower the lights and make Hex nervous.
+bandit (giddy): I tie the rope to his magnet before he can monologue.
+chip (sleepy): He does love a monologue with headings.
+gulp (furious): Mine had better not include another bridge ballad.
+boo (whisper): I liked the bridge. It has a haunting middle section.
+bandit (neutral): Everyone likes the bridge. It charges no toll.
+chip (giddy): Teamwork, friends. Tonight we save dinner and daylight.
+gulp (smug): And perhaps get a compliment for my salad.
+boo (gloomy): Do not push your luck.
+[hold 2]
+
+[set throne]
+[cam wide]
+rumple (furious): Hex, my advisor, my hat rack, explain the moon book!
+hex (neutral): A hobby, sire. Many respectable crows collect celestial bodies.
+wallace (gloomy): Name one.
+hex (panicked): I do not associate with respectable crows.
+shelly (neutral): The mirror is ready. Where is the moon?
+rumple (shout): And where are my heroes? Supper is becoming breakfast!
+hex (smug): The dragon probably ate them. Dragons love crunchy sidekicks.
+wallace (furious): You are making this very easy to enjoy.
+shelly (whisper): Patience. Biscuit asked us to wait for the bell.
+rumple (sleepy): I am terrible at patience. I had it removed.
+hex (giddy): Sire, let us simply buy candles and blame weather.
+wallace (neutral): Your invoice already says congratulations on eternal darkness.
+hex (furious): That was a motivational invoice!
+shelly (smug): It has a drawing of you sitting on money.
+rumple (gloomy): I cannot sit on money. My tail falls asleep.
+hex (whisper): We could rule the night together, Your Majesty.
+rumple (neutral): What does one do at night?
+hex (giddy): Wear robes, count candles, and avoid healthy hobbies.
+wallace (panicked): Sire, he is describing your Tuesdays.
+shelly (neutral): The bell has rung. Look toward the doors.
+hex (shout): No! Nobody look toward the doors!
+rumple (giddy): Now I absolutely must look toward the doors.
+wallace (smug): At last, a royal command with public support.
+shelly (neutral): Let the moon remember.
+[hold 2]
+
+[set throne]
+[cam wide]
+biscuit (shout): Special delivery! One moon, lightly singed!
+mortimer (giddy): And forty kinds of mustard, mostly unharmed!
+pip (smug): Plus one dragon who did not steal anything.
+ember (panicked): Hello. Please do not net me. I brought dessert.
+[fx 2]
+biscuit (neutral): Gerald, show everyone what happened at the pond.
+mortimer (whisper): He likes applause. And Mortimer falling over.
+[act mortimer bonk 0.9]
+pip (giddy): There is Hex with the magnet!
+ember (furious): And there is me, catching the moon before it sank.
+biscuit (neutral): Ember rescued the moon while Hex planned endless night.
+mortimer (gloomy): He also stole the tiny forks. That felt personal.
+pip (neutral): The book, invoice, and mirror memory all agree.
+ember (gloomy): I kept Gerald warm because he was fading.
+biscuit (smug): A thief does not usually polish the stolen goods.
+mortimer (neutral): Unless it is a spoon. I would polish a spoon.
+pip (furious): Focus, Sir Soup Shirt.
+ember (whisper): Your Majesty, I only wanted to help.
+biscuit (neutral): Sometimes helping looks suspicious from far away.
+mortimer (giddy): Like when I carry twelve pies into a bush.
+pip (smug): That remains suspicious from every distance.
+ember (giddy): May I put Gerald back now?
+biscuit (neutral): On three. One, two, three!
+[act ember hop 0.9]
+[fx 2]
+mortimer (sleepy): The sky has its nightlight back.
+pip (giddy): And somebody is glowing. Is that me?
+biscuit (smug): Yes, Pip. Try not to become a second moon.
+ember (giddy): Now who wants a marshmallow?
+[hold 2]
+
+[set throne]
+[cam wide]
+rumple (gloomy): I blamed Ember because it made a tidy story.
+hex (smug): Tidy stories are my specialty, sire.
+wallace (furious): So are untidy invoices.
+shelly (neutral): A good king repairs the story when he gets it wrong.
+rumple (neutral): Ember, I am sorry. Please accept my crown pudding.
+hex (panicked): Surely we are not trusting a dragon over an advisor?
+wallace (smug): The dragon brought marshmallows. You brought treason.
+rumple (shout): Hex, you are sentenced to community service!
+hex (giddy): How dreadful. Shall I advise the community?
+shelly (furious): You shall polish every spoon you magnetized.
+wallace (neutral): And return the tiny forks one at a time.
+rumple (neutral): Then you will repair Gulp's reflection.
+hex (gloomy): That frog has seen enough of my face.
+shelly (smug): The feeling is widely shared.
+rumple (neutral): Biscuit, name your reward.
+hex (whisper): Choose candles. They are elegant and flammable.
+wallace (furious): Do not help.
+shelly (neutral): Perhaps Biscuit wants a medal or a larger broom.
+rumple (giddy): A golden broom! With a smaller golden broom beside it!
+hex (panicked): This kingdom has strange spending priorities.
+wallace (neutral): Says the crow with three thousand candles.
+rumple (gloomy): I thought a perfect picnic needed a perfect sky.
+shelly (neutral): A perfect picnic needs people who feel welcome.
+rumple (giddy): Then everyone is invited. Even the suspicious chair.
+wallace (whisper): The chair remains on probation, sire.
+[act rumple wave 0.9]
+
+[set yard]
+[cam wide]
+biscuit (giddy): Moonlight muffins, dragon toasted marshmallows, and no arrests.
+mortimer (sleepy): This quest improved considerably after the falling stopped.
+pip (smug): I am glowing, famous, and still extremely handsome.
+ember (gloomy): Is it all right that I scorched the picnic banner?
+biscuit (neutral): It now says welcome instead of welcome to my rule.
+mortimer (giddy): Shorter banners leave more room for snacks.
+pip (neutral): Rumple is dancing with the suspicious chair.
+ember (giddy): He apologizes nicely once somebody hands him a script.
+biscuit (smug): You helped too. You gave the moon a name.
+mortimer (neutral): Gerald sounds friendlier than giant sky rock.
+pip (whisper): I still think Captain Glowball had more drama.
+ember (neutral): Will you visit my cave after the picnic?
+biscuit (giddy): Of course. We will bring a less bitey book.
+mortimer (sleepy): And mustard. Friendship requires a dependable mustard.
+pip (giddy): I will bring tiny sunglasses for my new glow.
+ember (panicked): Hiccup!
+[fx 2]
+biscuit (panicked): My tail is toasted!
+mortimer (smug): Good news. Your tail smells like a biscuit.
+pip (furious): Do not eat the hero, Mortimer.
+ember (gloomy): Sorry. I laugh when I am happy, then I hiccup.
+biscuit (giddy): Then we will keep a bucket of frosting nearby.
+mortimer (neutral): For safety?
+pip (smug): For Mortimer. Safety gets whatever is left.
+ember (giddy): Best picnic ever.
+[act ember dance 0.9]
+
+[set yard]
+[cam wide]
+rumple (giddy): I hereby declare tonight an almost perfect ending!
+chip (furious): Almost? I folded forty napkins into swans!
+bandit (smug): I folded mine into a bill. Payment is due eventually.
+boo (whisper): I folded mine into a ghost. It left without paying.
+rumple (neutral): Very well. A perfectly imperfect ending!
+chip (giddy): Better. Now everybody eat before the swans get stale.
+bandit (neutral): My sandwich shop opens tomorrow. No heroes charged extra.
+boo (gloomy): That slogan needs work.
+rumple (smug): Let the royal record show that I solved everything.
+chip (neutral): Your Majesty, Biscuit has the royal record.
+rumple (whisper): Then let it show I supervised with great courage.
+bandit (giddy): And that I provided rope at a reasonable price.
+boo (smug): And that I frightened Hex into hiccuping forks.
+rumple (furious): Must everyone improve my official version?
+chip (giddy): Yes. It comes with soup.
+bandit (whisper): I hear Ember is joining the picnic patrol.
+boo (neutral): Good. The ghost toast needs toasting.
+rumple (gloomy): What if another moon falls tomorrow?
+chip (smug): Then we use a bigger bowl.
+bandit (neutral): And charge it a forest toll.
+boo (giddy): And read it a bedtime story about responsible magnets.
+rumple (giddy): Wonderful! Same heroes, same picnic, fewer crimes.
+chip (shout): Speech over! Muffins now!
+[act chip wave 0.9]
+[hold 2]
+[title THE END]

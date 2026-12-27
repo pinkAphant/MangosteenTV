@@ -1,0 +1,77 @@
+TITLE: TINY FOREST DETECTIVES
+EP: S1E2 The Stolen Echo
+CHANNEL: 66
+SET: forest
+SEED: 204
+CAMERA: manual
+CAST: truffle, squeak, prickle
+ACTOR truffle: name=Truffle color=#f2a6b3 accent=#ffd9df scale=1 wear=bowtie
+ACTOR squeak: name=Squeak color=#b9b4ad accent=#f3d6cf scale=0.82
+ACTOR prickle: name=Prickle color=#8a6a4a accent=#e8d2a8 scale=0.86 wear=shades
+
+[title S1E2  THE STOLEN ECHO]
+[cam wide]
+truffle (neutral): The forest has lost its echo. I shouted at a tree and it said nothing.
+squeak (panicked): That is silence! The trees are guilty!
+[act squeak hop 0.8]
+[cam prickle]
+prickle (smug): Silence is not a clue. It is a very loud clue.
+[cam truffle]
+truffle (giddy): We must question the owl. It has been suspiciously quiet.
+[cam squeak]
+squeak (neutral): The owl is always quiet. It is an owl.
+[cam prickle]
+prickle (whisper): Exactly. It is hiding behind its reputation.
+[act prickle nod 0.8]
+[cam wide]
+truffle (shout): Owl! Where were you when the echo disappeared?
+squeak (smug): It said hoo. That is owl for I refuse to answer.
+[cam prickle]
+prickle (sleepy): No, it did not. I heard nothing. That is how I found the clue.
+[cam truffle]
+truffle (neutral): What clue?
+[cam prickle]
+prickle (gloomy): One very large footprint. Tiny crime, large footprint.
+[act prickle shrug 0.8]
+[cam squeak]
+squeak (panicked): That is from the acorn case! The acorn had feet?
+[cam truffle]
+truffle (giddy): So the acorn stole the echo?
+squeak (furious): An acorn cannot steal. It has no pockets.
+[cam prickle]
+prickle (smug): It has a cap. That is basically a pocket.
+[act squeak bonk 0.8]
+[cam wide]
+truffle (neutral): We need to open the acorn.
+squeak (shout): Do not open it! It may be evidence!
+[cam prickle]
+prickle (whisper): It is also a lunch box. I am a detective, not a chef.
+[cam truffle]
+truffle (smug): I will ask politely. Acorn, return the forest's echo.
+[act truffle wave 0.9]
+[cam squeak]
+squeak (gloomy): It said nothing. That is an admission.
+[cam prickle]
+prickle (neutral): Wait. The shell is hollow. Something is bouncing inside.
+[cam wide]
+truffle (giddy): The echo is in there!
+squeak (neutral): Why would an echo hide in an acorn?
+[cam prickle]
+prickle (sleepy): It wanted a quiet place. The forest is very loud.
+[cam truffle]
+truffle (shout): We need a loud noise to shake it out.
+squeak (panicked): I can scream. I have been practicing.
+[act squeak wiggle 0.8]
+[cam prickle]
+prickle (smug): No. I will say one word. HOO.
+[act prickle hop 0.8]
+[cam wide]
+squeak (giddy): The forest said hoo back!
+[act squeak dance 1.1]
+[cam truffle]
+truffle (neutral): The echo is back. The owl is innocent.
+[cam prickle]
+prickle (whisper): It was not quiet. It was waiting for its echo.
+[cam wide]
+truffle (smug): Case closed. Next case: the moon has a cough.
+[act truffle nod 0.8]

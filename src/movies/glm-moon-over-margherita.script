@@ -1,0 +1,47 @@
+TITLE: MOON OVER MARGHERITA
+SEED: 2
+FOOD: pizza
+CAST: raccoon=raccoon, frog=frog
+ACTOR raccoon: name=RACCOON color=#8b8f99 scale=1 glasses=false speed=0.95
+ACTOR frog: name=FROG color=#4fbf4a scale=1 glasses=false speed=1.06
+
+[title pizzeria - spaceship - moon]
+[cam auto]
+
+[set pizzeria]
+[hold 0.6]
+raccoon (shout): One large moon pie for the moon, and it is late!
+[act raccoon wave 0.8]
+frog (gloomy): The moon ordered yesterday, so we are a day late.
+[act frog bonk 0.8]
+raccoon (smug): Then we deliver it yesterday, which is my specialty.
+[act raccoon nod 0.8]
+frog (panicked): The oven is a rocket, and the rocket is on fire.
+[act frog wiggle 0.8]
+raccoon (giddy): Fire is just oven enthusiasm, so buckle the cheese.
+[act raccoon hop 0.8]
+
+[set spaceship]
+[hold 0.6]
+raccoon (shout): Ignition, mozzarella, and please hold the crust!
+[act raccoon spin 0.8]
+frog (whisper): I am holding the crust, and the crust is holding me.
+[act frog nod 0.8]
+
+[set moon]
+[hold 0.6]
+raccoon (smug): Delivery for the moon, one large pie, extra glow.
+[act raccoon wave 0.8]
+frog (gloomy): The moon is not answering, which is very moon of it.
+[act frog shrug 0.8]
+raccoon (panicked): If the moon does not tip, we bounce home broke.
+[act raccoon bonk 0.8]
+[fx 2]
+frog (giddy): The moon tipped, and the tip is a whole new crater.
+[act frog hop 0.8]
+raccoon (giddy): Then we open a pizzeria with the best view in town.
+[act raccoon dance 0.8]
+frog (smug): The moon says the pizza was worth the wait, and the wait.
+[act frog wiggle 0.8]
+raccoon (whisper): Tomorrow we deliver breakfast to the sun, extra toast.
+[act raccoon nod 0.8]

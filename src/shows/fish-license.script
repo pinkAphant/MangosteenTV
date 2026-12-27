@@ -1,0 +1,61 @@
+TITLE: ALLEY CATS
+EP: S1E2 The Fish License
+CHANNEL: 49
+SET: alley
+SEED: 133
+CAST: pickles, russet
+ACTOR pickles: name=Pickles
+ACTOR russet: name=Russet wear=scarf+shades
+
+[title S1E2  THE FISH LICENSE]
+[cam wide]
+russet (whisper): Keep walking, Pickles. The fish is not going to license itself.
+pickles (neutral): There is no fish, Russet. We have never once had a fish.
+[act russet bonk 0.8]
+[cam russet]
+russet (smug): An invisible fish is a business expense. I know a guy.
+[cam pickles]
+pickles (gloomy): I trust you the way I trust wet stairs, Russet. Slowly.
+[cam wide]
+russet (panicked): The permit says every aquatic asset must be declared tonight!
+[cam pickles]
+pickles (furious): Who wrote this permit? It smells faintly of herring, Russet.
+[cam russet]
+russet (smug): A guy I know wrote it. Very official. He is also a wall.
+[act russet nod 0.7]
+[cam pickles]
+pickles (sleepy): So the wall writes fish law now, and the wall cannot talk.
+[cam russet]
+russet (giddy): The fish is the idea of a fish, and the idea is swimming.
+[cam pickles]
+pickles (panicked): Ideas are wet, Russet! This one will die in my paws!
+[act pickles wiggle 0.9]
+[cam russet]
+russet (whisper): That is why we handle it with paperwork. Paper soaks it up.
+[cam wide]
+pickles (neutral): So the paperwork is the fish now. The form became a pet.
+[cam russet]
+russet (smug): The form was always the thing. Welcome to the big city.
+[act russet spin 0.9]
+[cam pickles]
+pickles (sleepy): How do I sign for a fish I cannot lift without a bucket?
+[cam russet]
+russet (giddy): You nap on the form. A sleep signature holds up in court.
+[cam pickles]
+pickles (neutral): Napping is the one duty I am overqualified for. Move over.
+[act pickles bonk 0.8]
+[cam russet]
+russet (whisper): Careful. Press your dreams into the small box marked gills.
+[cam pickles]
+pickles (sleepy): Done. I dreamed of nothing, which is exactly what a fish is.
+[cam russet]
+russet (smug): The wall has reviewed your nap and is leaning yes, kid.
+[act russet nod 0.8]
+russet (giddy): License granted by silence! Nobody objected, so it is legal.
+[cam pickles]
+pickles (gloomy): Silence granted it. Silence can revoke it at any volume.
+[cam russet]
+russet (whisper): Next time, we take the fish to its new office. It is a roof.
+[cam pickles]
+pickles (sleepy): Good night, fish. Do not grow fins without filing first.
+[act pickles wave 1]

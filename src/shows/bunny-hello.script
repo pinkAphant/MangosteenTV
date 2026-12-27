@@ -1,0 +1,28 @@
+TITLE: BUNNY HELLO
+EP: A short carrot scene
+CHANNEL: 58
+SET: yard
+SEED: 63
+CAST: clover=bunny, thump=bunny, nib=bunny
+ACTOR clover: color=#e8d8c8 accent=#f6eee4 scale=1 voice=EN_F2 speed=1.03 pitch=5 range=1.55 style=happy:0.8+excited:0.3
+ACTOR thump: color=#c4a888 accent=#f0e0c8 scale=1.1 voice=EN_M1 speed=1 pitch=-3 range=0.85 style=loud:0.5+happy:0.3
+ACTOR nib: color=#f0d8b0 accent=#fff4e4 scale=0.9 voice=EN_F1 speed=0.99 pitch=2 range=1.2 style=tender:0.5+happy:0.4
+
+[title | A SHORT CARROT SCENE | 2.4]
+[cam wide]
+clover (giddy): Good morning ears, a carrot is money if you believe hard.
+[act clover hop 0.8]
+thump (shout): I vote with my foot, and the foot says bounce then spin.
+[act thump hop 0.7]
+[act thump spin 1]
+[cam nib]
+nib (whisper): I waved at the carrot and the carrot waved with its leaf.
+[act nib wave 0.9]
+[cam wide]
+clover (smug): Then we are rich, and also slightly orange inside.
+[act clover wave 0.8]
+nib (giddy): I will hop once for every carrot that believes in us.
+[act nib hop 0.7]
+thump (neutral): Meeting over, so please keep your ears pointed at the sky.
+nib (smug): I saved a hop in my pocket for later.
+clover (whisper): Goodbye ears, the carrot will mail us later.

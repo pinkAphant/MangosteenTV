@@ -1,0 +1,396 @@
+TITLE: A QUIET MARCH
+RATING: G
+SEED: 202
+CAMERA: manual
+CAST: alistair=penguin, bernard=penguin, clara=penguin, edith=penguin, toby=penguin, maren=seal
+ACTOR alistair: color=#1f2c44 accent=#f3f5f8 scale=1.06 wear=scarf voice=bm_lewis speed=0.96 pitch=-3 range=0.65 style=soft:0.4+tender:0.3+tired:0.2
+ACTOR bernard: color=#2f3742 accent=#e2e6eb scale=1.16 voice=am_michael speed=0.95 pitch=-2 range=0.6 style=tired:0.45+sad:0.25
+ACTOR clara: color=#264a5e accent=#eef4f6 scale=0.98 wear=bowtie voice=bf_emma speed=0.98 pitch=0 range=0.85 style=soft:0.35+tender:0.25
+ACTOR edith: color=#4b5c78 accent=#f7f2e9 scale=0.93 wear=bow voice=af_nicole speed=0.96 pitch=1 range=0.8 style=whisper:0.55+tender:0.5+soft:0.4
+ACTOR toby: color=#3b6088 accent=#f5f7fa scale=0.86 voice=am_adam speed=1.02 pitch=2 range=1.05 style=tender:0.35+happy:0.25
+ACTOR maren: color=#768b9c accent=#cfdbe4 scale=1.12 voice=af_heart speed=0.96 pitch=-1 range=0.75 style=soft:0.5+tender:0.45+tired:0.25
+
+[title | A MANGOSTEEN NATURE FILM | 4]
+[title PART ONE | ARRIVAL AND WEATHER | 3.5]
+
+[set ice]
+[cam wide 5]
+alistair (neutral): At the bottom of the world, winter arrives without an invitation.
+[hold 3]
+alistair (neutral): The ice does not applaud; the ice simply continues.
+[cam bernard]
+[face bernard neutral 2.6]
+bernard (gloomy): The wind is coming from the south again.
+[cam clara]
+clara (neutral): That is consistent with yesterday and most of last April.
+[cam wide 4]
+alistair (neutral): Notice the remarkable stillness of these southern birds.
+bernard (sleepy): My left foot is cold, and my right foot agrees.
+[cam alistair]
+alistair (whisper): Bernard speaks with the sparse poetry of twelve unbroken winters.
+[cam bernard]
+[act bernard nod 0.9]
+[face bernard sleepy 2]
+[cam clara]
+clara (neutral): I have recorded the visibility as medium white with hints of pale.
+bernard (neutral): The snow today has a slightly more formal crunch than Tuesday.
+clara (smug): I noticed that as well, and I noted it in the margin.
+[cam alistair]
+alistair (neutral): Every expedition requires a careful observer of frozen details.
+[cam clara]
+clara (gloomy): The snow is falling at an angle I consider mildly impolite.
+[cam wide]
+alistair (neutral): Here, an ordinary morning becomes a monument to wool and feathers.
+bernard (neutral): Alistair, you are the only bird wearing a scarf.
+[cam alistair]
+[face alistair smug 2]
+alistair (smug): A narrator must maintain vocal warmth for the sake of history.
+[cam wide]
+clara (neutral): Shall we begin walking, or should we finish standing first?
+bernard (gloomy): We have scarcely stood at all.
+[hold 3.5]
+alistair (neutral): Wise birds never rush into a slow journey.
+
+[set ice]
+[cam wide 4.5]
+edith (whisper): Listen to how quietly each snowflake introduces itself to the floor.
+[cam maren]
+[face maren neutral 2.2]
+maren (neutral): Good morning, neighbors; are you planning another formal stroll?
+[cam alistair]
+alistair (neutral): Behold Maren, a neighbor who prefers the horizontal philosophy.
+[cam maren]
+[act maren wave 0.9]
+maren (smug): Lying flat preserves energy and keeps one close to the floor.
+[cam edith]
+edith (whisper): Your whiskers are carrying tiny crystals of morning frost.
+[cam maren]
+maren (sleepy): Whiskers make excellent shelves when one has nowhere to hurry.
+[cam edith]
+edith (whisper): We must travel across the ridge to the rookery of our ancestors.
+[cam maren]
+maren (neutral): Is the snow over there noticeably different from the snow right here?
+[cam alistair]
+[face alistair neutral 2]
+alistair (neutral): It is forty meters further inland, which elevates it into destiny.
+[cam maren]
+[face maren sleepy 2]
+maren (sleepy): Forty meters is certainly a serious commitment on short legs.
+[cam edith]
+edith (whisper): Our legs are exactly long enough to reach the ice beneath us.
+[cam wide 4]
+maren (neutral): I admire your dignity, even when it looks quite chilly.
+alistair (neutral): With the weather acknowledged, the continent beckons us onward.
+[title PART TWO | THE WALK | 3.5]
+
+[set ridge]
+[cam wide 5.5]
+alistair (neutral): And so begins the great overland crossing of the southern ridge.
+[hold 3.5]
+alistair (neutral): One flipper swings gently forward; the other offers moral support.
+[cam bernard]
+[face bernard neutral 3]
+bernard (neutral): We have walked for nine minutes.
+[cam alistair]
+alistair (neutral): Nine minutes on frozen ground is no longer an errand; it is tradition.
+[cam clara]
+clara (neutral): Left foot has followed right foot one hundred and twelve times.
+clara (smug): So far, neither foot has proposed an alternative arrangement.
+[cam wide 5]
+edith (whisper): The hard snow speaks beneath us in small polite crunches.
+[cam bernard]
+bernard (sleepy): That crunch means it is cold.
+[cam edith]
+edith (whisper): Yes, Bernard, and it is a very well-mannered sort of cold.
+[cam wide]
+alistair (neutral): Ahead lies a slope of snow; beyond it lies another slope of snow.
+[cam clara]
+[face clara neutral 2.2]
+clara (neutral): The trail flags confirm we are still on the ridge we started on.
+[cam edith]
+edith (whisper): Who first planted those little flags along the windy crest?
+[cam clara]
+clara (neutral): An earlier penguin who felt strongly about straight lines.
+bernard (gloomy): Good, because I would not care to climb an unfamiliar ridge.
+[cam alistair]
+alistair (neutral): To walk without haste is to tell the blizzard who is in charge.
+[cam wide]
+edith (whisper): If we walk slowly enough, the wind grows bored and goes around us.
+[cam bernard]
+[act bernard nod 0.9]
+bernard (neutral): That has been my strategy since before the thaw of ninety eight.
+
+[set ridge]
+[cam wide 5]
+alistair (neutral): Further along the column, youth attempts to match the pace of elders.
+[cam toby]
+[act toby wiggle 0.9]
+toby (neutral): Excuse me, Bernard, are we approaching the middle of the walk?
+[cam bernard]
+[face bernard neutral 2.4]
+bernard (sleepy): Every part of a walk feels like the middle until you stop.
+[cam toby]
+toby (giddy): That sounds deeply reassuring, though I am not sure why.
+[cam alistair]
+alistair (whisper): Young Toby has not yet learned that questions slow the cadence.
+[cam toby]
+toby (neutral): Do we ever turn left on this ridge, just to see what is there?
+[cam bernard]
+bernard (neutral): Turning left is an autumn activity; winter prefers straight ahead.
+[cam toby]
+toby (neutral): I only wondered what sits on the far side of this particular peak.
+[cam bernard]
+bernard (neutral): A slightly flatter stretch of snow with a gentler breeze.
+[cam toby]
+[face toby neutral 2.2]
+[act toby nod 0.9]
+toby (neutral): Then I shall waddle toward it with solemn enthusiasm.
+[cam wide]
+alistair (neutral): To march with a map is commerce; to march by memory is heritage.
+bernard (gloomy): Also, none of us have pockets for a map.
+[cam alistair]
+[face alistair neutral 2]
+alistair (neutral): Nature provides everything a penguin requires, except pockets.
+[cam wide]
+[title PART THREE | THE COURAGE OF STANDING STILL | 3.5]
+
+[set ice]
+[cam wide 5]
+alistair (neutral): Now comes the sternest chapter of the southern calendar: waiting.
+[hold 4]
+alistair (neutral): Anyone can walk; only the truly resolute can stand still in sleet.
+[cam bernard]
+[face bernard neutral 3]
+[cam clara]
+[face clara neutral 2.2]
+[cam edith]
+[face edith sleepy 2.2]
+[cam wide 4]
+clara (neutral): We have stood in this precise formation for eleven full minutes.
+bernard (sleepy): It feels like twelve, which shows we are making fine progress.
+[cam clara]
+clara (neutral): Bernard, you just shifted your weight slightly; are you restless?
+[cam bernard]
+bernard (gloomy): No, a flake landed on my brow and I chose to absorb it.
+[cam edith]
+edith (whisper): Standing still is merely walking while keeping the steps to oneself.
+[cam alistair]
+alistair (neutral): Mark the quiet bravery etched into every motionless brow.
+[cam bernard]
+bernard (gloomy): I am mostly thinking about whether the cloud above us will move.
+[cam clara]
+clara (neutral): It shifted two inches eastward while you were blinking.
+[cam bernard]
+[act bernard nod 0.9]
+bernard (neutral): Then this afternoon has already been unusually eventful.
+[cam wide]
+alistair (smug): Lesser creatures might seek amusements, yet the penguin chooses posture.
+edith (whisper): Posture costs nothing and keeps the frost off one's shoulders.
+clara (smug): I have also alphabetized the nearby icebergs by general shape.
+[cam alistair]
+[face alistair smug 2.2]
+alistair (neutral): Such quiet discipline is the invisible spine of the hemisphere.
+[hold 3.5]
+
+[set aurora]
+[cam wide 5]
+[fx 2.8]
+alistair (whisper): When dusk arrives, the sky hangs silk ribbons across the cold.
+[cam edith]
+[face edith giddy 2.2]
+edith (whisper): The green light looks like a quiet curtain over a frozen parlor.
+[cam maren]
+maren (neutral): Good evening; I see you are still practicing vertical endurance.
+[cam bernard]
+bernard (gloomy): The lights are handsome, though they offer no practical warmth.
+[cam maren]
+maren (neutral): A fine observation, Bernard; beauty rarely heats the floorboards.
+[cam alistair]
+alistair (neutral): Even that cozy igloo stands empty, for penguins distrust doors.
+[cam bernard]
+bernard (sleepy): A door only invites drafts and unnecessary small talk.
+[cam alistair]
+alistair (neutral): Night does not discourage the colony; it merely dims the audience.
+[cam maren]
+[act maren shrug 0.9]
+maren (sleepy): I intend to rest horizontally until dawn, or until I feel curious.
+[cam edith]
+edith (whisper): May your snowbank be gentle and entirely free of sharp edges.
+[cam maren]
+[act maren nod 0.9]
+maren (neutral): And may your ankles remain undefeated by the evening breeze.
+[cam wide]
+[fx 2.8]
+alistair (whisper): Through the dark hours, they endure without complaint or chair.
+[hold 3.5]
+[title PART FOUR | THE MATTER OF THE PEBBLE | 3.5]
+
+[set rookery]
+[cam wide 5]
+alistair (neutral): Dawn returns in pale rose, unveiling the sacred pebble rookery.
+[hold 3]
+alistair (neutral): Here every smooth stone represents an oath sworn to the spring.
+[cam clara]
+[face clara gloomy 2.4]
+clara (gloomy): Hold everything; we have encountered an irregularity in the nest.
+[cam edith]
+[face edith panicked 2]
+edith (whisper): Oh dear, is the egg tilted slightly toward the east again?
+[cam clara]
+clara (gloomy): The egg is upright, yet one smooth gray pebble is missing.
+[cam bernard]
+[face bernard gloomy 2.5]
+bernard (gloomy): Which sector of the circle has suffered this loss?
+[cam clara]
+clara (panicked): The north-west arc now displays a gap of nearly two centimeters.
+clara (gloomy): It was smooth, slate gray, and the size of an earnest thought.
+[cam alistair]
+[face alistair neutral 2.4]
+alistair (neutral): A two-centimeter gap is a tremor beneath southern civilization.
+[cam wide]
+clara (gloomy): Furthermore, young Toby is six minutes late for the morning count.
+edith (whisper): A missing smooth gray pebble and a slightly tardy bird at once.
+[cam bernard]
+bernard (neutral): Let us stand quietly for four seconds to weigh these twin crises.
+[cam wide]
+[hold 4]
+alistair (whisper): Four seconds pass, heavy with unspoken diplomatic calculation.
+[cam clara]
+clara (neutral): An oval stone will not suffice; the arc requires balanced roundness.
+edith (whisper): Perhaps Toby went down to the water in search of a fitting stone.
+[cam bernard]
+[act bernard nod 0.9]
+bernard (gloomy): A reasonable theory, though six minutes remains a serious tardiness.
+[cam alistair]
+alistair (neutral): To settle a boundary dispute, one must sometimes consult the sea.
+
+[set seabed]
+[cam wide 4.5]
+[fx 2.5]
+alistair (whisper): Beneath the ice shelf lies a hushed chamber of kelp and bubbles.
+[cam toby]
+[face toby neutral 2.2]
+toby (neutral): Good afternoon, passing fish; please excuse my mild lateness.
+[cam maren]
+maren (smug): Impeccable manners, Toby, even at twenty feet below sea level.
+[cam toby]
+toby (gloomy): This ninth stone is gray enough, yet one side feels mildly hasty.
+[cam maren]
+maren (neutral): You have inspected nine stones with the rigor of a jeweler.
+[cam toby]
+[act toby wiggle 0.9]
+toby (whisper): Clara notices crooked edges from twenty paces away, Maren.
+[cam alistair]
+alistair (neutral): Even underwater, the standards of the rookery govern every choice.
+[cam maren]
+maren (neutral): What about that smooth gray pebble resting beside the blue coral?
+[cam toby]
+[face toby giddy 2]
+[act toby hop 0.8]
+toby (giddy): Oh, its symmetry is calm, dignified, and completely free of drama.
+[cam wide]
+[fx 2.5]
+maren (smug): Then take it swiftly, before the colony declares an official delay.
+[cam toby]
+toby (gloomy): I am already six minutes behind schedule, which weighs on my beak.
+[cam maren]
+maren (neutral): Six minutes is barely a blink in the ocean, young traveler.
+[cam alistair]
+alistair (neutral): An accord is struck beneath the waves without a raised voice.
+
+[set ridge]
+[cam wide 5]
+alistair (neutral): Back upon the snowy ridge, the solemn delegation reconvenes.
+[cam toby]
+toby (gloomy): I apologize formally for arriving six minutes past the headcount.
+[cam clara]
+[face clara neutral 2]
+clara (neutral): Your tardiness is noted in pencil rather than permanent ink.
+toby (neutral): I found a smooth gray pebble of uncommon roundness by the coral.
+[cam clara]
+[act clara nod 0.9]
+clara (smug): Upon inspection, the pebble fulfills every clause of the nest charter.
+[cam bernard]
+[face bernard gloomy 2.4]
+bernard (gloomy): In ninety four, I myself arrived seven minutes late to a huddle.
+[cam toby]
+toby (whisper): Truly, Bernard; what delayed a walker of your experience?
+[cam bernard]
+bernard (sleepy): I paused to admire a remarkably straight icicle, and time slipped.
+[cam clara]
+[face clara neutral 2]
+clara (neutral): Thank you for that candid historical disclosure, Bernard.
+[cam toby]
+[face toby giddy 1.8]
+toby (neutral): Does this mean my standing in the column is fully restored?
+[cam bernard]
+bernard (neutral): Walk at our exact speed for twelve minutes, and all is settled.
+[cam wide]
+alistair (neutral): Thus a delicate treaty of punctuality and stone heals the march.
+[hold 3]
+[title PART FIVE | A TRIUMPH OF THE SOUTH | 3.5]
+
+[set rookery]
+[cam wide 4.5]
+alistair (whisper): The moment arrives for which the continent has quietly waited.
+[hold 3]
+[cam toby]
+[act toby nod 1]
+toby (neutral): I place the smooth gray pebble into the north-west arc.
+[cam wide 4]
+[cam clara]
+[face clara smug 2.2]
+clara (smug): The perimeter is closed; the circle exhibits admirable calm.
+[cam edith]
+[face edith giddy 2]
+edith (whisper): Welcome home, little gray stone.
+edith (whisper): Even the egg appears noticeably more reassured by the symmetry.
+[cam toby]
+[face toby neutral 2]
+toby (neutral): It fits so neatly that one might think it always belonged there.
+[cam alistair]
+alistair (neutral): No trumpets sound, yet geometry has prevailed over the sleet.
+[cam clara]
+clara (neutral): I am closing the ledger of missing stones for the remainder of winter.
+[cam wide]
+edith (whisper): Now the circle can sit quietly while we resume our walking.
+
+[set ice]
+[cam wide 4.5]
+maren (neutral): Word travels slowly on the ice, yet I heard the pebble arrived.
+[cam bernard]
+[act bernard nod 0.9]
+bernard (neutral): The circle is complete, and the wind has shifted two degrees west.
+[cam maren]
+maren (neutral): Does a two-degree shift alter your plans for the afternoon?
+[cam bernard]
+[face bernard neutral 2.2]
+bernard (sleepy): Not remotely; we shall simply lean slightly into the breeze.
+[cam maren]
+[act maren wave 1]
+maren (smug): Farewell, noble walkers; I shall remain horizontal until Thursday.
+[cam bernard]
+bernard (neutral): I wish you a deeply productive stillness, Maren.
+[cam alistair]
+alistair (neutral): Different creatures answer the cold in their own respectable ways.
+[cam wide]
+
+[set ridge]
+[cam wide 5.5]
+alistair (neutral): And so, without fanfare or shortcut, the walk continues.
+[cam bernard]
+bernard (neutral): The snow remains firm, and the pace remains steady.
+[cam clara]
+clara (neutral): Every pebble is counted, and every bird is in proper sequence.
+[cam edith]
+edith (whisper): The snow remembers no footprints for long, which is very polite.
+[cam wide 5]
+[hold 3.5]
+alistair (neutral): Almost nothing has occurred, and yet everything essential endured.
+alistair (neutral): A stone reached its circle, a late bird kept pace, and nobody hurried.
+[cam alistair]
+[face alistair smug 2.6]
+alistair (smug): Let the record show this as a triumph of the southern hemisphere.
+[cam wide 5.5]
+[hold 4]
+[title | THE ICE CONTINUES | 4.5]

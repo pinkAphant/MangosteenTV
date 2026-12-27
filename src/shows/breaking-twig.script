@@ -1,0 +1,59 @@
+TITLE: NEST NEWS
+EP: S1E3 Breaking Twig
+CHANNEL: 54
+SET: yard
+SEED: 169
+CAMERA: manual
+CAST: rio, cluck, waddle
+ACTOR rio: name=Rio accent=#ffe14d wear=bowtie
+ACTOR cluck: name=Cluck accent=#fff8ee
+ACTOR waddle: name=Waddle accent=#fff4c4
+
+[title S1E3  BREAKING TWIG]
+[cam wide]
+rio (smug): Good evening. A twig has fallen off this nest. Stay calm.
+[cam cluck]
+cluck (panicked): I am live at the scene! The scene is one step to my left!
+[cam rio]
+rio (giddy): Thank you, Cluck. Describe what you are seeing bravely.
+[cam cluck]
+cluck (shout): It is a twig! It is on the grass! It fell with great force!
+[act cluck wiggle 0.8]
+[cam waddle]
+waddle (giddy): I am interviewing the twig now about its motives.
+cluck (furious): Waddle, that is a stick of the nest! Show some respect!
+[cam waddle]
+waddle (smug): The twig declines all comment. That is a twig's right.
+[cam rio]
+rio (shout): Declining comment is the loudest comment I have ever aired!
+[cam cluck]
+cluck (neutral): Update: the twig has not moved. I will keep standing here.
+[cam wide]
+rio (panicked): Cluck, is the nest stable? Are more twigs coming down?
+[cam cluck]
+cluck (giddy): The nest is holding! The nest is bold! More at eleven!
+[act cluck hop 0.8]
+[cam waddle]
+waddle (whisper): The twig whispered something. It said someday, maybe.
+[act waddle wave 0.8]
+rio (smug): Someday, maybe! Panels will argue that line for weeks!
+[cam cluck]
+cluck (gloomy): Nothing has happened for an hour. My legs are live too.
+[cam rio]
+rio (neutral): Then we go wall to wall. Wall one is me, beside the twig.
+[act rio nod 0.8]
+[cam waddle]
+waddle (giddy): I have named the twig. Its name is Steve. It approves.
+[act waddle hop 0.8]
+[cam cluck]
+cluck (panicked): You cannot name evidence! The evidence was fine alone!
+[cam wide]
+rio (shout): Steve the twig rolls one inch! History is happening slowly!
+[act rio spin 1]
+cluck (neutral): The birdbath is ready for him. The birdbath has no comment.
+[cam waddle]
+waddle (smug): Steve approves of the coverage. Steve is easy to cover.
+[cam rio]
+rio (giddy): That is Nest News. Steve will be with us all week, surely.
+[cam waddle]
+waddle (panicked): Tune in next time, when Steve meets the feather forecast!

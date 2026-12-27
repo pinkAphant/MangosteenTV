@@ -1,0 +1,60 @@
+TITLE: THE TINY CRUMB
+EP: S1E16 The Second Crumb
+CHANNEL: 64
+SET: bakery
+SEED: 116
+CAMERA: manual
+CAST: nib, fluff, daisy
+ACTOR nib: name=Nib color=#b9a27c accent=#f1e2c4 scale=0.95 wear=chefhat
+ACTOR fluff: name=Fluff color=#f3ead8 accent=#d9c7b0 scale=1 wear=scarf
+ACTOR daisy: name=Daisy color=#f1e7d2 accent=#6f5646 scale=1.2 wear=bowtie
+
+[title S1E16  THE SECOND CRUMB]
+[cam wide]
+nib (shout): Freeze the display case. There are two crumbs. We only employ one.
+[act nib bonk 0.9]
+[cam fluff]
+fluff (giddy): Oh, Nib. That is clearly the original crumb's wife. Look at the matching crusts.
+[cam nib]
+nib (furious): Crusts are not a marriage certificate, Fluff. I checked. It is not a form.
+[cam daisy]
+daisy (neutral): I can make it a form. I made the butter form. I made the ghost form.
+[act daisy nod 0.8]
+[cam wide]
+nib (shout): Unauthorized staff is a bakery emergency. Ask the first crumb if it hired a spouse.
+[cam fluff]
+fluff (giddy): He cannot answer, he is on vacation. We guarded a photograph of him instead.
+[act fluff wave 0.9]
+[cam daisy]
+daisy (giddy): The photograph is still guarding itself. I gave it a tiny clipboard.
+[cam wide]
+nib (neutral): Fine. Daisy, file the second crumb as staff. Name, position, and one sad backstory.
+daisy (smug): Name: Mrs. Crumb. Position: wife. Backstory: she married a crumb.
+[act daisy spin 1]
+[cam nib]
+nib (panicked): That is the same form as the marriage. Daisy, which ledger did you write in?
+[cam daisy]
+daisy (smug): The tiny ledger. Then the marriage registry. Then I merged them, for tidiness.
+[act nib bonk 0.9]
+[cam wide]
+nib (furious): Merged! So legally the bakery is married to its own employee of the month.
+[cam fluff]
+fluff (giddy): That is so romantic. Do you think they will have tiny toast children?
+[cam nib]
+nib (whisper): Do not say toast children. The registry is listening now. It has opinions.
+[act fluff wiggle 0.9]
+[cam daisy]
+daisy (giddy): Good news. The merge says the second crumb has worked here since Tuesday.
+[cam wide]
+nib (sleepy): Tuesday again. That cow has been carrying this bakery since Tuesday. Legally.
+[act daisy dance 1.1]
+[cam fluff]
+fluff (giddy): Then the wedding is settled. I will bake a cloud. Daisy, put it in the ledger.
+[cam nib]
+nib (smug): Fine. The second crumb may stay. But she fills out a form like everyone else.
+[act nib nod 0.8]
+daisy (neutral): Filed. She is now also the assistant manager and a kind of soup.
+[cam wide]
+fluff (giddy): A soup of love, Nib. Next week we hire the crumbs' first toast child.
+[act nib shrug 0.9]
+nib (sleepy): I will get the tiny paperwork. I already regret the tiny pen.

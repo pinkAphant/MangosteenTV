@@ -1,0 +1,53 @@
+TITLE: TECHNICALLY BEARS
+EP: S1E1 Roll Call
+CHANNEL: 48
+SET: camp
+SEED: 60
+CAST: hank, domino, kevin
+ACTOR hank: name=Hank wear=partyhat
+ACTOR domino: name=Domino
+ACTOR kevin: name=Kevin
+
+[title S1E1  ROLL CALL]
+[cam wide]
+hank (neutral): Welcome to the annual bear meeting. Please say your name and your bear.
+[act hank wave 1.1]
+domino (gloomy): Domino. Panda bear. I ate a chair today because it was bamboo.
+[cam kevin]
+kevin (giddy): Kevin! Koala bear! It is right there in the name!
+[act kevin hop 0.8]
+[cam hank]
+hank (sleepy): Kevin, we got a letter. From science.
+[cam wide]
+kevin (panicked): Do not open the letter!
+hank (gloomy): It says a koala is not a bear. It says you are a sort of damp backpack.
+[act kevin bonk 0.8]
+[cam domino]
+domino (whisper): I got a letter like that once. I ate it.
+[cam wide]
+kevin (furious): I have round ears! I have a nose! What else does a bear even have?
+hank (smug): Taxes, Kevin. A bear has taxes.
+[act domino nod 0.8]
+[cam kevin]
+kevin (shout): Then I will pay taxes! Who do I give the leaves to?
+[cam domino]
+domino (sleepy): He can have my taxes. I have never opened them.
+[act hank shrug 0.8]
+[cam wide]
+hank (neutral): There is one test. A true bear can sleep for five months.
+kevin (smug): Five months? I sleep twenty hours a day. I am doing it right now.
+[cam hank]
+hank (panicked): Twenty hours? Every day? Without a permit?
+[cam domino]
+domino (giddy): Hank. He is more bear than us. He is concentrated bear.
+[act kevin dance 1.1]
+[cam wide]
+hank (gloomy): I only sleep in winter. The rest of the year I just worry.
+kevin (neutral): Then you are a raccoon, Hank. I am so sorry.
+[act hank bonk 0.8]
+[cam hank]
+hank (sleepy): It does explain the bins.
+[cam wide]
+domino (smug): All in favor of Kevin running the meeting, please fall asleep.
+[act hank nod 0.8]
+kevin (whisper): Meeting adjourned. Nobody tell science.

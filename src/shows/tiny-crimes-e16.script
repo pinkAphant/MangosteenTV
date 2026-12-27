@@ -1,0 +1,54 @@
+TITLE: TINY FOREST DETECTIVES
+EP: S1E16 The Case of the Second Truffle
+CHANNEL: 66
+SET: forest
+SEED: 116
+CAMERA: manual
+CAST: truffle, squeak, prickle, truffle2=pig
+ACTOR truffle: name=Truffle color=#f2a6b3 accent=#ffd9df scale=1 wear=bowtie
+ACTOR squeak: name=Squeak color=#b9b4ad accent=#f3d6cf scale=0.82
+ACTOR prickle: name=Prickle color=#8a6a4a accent=#e8d2a8 scale=0.86 wear=shades
+ACTOR truffle2: name=Truffle color=#f2a6b3 accent=#ffd9df scale=1 wear=bowtie voice=EN_F1 speed=1.01 pitch=1 range=1.3 style=happy:0.6+excited:0.3
+
+[title S1E16  THE CASE OF THE SECOND TRUFFLE]
+[cam wide]
+squeak (panicked): The duplicate forest is done. Now it is duplicating detectives.
+truffle2 (furious): Freeze! You are under arrest for impersonating Truffle.
+[cam truffle]
+truffle (furious): That is my line. I wrote it. It is on my card.
+[act truffle2 bonk 0.8]
+[cam truffle2]
+truffle2 (smug): The card is also duplicated. Yours is a copy. Mine has the crumbs.
+[cam prickle]
+prickle (neutral): For the record, both badges are drawn on acorn shells.
+[act prickle shrug 0.8]
+[cam wide]
+squeak (panicked): This proves nothing! Except maybe everything! Mostly the nothing!
+prickle (smug): Correct. I will write it down in the official tone.
+[cam truffle]
+truffle (smug): Squeak, ask us the question. Only the real me will panic.
+[cam squeak]
+squeak (whisper): Okay. At the trial of the acorn, what did YOU eat?
+[cam truffle2]
+truffle2 (neutral): Evidence. Calmly. A detective never eats evidence in a panic.
+[act truffle wiggle 1]
+[cam truffle]
+truffle (shout): THE BADGE! I ATE THE BADGE AND THE ECHO CHARGED ME RENT!
+[cam squeak]
+squeak (giddy): That is the one. No innocent pig remembers the echo's rent.
+[act truffle dance 1.1]
+[cam truffle2]
+truffle2 (gloomy): Fine. I am the duplicate. The forest copied me from your luggage.
+prickle (neutral): The suitcase testified. Apparently it also photocopied.
+[cam wide]
+truffle (sleepy): Then I cannot arrest you. It would be impersonating myself twice.
+[act truffle2 nod 0.8]
+[cam prickle]
+prickle (whisper): New arrangement. Duplicate Truffle walks the duplicate forest beat.
+prickle (smug): You arrest clouds. I arrest luggage. Nobody touches the acorn.
+[cam truffle2]
+truffle2 (giddy): Agreed. If you need me, I will be two places. Only one is real.
+[cam wide]
+squeak (excited): Case closed! The forest has two detectives and one badge, shared.
+[act squeak hop 0.8]
+truffle (whisper): Next case: whoever keeps borrowing the wind is back for the moon.

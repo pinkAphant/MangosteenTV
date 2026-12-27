@@ -1,0 +1,64 @@
+TITLE: BREAD WEATHER
+EP: S1E1 A Low Pressure Sandwich
+CHANNEL: 71
+SET: rooftop
+SEED: 2371
+CAST: echo, crumb, pickles
+ACTOR crumb: wear=bowtie
+
+[title | S1E1  A LOW PRESSURE SANDWICH | 2.6]
+[cam wide]
+crumb (neutral): Good evening. A warm front is moving in from the bakery.
+[cam pickles]
+pickles (sleepy): How warm?
+[cam crumb]
+crumb (excited): Butter is sliding uphill.
+[cam wide]
+echo (whisper): I'm hearing a low rumble over the water tower.
+[act echo nod 0.6]
+[cam crumb]
+crumb (neutral): That's my stomach. We use it for thunder on quiet nights.
+[cam pickles]
+pickles (neutral): Crumb. The city wants to know if it's safe to hang out the washing.
+[cam crumb]
+crumb (smug): Absolutely. Light crumbs until midnight. Then clear skies.
+[cam wide]
+[fx 0.9]
+[act pickles hop 0.7]
+pickles (furious): A bagel just went through my pillowcase!
+[cam echo]
+echo (panicked): There's a whole flock of them. They're flying in a ring.
+[cam crumb]
+crumb (whisper): That's one bagel, Echo. You're hearing it go around.
+[cam wide]
+[act echo spin 1]
+echo (excited): Oh! He's looking for somewhere to land.
+[cam pickles]
+pickles (shout): Put the little red light on!
+[cam crumb]
+crumb (gloomy): We ate the little red light.
+[cam pickles]
+[face pickles furious 0.7]
+[cam crumb]
+crumb (neutral): It was a cherry tomato. We all agreed it was getting soft.
+[cam echo]
+echo (whisper): I can talk him down. Give me the microphone.
+[cam wide]
+[act crumb wave 0.6]
+[cam echo]
+echo (neutral): Bagel One, lower your sesame seeds. Aim for the square of butter.
+[cam wide]
+[fx 0.8]
+[face crumb panicked 0.8]
+pickles (whisper): Did he make it?
+[cam crumb]
+crumb (gloomy): Right around my neck.
+[cam pickles]
+pickles (giddy): Oh, that's a lovely collar.
+[cam wide]
+echo (panicked): Crumb? There's another sound.
+crumb (whisper): Please be a croissant.
+[cam echo]
+echo (neutral): It's the washing. Your pillowcase is coming back.
+[cam crumb]
+crumb (shout): Everybody inside! It's full of forks!

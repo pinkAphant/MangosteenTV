@@ -1,0 +1,82 @@
+TITLE: PAPER WINGS AIRPORT
+EP: S1E7 Delay Is a Destination
+CHANNEL: 68
+SET: rooftop
+SEED: 407
+CAST: trio=penguin, waddle, russet
+ACTOR trio: name="Three Penguins" color=#3f4a5c accent=#f4f4ee scale=1 voice=EN_M1 speed=1.02 pitch=2 range=1.3 style=excited:0.5+sad:0.3
+ACTOR waddle: name=Waddle accent=#fff4c4 scale=0.95
+ACTOR russet: name=Russet color=#d9682f accent=#fff1dc scale=1.05 wear=none
+
+[title S1E7  DELAY IS A DESTINATION]
+[cam wide]
+trio (neutral): Attention, passengers. Flight seven is delayed.
+[cam waddle]
+waddle (smug): How long?
+[cam russet]
+russet (neutral): The runway ruler says next week.
+[cam trio]
+trio (panicked): That ruler was one foot long this morning.
+[cam wide]
+russet (smug): It has been stretched by waiting. Waiting is very long.
+[act russet shrug 0.8]
+[cam waddle]
+waddle (giddy): The passengers are landmarks now. That one is a clock tower.
+[act waddle wave 0.9]
+[cam trio]
+trio (whisper): Do clock towers need boarding passes?
+[cam russet]
+russet (gloomy): Only if they have shadows. Security still has questions.
+[act trio bonk 0.8]
+[cam wide]
+waddle (shout): I could pull the runway toward us.
+trio (furious): No, Waddle. Last time you helped, tomorrow lost its luggage.
+[act trio bonk 0.8]
+[cam russet]
+russet (whisper): Pull it gently. Maybe the plane will arrive yesterday.
+[cam trio]
+trio (sleepy): Yesterday is still waiting for its napkin map.
+[act trio nod 0.8]
+[cam waddle]
+waddle (smug): Then the plane is already here.
+[cam russet]
+russet (neutral): Where is here?
+[cam wide]
+waddle (giddy): Exactly. It is a very small airport.
+[act waddle hop 0.8]
+[cam russet]
+russet (gloomy): It is hiding in the space between the ruler's marks.
+[cam trio]
+trio (neutral): That space is called an inch.
+[cam waddle]
+waddle (panicked): Then the plane is one inch late.
+[act trio shrug 0.8]
+[cam wide]
+trio (shout): Waddle, do not announce anything.
+[cam russet]
+russet (furious): Please do not.
+[cam waddle]
+waddle (shout): Attention. The delayed flight has arrived.
+[act waddle wave 1]
+[cam trio]
+trio (panicked): From where?
+[cam waddle]
+waddle (smug): Nowhere. It did not come from anywhere.
+[act russet bonk 0.8]
+[cam russet]
+russet (neutral): Stamp it ARRIVED.
+[cam trio]
+trio (gloomy): The stamp is in lost-and-found.
+[cam wide]
+waddle (giddy): Then lost-and-found has finally arrived.
+[act waddle spin 0.9]
+[cam trio]
+trio (sleepy): Look, the plane has reached next week.
+[cam waddle]
+waddle (shout): Good. Flight eight is boarding at the water tower.
+[cam russet]
+russet (smug): That is the clock tower.
+[act russet shrug 0.8]
+[cam wide]
+waddle (neutral): Then delay is a destination.
+[act waddle hop 0.9]

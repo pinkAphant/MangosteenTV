@@ -1,0 +1,84 @@
+TITLE: THE TINY CRUMB
+EP: S1E14 The Last Page
+CHANNEL: 64
+SET: bakery
+SEED: 1414
+CAST: nib, fluff, daisy
+ACTOR nib: name=Nib color=#b9a27c accent=#f1e2c4 scale=0.95 wear=chefhat
+ACTOR fluff: name=Fluff color=#f3ead8 accent=#d9c7b0 scale=1 wear=scarf
+ACTOR daisy: name=Daisy color=#f1e7d2 accent=#6f5646 scale=1.2 wear=bowtie
+
+[title S1E14  THE LAST PAGE]
+[cam wide]
+nib (neutral): The ledger has one page left. Please do not use it for anything.
+[cam fluff]
+fluff (giddy): Nib, every order on this page says tiny crumb.
+[cam daisy]
+daisy (neutral): That is impossible. Nobody orders one crumb. It is not even a bite.
+[cam wide]
+nib (gloomy): They do. Then they leave it here. We are a crumb library.
+[cam fluff]
+fluff (whisper): The crumb is preparing to leave.
+[cam nib]
+nib (shout): A crumb cannot leave. It has no legs, no ticket, and no form.
+[cam daisy]
+daisy (neutral): It has a tiny hat. That counts as luggage.
+[act daisy nod 0.8]
+[cam fluff]
+fluff (gloomy): Look at it. It is practicing goodbyes in the flour.
+[cam nib]
+nib (furious): That is not goodbye. That is a fingerprint. We have a very small burglar.
+[cam wide]
+daisy (giddy): If our crumb is leaving, we should bake it a farewell banquet.
+[act daisy hop 0.8]
+[cam fluff]
+fluff (giddy): Yes! We can serve everything except crumb.
+[cam nib]
+nib (neutral): A banquet requires a customer. The crumb has not filled out page one.
+[cam daisy]
+daisy (smug): I will make a soup. We can put the bowl around it.
+[cam wide]
+[fx 2]
+[cam nib]
+nib (shout): That is not soup. That is a hat for a puddle.
+[cam fluff]
+fluff (gloomy): It is leaving because nobody remembers its birthday.
+[cam nib]
+nib (panicked): We remember! The ledger recorded the candle as an employee!
+[cam daisy]
+daisy (giddy): Then the candle can serve the soup. I will bake a chair.
+[act daisy spin 0.9]
+[cam fluff]
+fluff (giddy): The table should be bread. The chair should be bread. The goodbye should be bread.
+[act fluff dance 1.1]
+[cam nib]
+nib (neutral): We cannot eat the furniture. The last page is for orders, not farewells.
+[cam daisy]
+daisy (smug): Then order the banquet. I will write it very large.
+[cam nib]
+nib (smug): Fine. One farewell banquet, extra crumb, hold the crumb.
+[act nib nod 0.8]
+[cam wide]
+fluff (panicked): It is gone!
+[act fluff hop 0.8]
+[cam daisy]
+daisy (neutral): The crumb has left a tiny note. It says, thank you for the hat.
+[act daisy shrug 0.8]
+[cam nib]
+nib (furious): That is theft. The hat was bakery property.
+[cam fluff]
+fluff (whisper): Wait. Tuesday has opened the ledger. There is a letter in it.
+[cam daisy]
+daisy (smug): The last page says customer, bakery. Address, this room.
+[act daisy bonk 0.8]
+[cam nib]
+nib (panicked): We have been ordering the crumb from ourselves?
+[act nib bonk 0.8]
+[cam fluff]
+fluff (giddy): Every customer was the bakery wearing a different hat.
+[cam wide]
+daisy (neutral): Then the crumb did not leave. It went home.
+[act daisy nod 0.8]
+[cam nib]
+nib (gloomy): Close the ledger. The bakery would like to order its crumb back.
+[act nib shrug 0.8]

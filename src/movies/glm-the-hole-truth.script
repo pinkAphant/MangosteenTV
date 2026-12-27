@@ -1,0 +1,42 @@
+TITLE: THE HOLE TRUTH
+SEED: 2
+FOOD: donut
+CAST: fox=fox, bear=bear
+ACTOR fox: name=FOX color=#e2572b scale=1 glasses=false speed=0.95
+ACTOR bear: name=BEAR color=#9a5b32 scale=1 glasses=false speed=1.06
+
+[title museum - cave - volcano]
+[cam auto]
+
+[set museum]
+[hold 0.6]
+fox (smug): Welcome to the museum. Tonight we auction the hole in our only donut.
+bear (giddy): I have waited my whole life to own a hole. I brought a jar for it.
+fox (neutral): The hole is priceless. It is also the only thing holding the donut together.
+[act fox wave 0.8]
+fox (shout): Bidding starts at one crumb. Do I hear two crumbs?
+bear (furious): Two crumbs! I would pay three, but I only have two and a jar.
+fox (giddy): Sold to the bear! Please do not shake the hole. It is load bearing.
+[act bear hop 0.8]
+
+[set cave]
+[hold 0.6]
+bear (whisper): I will keep it next to my other nothing. They can be nothing together.
+fox (panicked): Wait. Without the hole, the donut is just a sad round brick.
+[act fox bonk 0.8]
+[fx 2]
+fox (gloomy): The donut has become a bagel with no destiny. Security, weep quietly.
+bear (smug): Do not worry. I am a professional. I will return the hole at once.
+[act bear spin 0.8]
+bear (shout): I am reinstalling the hole! Everyone look away, it is shy!
+
+[set volcano]
+[hold 0.6]
+fox (sleepy): The hole is back. The donut is a donut. The museum remains open.
+bear (giddy): I would like to bid on the smell next. I have a jar for that too.
+fox (smug): The smell is not for sale. The smell is how we know the donut is loyal.
+[act fox nod 0.8]
+fox (neutral): Come back tomorrow, when we auction the shadow of a very good chair.
+[act bear dance 0.8]
+bear (whisper): I will bring two jars. One for the shadow, one for my feelings.
+fox (giddy): The museum thanks you. Please exit through the hole. It is a door now.

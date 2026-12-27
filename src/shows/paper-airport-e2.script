@@ -1,0 +1,62 @@
+TITLE: PAPER WINGS AIRPORT
+EP: S1E2 Gate Number Maybe
+CHANNEL: 68
+SET: rooftop
+SEED: 202
+CAST: trio=penguin, waddle, russet
+ACTOR trio: name="Three Penguins" color=#3f4a5c accent=#f4f4ee scale=1 voice=EN_M1 speed=1.02 pitch=2 range=1.3 style=excited:0.5+sad:0.3
+ACTOR waddle: name=Waddle accent=#fff4c4 scale=0.95
+ACTOR russet: name=Russet color=#d9682f accent=#fff1dc scale=1.05 wear=none
+
+[title S1E2  GATE NUMBER MAYBE]
+[cam wide]
+russet (smug): An airport needs boarding passes. I have invented them.
+waddle (giddy): Good! I have invented Gate Number Maybe. It is this puddle.
+[act waddle hop 0.8]
+[cam trio]
+trio (neutral): The puddle is beside the ruler. That makes it an international puddle.
+[cam russet]
+russet (giddy): My boarding pass is a leaf with the word PASS written on it.
+[cam wide]
+waddle (neutral): Does it say which seat?
+russet (smug): It says SEAT. There was no room for the number.
+[act trio nod 0.8]
+[cam trio]
+trio (gloomy): Very official. The leaf has more authority than we do.
+[cam waddle]
+waddle (whisper): I do not need a pass. I am already inside the puddle.
+[act russet bonk 0.8]
+[cam russet]
+russet (shout): You cannot board from inside the gate. That is airport math.
+[cam wide]
+trio (panicked): Look! The tomorrow plane is landing again!
+[act trio spin 1.1]
+waddle (shout): It is early! Tomorrow came in the mail!
+[cam trio]
+trio (giddy): We are landing by the ruler. One, two, three, four, five, splash.
+[act waddle wiggle 0.8]
+[cam wide]
+russet (neutral): Check the seats. Every passenger must present a leaf.
+trio (gloomy): There is one blank seat and no passenger.
+[cam waddle]
+waddle (whisper): Maybe the passenger is invisible. Or very flat.
+[cam russet]
+russet (smug): No. The seat is blank because it has not been filled in yet.
+[act trio shrug 0.8]
+[cam trio]
+trio (sleepy): Then the passenger is still tomorrow. We cannot charge them for snacks.
+[cam wide]
+waddle (giddy): I will sit in the blank seat and become tomorrow.
+russet (panicked): You cannot. I stamped the seat with my foot.
+[act waddle bonk 0.8]
+[cam trio]
+trio (smug): Good. A foot stamp is the highest form of airport math.
+[cam russet]
+russet (neutral): The problem is solved. We will leave the seat for tomorrow.
+[cam wide]
+waddle (giddy): Then tomorrow needs a boarding pass. I gave it to the puddle.
+[act russet shrug 0.8]
+trio (whisper): The puddle has boarded. Please remain calm during the splash.
+[cam waddle]
+waddle (smug): Gate Number Maybe is now Gate Number Tuesday.
+[act trio dance 1.1]

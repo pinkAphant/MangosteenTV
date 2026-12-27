@@ -2,7 +2,7 @@ import fs from 'node:fs'
 import assert from 'node:assert/strict'
 import { tests } from './prompts.mjs'
 import { direct } from './direct.mjs'
-import { parseScript } from '../../src/engine/screenplay.ts'
+import { parseScript, toScript } from '../../src/engine/screenplay.ts'
 const dir = '.training/dual/'
 const report = JSON.parse(fs.readFileSync(dir + 'report.json'))
 assert.equal(report.tuned.results.length, 12)
@@ -30,9 +30,12 @@ for (const [i, [slug, cuts, food, drop]] of stages.entries()) {
   }
   show.cues[0].sub = t.sets.join(' - ')
   const json = JSON.stringify(show, null, 2) + '\n'
-  const path = 'src/' + (movie ? 'movies' : 'shows') + '/glm-' + slug + '.json'
-  if (fs.existsSync(path)) assert.equal(fs.readFileSync(path, 'utf8'), json, 'A local edit exists at ' + path)
-  else fs.writeFileSync(path, json, { flag: 'wx' })
+  const flat = toScript(show)
+  const scriptPath = 'src/' + (movie ? 'movies' : 'shows') + '/glm-' + slug + '.script'
+  const jsonPath = 'src/' + (movie ? 'movies' : 'shows') + '/glm-' + slug + '.json'
+  if (fs.existsSync(scriptPath)) assert.equal(fs.readFileSync(scriptPath, 'utf8'), flat, 'A local edit exists at ' + scriptPath)
+  else if (fs.existsSync(jsonPath)) assert.equal(fs.readFileSync(jsonPath, 'utf8'), json, 'A local edit exists at ' + jsonPath)
+  else fs.writeFileSync(scriptPath, flat, { flag: 'wx' })
   fs.writeFileSync(folder + slug + '.json', json)
   fs.writeFileSync(folder + slug + '.txt', script + '\n')
   console.log(show.title, dialogue(show).length)
@@ -56,9 +59,12 @@ for (const [task, slug, food] of [
   const { validateMovie, validateShow } = await import('../../src/engine/showScript.ts')
   const ready = (movie ? validateMovie : validateShow)(show)
   const json = JSON.stringify(ready, null, 2) + '\n'
-  const path = 'src/' + (movie ? 'movies' : 'shows') + '/glm-' + slug + '.json'
-  if (fs.existsSync(path)) assert.equal(fs.readFileSync(path, 'utf8'), json)
-  else fs.writeFileSync(path, json, { flag: 'wx' })
+  const flat = toScript(ready)
+  const scriptPath = 'src/' + (movie ? 'movies' : 'shows') + '/glm-' + slug + '.script'
+  const jsonPath = 'src/' + (movie ? 'movies' : 'shows') + '/glm-' + slug + '.json'
+  if (fs.existsSync(scriptPath)) assert.equal(fs.readFileSync(scriptPath, 'utf8'), flat)
+  else if (fs.existsSync(jsonPath)) assert.equal(fs.readFileSync(jsonPath, 'utf8'), json)
+  else fs.writeFileSync(scriptPath, flat, { flag: 'wx' })
   fs.writeFileSync(folder + slug + '.json', json)
   fs.writeFileSync(folder + slug + '.txt', row.content + '\n')
   console.log(ready.title, ready.cues.filter((c) => c.do === 'say').length)

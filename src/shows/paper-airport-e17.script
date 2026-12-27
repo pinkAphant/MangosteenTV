@@ -1,0 +1,49 @@
+TITLE: PAPER WINGS AIRPORT
+EP: S1E17 The Suitcase Goes to School
+CHANNEL: 68
+SET: rooftop
+SEED: 118
+CAMERA: manual
+CAST: trio=penguin, waddle, russet
+ACTOR trio: name="Three Penguins" color=#3f4a5c accent=#f4f4ee scale=1 voice=EN_M1 speed=1.02 pitch=2 range=1.3 style=excited:0.5+sad:0.3
+ACTOR waddle: name=Waddle accent=#fff4c4 scale=0.95
+ACTOR russet: name=Russet color=#d9682f accent=#fff1dc scale=1.05 wear=none
+
+[title S1E17  THE SUITCASE GOES TO SCHOOL]
+[cam wide]
+trio (excited): Big day at the airport. The water tower suitcase starts pilot school today.
+[act trio hop 0.8]
+waddle (giddy): I brought snacks. They are crackers I already chewed, for morale.
+[cam russet]
+russet (smug): The teacher is a paper airplane. It has a masters degree in drifting.
+[cam wide]
+russet (neutral): Class, today we learn where you have been going all these years.
+[act trio nod 0.8]
+[cam trio]
+trio (giddy): The suitcase says it has been going to the moon. It has the sticker.
+waddle (smug): That sticker is from the lost-and-found box. Everything is from the moon now.
+[act trio shrug 0.8]
+[cam wide]
+russet (sleepy): The teacher is napping on the wind. Paper airplanes grade on a curve.
+waddle (panicked): Then who teaches the suitcase to fly? It has no wings. It has a handle.
+[act russet shrug 0.8]
+[cam trio]
+trio (sleepy): The suitcase has enrolled in the napping too. It is very committed.
+russet (shout): Wake up, student. The final exam is simple. Point at the moon.
+[act waddle wiggle 0.9]
+[cam wide]
+waddle (excited): It is pointing at the moon! Or it fell over. Either way, it is pointing.
+[act trio dance 1.1]
+[cam russet]
+russet (giddy): That is a perfect score. A suitcase that points at the moon is control tower material.
+[cam trio]
+trio (smug): Control tower? It is smaller than Gate Number Maybe. Maybe that is better.
+[act waddle bonk 0.8]
+[cam wide]
+waddle (shout): Congratulations, suitcase! You graduated by falling over with confidence.
+russet (neutral): It has outlived two puddles, one tomorrow, and a pigeon. It earned this.
+[act trio wave 1]
+[cam russet]
+russet (smug): All planes must now land on the moon, because the tower points there.
+[cam waddle]
+waddle (whisper): Next week, flight school for the napkin map. It already knows the way.

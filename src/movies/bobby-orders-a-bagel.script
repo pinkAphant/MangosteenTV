@@ -1,0 +1,58 @@
+TITLE: BOBBY ORDERS A BAGEL
+RATING: G
+SEED: 1147
+CAMERA: manual
+CAST: clod, bobby, ant
+
+[title It is 11:47 AM]
+
+[set counter]
+bobby (neutral): One plain bagel, please.
+clod (giddy): One plain bagel! Coming right up!
+bobby (neutral): Thanks. It is for my niece.
+[cam clod]
+[face clod panicked 1.6]
+clod (whisper): Oh. Is she near the bagel?
+[cam bobby]
+bobby (neutral): She is at soccer.
+[cam clod]
+clod (whisper): Soccer. I see. Say no more.
+[cam wide]
+[act clod spin]
+clod (smug): I have removed the hole. Holes can be a lot.
+[cam bobby]
+[face bobby neutral 1.4]
+bobby (neutral): I wanted the hole.
+[cam clod]
+clod (gloomy): You are so brave.
+[cam wide]
+bobby (neutral): I am just hungry.
+clod (whisper): I also made the bagel quieter.
+bobby (panicked): Was it loud?
+clod (smug): We will never know.
+[fx 2.4]
+clod (giddy): That is three forty seven, plus twenty four percent.
+[cam bobby]
+bobby (neutral): What is the twenty four percent?
+[cam clod]
+clod (smug): Gentleness.
+[cam bobby]
+[face bobby gloomy 1.8]
+[cam wide]
+ant (giddy): Hi! One plain bagel for the soccer kid?
+bobby (neutral): With a hole?
+[cam ant]
+ant (smug): It is a bagel. That is how you can tell.
+[cam bobby]
+[face bobby giddy 1.6]
+
+[set street]
+bobby (neutral): You did not ask me anything about her.
+ant (neutral): You told me what she wanted.
+[cam ant]
+ant (giddy): So what position does she play?
+[cam bobby]
+bobby (giddy): Goalie. Nothing gets past her.
+[cam wide]
+[act ant hop]
+[title THE HOLE THING | Plain. As ordered. | 3.5]

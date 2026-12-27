@@ -1,0 +1,63 @@
+TITLE: THE POND REPORT
+EP: S1E4 The Gossip Desk
+CHANNEL: 59
+SET: pond
+SEED: 119
+CAST: gulp, marge, dot
+ACTOR gulp: name=Gulp wear=bowtie
+ACTOR marge: name=Marge
+ACTOR dot: name=Dot
+
+[title S1E4  THE GOSSIP DESK]
+[cam wide]
+gulp (shout): Breaking news! The Pond Report now covers gossip, legally!
+[cam marge]
+marge (sleepy): Gossip is not news. Gossip is news with the facts removed.
+[cam gulp]
+gulp (giddy): Removed facts travel faster! That is why they are breaking!
+[cam dot]
+dot (giddy): I have a source! My source is everyone, all at once!
+[cam marge]
+marge (neutral): A source that is everyone cannot be checked by anyone.
+[cam gulp]
+gulp (smug): Then it checks itself! Welcome to the Gossip Desk, pond!
+[act gulp wave 0.9]
+[cam dot]
+dot (whisper): Hot gossip! Marge slept through the storm and called it work.
+[cam marge]
+marge (furious): I am right here, Dot. My bow is also right here, listening.
+[cam dot]
+dot (neutral): Sources confirm the bow heard everything and said nothing.
+[act dot wiggle 0.8]
+[cam marge]
+marge (gloomy): This desk has no standards, no shame, and my chair.
+[cam gulp]
+gulp (panicked): Marge, you are now the corrections desk. Correct the gossip!
+[cam marge]
+marge (sleepy): Correction one: Dot is a bunny. Correction two: I tried.
+[cam dot]
+dot (smug): The corrections desk is gossiping! This is a big story!
+[act dot dance 1]
+[cam gulp]
+gulp (furious): Then the corrections segment must correct itself at once!
+[act gulp bonk 0.9]
+[cam marge]
+marge (smug): Correction three: this desk was right all along, twice.
+[cam dot]
+dot (panicked): Urgent update! The gossip has run out! There is no more!
+[act dot hop 0.8]
+[cam gulp]
+gulp (giddy): Impossible! I am the gossip! Put me on the record!
+[cam marge]
+marge (neutral): The record shows you ate the microphone in the last segment.
+[act marge shrug 0.8]
+[cam gulp]
+gulp (whisper): That gossip is hurtful, outdated, and completely true.
+[cam wide]
+dot (gloomy): So every rumor we aired today is now a correction.
+[cam gulp]
+gulp (neutral): Then we aired zero gossip, and the pond owes us nothing.
+[cam marge]
+marge (whisper): The desk is closed. The bow will issue a full statement.
+[cam gulp]
+gulp (smug): Tomorrow, I will rest my voice, because it deserves a medal.

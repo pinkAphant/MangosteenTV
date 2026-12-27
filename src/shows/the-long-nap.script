@@ -1,0 +1,66 @@
+TITLE: TOAD HELLO
+EP: S1E4 The Long Nap
+CHANNEL: 61
+SET: yard
+SEED: 128
+CAST: grumble=toad, pebble=toad, moss=toad
+ACTOR grumble: color=#7a6a38 accent=#c4b06a scale=1.15 voice=EN_M1 speed=0.97 pitch=-5 range=0.55 style=tired:0.4+sad:0.3
+ACTOR pebble: color=#8a7844 accent=#d8c888 scale=0.9 voice=EN_F2 speed=1.03 pitch=3 range=1.3 style=excited:0.5+happy:0.4
+ACTOR moss: color=#5e6a32 accent=#b7c46a scale=1.05 voice=EN_F1 speed=0.98 pitch=-2 range=0.8 style=soft:0.6+tender:0.4
+
+[title S1E4  THE LONG NAP]
+[cam wide]
+grumble (sleepy): Winter is coming, so city hall is now a nap committee.
+[cam pebble]
+pebble (giddy): I made a schedule for the nap, written entirely in pencil!
+[act pebble hop 0.8]
+[cam grumble]
+grumble (neutral): Pencil? A nap should be written in stone and then sat on.
+[cam pebble]
+pebble (smug): Pencil means the nap can be moved to a better winter.
+[cam moss]
+moss (whisper): I will miss everyone during the nap, quietly, a lot.
+[cam grumble]
+grumble (gloomy): Moss, the nap has not started. You are missing us early.
+[cam moss]
+moss (sleepy): I like to miss people in advance. It saves time later.
+[cam pebble]
+pebble (giddy): Item two: the wake-up date. I wrote spring, in pencil.
+[act pebble wiggle 0.8]
+[cam wide]
+grumble (furious): In pencil? Then spring is optional! Naps need endings!
+[cam pebble]
+pebble (panicked): Endings can be erased. That is what makes mine flexible!
+[cam moss]
+moss (whisper): I would miss the ending too, if we erase it. Softly.
+[cam grumble]
+grumble (neutral): Nobody erase spring. Spring is load-bearing for toads.
+[act grumble shrug 0.8]
+[cam pebble]
+pebble (smug): Fine. The nap starts today and ends whenever it ends.
+[cam grumble]
+grumble (smug): I approve. I have been ready for this nap since Tuesday.
+[cam pebble]
+pebble (panicked): You cannot nap yet! We have not scheduled the napping!
+[cam grumble]
+grumble (sleepy): Watch me. Committee adjourned. Wake me for the arguing.
+[act grumble nod 0.8]
+[cam moss]
+moss (neutral): He naps so easily. I will miss this meeting very much.
+[cam pebble]
+pebble (giddy): Problem solved: Tuesday can sit on the whole schedule!
+[act pebble spin 1]
+[cam grumble]
+grumble (neutral): The schedule is held down. Now the nap has structure.
+[cam wide]
+moss (gloomy): Goodbye, stump. Goodbye, barrel. Goodbye, my own echo.
+[cam pebble]
+pebble (whisper): Moss, you will see us in spring. We are right there.
+[cam moss]
+moss (sleepy): Then goodbye again, in case spring is also in pencil.
+[act moss wave 0.9]
+[cam pebble]
+pebble (shout): Next season: Tuesday runs everything, by sitting on it!
+[cam grumble]
+grumble (smug): Finally, a candidate I trust. Goodnight, city hall.
+[act grumble shrug 0.8]

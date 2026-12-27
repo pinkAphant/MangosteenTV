@@ -1,0 +1,67 @@
+TITLE: TINY FOREST DETECTIVES
+EP: S1E10 The Borrowed Wind
+CHANNEL: 66
+SET: forest
+SEED: 1010
+CAST: truffle, squeak, prickle
+ACTOR truffle: name=Truffle color=#f2a6b3 accent=#ffd9df scale=1 wear=bowtie
+ACTOR squeak: name=Squeak color=#b9b4ad accent=#f3d6cf scale=0.82
+ACTOR prickle: name=Prickle color=#8a6a4a accent=#e8d2a8 scale=0.86 wear=shades
+
+[title S1E10  THE BORROWED WIND]
+[cam wide]
+truffle (neutral): The wind is gone, and every leaf hangs in the air like a witness.
+[cam squeak]
+squeak (whisper): I questioned one. It refused to fall without legal counsel.
+[act prickle bonk 0.8]
+[cam prickle]
+prickle (smug): Leaves need wind, not counsel. Somebody took it.
+[cam wide]
+truffle (shout): Then I arrest that cloud. It has been loitering since breakfast.
+[cam squeak]
+squeak (neutral): Clouds cannot steal wind. They are mostly weather and poor decisions.
+[cam prickle]
+prickle (sleepy): Also, the cloud is not moving. Without wind, it is under house arrest.
+[cam truffle]
+truffle (furious): I am placing the cloud under forest arrest. Cloud, put up your rain.
+[act truffle bonk 0.8]
+[cam wide]
+squeak (giddy): Look! The acorn is back beneath the oldest tree, and it has new roots.
+[cam prickle]
+prickle (neutral): Those are not roots. They are knots, and the wind is tied inside them.
+[cam truffle]
+truffle (smug): The wind is tiny? I knew that acorn was a mastermind.
+[cam squeak]
+squeak (whisper): It is packed very tightly, like Tuesday inside the stolen moonlight.
+[cam prickle]
+prickle (smug): Three knots. One for the shadow, one for the echo, one for the wind.
+[cam truffle]
+truffle (panicked): That is a shopping list. I am arresting it before it shops.
+[act truffle shrug 0.8]
+[cam squeak]
+squeak (giddy): It is not shopping. It is packing. Those roots are luggage straps.
+[cam prickle]
+prickle (giddy): The shell is a suitcase. The wind is a sail. The acorn is traveling.
+[act prickle nod 0.8]
+[cam truffle]
+truffle (shout): Nobody travels without a ticket. Show me its acorn passport.
+[cam squeak]
+squeak (neutral): The passport says destination moon. The cloud is listed as weather.
+[cam prickle]
+prickle (neutral): Then the cloud is innocent. It was waiting to work the departure.
+[cam wide]
+truffle (giddy): Case closed. I release the cloud and arrest the nearest mushroom.
+[act truffle dance 1.1]
+[cam squeak]
+squeak (smug): The mushroom is not a suspect. It is a snack with a hat.
+[cam prickle]
+prickle (whisper): Untie the wind. The knots are loosening, and the acorn is leaving.
+[cam wide]
+squeak (panicked): It is gone! It left a note that says, do not follow me.
+[act squeak hop 0.8]
+[cam prickle]
+prickle (gloomy): Too late. The note has grown legs, and now it is walking.
+[act prickle wiggle 0.8]
+[cam truffle]
+truffle (smug): Pack the mushroom. We are taking this case to the moon.
+[act truffle wave 1.1]

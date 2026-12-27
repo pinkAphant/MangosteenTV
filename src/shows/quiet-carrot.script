@@ -1,0 +1,66 @@
+TITLE: BUNNY HELLO
+EP: S1E4 The Quiet Carrot
+CHANNEL: 58
+SET: yard
+SEED: 132
+CAST: clover=bunny, thump=bunny, nib=bunny
+ACTOR clover: color=#e8d8c8 accent=#f6eee4 scale=1 voice=EN_F2 speed=1.03 pitch=5 range=1.55 style=happy:0.8+excited:0.3
+ACTOR thump: color=#c4a888 accent=#f0e0c8 scale=1.1 voice=EN_M1 speed=1 pitch=-3 range=0.85 style=loud:0.5+happy:0.3
+ACTOR nib: color=#f0d8b0 accent=#fff4e4 scale=0.9 voice=EN_F1 speed=0.99 pitch=2 range=1.2 style=tender:0.5+happy:0.4
+
+[title S1E4  THE QUIET CARROT]
+[cam wide]
+nib (whisper): Two carrots in the patch refuse to share the sunlight.
+[cam clover]
+clover (giddy): A carrot feud! I believe this is the biggest news yet!
+[cam thump]
+thump (shout): Silence in the patch! The carrots are trying to think!
+[act thump hop 0.7]
+[cam nib]
+nib (neutral): They fight about tops. One was born under a leaf.
+[cam clover]
+clover (smug): As translator, I speak bunny to bunny, flawlessly, both!
+[cam thump]
+thump (furious): Translate this: QUIET. My foot has a stomping quota!
+[cam nib]
+nib (whisper): I will meet each carrot privately, with one notebook.
+[cam clover]
+clover (neutral): The left carrot says the right one is too smooth.
+[cam thump]
+thump (shout): Smoothness is a crime! I knew it! The foot knew first!
+[cam clover]
+clover (giddy): The right one replies: the left one is too curly!
+[act clover wave 0.8]
+[cam wide]
+nib (smug): Both grievances noted. Neither carrot will apologize.
+[act nib nod 0.8]
+[cam thump]
+thump (neutral): Then they can be quiet at each other from over there.
+[cam clover]
+clover (panicked): Thump, your enforcing is louder than the argument was!
+[cam thump]
+thump (panicked): This is my quiet voice! My loud voice is much worse!
+[act thump bonk 0.9]
+[cam nib]
+nib (whisper): Proposal one: no carrot points at the other's top.
+[cam clover]
+clover (giddy): Both carrots agree! I believed it into agreement!
+[act clover spin 1]
+[cam thump]
+thump (smug): Clause two: silence, forever, enforced by my foot.
+[cam nib]
+nib (gloomy): Forever silence makes the signing very hard to hear.
+[cam clover]
+clover (smug): Then we sign with a leaf, because paper scares roots.
+[cam nib]
+nib (giddy): My leaf is official! The treaty is signed and believed!
+[act nib wave 0.9]
+[cam wide]
+thump (shout): Peace is declared! Quietly! Very, very quietly, now!
+[cam clover]
+clover (neutral): The carrots settled in, holding hands below the dirt.
+[cam nib]
+nib (whisper): Next time, lunch repays our leaf, with real interest!
+[cam clover]
+clover (giddy): I believe lunch will pay. That is what believing is!
+[act clover hop 0.8]

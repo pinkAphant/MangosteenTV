@@ -1,0 +1,63 @@
+TITLE: OPEN MIC AT THE DRY HAM
+EP: S1E6 The Third Joke
+CHANNEL: 51
+SET: club
+SEED: 149
+CAST: wallace, pickles, marge
+ACTOR wallace: name=Wallace wear=bowtie+tophat
+ACTOR pickles: name=Pickles
+ACTOR marge: name=Marge
+
+[title S1E6  THE THIRD JOKE]
+[cam wide]
+wallace (shout): Dry Ham! Tonight is history! Tonight is joke number three!
+[act wallace hop 0.8]
+[cam marge]
+marge (sleepy): Wait. I am still doing the club taxes. Keep it deductible.
+[cam pickles]
+pickles (gloomy): I never left last week. The door is still stuck, by the way.
+[cam wallace]
+wallace (giddy): I wrote joke three on a napkin! A very damp napkin!
+wallace (neutral): Let me just read the setup. Why did the crab...
+[cam marge]
+marge (smug): Did you say crab, or did the ink bleed into a puddle?
+[cam wallace]
+wallace (panicked): It bled! The crab is now a smudge with opinions!
+[act wallace wiggle 0.8]
+[cam wide]
+[fx 1.6]
+[cam pickles]
+pickles (smug): Wait. Smudge with opinions is actually better than the crab.
+[cam wallace]
+wallace (shout): So the smudge walks into a hat shop and asks for soup!
+[cam marge]
+marge (furious): Is the hat shop licensed to serve soup? That is a tax form.
+[act marge nod 0.8]
+[cam wallace]
+wallace (furious): It is not a real shop, Marge! It is a metaphor for hats!
+[cam pickles]
+pickles (sleepy): I want soup now. Is the kitchen open, or is it stuck too?
+[cam wallace]
+wallace (giddy): Quiet! Here comes the punchline! Look at my top hat!
+wallace (smug): The hatter says, we only sell lids, not bowls!
+[act wallace spin 0.9]
+[cam wide]
+[fx 1.6]
+[cam marge]
+marge (gloomy): That is not a punchline. That is a shelf inventory.
+[cam pickles]
+pickles (furious): I waited seven days in this chair for a lid joke.
+[act pickles shrug 0.8]
+[cam wallace]
+wallace (panicked): The crowd loved it! Listen to those three lightbulbs!
+[cam marge]
+marge (smug): I wrote off the whole set as a business loss. Zero tax owed.
+[cam pickles]
+pickles (neutral): Great. Now can somebody kick the door so I can go home?
+[cam wallace]
+wallace (giddy): Only if you come back next week for joke three, part two!
+[act wallace wave 1]
+[cam wide]
+marge (whisper): The door is a fire exit. You have been pulling a push door.
+pickles (gloomy): I refuse to admit that. Good night, Dry Ham.
+[act pickles bonk 0.9]

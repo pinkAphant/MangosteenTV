@@ -1,0 +1,63 @@
+TITLE: POND HELLO
+EP: S1E3 The Bubble Budget
+CHANNEL: 57
+SET: pond
+SEED: 123
+CAST: dot=frog, ripple=frog, waffle=frog
+ACTOR dot: color=#3d9a45 accent=#c8e86a scale=1.05 voice=EN_F2 speed=1.02 pitch=4 range=1.4 style=happy:0.7+excited:0.4
+ACTOR ripple: color=#2f7f78 accent=#b7e3c8 scale=0.95 voice=EN_M1 speed=1 pitch=2 range=1.1 style=happy:0.5
+ACTOR waffle: color=#7aaa3a accent=#efe08a scale=1.1 voice=EN_F1 speed=0.98 pitch=-1 range=1 style=tender:0.6+happy:0.3
+
+[title S1E3  THE BUBBLE BUDGET]
+[cam wide]
+dot (giddy): New money alert! Bubbles are now the official pond dollar!
+[cam ripple]
+ripple (smug): I have opened a bank. It is a rock. Deposits are trusted.
+[cam waffle]
+waffle (giddy): If lunch costs bubbles, then I am eating my savings.
+[act waffle nod 0.8]
+[cam ripple]
+ripple (neutral): The exchange rate is one hop for one medium bubble.
+[cam dot]
+dot (whisper): Fun fact! A popped bubble is a withdrawal, not a loss.
+[cam waffle]
+waffle (panicked): Then I ate four withdrawals at breakfast! Am I robbed?
+[cam ripple]
+ripple (furious): You are an investor! Investors eat on purpose, Waffle!
+[cam waffle]
+waffle (giddy): I have decided! Every bubble I own goes into one giant one!
+[cam ripple]
+ripple (neutral): That is called a portfolio. I will count it as one item.
+[cam wide]
+dot (shout): Breaking! The giant bubble is wobbling! Waffle, hold it!
+[cam waffle]
+waffle (panicked): I am holding it! It is holding me! We are both invested!
+[act waffle wiggle 0.8]
+[cam ripple]
+ripple (giddy): Steady! The rock guarantees every bubble inside the rock!
+[act ripple wave 0.8]
+[cam dot]
+dot (panicked): It popped! The whole market popped! Money everywhere! Gone!
+[act dot bonk 0.9]
+[cam waffle]
+waffle (gloomy): My savings are a small wet patch. That was my lunch.
+[cam dot]
+dot (smug): Officially! The pop was money moving very fast, once.
+[cam ripple]
+ripple (smug): The rock bank was never affected. The rock kept being a rock.
+[cam waffle]
+waffle (whisper): Can the rock make me one more bubble, for old times?
+[cam ripple]
+ripple (neutral): Granted. One bubble, guaranteed until it is not.
+[cam dot]
+dot (neutral): Update! The pond is rich again! Wealth is back at one!
+[cam waffle]
+waffle (giddy): And I popped it! I am the economy! Lunch is on me!
+[act waffle spin 1]
+[cam ripple]
+ripple (gloomy): The bank has closed. The rock is just a rock again.
+[act ripple shrug 0.8]
+[cam dot]
+dot (smug): Closing bell! The pond ended the day exactly this wet.
+[cam waffle]
+waffle (sleepy): Tomorrow, night falls on the pond. I plan to attend asleep.

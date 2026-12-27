@@ -1,0 +1,75 @@
+TITLE: PAPER WINGS AIRPORT
+EP: S1E5 The Cloud Has a Ticket
+CHANNEL: 68
+SET: rooftop
+SEED: 155
+CAST: trio=penguin, waddle, russet
+ACTOR trio: name="Three Penguins" color=#3f4a5c accent=#f4f4ee scale=1 voice=EN_M1 pitch=2 range=1.3 style=excited:0.5+sad:0.3
+ACTOR waddle: name=Waddle accent=#fff4c4 scale=0.95
+ACTOR russet: name=Russet color=#d9682f accent=#fff1dc scale=1.05 wear=none
+
+[title S1E5  THE CLOUD HAS A TICKET]
+[cam wide]
+trio (neutral): Attention, Paper Wings. We have a cloud at the check-in desk.
+russet (smug): Clouds cannot check in. They have no suitcase and no knees.
+[cam waddle]
+waddle (giddy): This one has a boarding pass. It is stamped TOMORROW.
+[act waddle wave 0.8]
+[cam trio]
+trio (gloomy): Then it is our very late passenger. It should have boarded yesterday.
+[cam russet]
+russet (neutral): Yesterday was canceled. We sent it to next week.
+[cam waddle]
+waddle (whisper): That means the cloud is early. I have never trusted an early cloud.
+[cam wide]
+trio (panicked): It is drifting toward the ruler runway.
+waddle (shout): Now it is raining on the ruler runway!
+[act waddle hop 0.8]
+[cam russet]
+russet (gloomy): The inches are getting wet. Pretty soon six will mean seven.
+[cam wide]
+trio (furious): All paper planes are going soft. This is a safety emergency.
+[cam waddle]
+waddle (smug): No. This is the first aircraft with a built-in cancellation policy.
+[act waddle nod 0.9]
+[cam russet]
+russet (panicked): Aircraft? It has a boarding pass.
+[cam trio]
+trio (smug): A boarding pass means passenger. A cloud with no legs means aircraft.
+[act trio shrug 0.8]
+[cam waddle]
+waddle (giddy): Then it is flying itself. That saves us a pilot.
+[cam wide]
+russet (shout): We need landing gear. Somebody attach an umbrella.
+[cam trio]
+trio (sleepy): The umbrella is inside the cloud. It has already landed in the sky.
+[act russet bonk 0.8]
+[cam waddle]
+waddle (neutral): Then the landing was canceled. The policy works.
+[cam russet]
+russet (whisper): Look, the rain is washing tomorrow off the ticket.
+[cam trio]
+trio (gloomy): Now the stamp says TODAY. That is highly suspicious.
+[cam waddle]
+waddle (smug): Today is not a real airport. It is tomorrow without a booking.
+[act waddle wiggle 0.9]
+[cam wide]
+russet (furious): We must settle this. Is the cloud a passenger or an aircraft?
+trio (neutral): It is weather. Weather does not need a ticket.
+[cam waddle]
+waddle (giddy): Then the ticket belongs to the rain. Rain is our smallest passenger.
+[act waddle dance 1.1]
+[cam russet]
+russet (smug): Fine. The cloud is our new control tower. It already controls the runway.
+[cam wide]
+trio (sleepy): The paper planes are drying. The ruler is shrinking. Everything is normal.
+[cam waddle]
+waddle (panicked): One problem. The cloud is boarding the water tower.
+[cam russet]
+russet (neutral): Let it board. We will call the tower Cloud Number Maybe.
+[act russet nod 0.8]
+[cam trio]
+trio (whisper): The tower has left the airport.
+[cam wide]
+waddle (smug): Please remain seated while the sky takes off.
+[act trio wave 1.1]

@@ -1,0 +1,40 @@
+TITLE: DOGS AND BUGS
+EP: S1E1 The Great Crumb Audit
+CHANNEL: 45
+SET: yard
+SEED: 47
+CAST: biscuit, mortimer, pip, beatrice
+ACTOR biscuit: name=Biscuit
+ACTOR mortimer: name=Mortimer
+ACTOR pip: name=Pip
+ACTOR beatrice: name="Lady Beatrice"
+
+[title S1E1  THE GREAT CRUMB AUDIT]
+[cam wide]
+biscuit (giddy): Good morning, yard! I am Biscuit and I am a very good boy!
+[act biscuit hop 0.8]
+[cam mortimer]
+mortimer (sleepy): Somebody ate the last crumb. I smell a crime.
+[cam pip]
+pip (panicked): Not me! I was busy being tiny and scared of the hose!
+[act pip wiggle 0.9]
+[cam beatrice]
+beatrice (smug): Mortimer, darling. A crumb is a bug's whole retirement plan.
+[cam wide]
+biscuit (shout): Then it is an audit! I will sniff every single thing in the yard!
+[act biscuit spin 1.1]
+mortimer (gloomy): I have sniffed the yard before. It smells like Tuesday.
+[cam biscuit]
+biscuit (panicked): Wait. Wait. My tail knocked it into the doghouse!
+[act biscuit bonk 0.9]
+[cam wide]
+beatrice (furious): The doghouse has been condemned by the moon since March.
+pip (giddy): The moon is a landlord! Everyone knows the moon is a landlord!
+[act mortimer shrug 0.8]
+[cam mortimer]
+mortimer (sleepy): I have been sleeping on the crumb this whole time. Sorry.
+[cam wide]
+beatrice (smug): Then the crumb is evidence, and you are a mattress.
+biscuit (shout): Case closed! We will share it with a very small trumpet!
+[act pip hop 0.8]
+pip (whisper): Tune in next time, when the hose finds out what we did!

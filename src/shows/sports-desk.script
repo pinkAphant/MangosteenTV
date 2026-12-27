@@ -1,0 +1,61 @@
+TITLE: NEST NEWS
+EP: S1E5 The Sports Desk
+CHANNEL: 54
+SET: yard
+SEED: 171
+CAST: rio, cluck, waddle
+ACTOR rio: name=Rio accent=#ffe14d wear=bowtie
+ACTOR cluck: name=Cluck accent=#fff8ee
+ACTOR waddle: name=Waddle accent=#fff4c4
+
+[title S1E5  THE SPORTS DESK]
+[cam wide]
+rio (shout): Welcome to the sports desk! Tonight, the worm league final!
+[cam waddle]
+waddle (giddy): The star worm is playing hard to see. Classic worm move.
+[cam cluck]
+cluck (panicked): Fact check! The scoreboard says zero to zero, still going!
+[cam waddle]
+waddle (smug): Zero to zero is perfect defense on both sides of nothing.
+[act waddle nod 0.8]
+[cam rio]
+rio (neutral): Beautiful analysis. Nobody has moved and I love this game.
+[cam cluck]
+cluck (furious): I checked the worm twice! The worm is not where worms are!
+[cam waddle]
+waddle (neutral): That is the hard-to-see strategy. It is working on everyone.
+[cam rio]
+rio (giddy): Play by play! The worm does nothing at incredible speed!
+[act rio spin 1]
+[cam cluck]
+cluck (gloomy): I have been fact-checking the same empty blade of grass.
+[cam wide]
+waddle (giddy): Breaking! The worm may have blinked! The crowd is one duck!
+[act waddle hop 0.8]
+[cam rio]
+rio (shout): The crowd is on its feet! The crowd is me! I am standing!
+[cam cluck]
+cluck (neutral): The scoreboard has not changed. I checked it a fourth time.
+[cam rio]
+rio (giddy): He is still doing nothing! The stamina! The discipline!
+[act rio dance 1]
+[cam waddle]
+waddle (smug): Scoreless after one hour. This is the purest final ever held.
+[cam wide]
+rio (panicked): Who names a champion here? Is the worm even in the league?
+[cam cluck]
+cluck (giddy): A vote came in! Most valuable worm! From the mole next door!
+[act cluck wiggle 0.8]
+[cam waddle]
+waddle (panicked): The mole has never seen the worm! Moles see nothing anyway!
+[cam rio]
+rio (smug): He voted with his heart, and his heart lives underground.
+[cam cluck]
+cluck (neutral): The award stands! I checked the rules! The rules are a leaf!
+[act cluck nod 0.7]
+[cam waddle]
+waddle (giddy): The worm accepts by not appearing! Champions can be myths!
+[cam rio]
+rio (neutral): That is the sports desk. Final score zero to zero, immortal.
+[cam waddle]
+waddle (shout): Tune in next time, when the egg grants us its one-word scoop!

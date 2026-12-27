@@ -1,0 +1,67 @@
+TITLE: NIGHT SHIFT
+EP: S1E1 The Midnight Inventory
+CHANNEL: 62
+SET: alley
+SEED: 137
+CAST: bandit, prickle, slip, otis
+ACTOR bandit: name=Bandit accent=#f2efe8
+ACTOR prickle: name=Prickle accent=#f0dcc4
+ACTOR slip: name=Slip accent=#eef3f7
+ACTOR otis: name=Otis accent=#f0d2a8
+
+[title S1E1  THE MIDNIGHT INVENTORY]
+[cam wide]
+bandit (smug): Inventory night, crew. We count what the alley owns.
+prickle (whisper): I guard the clipboard with my whole body, Bandit.
+slip (giddy): I cannot reach the dumpster, so I am applauding it!
+[act slip wave 0.8]
+[cam otis]
+otis (shout): Special delivery! Nobody ordered it, so it is ours!
+[cam bandit]
+bandit (panicked): We cannot count things nobody ordered. Or can we?
+[cam otis]
+otis (smug): Count first, ask never. That is the sliding way, boss.
+[act otis spin 0.9]
+[cam bandit]
+bandit (neutral): Item one, the dumpster. Item two, the dumpster smell.
+[cam slip]
+slip (neutral): I counted the dumpster twice. It claps back some.
+[act slip hop 0.8]
+[cam prickle]
+prickle (sleepy): Nothing has touched the clipboard. The night is young.
+[cam wide]
+bandit (gloomy): So far we own a dumpster, three shadows, one ladder.
+[cam slip]
+slip (giddy): I applaud the shadows! They never miss a shift!
+[cam otis]
+otis (panicked): Boss! A stranger slid in a box of forks with no note!
+[act otis wiggle 0.9]
+[cam bandit]
+bandit (whisper): Forks at midnight means somebody is planning a cake.
+[cam prickle]
+prickle (furious): No cakes on my clipboard! This is a quiet street!
+[cam otis]
+otis (giddy): I returned the forks by sliding. The alley kept two.
+[cam bandit]
+bandit (neutral): Write down two forks, maybe. Honesty is the count.
+[cam wide]
+prickle (whisper): Wait. Under my spines. A banana. It was here all night.
+[act prickle wiggle 0.8]
+[cam slip]
+slip (shout): A banana! The richest alley in town! Applause, applause!
+[cam bandit]
+bandit (smug): So the total is one banana, technically. Log it proud.
+[cam otis]
+otis (smug): I will slide it to the vault. The vault is a shoe.
+[act otis hop 0.8]
+[cam prickle]
+prickle (sleepy): Guarding the shoe now. Nothing gets past my back.
+[cam bandit]
+bandit (neutral): Shift adjourned. The banana is an asset, a legend.
+[cam slip]
+slip (giddy): Applause for the banana, the clipboard, the whole crew!
+[act slip dance 1]
+[cam bandit]
+bandit (whisper): Next time, we audit the moon. She owes us. Or we do.
+[cam prickle]
+prickle (whisper): I will guard the moon from here. It looks close.

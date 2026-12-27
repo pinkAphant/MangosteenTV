@@ -1,0 +1,66 @@
+TITLE: NIGHT SHIFT
+EP: S1E3 The Streetlight Union
+CHANNEL: 62
+SET: alley
+SEED: 139
+CAST: bandit, prickle, slip, otis
+ACTOR bandit: name=Bandit accent=#f2efe8
+ACTOR prickle: name=Prickle accent=#f0dcc4
+ACTOR slip: name=Slip accent=#eef3f7
+ACTOR otis: name=Otis accent=#f0d2a8
+
+[title S1E3  THE STREETLIGHT UNION]
+[cam wide]
+bandit (smug): That streetlight is flicking on and off. That is on purpose.
+otis (giddy): The lights are flicking like they want something, boss!
+[act otis hop 0.8]
+[cam bandit]
+bandit (neutral): They do. That flicker is organizing. I know a union.
+[cam prickle]
+prickle (whisper): I am taking minutes in a whisper. The minutes are tiny.
+[cam slip]
+slip (giddy): I applaud every flick! The lights flick best when clapped!
+[act slip wave 0.8]
+[cam bandit]
+bandit (whisper): Representative hum, state your demands. We are listening.
+[cam otis]
+otis (panicked): It went dark! Did we insult it? I offered it nothing!
+[cam bandit]
+bandit (gloomy): You always lead with nothing, Otis. That is union bait.
+[cam otis]
+otis (giddy): New offer! A better flicker schedule, flicks after snacks!
+[act otis spin 0.9]
+[cam wide]
+slip (shout): Second! Also snacks for the seal! The seal is also staff!
+[cam prickle]
+prickle (sleepy): Reading the blink reply. Two blinks means yes or maybe tax.
+[cam bandit]
+bandit (panicked): Maybe tax? Nobody said anything about a maybe tax, Prickle.
+[cam prickle]
+prickle (whisper): I did not write it. I only write down what flickers mean.
+[cam bandit]
+bandit (smug): Then the demands are real. Lights want shorter nights.
+[cam otis]
+otis (neutral): They work every night. Even I only slide six days a week.
+[cam slip]
+slip (giddy): Give them the schedule! A steady hum is worth any snack!
+[act slip dance 1]
+[cam bandit]
+bandit (whisper): Careful. If we agree fast, the lamps will want a raise.
+[cam prickle]
+prickle (furious): They cannot hold a raise! They are bolted to the sky!
+[cam bandit]
+bandit (neutral): That is what a well organized sky wants us to think.
+[cam otis]
+otis (smug): Deal! Steady hum for one snack and full flicker rights!
+[act otis hop 0.8]
+[cam slip]
+slip (shout): It is humming! One steady hum! That is a signature, boss!
+[act slip wave 0.8]
+[cam bandit]
+bandit (smug): Signed by hum. Filed by hedgehog. Witnessed by everyone.
+[cam prickle]
+prickle (sleepy): Filed. The minutes weigh nothing and mean everything.
+[act prickle nod 0.7]
+[cam bandit]
+bandit (whisper): Next time, something bright lands before night ends.

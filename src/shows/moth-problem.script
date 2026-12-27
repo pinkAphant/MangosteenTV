@@ -1,0 +1,66 @@
+TITLE: BARN MEETING
+EP: S1E4 The Moth Problem
+CHANNEL: 52
+SET: yard
+SEED: 151
+CAST: nib, fluff, daisy, cluck
+ACTOR nib: name=Nib accent=#f6ead4
+ACTOR fluff: name=Fluff accent=#ffffff
+ACTOR daisy: name=Daisy accent=#fff8ee
+ACTOR cluck: name=Cluck accent=#fff8ee
+
+[title S1E4  THE MOTH PROBLEM]
+[cam wide]
+cluck (shout): Stop the meeting! Uninvited moths are in the voting area!
+[cam fluff]
+fluff (giddy): Everyone came! Moths are welcome. The barn loves a moth.
+[act fluff wave 0.9]
+[cam daisy]
+daisy (neutral): A moth is just a night butterfly with debts, Fluff.
+[cam cluck]
+cluck (furious): Debts or not, they lack barn citizenship! I checked!
+[cam nib]
+nib (giddy): I checked too. They lack citizenship and taste great.
+[act nib nod 0.8]
+[cam fluff]
+fluff (panicked): Do not eat the guests! Guests vote yes on everything!
+[cam cluck]
+cluck (shout): Point of order! Can a moth legally raise a wing?
+[cam daisy]
+daisy (smug): They raise wings, lamps, and hope. Very productive.
+[cam cluck]
+cluck (panicked): The moths just voted! The motion is heading to the lamp!
+[cam nib]
+nib (shout): Follow that motion! Lamp votes are the best votes!
+[act nib hop 0.8]
+[cam fluff]
+fluff (giddy): The moth bloc is beautiful. They all vote in a spiral.
+[cam daisy]
+daisy (neutral): They vote in a spiral because the lamp is a spiral.
+[cam cluck]
+cluck (furious): If the moths carry the motion, the lamp becomes mayor!
+[cam nib]
+nib (smug): A lamp mayor works nights. The barn needs night staff.
+[cam fluff]
+fluff (panicked): But lamps cannot bleat! Who greets new moths at dawn?
+[cam daisy]
+daisy (gloomy): New moths at dawn are old moths. Nothing greets them.
+[act daisy shrug 0.8]
+[cam cluck]
+cluck (shout): Then I will greet them! With rules! And a tiny gavel!
+[act cluck spin 1]
+[cam nib]
+nib (giddy): The moths heard gavel and brought forty new cousins.
+[cam wide]
+daisy (whisper): Motion carried. The lamp is mayor of everything that flies.
+[cam cluck]
+cluck (sleepy): Fine. The lamp can have nights. I keep the mornings.
+[cam fluff]
+fluff (whisper): Welcome, Mayor Lamp. My fluff votes yes on your glow.
+[cam nib]
+nib (sleepy): I ate one ballot moth. Democracy still tastes dusty.
+[act nib bonk 0.9]
+[cam cluck]
+cluck (neutral): Next meeting: the scarecrow applies to guard the votes.
+[cam daisy]
+daisy (smug): He is a fence with a hat. He will fit right in here.

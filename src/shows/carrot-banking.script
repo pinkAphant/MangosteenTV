@@ -1,0 +1,66 @@
+TITLE: BUNNY HELLO
+EP: S1E1 The Carrot Reserve
+CHANNEL: 58
+SET: yard
+SEED: 129
+CAST: clover=bunny, thump=bunny, nib=bunny
+ACTOR clover: color=#e8d8c8 accent=#f6eee4 scale=1 voice=EN_F2 speed=1.03 pitch=5 range=1.55 style=happy:0.8+excited:0.3
+ACTOR thump: color=#c4a888 accent=#f0e0c8 scale=1.1 voice=EN_M1 speed=1 pitch=-3 range=0.85 style=loud:0.5+happy:0.3
+ACTOR nib: color=#f0d8b0 accent=#fff4e4 scale=0.9 voice=EN_F1 speed=0.99 pitch=2 range=1.2 style=tender:0.5+happy:0.4
+
+[title S1E1  THE CARROT RESERVE]
+[cam wide]
+clover (giddy): A carrot economy needs a reserve, and I believe in us!
+[cam thump]
+thump (shout): Then let's build one! I vote yes with my whole foot!
+[act thump hop 0.7]
+[cam nib]
+nib (whisper): I have one carrot leaf, which feels like a fortune.
+[cam clover]
+clover (smug): As treasurer, I am the hardest believer, so I decide.
+[cam thump]
+thump (furious): Who decided that? Ask my foot. The foot says: Clover.
+[cam clover]
+clover (giddy): See? Democracy. Now, where do we keep the reserve, hmm?
+[cam nib]
+nib (neutral): Inside the stump feels official. Banks are like stumps.
+[cam thump]
+thump (shout): I will guard it by stomping once per hour, very loudly.
+[cam clover]
+clover (shout): Stomping is the strongest security a carrot can have!
+[act clover spin 1]
+[cam nib]
+nib (giddy): I am depositing my leaf! Please write it down twice!
+[cam clover]
+clover (smug): Deposited. Nib, you are now the richest bunny here.
+[cam nib]
+nib (smug): Rich! I feel tall! Does wealth make my ears longer?
+[act nib wave 0.9]
+[cam wide]
+thump (neutral): It is lunch. Where is the reserve? The stump is empty!
+[cam clover]
+clover (panicked): Robbed! The reserve is robbed! It had one whole leaf!
+[act clover wiggle 0.8]
+[cam thump]
+thump (furious): I stomped once! The thief struck between stomps, exactly.
+[cam nib]
+nib (gloomy): My whole fortune is gone. I was rich for one minute.
+[cam clover]
+clover (smug): Wait. What ate lunch at lunch? Lunchtime did! Case closed!
+[cam thump]
+thump (shout): Lunchtime! I will stomp at it! Foot, prepare for noon!
+[act thump hop 0.7]
+[cam nib]
+nib (whisper): Please leave lunchtime alone. It is just hungry hours.
+[cam clover]
+clover (neutral): Then we declare the leaf a loan, and lunch owes us one.
+[cam thump]
+thump (giddy): The foot approves. Lunch is now officially in debt.
+[cam nib]
+nib (giddy): I lent a leaf to lunch. I am basically a bank now.
+[act nib hop 0.8]
+[cam wide]
+clover (whisper): Next time, the ear parade, where every float is an ear!
+[act clover wave 0.8]
+[cam thump]
+thump (shout): I will be the drums! My foot has been rehearsing all day!

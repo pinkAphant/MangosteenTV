@@ -1,0 +1,81 @@
+TITLE: THE TINY LIGHTHOUSE
+EP: S1E14 The Very Large Message
+CHANNEL: 60
+SET: harbor
+SEED: 1414
+CAST: wick=owl, marina=seal, ledger=raccoon
+ACTOR wick: color=#8b6a4a accent=#f2e2c0 scale=0.9 wear=bowtie voice=EN_F2 speed=1.04 pitch=4 range=1.6 style=excited:0.6+soft:0.4
+ACTOR marina: color=#8e9aa8 accent=#e9eef2 scale=1.05 wear=bow voice=EN_F1 pitch=-2 range=1.3 style=tender:0.7+happy:0.4
+ACTOR ledger: color=#868a93 accent=#e1e3e8 scale=0.95 wear=scarf voice=EN_M1 speed=0.99 pitch=-3 range=0.7 style=tired:0.35+soft:0.3
+
+[title S1E14  THE VERY LARGE MESSAGE]
+[cam wide]
+wick (giddy): The green ship has sent us a message. It says hello in letters as big as the dock.
+marina (smug): How thoughtful. Nobody has ever written to the harbor at this size.
+ledger (sleepy): It will not fit through the window. I have asked it politely.
+[act ledger shrug 0.8]
+[cam wick]
+wick (neutral): We must unfold it outside. The harbor has excellent table manners.
+[cam marina]
+marina (panicked): Careful! That corner says my name. I did not agree to be folded.
+[act marina hop 0.8]
+[cam ledger]
+ledger (gloomy): This is not a letter. It is a parade with pages.
+[cam wide]
+wick (giddy): First page. The captain was born at sea, right beside a disappointed pelican.
+[cam marina]
+marina (smug): A childhood of salt air and glamour. Naturally, he attended finishing school on a barge.
+[cam ledger]
+ledger (sleepy): It says his first word was port. His second word was also port.
+[act ledger bonk 0.8]
+[cam wick]
+wick (neutral): Perhaps he was trying to return a bottle.
+[cam marina]
+marina (giddy): He once rescued a treasure chest. Then he returned it because it was too shiny.
+[cam ledger]
+ledger (gloomy): The chest later became a soup tureen. The captain remains haunted.
+[act ledger shrug 0.8]
+[cam wick]
+wick (giddy): Page three. He became captain after the previous captain became a hat.
+[cam marina]
+marina (smug): A perfectly normal promotion. The navy loves a dramatic accessory.
+[act marina nod 0.8]
+[cam ledger]
+ledger (sleepy): He still mourns a rowboat painted like a duck. The damages were extensive.
+[cam wick]
+wick (smug): That was my finest duck. It had a little sailor hat.
+[act wick dance 1.1]
+[cam marina]
+marina (neutral): Page four. He met the lighthouse. He says it stole his heart.
+[cam ledger]
+ledger (gloomy): He also says the lighthouse stole his lamp.
+[act ledger bonk 0.8]
+[cam wide]
+wick (panicked): The lamp? Our lamp? The one currently being leader?
+[cam marina]
+marina (whisper): The captain cleaned it once. We thought that made us family.
+[cam ledger]
+ledger (sleepy): The final page is very small. It says, please give the lamp back.
+[cam wick]
+wick (shout): How rude! He sends his whole life, then asks for furniture.
+[act wick spin 0.9]
+[cam marina]
+marina (furious): The portrait frame was the exact shape of the lamp. It may be his.
+[act marina shrug 0.8]
+[cam ledger]
+ledger (neutral): Then the election was rigged by furniture. I shall recount the blinks.
+[cam wick]
+wick (panicked): We cannot give it back. It governs the fog and has excellent posture.
+[act wick hop 0.8]
+[cam marina]
+marina (smug): We could return the beam. It is the part that travels.
+[cam ledger]
+ledger (sleepy): The beam is attached to the lamp. I checked.
+[act ledger nod 0.8]
+[cam wick]
+wick (giddy): Excellent. Shine it at the ship until he catches it.
+[act wick wave 1]
+[cam wide]
+marina (giddy): He is waving. He looks furious and beautifully illuminated.
+[cam ledger]
+ledger (smug): The ship has replied. It says, that is not the lamp.

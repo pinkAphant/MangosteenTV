@@ -1,0 +1,70 @@
+TITLE: EXACT CHANGE
+EP: S1E2 One Receipt, Please
+CHANNEL: 50
+SET: counter
+SEED: 141
+CAST: marge, hank, dot
+ACTOR marge: name=Marge
+ACTOR hank: name=Hank wear=scarf
+ACTOR dot: name=Dot wear=bow
+
+[title S1E2  ONE RECEIPT, PLEASE]
+[cam wide]
+marge (sleepy): Next. Welcome to the store. Today we sell one gum.
+[cam hank]
+hank (neutral): One gum, please. And I will need a receipt for taxes.
+[cam marge]
+marge (neutral): It is one gum. The receipt would be bigger than the gum.
+[act hank nod 0.8]
+[cam hank]
+hank (smug): Taxes, Marge. The government must know I chew responsibly.
+[cam dot]
+dot (giddy): Hi! I am buying nothing! Can I pay for it in advance?
+[cam marge]
+marge (smug): Paying in advance for nothing is just donating.
+[cam dot]
+dot (shout): Charge me! I have been saving my whole life for this!
+[cam wide]
+[fx 2.4]
+[cam dot]
+dot (giddy): I own nothing! This is the best day of my life!
+[act dot wiggle 0.8]
+[cam hank]
+hank (neutral): Sweet. Now, my receipt. I have waited eras for it.
+[cam marge]
+marge (neutral): The drawer refuses. It has principles. I taught it that.
+[cam hank]
+hank (smug): Then I appeal to the manager. Marge, you are the manager.
+[cam dot]
+dot (shout): Buy more gums! Big receipt, tiny gum, huge joy!
+[cam hank]
+hank (shout): Correct! Four gums, one for each season of chewing!
+[act hank spin 0.8]
+[cam marge]
+marge (smug): Four gums is one dollar. Your receipt now has a plot.
+[cam wide]
+[fx 2.4]
+[cam marge]
+marge (furious): The printer is the drawer, and it is still refusing.
+[act marge shrug 0.8]
+[cam dot]
+dot (whisper): Ask it nicely! Drawers love manners! I read that once!
+[cam hank]
+hank (whisper): Drawer, please. I am a bear with a dream and a scarf.
+[cam marge]
+marge (smug): It printed. The font is tiny. That is my kindness.
+[cam hank]
+hank (gloomy): It is beautiful. I will frame it by my other gum.
+[act hank wave 0.8]
+[cam dot]
+dot (shout): Let me see! I cannot read it! What a generous gift!
+[act dot spin 0.8]
+[cam marge]
+marge (sleepy): Keep it safe. Tax men respect what they cannot read.
+[cam dot]
+dot (giddy): Tomorrow I invent a card that gives stamps for hugs!
+[act dot hop 0.8]
+[cam hank]
+hank (neutral): I will collect every stamp. My scarf has room for joy.
+[cam marge]
+marge (whisper): I invented nothing today, and I regret it already.

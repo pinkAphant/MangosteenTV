@@ -1,0 +1,71 @@
+TITLE: DOGS AND BUGS
+EP: S1E8 The Rain Treaty
+CHANNEL: 45
+SET: yard
+SEED: 104
+CAST: biscuit, mortimer, pip, beatrice
+ACTOR biscuit: name=Biscuit
+ACTOR mortimer: name=Mortimer
+ACTOR pip: name=Pip
+ACTOR beatrice: name="Lady Beatrice"
+
+[title S1E8  THE RAIN TREATY]
+[cam wide]
+biscuit (giddy): It is raining! I shall negotiate a treaty with the sky!
+[cam mortimer]
+mortimer (sleepy): Rain is weather. Weather never signs anything, ever.
+[cam pip]
+pip (panicked): The puddles are spies! They are taking notes in mud!
+[cam beatrice]
+beatrice (furious): Any treaty with the sky must be signed in proper mud.
+[cam wide]
+biscuit (shout): Then I offer the sky full yard membership and snacks!
+[act biscuit spin 1]
+[cam mortimer]
+mortimer (gloomy): Add a nap clause or I veto this with tired eyes.
+[cam pip]
+pip (whisper): Clause two! Puddles must identify themselves now!
+[act pip wiggle 0.8]
+[cam beatrice]
+beatrice (smug): Puddles never identify themselves, darling. Ever.
+[cam biscuit]
+biscuit (panicked): The rain stopped! Did I offend the sky mid-clause?
+[act biscuit shrug 0.8]
+[cam mortimer]
+mortimer (neutral): Or it is between drizzles. Even skies pace themselves.
+[cam pip]
+pip (shout): The puddle moved! Spies never stand still, ever!
+[act pip bonk 0.9]
+[cam beatrice]
+beatrice (gloomy): It is called draining, dear. I fear you are the spy.
+[cam wide]
+biscuit (giddy): Twist! I shall write the treaty in mud immediately!
+[act biscuit bonk 0.9]
+[cam mortimer]
+mortimer (sleepy): Write my nap clause first. The mud is drying fast.
+[cam pip]
+pip (panicked): The mud wrote back! It just says splash, splash!
+[act pip hop 0.8]
+[cam beatrice]
+beatrice (smug): Splash is not a signature. I demand a second opinion.
+[cam wide]
+biscuit (shout): Then we wait formally! Waiting is a kind of signing!
+[cam mortimer]
+mortimer (neutral): I will nap through the waiting. Very diplomatically.
+[cam pip]
+pip (whisper): If we nap, who watches the puddles? Exactly. No one.
+[act pip wiggle 0.8]
+[cam beatrice]
+beatrice (furious): I never nap at treaties. I faint elegantly instead.
+[cam wide]
+biscuit (smug): The sky is signing! Colors! It used every crayon!
+[act biscuit dance 1]
+[cam mortimer]
+mortimer (gloomy): That is a rainbow. It is a receipt, not a treaty.
+[cam pip]
+pip (panicked): Receipts mean bills! The rainbow will want rent next!
+[act pip spin 0.9]
+[cam beatrice]
+beatrice (whisper): Let it want rent. I shall charge it for the view.
+[cam wide]
+biscuit (giddy): Next week: the wheelbarrow returns, and it wants a word!

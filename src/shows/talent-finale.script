@@ -1,0 +1,65 @@
+TITLE: TIDE CLUB
+EP: S1E5 The Talent Finale
+CHANNEL: 67
+SET: pond
+SEED: 168
+CAST: shelly, rio, slip
+ACTOR shelly: name=Shelly accent=#d4e88a
+ACTOR rio: name=Rio accent=#ffe14d
+ACTOR slip: name=Slip accent=#eef3f7
+
+[title S1E5  THE TALENT FINALE]
+[cam wide]
+rio (shout): Tide Club Talent Finale! One night! One pond! Zero chairs!
+[cam slip]
+slip (giddy): I am conducting tonight with both flippers and pure hope.
+[act slip wiggle 0.8]
+[cam shelly]
+shelly (sleepy): My shell will sing one note. It is a very long note.
+[cam rio]
+rio (smug): How long is it? The stage needs numbers, Shelly.
+[cam shelly]
+shelly (whisper): It started in spring and it is still deciding to stop.
+[cam slip]
+slip (panicked): The note is already underway! We are late to our own act!
+[act slip bonk 0.9]
+[cam rio]
+rio (giddy): Then we join it live! Everyone look official! Flipper wave!
+[act rio spin 1]
+[cam slip]
+slip (neutral): Conducting is just clapping with extra responsibilities.
+[cam wide]
+rio (shout): The shell is singing! Do you all hear the shell singing?
+[cam shelly]
+shelly (neutral): That is the note. Do not applaud yet. It hates being rushed.
+[cam slip]
+slip (giddy): I conducted a whole minute and my flippers are famous now.
+[cam rio]
+rio (smug): I am crying confetti! One note! I declare it an album!
+[act rio dance 1]
+[cam shelly]
+shelly (sleepy): One note is an album if nobody can ever find track one.
+[cam slip]
+slip (smug): The critics agree. The critics are me and a passing snail.
+[act slip nod 0.7]
+[cam rio]
+rio (shout): Track one through infinity! The encore is already a hit!
+[cam shelly]
+shelly (whisper): For the encore, I will fall asleep inside the note.
+[cam rio]
+rio (panicked): You cannot fall asleep inside a note! Or can you? Legend!
+[cam slip]
+slip (gloomy): She is asleep. The note goes on without her. Beautiful.
+[cam shelly]
+shelly (sleepy): I am still asleep. This line is the note's impression.
+[cam wide]
+rio (neutral): The note takes questions. The note declines all questions.
+[act rio nod 0.7]
+[cam slip]
+slip (giddy): Historic! Nothing like this has happened since the pond!
+[cam shelly]
+shelly (neutral): The note is still going. It does not need me anymore.
+[cam rio]
+rio (smug): That was Tide Club. The note will see itself out. Hush now.
+[cam slip]
+slip (panicked): Tune in next time, when the note asks for its own contract!

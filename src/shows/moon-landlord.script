@@ -1,0 +1,63 @@
+TITLE: DOGS AND BUGS
+EP: S1E4 The Moon Is a Landlord
+CHANNEL: 45
+SET: yard
+SEED: 92
+CAMERA: manual
+CAST: biscuit, mortimer, pip, beatrice
+ACTOR biscuit: name=Biscuit
+ACTOR mortimer: name=Mortimer
+ACTOR pip: name=Pip
+ACTOR beatrice: name="Lady Beatrice"
+
+[title S1E4  THE MOON IS A LANDLORD]
+[cam wide]
+biscuit (giddy): Good evening! I have solved the moon. It is a landlord.
+[act biscuit hop 0.8]
+[cam mortimer]
+mortimer (sleepy): The moon is not a landlord. It does not even have a door.
+[cam pip]
+pip (panicked): That is why the rent is high! There is nowhere to knock!
+[cam beatrice]
+beatrice (smug): The moon sits above your house without a lease, darling.
+[cam wide]
+biscuit (shout): Then I will serve it a notice on a very large napkin!
+[act biscuit spin 1]
+[cam mortimer]
+mortimer (neutral): A napkin is not paper. A napkin is a rumor with butter.
+[cam pip]
+pip (giddy): I saw the moon move! It is stealing our chimney!
+beatrice (furious): A moon that moves is a thief with good lighting.
+[cam biscuit]
+biscuit (giddy): The chimney was never ours! It was a deposit!
+[act biscuit bonk 0.9]
+[cam mortimer]
+mortimer (sleepy): If the moon is a landlord, it owes me eleven years of quiet.
+[cam pip]
+pip (shout): Quiet costs extra! Quiet is the expensive floor!
+[act pip hop 0.8]
+[cam wide]
+beatrice (neutral): We shall write to the Moon, Esquire, and demand answers.
+biscuit (panicked): We have no stamps! The moon took the stamps too!
+[cam mortimer]
+mortimer (smug): Then we deliver it out loud. Landlords love noise.
+[cam pip]
+pip (whisper): Dear moon, please stop moving. You are scaring the fence.
+[cam beatrice]
+beatrice (shout): Return the chimney at once, or we shall glare!
+[cam wide]
+biscuit (gloomy): It is not working. The moon is ignoring us brightly.
+[cam mortimer]
+mortimer (neutral): The moon is not ignoring us. It is on its break.
+[cam pip]
+pip (panicked): A break from what? Being round is a full time job!
+[cam beatrice]
+beatrice (smug): Then it cannot collect rent this month, can it?
+[cam wide]
+biscuit (giddy): Then we are free! I will celebrate as a small cloud!
+[act biscuit dance 1]
+mortimer (sleepy): Clouds do not get deposits back. I checked.
+[cam pip]
+pip (whisper): Tune in next time, when the sun complains about noise!
+[cam beatrice]
+beatrice (smug): And stamp it, or it will drift off like the chimney.

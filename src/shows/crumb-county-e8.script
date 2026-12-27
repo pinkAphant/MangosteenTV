@@ -1,0 +1,70 @@
+TITLE: THE TINY CRUMB
+EP: S1E8 Tuesday's Table
+CHANNEL: 64
+SET: bakery
+SEED: 808
+CAST: nib, fluff, daisy
+ACTOR nib: name=Nib color=#b9a27c accent=#f1e2c4 scale=0.95 wear=chefhat
+ACTOR fluff: name=Fluff color=#f3ead8 accent=#d9c7b0 scale=1 wear=scarf
+ACTOR daisy: name=Daisy color=#f1e7d2 accent=#6f5646 scale=1.2 wear=bowtie
+
+[title S1E8  TUESDAY'S TABLE]
+[cam wide]
+nib (neutral): Tuesday has reserved a table.
+[cam fluff]
+fluff (gloomy): But we have never had a table.
+[cam daisy]
+daisy (smug): A letter never lies. It is too flat to bend.
+[act daisy nod 0.8]
+[cam nib]
+nib (shout): It says Tuesday, party of one, at half past toast.
+[cam wide]
+fluff (panicked): Is Tuesday a person or a loaf?
+daisy (giddy): Yes. Keep the kitchen flexible.
+[act fluff shrug 0.8]
+[cam nib]
+nib (furious): We need a table before the letter arrives.
+[cam fluff]
+fluff (giddy): I can build one. The oven is full of chairs.
+[cam daisy]
+daisy (neutral): Those are loaves, Fluff.
+[cam fluff]
+fluff (smug): Chairs with excellent crust.
+[act fluff bonk 0.8]
+[cam wide]
+nib (sleepy): Fine. Make a table, but do not eat the legs.
+daisy (giddy): I will seat the letter by the window.
+[cam nib]
+nib (gloomy): The window is a flour sack.
+[cam daisy]
+daisy (smug): Then it has the best view of the flour.
+[act nib shrug 0.8]
+[cam wide]
+fluff (neutral): The table is ready. It is a little warm.
+daisy (giddy): And it has a lovely bread.
+[cam nib]
+nib (furious): That is the table.
+[cam fluff]
+fluff (panicked): It is too late. The table has been buttered.
+[act fluff hop 0.8]
+[cam daisy]
+daisy (whisper): The letter is at the table, reading the menu.
+[cam fluff]
+fluff (smug): The menu is one loaf. It is also the table.
+[cam wide]
+nib (neutral): I cannot take its order. It has not filled out a form.
+daisy (neutral): Then give it a form.
+[cam nib]
+nib (shout): In what?
+[cam fluff]
+fluff (giddy): A legible loaf.
+[act fluff dance 1]
+[cam daisy]
+daisy (smug): The letter can sign it. It has very neat corners.
+[cam nib]
+nib (furious): No signature, no service. Bakery law.
+[cam wide]
+daisy (giddy): It folded. The form is complete.
+[act nib bonk 0.8]
+[cam nib]
+nib (smug): One table, one loaf. Tuesday may bring the crumb.

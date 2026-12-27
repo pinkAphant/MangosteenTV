@@ -1,0 +1,63 @@
+TITLE: THE SOCK EXCHANGE
+EP: S1E1 A Run on the Bank
+CHANNEL: 70
+SET: laundromat
+SEED: 2370
+CAST: clamps, inky, fluff
+
+[title | S1E1  A RUN ON THE BANK | 2.6]
+[cam wide]
+inky (shout): The market is open! Left socks are up! Right socks are missing!
+[act inky spin 1]
+[cam clamps]
+clamps (smug): I'll take six left socks and a small interest in that damp towel.
+[cam fluff]
+fluff (neutral): Excuse me. I put two socks in the wash.
+[cam inky]
+inky (excited): A first time investor!
+[cam fluff]
+fluff (gloomy): I'd like my two socks back.
+[cam wide]
+[face inky panicked 1]
+clamps (whisper): Can she do that?
+[cam inky]
+inky (neutral): Of course. Which two?
+[cam fluff]
+fluff (neutral): The green ones. I knitted them myself.
+[cam clamps]
+clamps (panicked): Oh, those are holding up the entire trouser market.
+[cam wide]
+[act fluff shrug 0.7]
+fluff (neutral): I have cold feet.
+inky (shout): Cold feet! Everybody sell!
+[act clamps dance 1.25]
+[fx 0.8]
+[cam inky]
+inky (panicked): We've lost three shirts, a nightgown and the bottom half of a mayor.
+[cam fluff]
+fluff (furious): Who put my socks in charge of pants?
+[cam clamps]
+clamps (whisper): They came out of the dryer stuck together. People thought it was a merger.
+[cam wide]
+fluff (neutral): That's static. Touch the little metal door.
+[act inky bonk 0.7]
+[fx 0.65]
+[cam inky]
+inky (giddy): I can feel my elbows! I didn't know I had elbows!
+[cam clamps]
+clamps (neutral): Two green socks. Paid in full.
+[cam fluff]
+fluff (gloomy): These are both lefts.
+[cam wide]
+[face clamps panicked 0.9]
+inky (whisper): Fluff. Can I borrow one strand of wool?
+[cam fluff]
+fluff (neutral): What for?
+[cam inky]
+inky (whisper): I want to open a very small savings account.
+[cam fluff]
+fluff (smug): Fine. Hold still.
+[act fluff wiggle 1.1]
+[cam wide]
+clamps (excited): What's she making?
+fluff (neutral): A pocket. Try keeping your money in it.

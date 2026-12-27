@@ -135,7 +135,7 @@ function speakerNearCursor() {
   const rows = editor.value.split('\n')
   for (let i = currentLine() - 1; i >= 0; i--) {
     const m = /^([a-z0-9_-]+)(?:\s*\([^)]*\))?:/i.exec(rows[i]?.trim() ?? '')
-    if (m && !/^(TITLE|EP|CHANNEL|SET|SEED|CAST|RATING)$/i.test(m[1])) return m[1].toLowerCase()
+    if (m && !/^(TITLE|EP|CHANNEL|SET|SEED|CAST|RATING|FOOD|CAMERA)$/i.test(m[1])) return m[1].toLowerCase()
   }
   return Object.keys(result.show.cast ?? {})[0] ?? 'hank'
 }
@@ -156,8 +156,9 @@ function setEmote(emote: string) {
   const rows = editor.value.split('\n')
   const n = currentLine() - 1
   const m = /^(\s*[a-z0-9_-]+)(?:\s*\([^)]*\))?:\s*(.*)$/i.exec(rows[n] ?? '')
-  if (!m || /^(TITLE|EP|CHANNEL|SET|SEED|CAST|RATING)$/i.test(m[1].trim())) return insertLine(`${speakerNearCursor()} (${emote}): `)
-  rows[n] = `${m[1]} (${emote}): ${m[2]}`
+  if (!m || /^(TITLE|EP|CHANNEL|SET|SEED|CAST|RATING|FOOD|CAMERA)$/i.test(m[1].trim())) return insertLine(`${speakerNearCursor()} (${emote}): `)
+  const sec = /\b(\d+(?:\.\d+)?s)\b/i.exec(rows[n] ?? '')
+  rows[n] = `${m[1]} (${emote}${sec ? ` ${sec[1]}` : ''}): ${m[2]}`
   const caret = rows.slice(0, n + 1).join('\n').length
   editor.value = rows.join('\n')
   editor.setSelectionRange(caret, caret)
@@ -301,7 +302,7 @@ loadEl.onchange = async () => {
   const loader = showLoaders[path] ?? movieLoaders[path]
   if (!loader) return
   const json = (await loader()) as RawShow
-  open(toScript(json), json)
+  open(toScript(json), null)
   slugEl.value = scriptSlugOf(path)
   slugTouched = true
 }

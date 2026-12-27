@@ -1,0 +1,67 @@
+TITLE: BARN MEETING
+EP: S1E3 The Grain Budget
+CHANNEL: 52
+SET: yard
+SEED: 150
+CAST: nib, fluff, daisy, cluck
+ACTOR nib: name=Nib accent=#f6ead4
+ACTOR fluff: name=Fluff accent=#ffffff
+ACTOR daisy: name=Daisy accent=#fff8ee
+ACTOR cluck: name=Cluck accent=#fff8ee
+
+[title S1E3  THE GRAIN BUDGET]
+[cam wide]
+cluck (shout): The hearing on the grain budget is now officially open!
+[cam daisy]
+daisy (neutral): The barn has one budget. It is grass, and it is mostly eaten.
+[cam nib]
+nib (giddy): I brought the evidence! Exhibit A is delicious already.
+[act nib nod 0.8]
+[cam cluck]
+cluck (furious): You ate Exhibit A! Exhibit A was the whole exhibit list!
+[cam nib]
+nib (smug): Now the list is shorter. That is called streamlining.
+[act nib shrug 0.8]
+[cam fluff]
+fluff (whisper): I packed a spare exhibit. It is a leaf with ambitions.
+[cam cluck]
+cluck (shout): Receipts! This barn will produce receipts for its grain!
+[cam daisy]
+daisy (smug): This barn has never had receipts. Receipts are city hay.
+[cam cluck]
+cluck (furious): No receipts? Then the grain was never officially eaten!
+[cam nib]
+nib (giddy): Then I never officially ate! I am legally hungry again!
+[act nib hop 0.8]
+[cam fluff]
+fluff (giddy): I move we pay the grain budget in fluff and good wishes.
+[act fluff wiggle 0.8]
+[cam daisy]
+daisy (neutral): I propose investing in grass futures. Grass always grows.
+[cam cluck]
+cluck (shout): Grass futures! The grass is already outside! It is now!
+[cam nib]
+nib (furious): The grass futures are delicious. I ate the portfolio.
+[act nib bonk 0.9]
+[cam cluck]
+cluck (panicked): You ate the portfolio! That portfolio was the budget!
+[cam wide]
+fluff (panicked): If the budget is eaten, who is holding the balance?
+[cam nib]
+nib (sleepy): Good news. The budget balances at exactly one chew.
+[cam cluck]
+cluck (sleepy): One chew is not a currency. One chew is a bite.
+[cam daisy]
+daisy (whisper): One chew is the smallest unit of goat money we have.
+[cam fluff]
+fluff (whisper): Then we are balanced, and I would like that in writing.
+[cam nib]
+nib (smug): I will write it. My handwriting is mostly chewing.
+[act nib spin 1]
+[cam cluck]
+cluck (neutral): Hearing adjourned. The grain is commended for its service.
+[act cluck nod 0.9]
+[cam daisy]
+daisy (neutral): Next time: the barn audits the haystack, stack by stack.
+[cam fluff]
+fluff (giddy): Bring snacks. Audits go better when the auditor is fed.

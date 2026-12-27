@@ -1,0 +1,65 @@
+TITLE: THE POND REPORT
+EP: S1E5 The Frog Flu
+CHANNEL: 59
+SET: pond
+SEED: 120
+CAST: gulp, marge, dot
+ACTOR gulp: name=Gulp wear=bowtie
+ACTOR marge: name=Marge
+ACTOR dot: name=Dot
+
+[title S1E5  THE FROG FLU]
+[cam wide]
+gulp (whisper): I have lost my voice to the frog flu. Report it bravely.
+[cam dot]
+dot (giddy): New plan! Gulp croaks once for yes and twice for no!
+[cam marge]
+marge (sleepy): Already the newsroom is quieter. Already I like it here.
+[cam gulp]
+gulp (neutral): Croak. One croak. That is all the news I can afford.
+[cam dot]
+dot (smug): He said the pond is saved, the sky is gold, and lunch is huge!
+[act dot dance 1]
+[cam marge]
+marge (gloomy): He croaked once, Dot. Once is a small number of croaks.
+[cam dot]
+dot (panicked): Then he croaked a headline! Small croaks carry big news!
+[cam gulp]
+gulp (shout): Croak croak! Two croaks! Read my croaks exactly, please!
+[act gulp hop 0.8]
+[cam dot]
+dot (neutral): Update! Gulp says no! No to what, we may never know!
+[cam marge]
+marge (smug): For the record, I asked him nothing. He volunteered it.
+[cam wide]
+marge (whisper): I would enjoy one more quiet hour, if anyone is counting.
+[act marge nod 0.8]
+[cam dot]
+dot (giddy): The flu is spreading to feelings! Marge has quiet flu!
+[act dot wiggle 0.8]
+[cam marge]
+marge (furious): I do not have quiet flu! I have professional calm!
+[cam gulp]
+gulp (giddy): Croak! I am fully recovered! My voice came back loud!
+[act gulp spin 1]
+[cam dot]
+dot (panicked): Breaking! The flu left Gulp and moved into the desk!
+[cam marge]
+marge (sleepy): Then the desk will lose its voice by Friday. I can hope.
+[act marge shrug 0.8]
+[cam gulp]
+gulp (furious): Nobody quarantine me! I am essential! Hear me broadcast!
+[act gulp bonk 0.9]
+[cam dot]
+dot (smug): New policy! I read the news, and Gulp mouths along proudly.
+[cam gulp]
+gulp (neutral): Croak. Approved. This is my finest silent broadcast.
+[act gulp nod 0.8]
+[cam marge]
+marge (neutral): Finally, a broadcast I can hear myself thinking over.
+[cam dot]
+dot (whisper): Quiet news update: the pond is fine, and everyone naps.
+[cam gulp]
+gulp (sleepy): Tune in tomorrow, when we interview the flu itself!
+[cam marge]
+marge (gloomy): If the flu talks, I am taking the whole week off.

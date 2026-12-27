@@ -1,0 +1,79 @@
+TITLE: TINY FOREST DETECTIVES
+EP: S1E13 The Trial of the Acorn
+CHANNEL: 66
+SET: forest
+SEED: 1313
+CAMERA: manual
+CAST: truffle, squeak, prickle
+ACTOR truffle: name=Truffle color=#f2a6b3 accent=#ffd9df scale=1 wear=bowtie
+ACTOR squeak: name=Squeak color=#b9b4ad accent=#f3d6cf scale=0.82
+ACTOR prickle: name=Prickle color=#8a6a4a accent=#e8d2a8 scale=0.86 wear=shades
+
+[title S1E13  THE TRIAL OF THE ACORN]
+[cam wide]
+truffle (neutral): Hear ye, hear ye! The forest court is now in session!
+[act truffle wave 0.9]
+squeak (panicked): Your Honor, the defendant has not appeared!
+[cam prickle]
+prickle (neutral): The acorn cannot attend. It is busy being a tree.
+[act prickle shrug 0.8]
+[cam truffle]
+truffle (furious): Then I charge it with contempt of court and unauthorized treehood!
+[cam wide]
+squeak (giddy): I submit my panic as evidence! It is small, loud, and freshly labeled.
+[act squeak hop 0.8]
+truffle (smug): What exactly is this exhibit?
+[cam squeak]
+squeak (panicked): It is the feeling I get when the acorn does not answer!
+[act truffle nod 0.8]
+[cam prickle]
+prickle (smug): I found a giant footprint beside the acorn's tiny office.
+[cam wide]
+truffle (neutral): Impossible. The acorn has very tiny feet.
+squeak (shout): The footprint belongs to its future feet!
+[act squeak bonk 0.8]
+[cam prickle]
+prickle (sleepy): The roots are delayed shoes. The acorn is planning ahead.
+[cam truffle]
+truffle (giddy): Then call the echo to the witness stand!
+[act truffle wave 0.9]
+[cam prickle]
+prickle (whisper): The echo charges one leaf per clue. It remembers our debt.
+[cam wide]
+truffle (smug): Put it on Tuesday's account. Tuesday owes us.
+squeak (giddy): The echo says the acorn is ready to answer the court!
+[cam prickle]
+prickle (neutral): The acorn says this court is too large and too loud.
+[cam truffle]
+truffle (shout): Too loud? I will have the court know I speak at a legal volume!
+[act truffle bonk 0.8]
+[cam wide]
+squeak (panicked): It has a miniature court inside its shell! The judge is Tuesday!
+[cam prickle]
+prickle (gloomy): Tuesday has already heard the case and folded itself into a hat.
+[act prickle shrug 0.8]
+truffle (furious): Tuesday is a repeat offender! I knew that calendar looked guilty.
+[cam squeak]
+squeak (panicked): The giant footprint is moving! It is walking toward the court!
+[act squeak spin 0.9]
+[cam wide]
+prickle (smug): That is not a footprint. That is the acorn's new tree.
+truffle (neutral): A tree cannot walk into court without a permit!
+[cam prickle]
+prickle (whisper): It can if the stolen wind is still tied around its roots.
+[act prickle nod 0.8]
+[cam wide]
+truffle (sleepy): Court is recessed until the tree stops being a witness!
+squeak (shout): Too late! The acorn has borrowed the court's echo!
+[cam prickle]
+prickle (neutral): The echo says the acorn has one final charge.
+[cam truffle]
+truffle (gloomy): Against whom?
+[cam squeak]
+squeak (whisper): Against you. For stealing the show.
+[act truffle bonk 0.9]
+[cam truffle]
+truffle (furious): I am the show! The show is my legal property!
+[cam wide]
+prickle (smug): Case closed. The forest is now the judge.
+[act squeak dance 1.1]

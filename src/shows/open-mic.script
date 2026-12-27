@@ -1,0 +1,64 @@
+TITLE: OPEN MIC AT THE DRY HAM
+EP: S1E1 Wallace Bombs
+CHANNEL: 51
+SET: club
+SEED: 64
+CAST: wallace, pickles, marge
+ACTOR wallace: name=Wallace wear=bowtie+tophat
+ACTOR pickles: name=Pickles
+ACTOR marge: name=Marge
+
+[title S1E1  WALLACE BOMBS]
+[cam wide]
+wallace (shout): Hello, Dry Ham! Who here is from the bottom of the world?
+[act wallace wave 1.1]
+pickles (sleepy): Nobody, Wallace.
+[cam wallace]
+wallace (neutral): Great crowd. So I just flew in from the south pole.
+wallace (gloomy): I did not, though. That is sort of my whole problem.
+[fx 1.6]
+[cam wide]
+marge (neutral): I do not get it. Is he a waiter?
+[cam wallace]
+wallace (giddy): I wore this suit to a wedding and they handed me the soup!
+[act wallace hop 0.8]
+[cam marge]
+marge (sleepy): So he is a waiter.
+[fx 1.6]
+[cam wallace]
+wallace (panicked): My wife says I never listen. At least I think it was my wife.
+wallace (gloomy): There were nine thousand of us and we were all dressed like this.
+[fx 1.6]
+[cam pickles]
+pickles (smug): I am going to knock his water off the stool.
+[cam wide]
+wallace (panicked): Please do not. That water is my closer.
+[act pickles nod 0.8]
+[cam marge]
+marge (furious): I ordered fries an hour ago, waiter!
+[cam wallace]
+wallace (neutral): Madam, I am an artist. Did you want the curly ones?
+[fx 1.6]
+[cam wide]
+pickles (giddy): Do the one about the egg!
+[cam wallace]
+wallace (whisper): I do not do the egg anymore.
+[cam marge]
+marge (shout): Egg! Egg! Egg!
+[act marge hop 0.8]
+[cam wallace]
+wallace (gloomy): Fine. I stood on an egg for two months in the dark.
+wallace (neutral): It hatched, looked up at me, and asked to speak to the manager.
+[fx 2]
+[cam wide]
+[act pickles dance 1.1]
+marge (giddy): Now that is comedy! That is the best waiter I have ever had!
+[cam wallace]
+wallace (smug): Thank you. I am here all week. Nobody has told me where the door is.
+[fx 1.6]
+[cam pickles]
+pickles (neutral): And now, the water.
+[act pickles wiggle 0.8]
+[cam wide]
+wallace (shout): Good night, everybody! Mind the puddle!
+marge (whisper): He forgot the fries. Two stars.

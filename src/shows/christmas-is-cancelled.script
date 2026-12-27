@@ -1,0 +1,52 @@
+TITLE: DOGS AND BUGS
+EP: S1E9 Christmas Is Cancelled
+CHANNEL: 45
+SET: fireside
+SEED: 1225
+CAST: biscuit, mortimer, pip, beatrice
+ACTOR biscuit: name=Biscuit wear=santahat voice=am_adam
+ACTOR mortimer: name=Mortimer wear=scarf voice=bm_lewis
+ACTOR pip: name=Pip wear=partyhat voice=af_bella
+ACTOR beatrice: name="Lady Beatrice" wear=crown voice=bf_emma
+
+[title S1E9  CHRISTMAS IS CANCELLED]
+[cam auto]
+biscuit (giddy): Good news, everyone! I ate the pointy yellow cheese off the top of the indoor bush!
+[act biscuit hop 0.8]
+mortimer (sleepy): Biscuit, that was the Christmas star, and it was made of tin and extension cords.
+pip (panicked): That explains why the tree just made a toaster noise and filed for bankruptcy!
+[act pip wiggle 0.8]
+beatrice (smug): Calm yourselves. I have already ruined the holiday through proper legal channels.
+mortimer (gloomy): Beatrice, why is there wet cement pouring out of the fireplace?
+beatrice (furious): A bearded stranger threatened to enter my flue without an appointment.
+[act beatrice nod 0.7]
+biscuit (excited): Was it the fat mailman with the roof goats? I barked his hat into a puddle!
+pip (shout): Wait! His sleigh is double-parked on the gutter and leaking gravy!
+beatrice (smug): Not anymore. I had the city tow his reindeer to the impound lot.
+[cam wide]
+[face mortimer gloomy 1.1]
+[cam auto]
+mortimer (neutral): What about the presents under the tree? Somebody wrapped a bowling ball in bacon.
+biscuit (giddy): That was my gift to myself, and update, I have already licked it clean!
+[act biscuit spin 0.9]
+pip (panicked): I unplugged the wall clock to warm up a walnut, and now December is blinking zero!
+mortimer (sleepy): If the clock blinks zero on Christmas Eve, the whole month reverts to November.
+pip (shout): We cannot go back to November! I still owe November three acorns!
+[act pip bonk 0.8]
+beatrice (smug): Even better. I replaced all the stockings with damp socks full of parking tickets.
+biscuit (excited): Ooh, crunchy paper! Every flavor of crime in one convenient tube!
+mortimer (gloomy): And what did you tell the carolers on the porch?
+beatrice (neutral): I charged them an acoustics fee and confiscated their mittens as collateral.
+[act beatrice wave 0.8]
+pip (panicked): Look out the window! Santa is walking home in crocs with a plastic grocery bag!
+biscuit (shout): I traded him half a cabbage for his sack! Turns out toys taste terrible!
+[act biscuit dance 1]
+mortimer (sleepy): Let the record show the tree is bald, the chimney is bricked, and Santa is barefoot.
+beatrice (smug): Motion to cancel Christmas forever and declare tomorrow Tax Audit Wednesday.
+pip (giddy): Seconded! Does Tax Audit Wednesday come with eggnog?
+mortimer (gloomy): It comes with warm tap water and a folder of receipts.
+[cam wide]
+[act biscuit clap 0.9]
+biscuit (giddy): Worst holiday ever! Same time tomorrow so we can ruin New Years!
+[act mortimer shrug 0.8]
+mortimer (sleepy): Merry nothing. Please take your wet tin star off the rug.

@@ -1,0 +1,59 @@
+TITLE: THE TINY CRUMB
+EP: S1E17 The Form That Ate Bread
+CHANNEL: 64
+SET: bakery
+SEED: 417
+CAST: nib, fluff, daisy
+ACTOR nib: name=Nib color=#b9a27c accent=#f1e2c4 scale=0.95 wear=chefhat
+ACTOR fluff: name=Fluff color=#f3ead8 accent=#d9c7b0 scale=1 wear=scarf
+ACTOR daisy: name=Daisy color=#f1e7d2 accent=#6f5646 scale=1.2 wear=bowtie
+
+[title S1E17  THE FORM THAT ATE BREAD]
+[cam wide]
+nib (giddy): Fluff, I have done it. One form to replace every form in the bakery.
+[act nib wave 0.9]
+[cam fluff]
+fluff (panicked): One form? Nib, we have a form for choosing a muffin. That was sacred.
+[cam nib]
+nib (smug): The Universal Form. It only requires one thing. A bread sample.
+[act nib nod 0.8]
+[cam wide]
+daisy (giddy): I will get bread. We are a bakery. This is our one skill.
+nib (neutral): Not so fast. To release bread, you must fill out the bread release form.
+[act daisy bonk 0.8]
+[cam daisy]
+daisy (gloomy): You built a door with no handles and called it progress.
+[cam fluff]
+fluff (whisper): The paperwork is circling the flour bag. I have seen it blink twice.
+[cam wide]
+nib (smug): Forms do not blink, Fluff. They wait. That is different and worse.
+daisy (neutral): Then I have a solution. Feed the form the bread it wants.
+[act daisy nod 0.8]
+[cam fluff]
+fluff (panicked): Daisy, that is the whole loaf. That is our display loaf. He has a name.
+[cam wide]
+daisy (giddy): His name is Tuesday and he accepts his destiny. I asked him politely.
+nib (panicked): Wait. Why is the ledger opening itself. Why is it chewing.
+[act nib bonk 0.8]
+[cam fluff]
+fluff (furious): It is eating its own pages. The form is feeding on the paperwork.
+[cam nib]
+nib (gloomy): Self-cannibalizing documents. I invented something beautiful and haunted.
+[act fluff shrug 0.9]
+[cam wide]
+daisy (neutral): Everyone stay calm. I have a form for bakery emergencies.
+fluff (panicked): Daisy, the emergency form is inside the ledger. It is being digested.
+[cam daisy]
+daisy (shout): Then we file nothing. For the first time in my life, I file nothing.
+[act daisy spin 1.1]
+[cam nib]
+nib (whisper): Look. The ledger stopped. There is writing on the inside of Tuesday.
+[cam fluff]
+fluff (giddy): That is Tuesday's handwriting. He has been ordering from us for years.
+[cam wide]
+nib (smug): The Universal Form worked. It just worked sideways, through a loaf.
+[act nib dance 1.1]
+daisy (giddy): Tuesday says the crumb wants his old job back. I will need a form for that.
+fluff (whisper): Do not fill it out. Some bread should stay a mystery until Thursday.
+[act fluff nod 0.9]
+nib (neutral): Next week: the crumb returns, and Tuesday asks for a raise.

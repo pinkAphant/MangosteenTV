@@ -1,0 +1,66 @@
+TITLE: BUNNY HELLO
+EP: S1E3 Advanced Hopping
+CHANNEL: 58
+SET: yard
+SEED: 131
+CAST: clover=bunny, thump=bunny, nib=bunny
+ACTOR clover: color=#e8d8c8 accent=#f6eee4 scale=1 voice=EN_F2 speed=1.03 pitch=5 range=1.55 style=happy:0.8+excited:0.3
+ACTOR thump: color=#c4a888 accent=#f0e0c8 scale=1.1 voice=EN_M1 speed=1 pitch=-3 range=0.85 style=loud:0.5+happy:0.3
+ACTOR nib: color=#f0d8b0 accent=#fff4e4 scale=0.9 voice=EN_F1 speed=0.99 pitch=2 range=1.2 style=tender:0.5+happy:0.4
+
+[title S1E3  ADVANCED HOPPING]
+[cam wide]
+thump (shout): Welcome to advanced hopping! Basic hopping is for pets!
+[cam clover]
+clover (giddy): I already hopped here twice today, so I am advanced!
+[act clover hop 0.7]
+[cam nib]
+nib (whisper): I brought notes, a pencil, and one very fair grade.
+[cam thump]
+thump (neutral): Rule one: a hop is a promise your feet make loudly.
+[cam clover]
+clover (smug): Rule two should be: hop somewhere nobody has hopped!
+[cam thump]
+thump (furious): Nobody hops somewhere new! New places are not vetted!
+[cam clover]
+clover (giddy): Then vet me! I am about to be extremely vetted!
+[cam nib]
+nib (neutral): For the exam, please land quietly. I am grading landings.
+[cam thump]
+thump (shout): Quiet is for libraries! Hopping has always been loud!
+[cam nib]
+nib (smug): Noted, loudly. The exam is one silent hop. Begin now.
+[cam wide]
+clover (shout): Begin? I began yesterday! Watch this hop to elsewhere!
+[act clover spin 1]
+[cam thump]
+thump (panicked): Where is elsewhere? That is outside the approved map!
+[cam clover]
+clover (smug): I am technically elsewhere! The grass smells braver!
+[cam nib]
+nib (whisper): I wrote that down: Clover, hop, one entire new place.
+[act nib nod 0.8]
+[cam thump]
+thump (neutral): Fine. Now watch the master demonstrate the silent hop.
+[act thump hop 0.9]
+[cam nib]
+nib (giddy): That was very loud. I heard it with my notes closed.
+[act nib wiggle 0.8]
+[cam thump]
+thump (furious): Loud landings are advanced! You all failed to fail!
+[act thump bonk 0.9]
+[cam clover]
+clover (panicked): Then we passed by being bad? That is advanced math!
+[cam nib]
+nib (smug): Grades are posted: Clover excellent, Thump too loud.
+[cam wide]
+thump (gloomy): I failed my own class. The irony has big feet.
+[cam clover]
+clover (whisper): You can retake it! Somewhere new is very forgiving!
+[cam thump]
+thump (neutral): The class passes, because the grader is very polite.
+[act thump shrug 0.8]
+[cam nib]
+nib (giddy): Next time, I negotiate peace between two rude carrots!
+[cam thump]
+thump (shout): Peace talks? I will attend and enforce the silence!

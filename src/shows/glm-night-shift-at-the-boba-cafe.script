@@ -1,0 +1,52 @@
+TITLE: NIGHT SHIFT AT THE BOBA CAFE
+EP: THE LAST CUP
+CHANNEL: 75
+SET: nightcafe
+SEED: 2
+FOOD: boba
+CAST: a=wolf, b=frog
+ACTOR a: name=WOLF color=#7a8494 scale=1 glasses=false speed=0.95
+ACTOR b: name=FROG color=#4fbf4a scale=1 glasses=false speed=1.06
+
+[title NIGHT SHIFT AT THE BOBA CAFE]
+[title EPISODE 7 THE LAST CUP]
+[cam wide]
+a (gloomy): Closing time. One cup left and I promised it to nobody.
+[cam a]
+[cam b]
+b (whisper): I never promised anyone a cup. I promised a lie.
+[cam b]
+[cam a]
+a (smug): Then we agree. The lie is the last honest thing we own.
+[cam a]
+[cam b]
+b (panicked): A customer! Act like the cup was always theirs.
+[cam wide]
+a (shout): Welcome. The cup is yours. It has been for years.
+[cam b]
+b (giddy): Yes. You drank it in a dream and left it here.
+[cam a]
+a (whisper): I am lying so hard my tail believes it.
+[cam b]
+b (smug): My lie has pearls. Yours only has a lid.
+[cam wide]
+a (furious): The customer is gone. The cup still glows.
+[cam b]
+b (sleepy): Then we split it. You take the tea. I take the lie.
+[cam a]
+a (smug): I take the straw. You keep the story.
+[cam b]
+b (gloomy): The story is the sweetest part. I always lose it.
+[cam wide]
+a (giddy): To the last cup. May it never be empty.
+[cam b]
+b (shout): To the last lie. May it always be full.
+[cam a]
+a (smug): One last toast. Here is to the closing time.
+[cam b]
+b (giddy): To closing time. May it open again tomorrow.
+[cam wide]
+[act a nod 1]
+[act b hop 0.9]
+[fx 1.7]
+a (whisper): The cup is empty. The night is finally full.

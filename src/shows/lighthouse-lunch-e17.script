@@ -1,0 +1,53 @@
+TITLE: THE TINY LIGHTHOUSE
+EP: S1E17 The Bill of Lading
+CHANNEL: 60
+SET: harbor
+SEED: 417
+CAMERA: manual
+CAST: wick=owl, marina=seal, ledger=raccoon
+ACTOR wick: color=#8b6a4a accent=#f2e2c0 scale=0.9 wear=bowtie voice=EN_F2 speed=1.04 pitch=4 range=1.6 style=excited:0.6+soft:0.4
+ACTOR marina: color=#8e9aa8 accent=#e9eef2 scale=1.05 wear=bow voice=EN_F1 speed=0.98 pitch=-2 range=1.3 style=tender:0.7+happy:0.4
+ACTOR ledger: color=#868a93 accent=#e1e3e8 scale=0.95 wear=scarf voice=EN_M1 speed=0.99 pitch=-3 range=0.7 style=tired:0.35+soft:0.3
+
+[title S1E17  THE BILL OF LADING]
+[cam wide]
+wick (excited): The green ship has sent a letter! It is small, official, and damp.
+[act wick wave 0.9]
+marina (giddy): Is it a love poem? It looks like a love poem shaped like paperwork.
+[cam ledger]
+ledger (neutral): It is a bill. For the light he borrowed in episode eleven.
+wick (giddy): A love poem about our light! Listen. One lamp, one lens, one tender cleaning.
+[act marina nod 0.8]
+[cam marina]
+marina (smug): He has excellent taste and now he wants to settle accounts. Romantic.
+[cam ledger]
+ledger (sleepy): He wants four hundred sand dollars. Or the equivalent in actual sand.
+[cam wide]
+marina (giddy): Perfect. I know a beach. We pay the whole bill in premium sand.
+[act marina hop 0.8]
+wick (furious): We cannot pay a love poem in sand! It would ruin the rhyme scheme!
+[cam ledger]
+ledger (neutral): There is fine print. There is always fine print. Here we go.
+[cam wide]
+ledger (whisper): Interest accrues at one blink per day, compounded, since the lamp left.
+[act ledger shrug 0.8]
+wick (panicked): Blinks! He has been charging us in blinks! How many blinks do we owe?
+[cam marina]
+marina (smug): Two hundred and four. I counted his face from the pier. It is a lovely face.
+[act marina wiggle 0.9]
+[cam wick]
+wick (giddy): Two hundred and four blinks! That is practically a sonnet! He loves us!
+ledger (gloomy): It is a late fee, Wick. The captain is billing us for staring at us.
+[cam wide]
+marina (giddy): Then we pay it. Sand for the bill, blinks for the interest, dignity intact.
+wick (excited): And I shall pay my share in blinks! I have been practicing all winter!
+[act wick spin 1]
+[cam ledger]
+ledger (sleepy): You are an owl. You cannot blink on command. You are a staring bird.
+[cam wick]
+wick (shout): Then the debt is settled by staring! Tell the captain we accept his poem!
+[cam wide]
+marina (giddy): I will deliver the sand at dawn. Ledger, bring the paperwork and a shovel.
+[act ledger nod 0.8]
+ledger (smug): Fine. But next episode, we charge him interest in yawns. We are not a charity.
+wick (giddy): The lighthouse and the sea are in love, and I am the wedding registry!

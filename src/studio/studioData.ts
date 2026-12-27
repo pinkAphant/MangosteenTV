@@ -414,10 +414,23 @@ export function buildShowFromDraft(draft: StudioDraft): { show: Show | null; isM
 }
 
 export function draftFromShow(raw: Record<string, unknown>): StudioDraft {
-  const s = raw as unknown as Show
+  const isMovie = raw.format === MOVIE_FORMAT
+  let s = raw as unknown as Show
+  try {
+    s = isMovie ? validateMovie(raw) : validateShow(raw)
+  } catch {
+    // keep raw fallback if draft is partial
+  }
+  const rawCast = (raw.cast ?? {}) as Record<string, Partial<CastMember>>
   const castEntries: StudioCastEntry[] = Object.entries(s.cast ?? {})
     .slice(0, 4)
-    .map(([id, member]) => ({ id, member: { ...member } }))
+    .map(([id, member]) => ({
+      id,
+      member: {
+        ...member,
+        ...(typeof rawCast[id]?.name === 'string' && rawCast[id].name.trim() ? { name: rawCast[id].name.trim() } : {}),
+      },
+    }))
 
   const beats: Beat[] = []
   let startSet: SetName = SETS.includes(s.set) ? s.set : 'camp'

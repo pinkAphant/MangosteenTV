@@ -1,0 +1,65 @@
+TITLE: TIDE CLUB
+EP: S1E4 The Membership Drive
+CHANNEL: 67
+SET: pond
+SEED: 167
+CAST: shelly, rio, slip
+ACTOR shelly: name=Shelly accent=#d4e88a
+ACTOR rio: name=Rio accent=#ffe14d
+ACTOR slip: name=Slip accent=#eef3f7
+
+[title S1E4  THE MEMBERSHIP DRIVE]
+[cam wide]
+rio (shout): Tide Club membership drive! Roll call of candidates!
+[act rio wave 0.9]
+[cam slip]
+slip (giddy): One candidate came. It is a rock, and it seems very ready.
+[act slip wiggle 0.8]
+[cam rio]
+rio (smug): A rock! Campaign season is open! Rock for full member!
+[cam shelly]
+shelly (sleepy): It has no speeches, no mouth, and no strongest weakness.
+[cam rio]
+rio (giddy): No mouth means no scandals. That is how campaigns are won.
+[cam slip]
+slip (neutral): I vouch for the rock. It listens better than the pond.
+[act slip nod 0.7]
+[cam shelly]
+shelly (whisper): It has been listening since the ice. Nothing surprises it.
+[cam wide]
+rio (shout): Experience! The rock has experience! Vote rock! Vote now!
+[act rio spin 1]
+[cam slip]
+slip (panicked): Nobody voted. The rock just sat there and won anyway.
+[cam rio]
+rio (neutral): Landslides are quiet. That is why they call them that.
+[cam shelly]
+shelly (smug): It already pays dues in silence. Silence is our currency.
+[cam slip]
+slip (giddy): It paid a whole year! I heard the silence! It was huge!
+[cam wide]
+rio (furious): The pond questions the rock's paperwork! Outrage!
+[cam shelly]
+shelly (neutral): The rock's paperwork is a rock. It brought itself twice.
+[cam slip]
+slip (smug): Identification that identifies itself. Very modern rock.
+[cam rio]
+rio (giddy): Motion passes! The rock is a full member of Tide Club!
+[act rio dance 1]
+[cam shelly]
+shelly (sleepy): And it is immediately promoted. Promoted to what, exactly?
+[cam rio]
+rio (smug): Senior vice rock. It outranks all of us and does nothing.
+[cam slip]
+slip (gloomy): It outranks me and it cannot clap. Democracy is strange.
+[cam wide]
+rio (neutral): Welcome aboard, rock. First duty: keep being here.
+[cam shelly]
+shelly (whisper): It is already doing it. I have never seen such dedication.
+[cam slip]
+slip (panicked): It got promoted again! Nobody did anything! Unstoppable!
+[act slip bonk 0.9]
+[cam rio]
+rio (smug): The rock accepts the honor by continuing to be a rock.
+[cam shelly]
+shelly (sleepy): Tune in next time, when the rock enters the talent finale!

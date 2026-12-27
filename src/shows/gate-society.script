@@ -1,0 +1,72 @@
+TITLE: DOGS AND BUGS
+EP: S1E7 The Gate Society
+CHANNEL: 45
+SET: yard
+SEED: 103
+CAST: biscuit, mortimer, pip, beatrice
+ACTOR biscuit: name=Biscuit
+ACTOR mortimer: name=Mortimer
+ACTOR pip: name=Pip
+ACTOR beatrice: name="Lady Beatrice"
+
+[title S1E7  THE GATE SOCIETY]
+[cam wide]
+biscuit (giddy): The gate squeaked twice today! I call that a greeting!
+[cam mortimer]
+mortimer (neutral): It is a hinge. Hinges squeak. That is the whole job.
+[cam pip]
+pip (panicked): What if it is lonely? Gates wait all day in the wind!
+[cam beatrice]
+beatrice (smug): A society could translate it. I shall write the bylaws.
+[act beatrice nod 0.8]
+[cam wide]
+biscuit (shout): Then I found the Gate Society! Membership is everyone!
+[act biscuit spin 1]
+[cam mortimer]
+mortimer (gloomy): I decline. The gate is a hinge wearing a door.
+[cam pip]
+pip (giddy): I joined twice! One me listens, one me comforts!
+[act pip hop 0.8]
+[cam beatrice]
+beatrice (furious): Rule one, meetings are formal. Rule two, I am right.
+[cam biscuit]
+biscuit (panicked): The gate squeaked again! That was a whole sentence!
+[act biscuit wiggle 0.9]
+[cam mortimer]
+mortimer (sleepy): Or the wind leaned on it. Wind leans on everything.
+[cam pip]
+pip (whisper): I asked it how it feels and it squeaked politely!
+[act pip spin 0.9]
+[cam beatrice]
+beatrice (shout): Do not interview the gate! That is in the bylaws!
+[cam wide]
+biscuit (smug): The Society rules the gate now. This is official.
+[cam mortimer]
+mortimer (neutral): You wrote that rule on a leaf. Leaves blow away.
+[cam pip]
+pip (panicked): The leaf flew off! The gate will think we left it!
+[act pip bonk 0.9]
+[cam beatrice]
+beatrice (gloomy): A society losing its charter is a scandal, darling.
+[cam wide]
+biscuit (shout): Then we memorize the bylaws and become the charter!
+[act biscuit bonk 0.9]
+[cam mortimer]
+mortimer (sleepy): You will forget them by lunch. I give it an hour.
+[cam pip]
+pip (whisper): What if the squeak was a warning? Does it know us?
+[act pip hop 0.8]
+[cam beatrice]
+beatrice (smug): It knows the bylaws better than you, that is certain.
+[cam wide]
+biscuit (giddy): Resolution! The Society moves its meetings to the gate!
+[act biscuit dance 1]
+[cam mortimer]
+mortimer (gloomy): Moving closer to the hinge will not make it talk.
+[cam pip]
+pip (panicked): It squeaked! One clear word! It said hello, or no!
+[act pip wiggle 0.8]
+[cam beatrice]
+beatrice (whisper): It said no, darling. It was refusing the second meeting.
+[cam wide]
+biscuit (smug): Next we sign a treaty with rain! Bring the good mud!

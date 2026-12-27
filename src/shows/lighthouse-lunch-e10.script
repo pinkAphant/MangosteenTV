@@ -1,0 +1,75 @@
+TITLE: THE TINY LIGHTHOUSE
+EP: S1E10 The Storm Schedule
+CHANNEL: 60
+SET: harbor
+SEED: 110
+CAST: wick=owl, marina=seal, ledger=raccoon
+ACTOR wick: color=#8b6a4a accent=#f2e2c0 scale=0.9 wear=bowtie voice=EN_F2 speed=1.04 pitch=4 range=1.6 style=excited:0.6+soft:0.4
+ACTOR marina: color=#8e9aa8 accent=#e9eef2 scale=1.05 wear=bow voice=EN_F1 pitch=-2 range=1.3 style=tender:0.7+happy:0.4
+ACTOR ledger: color=#868a93 accent=#e1e3e8 scale=0.95 wear=scarf voice=EN_M1 speed=0.99 pitch=-3 range=0.7 style=tired:0.35+soft:0.3
+
+[title S1E10  THE STORM SCHEDULE]
+[cam wide]
+wick (neutral): A storm warning has arrived. It is a list of times, so it must be a dance invitation.
+[cam marina]
+marina (neutral): Read it aloud, darling. I need to plan a glamorous evacuation.
+[cam ledger]
+ledger (neutral): At two, secure the boats. At three, move the lighthouse. At four, the wave arrives.
+[cam wick]
+wick (giddy): At four, we waltz! I knew the weather wanted us.
+[act wick hop 0.8]
+[cam marina]
+marina (smug): A storm does not invite. It arrives. I shall evacuate in pearls.
+[cam ledger]
+ledger (sleepy): The schedule says sensible shoes. It does not mention pearls.
+[cam wick]
+wick (smug): There is a box at the bottom. Formal dress requested.
+[cam marina]
+marina (giddy): Then the storm has taste. Finally, somebody with standards.
+[act marina nod 0.8]
+[cam ledger]
+ledger (gloomy): That box says, move the lighthouse six inches left. It is not a dress code.
+[cam wick]
+wick (neutral): Six inches is a very small waltz.
+[act wick dance 1.1]
+[cam marina]
+marina (shout): And a very large evacuation. Who is moving a lighthouse?
+[cam ledger]
+ledger (neutral): We are, at three exactly. Buildings dislike improvisation.
+[act ledger shrug 0.8]
+[cam wide]
+wick (giddy): The green ship sent this! The captain wants another dance!
+[cam ledger]
+ledger (sleepy): The green ship is anchored. This warning came from the harbor office.
+[cam marina]
+marina (smug): Then tie the duck boat down. It has more charm than the captain's anchor.
+[act marina wiggle 0.8]
+[cam ledger]
+ledger (neutral): I will secure the boats, including the duck. The rope is labeled twice.
+[cam wick]
+wick (shout): I will tie the duck boat to the lamp. The lamp enjoys attention.
+[cam ledger]
+ledger (gloomy): The inspector wrote us up for showing off. Use the pier.
+[cam marina]
+marina (giddy): It is two. I have chosen my evacuation tiara. It is this bow.
+[act marina spin 1]
+[cam wick]
+wick (smug): I practiced six inches of dancing. It is mostly leaning.
+[act wick wiggle 0.8]
+[cam ledger]
+ledger (shout): It is three. Everyone push the lighthouse to the left.
+[cam marina]
+marina (neutral): With dignity, please. I am still a public figure.
+[cam wick]
+wick (giddy): Left is toward the duck! This is the best storm ever!
+[act wick hop 0.8]
+[cam wide]
+[fx 2]
+[cam ledger]
+ledger (neutral): It moved six inches. At four, the wave missed us. Everyone is safe.
+[cam marina]
+marina (smug): Good. It saw my bow and lost confidence.
+[cam ledger]
+ledger (smug): The lighthouse is six inches left. The paperwork is six inches wrong.
+[cam wick]
+wick (smug): Next storm, we move the harbor.

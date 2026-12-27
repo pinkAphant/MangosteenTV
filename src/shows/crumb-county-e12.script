@@ -1,0 +1,75 @@
+TITLE: THE TINY CRUMB
+EP: S1E12 The Great Butter Dispute
+CHANNEL: 64
+SET: bakery
+SEED: 1212
+CAST: nib, fluff, daisy
+ACTOR nib: name=Nib color=#b9a27c accent=#f1e2c4 scale=0.95 wear=chefhat
+ACTOR fluff: name=Fluff color=#f3ead8 accent=#d9c7b0 scale=1 wear=scarf
+ACTOR daisy: name=Daisy color=#f1e7d2 accent=#6f5646 scale=1.2 wear=bowtie
+
+[title S1E12  THE GREAT BUTTER DISPUTE]
+[cam wide]
+nib (neutral): Butter belongs on bread. This is not a cloud bakery.
+[cam fluff]
+fluff (giddy): It could be. Clouds need something to hold them together.
+[cam daisy]
+daisy (smug): Butter belongs in the ledger, under expenses, beside Tuesday.
+[cam nib]
+nib (shout): Tuesday is not an expense. Tuesday is a table reservation.
+[cam fluff]
+fluff (gloomy): The table was made of bread. Butter belongs wherever bread is lonely.
+[cam daisy]
+daisy (neutral): Then the ledger is lonely. It has been leaking ever since the pie.
+[cam wide]
+nib (furious): That was ink, Daisy. Butter is not a repair tool.
+daisy (smug): It is if the repair is delicious.
+[act nib shrug 0.8]
+[cam fluff]
+fluff (giddy): I spread butter on a cloud this morning. It became a small moon.
+[cam nib]
+nib (neutral): That was the flour puff. You buttered the air.
+[cam fluff]
+fluff (whisper): Air has been looking very dry lately.
+[cam daisy]
+daisy (giddy): I wrote the cloud down as a dairy asset.
+[cam wide]
+nib (shout): We do not own a cloud.
+fluff (neutral): We do now. It followed me home.
+[act fluff hop 0.8]
+[cam daisy]
+daisy (neutral): Perhaps butter needs a proper sculpture. Something with dignity.
+[cam nib]
+nib (neutral): Finally, a sensible dairy plan.
+[cam fluff]
+fluff (giddy): I will sculpt a cloud. Daisy can sculpt a ledger.
+[cam daisy]
+daisy (giddy): I will sculpt Tuesday. It has been waiting for a body.
+[cam nib]
+nib (furious): Tuesday cannot have butter. It did not fill out the form.
+[act daisy nod 0.8]
+[cam wide]
+[fx 2]
+nib (panicked): What is that? It looks like Tuesday, but with a waist.
+[act nib bonk 0.8]
+[cam fluff]
+fluff (smug): It is a butter sculpture of Tuesday. It is very cold and very punctual.
+[cam daisy]
+daisy (neutral): Add it to the ledger as a table with no legs.
+[cam nib]
+nib (neutral): It is standing on the tiny crumb.
+[cam fluff]
+fluff (whisper): The crumb says it recognizes its long-lost cousin.
+[act nib bonk 0.8]
+[cam nib]
+nib (shout): Crumbs do not have cousins. They have origins.
+[cam daisy]
+daisy (smug): The crumb is filing a family claim. It brought a tiny ledger.
+[cam fluff]
+fluff (giddy): It says the sculpture has their mother's eyes.
+[act daisy shrug 0.8]
+[cam wide]
+nib (neutral): It has no eyes. It is Tuesday. Butter stays on bread.
+fluff (neutral): The crumb says it will visit its cousin on Thursday.
+daisy (neutral): Thursday is not a country. I stamped it anyway.
+[act daisy nod 0.8]

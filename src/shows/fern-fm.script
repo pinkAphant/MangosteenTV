@@ -1,0 +1,62 @@
+TITLE: FERN FM
+EP: S1E1 The Apology Line
+CHANNEL: 69
+SET: aurora
+SEED: 2369
+CAMERA: manual
+CAST: hank, fern, blitz
+
+[title | S1E1  THE APOLOGY LINE | 2.6]
+[cam wide]
+fern (whisper): You're listening to Fern F M. Please hold very still. I'm getting tomorrow.
+[cam hank]
+hank (sleepy): Is tomorrow getting us?
+[cam fern]
+fern (neutral): Just the bits where we apologize. Here's the first one.
+[act fern nod 0.65]
+fern (gloomy): Sorry about the soup, Hank.
+[cam hank]
+hank (panicked): What happens to my soup?
+[cam blitz]
+blitz (smug): Relax. That's tomorrow's soup.
+[cam wide]
+hank (furious): I made tomorrow's soup yesterday!
+[act blitz shrug 0.8]
+fern (whisper): Wait. There's a caller on the left antler. Go ahead.
+[cam blitz]
+blitz (gloomy): Sorry about the second, much bigger soup.
+[cam hank]
+[face hank panicked 1.1]
+hank (whisper): Blitz. Why is tomorrow using your voice?
+[cam blitz]
+blitz (neutral): I'm leaning on antenna.
+[cam wide]
+[act blitz hop 0.8]
+fern (excited): That's better. I'm getting a very small voice now.
+[cam fern]
+fern (whisper): Hello, Hank. It's the pea.
+[cam hank]
+hank (neutral): Which pea?
+[cam fern]
+fern (gloomy): The one you pushed to the edge of the bowl.
+hank (whisper): I was saving you for last.
+fern (whisper): Oh.
+[cam wide]
+[face fern gloomy 1]
+blitz (whisper): Is the pea still there?
+fern (neutral): He's gone to tell the carrots.
+[cam hank]
+hank (gloomy): Can you send something back?
+[cam fern]
+fern (neutral): Right antler. Close to the tip. After the little green light.
+[cam wide]
+[fx 0.85]
+[cam hank]
+hank (whisper): Dear soup. I'm sorry if I ever made any of you feel like leftovers.
+[cam wide]
+[face blitz gloomy 1]
+fern (whisper): Hank, the entire bowl is calling.
+[cam hank]
+hank (panicked): What do they want?
+[cam fern]
+fern (giddy): They want you to put them on speaker.

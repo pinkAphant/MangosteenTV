@@ -1,0 +1,33 @@
+TITLE: HAY RECEIPT
+EP: S1E2 Exact Grass
+CHANNEL: 63
+SET: counter
+SEED: 81
+CAMERA: manual
+CAST: daisy, nib, fluff
+ACTOR daisy: name=Daisy accent=#fff8ee wear=bowtie
+ACTOR nib: name=Nib accent=#f6ead4
+ACTOR fluff: name=Fluff accent=#ffffff
+
+[title S1E2  EXACT GRASS]
+[cam wide]
+daisy (smug): Welcome to the barn shop. We sell hay and also hay.
+[cam nib]
+nib (giddy): I would like one winter, please. Extra crunchy.
+daisy (neutral): Winter costs three chews and a polite bleat.
+[act nib nod 0.8]
+[cam fluff]
+fluff (panicked): I brought fluff as money. Is fluff legal here?
+daisy (sleepy): Fluff is legal if it does not try to be a cloud.
+[cam wide]
+[fx 2.4]
+[cam nib]
+nib (furious): The drawer ate my winter. I saw it chew.
+[act nib bonk 0.8]
+daisy (smug): The drawer is a goat too. It has seniority.
+[cam fluff]
+fluff (giddy): Then I will buy the drawer and live in the receipt.
+daisy (whisper): Receipts are for hay that wants to be remembered.
+[cam wide]
+nib (shout): Next customer, please. The hay is getting shy.
+[act daisy wave 0.8]

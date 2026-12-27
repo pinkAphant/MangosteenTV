@@ -1,0 +1,63 @@
+TITLE: POND HELLO
+EP: S1E4 The Night Pond
+CHANNEL: 57
+SET: pond
+SEED: 124
+CAST: dot=frog, ripple=frog, waffle=frog
+ACTOR dot: color=#3d9a45 accent=#c8e86a scale=1.05 voice=EN_F2 pitch=4 range=1.4 style=happy:0.7+excited:0.4
+ACTOR ripple: color=#2f7f78 accent=#b7e3c8 scale=0.95 voice=EN_M1 speed=1 pitch=2 range=1.1 style=happy:0.5
+ACTOR waffle: color=#7aaa3a accent=#efe08a scale=1.1 voice=EN_F1 speed=0.98 pitch=-1 range=1 style=tender:0.6+happy:0.3
+
+[title S1E4  THE NIGHT POND]
+[cam wide]
+ripple (neutral): It is night. The pond is closed. The moon is on duty.
+[cam dot]
+dot (giddy): Guests! Tiny lights just checked in! The dark has guests!
+[cam waffle]
+waffle (sleepy): I love guests. Guests mean snacks, or at least arguing.
+[cam dot]
+dot (smug): The dark is not scary. The dark is just shy, obviously.
+[cam ripple]
+ripple (smug): I am counting the guests. One, two, many. Then a lot.
+[cam waffle]
+waffle (giddy): A lot is my favorite number. It is always enough.
+[cam ripple]
+ripple (panicked): Wait! I ran out of numbers! There are more lights again!
+[act ripple wiggle 0.8]
+[cam dot]
+dot (neutral): They are fireflies! They glow, blink, and never nap!
+[act dot hop 0.8]
+[cam waffle]
+waffle (whisper): The blinking is beautiful. It looks like slow applause.
+[act waffle spin 0.8]
+[cam ripple]
+ripple (furious): I counted again! The pond ran out of numbers twice tonight!
+[cam dot]
+dot (panicked): Borrow my numbers! After many comes lots, then so many!
+[cam waffle]
+waffle (sleepy): I would like to state, for the record, that if the
+[cam wide]
+dot (neutral): Waffle fell asleep! The sentence will finish without him!
+[cam ripple]
+ripple (smug): Continuing his sentence: the lights are officially guests.
+[cam waffle]
+waffle (gloomy): Snacks. My sentence was about snacks. It always was.
+[cam dot]
+dot (giddy): Welcome speech! Dear lights, the pond is honored and damp!
+[act dot wave 0.9]
+[cam ripple]
+ripple (neutral): The lights blinked once. That is one formal yes, logged.
+[act ripple nod 0.8]
+[cam wide]
+dot (shout): They moved into the reeds! The night shift has arrived!
+[cam ripple]
+ripple (giddy): I finally have a count! Lots and so many! Case closed!
+[cam waffle]
+waffle (sleepy): I invited them to breakfast. Breakfast is at moonset.
+[act waffle wiggle 0.8]
+[cam dot]
+dot (whisper): Say goodnight softly. The dark gets embarrassed by noise.
+[cam ripple]
+ripple (smug): Goodnight, dark. Goodnight, many. Goodnight, lots and lots.
+[cam waffle]
+waffle (giddy): Tomorrow the sun comes back, and breakfast gets louder.

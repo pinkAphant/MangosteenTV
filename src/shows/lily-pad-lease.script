@@ -1,0 +1,65 @@
+TITLE: POND HELLO
+EP: S1E1 The Lily Pad Lease
+CHANNEL: 57
+SET: pond
+SEED: 121
+CAMERA: manual
+CAST: dot=frog, ripple=frog, waffle=frog
+ACTOR dot: color=#3d9a45 accent=#c8e86a scale=1.05 voice=EN_F2 speed=1.02 pitch=4 range=1.4 style=happy:0.7+excited:0.4
+ACTOR ripple: color=#2f7f78 accent=#b7e3c8 scale=0.95 voice=EN_M1 speed=1 pitch=2 range=1.1 style=happy:0.5
+ACTOR waffle: color=#7aaa3a accent=#efe08a scale=1.1 voice=EN_F1 pitch=-1 range=1 style=tender:0.6+happy:0.3
+
+[title S1E1  THE LILY PAD LEASE]
+[cam wide]
+dot (giddy): Today we split the lily pads into apartments! I call first!
+[cam ripple]
+ripple (smug): There are five pads, three frogs, and one suspicious snail.
+[cam waffle]
+waffle (giddy): If a pad is an apartment, then lunch is a tenant too.
+[cam ripple]
+ripple (neutral): Rent is due. Rent is paid in hops. I count the hops.
+[cam dot]
+dot (whisper): I am subletting my pad to a snail nobody has ever seen.
+[cam ripple]
+ripple (furious): I have counted that snail zero times. Zero is a number.
+[cam dot]
+dot (neutral): Exactly! Invisible tenants pay invisible rent, on time.
+[cam waffle]
+waffle (sleepy): I will be napping in the common area, also known as here.
+[act waffle wiggle 0.8]
+ripple (giddy): The common area charges one hop per nap. That is two hops.
+[cam waffle]
+waffle (smug): Then my nap is an amenity, and amenities pay rent to me.
+[act waffle spin 1]
+[cam ripple]
+ripple (neutral): The ledger says this pond owes me eleven hops by dinner.
+[cam waffle]
+waffle (gloomy): I cannot pay in hops before dinner. Dinner is my job.
+[cam dot]
+dot (panicked): Eviction notice! My snail got one and cannot read it!
+[act dot hop 0.8]
+[cam ripple]
+ripple (smug): Then the notice is legally perfect. Nobody can dispute it.
+[cam waffle]
+waffle (whisper): The snail left a tiny note. It says, see you at lunch.
+[cam dot]
+dot (giddy): He signed it with slime! That is a legal signature here!
+[act dot dance 1]
+[cam ripple]
+ripple (furious): Audit! Every frog must hop once so I can verify the rent!
+[act ripple wiggle 0.8]
+[cam waffle]
+waffle (sleepy): I hopped in my sleep. Count it gently, it was a good one.
+[cam dot]
+dot (shout): I refuse! Bouncing is a hobby, not a currency, Ripple!
+[cam ripple]
+ripple (gloomy): Fine. The pond is bankrupt. I will write down one sad zero.
+[cam wide]
+waffle (giddy): Motion! Lunch counts as rent, and lunch happens daily!
+[cam ripple]
+ripple (neutral): Carried. Lunch is rent. The ledger is balanced by lunch.
+[act ripple nod 0.8]
+[cam dot]
+dot (smug): And the snail pays in slime. Everyone is rich on paper.
+[cam waffle]
+waffle (sleepy): Next time, we sing. I will nap through my solo politely.

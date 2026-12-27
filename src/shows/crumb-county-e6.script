@@ -1,0 +1,79 @@
+TITLE: THE TINY CRUMB
+EP: S1E6 Bread With a Passport
+CHANNEL: 64
+SET: bakery
+SEED: 156
+CAST: nib, fluff, daisy
+ACTOR nib: name=Nib color=#b9a27c accent=#f1e2c4 scale=0.95 wear=chefhat
+ACTOR fluff: name=Fluff color=#f3ead8 accent=#d9c7b0 scale=1 wear=scarf
+ACTOR daisy: name=Daisy color=#f1e7d2 accent=#6f5646 scale=1.2 wear=bowtie
+
+[title S1E6  BREAD WITH A PASSPORT]
+[cam wide]
+nib (neutral): Order up. The customer wants a loaf that has traveled.
+[cam fluff]
+fluff (gloomy): It must be tired. Travel makes bread homesick.
+[cam nib]
+nib (shout): Bread cannot be homesick. It has no attic.
+[act fluff shrug 0.8]
+[cam wide]
+daisy (giddy): I can fix that. I have three stamps and no geography.
+[cam fluff]
+fluff (whisper): Where will you send it?
+[cam daisy]
+daisy (smug): First stamp: Toastria. The capital is the top slice.
+[act daisy bonk 0.8]
+[cam nib]
+nib (furious): That is not a country. That is where the butter goes.
+[cam fluff]
+fluff (giddy): Then Butterland is next. It sounds soft and kind.
+[cam daisy]
+daisy (neutral): Second stamp: Butterland. Population: butter.
+[act daisy bonk 0.8]
+[cam nib]
+nib (sleepy): These are imaginary countries.
+[cam daisy]
+daisy (smug): Third stamp: Jamistan. Now they are official.
+[act daisy bonk 0.8]
+[cam wide]
+nib (shout): No loaf crosses this counter without a passport form.
+[cam fluff]
+fluff (panicked): It has a crust. That is basically a passport photo.
+[cam daisy]
+daisy (giddy): I filled in the form. Name: Tuesday. Height: one baguette.
+[cam nib]
+nib (gloomy): Tuesday is our customer, not our tallest bread.
+[cam fluff]
+fluff (whisper): Then the baguette is impersonating Tuesday.
+[cam nib]
+nib (neutral): This form needs a birthplace, two witnesses, and a baker.
+[cam fluff]
+fluff (smug): I will be the baker. I have been inside a cloud.
+[cam daisy]
+daisy (giddy): I will be the birthplace. I am large and warm.
+[cam nib]
+nib (sleepy): You are a cow, Daisy.
+[cam daisy]
+daisy (smug): Exactly. Very official.
+[act daisy nod 0.8]
+[cam wide]
+fluff (gloomy): Look! The baguette is crying. It misses Toastria.
+[cam nib]
+nib (neutral): That is steam. It is waiting for permission to leave.
+[cam daisy]
+daisy (panicked): Permission denied. It has no photograph.
+[cam fluff]
+fluff (giddy): Use the tiny crumb. It knows Tuesday and has experience.
+[cam nib]
+nib (furious): The crumb is assistant manager. It cannot pose without a form.
+[act fluff bonk 0.8]
+[cam wide]
+daisy (smug): Then stamp the crumb and send the baguette home.
+[cam fluff]
+fluff (whisper): Home is Toastria. Quick, before the butter arrives.
+[cam nib]
+nib (neutral): Approved. One passport, three countries, no crumbs left behind.
+[act nib nod 0.8]
+[cam daisy]
+daisy (giddy): Next order: soup with a criminal record.
+[act daisy wave 1]

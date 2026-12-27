@@ -1,0 +1,64 @@
+TITLE: ALLEY CATS
+EP: S1E5 The Long Way Home
+CHANNEL: 49
+SET: alley
+SEED: 136
+CAST: pickles, russet
+ACTOR pickles: name=Pickles
+ACTOR russet: name=Russet wear=scarf+shades
+
+[title S1E5  THE LONG WAY HOME]
+[cam wide]
+pickles (sleepy): Normal way has the dog, so tonight we take the long way.
+russet (whisper): Nobody has ever seen the dog. That is its whole strategy.
+[act russet bonk 0.8]
+[cam pickles]
+pickles (gloomy): An unseen dog is still a dog with teeth somewhere, Russet.
+[cam russet]
+russet (smug): Relax. I know a shortcut that adds zero dogs and one hour.
+[cam pickles]
+pickles (neutral): That is not what shortcut means, but my paws are listening.
+[cam russet]
+russet (giddy): Follow me. I navigate by confidence and old birthday cakes.
+[act russet nod 0.7]
+[cam pickles]
+pickles (panicked): We have passed this dumpster four times, Russet. Four.
+[cam russet]
+russet (neutral): It is following us. Dumpsters do that when they like you.
+[act russet shrug 0.8]
+[cam pickles]
+pickles (furious): Stop navigating by vibes and admit we are going in circles!
+[act pickles spin 0.9]
+[cam russet]
+russet (shout): Circles are just a very committed straight line, pal!
+[cam pickles]
+pickles (gloomy): My tail has filed a complaint against your map.
+[cam russet]
+russet (smug): Good maps make tails angry. That is how you know they work.
+[act russet wiggle 0.8]
+[cam wide]
+pickles (panicked): Russet. This is our street. The long way goes past the dog!
+[cam russet]
+russet (whisper): Walk slower. Maybe we look like furniture. Furniture is safe.
+[cam pickles]
+pickles (furious): I am a cat, not an ottoman! My dignity has a limit!
+[act pickles bonk 0.9]
+[cam russet]
+russet (neutral): The dog is hypothetical. The limit is the dog. Keep rolling.
+[cam pickles]
+pickles (sleepy): I have walked farther than the world has sides, Russet.
+[cam russet]
+russet (giddy): That is the long way doing its job. It builds character.
+[cam wide]
+pickles (smug): Wait. Our door. We are home. We beat the long way.
+[act pickles hop 0.8]
+russet (smug): We arrive home anyway. As planned. I never doubted, kid.
+[cam pickles]
+pickles (neutral): What did we learn about the dog, Russet? Anything?
+[cam russet]
+russet (whisper): Nothing. We will forget it all again by tomorrow night.
+[cam pickles]
+pickles (whisper): Next time, the pigeon files the minutes and names a price.
+[cam russet]
+russet (shout): Everyone in this town bills you, Pickles. Everyone.
+[act russet wave 1]

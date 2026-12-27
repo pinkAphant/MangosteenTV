@@ -1,0 +1,51 @@
+TITLE: TINY FOREST DETECTIVES
+EP: S1E18 The Forest That Solved Itself
+CHANNEL: 66
+SET: forest
+SEED: 412
+CAST: truffle, squeak, prickle
+ACTOR truffle: name=Truffle color=#f2a6b3 accent=#ffd9df scale=1 wear=bowtie
+ACTOR squeak: name=Squeak color=#b9b4ad accent=#f3d6cf scale=0.82
+ACTOR prickle: name=Prickle color=#8a6a4a accent=#e8d2a8 scale=0.86 wear=shades
+
+[title S1E18  THE FOREST THAT SOLVED ITSELF]
+[cam wide]
+truffle (giddy): Case file day! We open every unsolved mystery in this forest by lunch.
+squeak (panicked): The cabinet is empty. Every folder is gone. Even the drawer of feelings.
+[cam prickle]
+prickle (neutral): They were not stolen. They were returned. Solved. Stamped and everything.
+[act prickle wave 0.8]
+[cam wide]
+truffle (furious): Somebody solved our cases? That is our whole job. I am filing charges.
+prickle (whisper): The stamp says the acorn forest detective agency. It is inside the shell.
+[cam squeak]
+squeak (excited): The tiny forest got organized! Last time it just packed suitcases!
+[act squeak spin 0.9]
+[cam wide]
+truffle (shout): Then we arrest it. For impersonating detectives. And for being better at it.
+squeak (giddy): It solved the case of the missing echo. Turns out the echo just wanted quiet.
+[cam prickle]
+prickle (smug): It also solved the suitcase. The echo was paying rent in moonlight. Bookkeeping.
+[act truffle bonk 0.8]
+[cam wide]
+truffle (panicked): It solved cases we have not even filed yet. There is one about my left hoof.
+prickle (neutral): Solved. The report says the hoof was always there and doing its best.
+[cam squeak]
+squeak (gloomy): I am nothing without unsolved mysteries! What do I panic at now?
+[act squeak shrug 0.8]
+[cam truffle]
+truffle (furious): I hereby arrest the concept of being outsmarted. Everyone stay un-outsmarted.
+[cam prickle]
+prickle (whisper): Wait. One case is still open. Left open on purpose, at the back of the drawer.
+[cam wide]
+squeak (whisper): It is labeled with a footprint. A tiny one. Shaped like a goodbye wave.
+[act prickle nod 0.9]
+[cam prickle]
+prickle (gloomy): The acorn did not solve this one because solving it would mean leaving us.
+[cam wide]
+truffle (neutral): Then we keep it open forever. It is called the case of come back soon.
+squeak (giddy): Best case ever. Nobody wins, and everybody cries a little bit happy.
+[act truffle dance 1.1]
+[cam wide]
+prickle (smug): Case status: open. Detectives: still needed. Echo: apparently listening.
+truffle (giddy): Tomorrow we investigate the mushroom that keeps apologizing. Adjourned!

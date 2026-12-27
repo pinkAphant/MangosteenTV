@@ -1,0 +1,66 @@
+TITLE: TOAD HELLO
+EP: S1E2 The Rain Barrel
+CHANNEL: 61
+SET: yard
+SEED: 126
+CAST: grumble=toad, pebble=toad, moss=toad
+ACTOR grumble: color=#7a6a38 accent=#c4b06a scale=1.15 voice=EN_M1 speed=0.97 pitch=-5 range=0.55 style=tired:0.4+sad:0.3
+ACTOR pebble: color=#8a7844 accent=#d8c888 scale=0.9 voice=EN_F2 speed=1.03 pitch=3 range=1.3 style=excited:0.5+happy:0.4
+ACTOR moss: color=#5e6a32 accent=#b7c46a scale=1.05 voice=EN_F1 speed=0.98 pitch=-2 range=0.8 style=soft:0.6+tender:0.4
+
+[title S1E2  THE RAIN BARREL]
+[cam wide]
+grumble (sleepy): It rained all night, and now there is a barrel of weather.
+[cam pebble]
+pebble (giddy): A barrel full of rain! That is free water with a lid!
+[act pebble hop 0.8]
+[cam grumble]
+grumble (smug): I claim the barrel by right of sitting, an ancient law.
+[cam pebble]
+pebble (furious): You cannot claim weather! The rain belongs to everybody!
+[cam grumble]
+grumble (neutral): The rain fell, I sat first, therefore the rain is mine.
+[cam moss]
+moss (whisper): I would like to apologize to the barrel for all of us.
+[act moss wave 0.9]
+[cam pebble]
+pebble (giddy): I am charting every drip, because drips are evidence.
+[cam grumble]
+grumble (gloomy): Evidence of what? The barrel has no opinions, Pebble.
+[cam pebble]
+pebble (smug): The chart shows the barrel drips only when you gloat.
+[act pebble wave 0.8]
+[cam moss]
+moss (neutral): The barrel is shy. I understand the barrel completely.
+[cam wide]
+grumble (furious): That chart is slander, and slander does not hold water.
+[cam pebble]
+pebble (giddy): Water is the one thing this case has plenty of, Grumble.
+[cam grumble]
+grumble (smug): Then the barrel is hired. City hall needs a wet annex.
+[cam pebble]
+pebble (shout): Annex! It dripped in protest the moment you said annex!
+[cam grumble]
+grumble (neutral): That was a drip of approval. I speak fluent barrel.
+[act grumble nod 0.8]
+[cam pebble]
+pebble (panicked): The barrel just dripped twice! That means veto, surely!
+[cam grumble]
+grumble (smug): Two drips is a veto. Three drips is a suggestion.
+[cam moss]
+moss (smug): I will translate the drips into apologies, as needed.
+[cam wide]
+pebble (smug): Then it is official: the barrel is now a public office.
+[act pebble spin 1]
+[cam grumble]
+grumble (sleepy): And I am the branch office, because I am sitting on it.
+[act grumble shrug 0.8]
+[cam moss]
+moss (neutral): Government by dampness is the calmest kind we have.
+[act moss nod 0.8]
+[cam pebble]
+pebble (giddy): Next time, Moss teaches sitting, and Tuesday enrolls first.
+[cam moss]
+moss (whisper): Everyone passes. Sitting still is what I do all day.
+[cam grumble]
+grumble (gloomy): School is a trap with a bell. I am napping through it.

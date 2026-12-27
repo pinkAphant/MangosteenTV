@@ -1,0 +1,30 @@
+TITLE: DOGS AND BUGS
+EP: A short yard hello
+CHANNEL: 45
+SET: yard
+SEED: 64
+CAST: biscuit, mortimer, pip, beatrice
+ACTOR biscuit: name=Biscuit
+ACTOR mortimer: name=Mortimer
+ACTOR pip: name=Pip
+ACTOR beatrice: name="Lady Beatrice"
+
+[title | A SHORT YARD HELLO | 2.4]
+[cam wide]
+biscuit (giddy): Hello yard, I am Biscuit and I bounce because I love you!
+[act biscuit hop 0.8]
+pip (panicked): Hello, I am tiny and I wave with my whole entire body!
+[act pip wave 0.8]
+[cam mortimer]
+mortimer (sleepy): I would spin, but spinning is just standing up in a circle.
+[act mortimer spin 1]
+[cam beatrice]
+beatrice (smug): Darlings, a proper hello includes one dignified hop.
+[act beatrice hop 0.8]
+[cam wide]
+pip (giddy): I hopped and now the grass knows my secret name!
+[act pip wiggle 0.8]
+mortimer (gloomy): The grass already knew, because grass is like that.
+beatrice (furious): Then we shall wave at the grass and call it diplomacy.
+[act beatrice wave 0.8]
+biscuit (shout): Yard meeting over, and the hose may nap now.

@@ -1,0 +1,65 @@
+TITLE: POND HELLO
+EP: S1E2 The Croak Choir
+CHANNEL: 57
+SET: pond
+SEED: 122
+CAST: dot=frog, ripple=frog, waffle=frog
+ACTOR dot: color=#3d9a45 accent=#c8e86a scale=1.05 voice=EN_F2 speed=1.02 pitch=4 range=1.4 style=happy:0.7+excited:0.4
+ACTOR ripple: color=#2f7f78 accent=#b7e3c8 scale=0.95 voice=EN_M1 speed=1 pitch=2 range=1.1 style=happy:0.5
+ACTOR waffle: color=#7aaa3a accent=#efe08a scale=1.1 voice=EN_F1 speed=0.98 pitch=-1 range=1 style=tender:0.6+happy:0.3
+
+[title S1E2  THE CROAK CHOIR]
+[cam wide]
+dot (giddy): Announcement! The pond has a choir, and I have the solo!
+[cam ripple]
+ripple (smug): A choir needs order. I will count every croak out loud.
+[cam waffle]
+waffle (sleepy): I only sing lullabies. The choir will be extremely calm.
+[cam dot]
+dot (neutral): First, warm-ups! Everybody hum like a confident mosquito!
+[cam ripple]
+ripple (neutral): One hum, two hums. You are behind already. Catch up.
+[cam waffle]
+waffle (gloomy): My lullaby made a tadpole cry. It was about bedtime.
+[cam dot]
+dot (panicked): Then I will sing louder! Solos are volume with talent!
+[act dot hop 0.8]
+[cam ripple]
+ripple (giddy): Places, everyone! The audience is seated! One reed! Applause!
+[act ripple wave 0.8]
+[cam waffle]
+waffle (smug): The reed arrived early. That is professionalism, pond.
+[cam wide]
+dot (shout): My solo begins! La la laaa! Follow my bouncing, band!
+[act dot dance 1]
+[cam ripple]
+ripple (furious): You cannot bounce in four! You are bouncing in five!
+[cam dot]
+dot (giddy): Then we sing in five! Five is four with a hop inside!
+[cam waffle]
+waffle (sleepy): In five, I can nap for two counts. Wake me at six.
+[act waffle nod 0.8]
+[cam ripple]
+ripple (smug): I counted one snore. The snore was on the beat. Perfect.
+[cam dot]
+dot (neutral): Intermission! The reed is applauding! Hear that applause!
+[act dot wiggle 0.8]
+[cam waffle]
+waffle (giddy): The reed swayed! That was a standing ovation for a reed!
+[cam ripple]
+ripple (neutral): It swayed because I conducted at it. Timing is leadership.
+[act ripple spin 0.9]
+[cam wide]
+dot (panicked): Urgent! The reed stopped clapping! We lost our audience!
+[cam waffle]
+waffle (whisper): No, it fell asleep. My lullaby works on reeds as well.
+[cam ripple]
+ripple (gloomy): Then the concert is over. The audience is unconscious.
+[cam dot]
+dot (smug): A sleeping audience is the highest review a pond can get.
+[cam ripple]
+ripple (smug): I will log it as a triumph. Two croaks, one snore, one reed.
+[cam waffle]
+waffle (sleepy): Encore tomorrow at naptime. The reed is already here.
+[cam dot]
+dot (whisper): Next time, we try money. It is like music, but shinier.

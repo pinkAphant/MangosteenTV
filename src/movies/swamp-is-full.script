@@ -1,0 +1,532 @@
+TITLE: THE SWAMP IS FULL
+RATING: PG
+SEED: 101
+CAMERA: manual
+CAST: bog=gator, clop=donkey, mane=lion, brier=toad, ember, truffle, hoot, dot
+ACTOR bog: color=#567d38 accent=#c7d991 scale=1.22 voice=am_fenrir pitch=-4 range=0.72 style=tired:0.4+angry:0.35
+ACTOR clop: color=#9b8f82 accent=#e4ddd3 scale=0.95 voice=am_adam speed=1.04 pitch=3 range=1.45 style=excited:0.75+happy:0.55
+ACTOR mane: name="Lord Mane" color=#d69b3a accent=#f7df9c scale=0.78 wear=crown speed=0.99 pitch=-1 range=1.35 style=loud:0.5+happy:0.35
+ACTOR brier: name="Lady Brier" color=#7a8c4e accent=#d4c98a scale=0.92 wear=crown voice=bf_emma speed=1.01 pitch=1 range=1.2 style=angry:0.45+happy:0.3
+ACTOR ember: name=Ember color=#368a5c accent=#e8b948 scale=1.35 wear=none voice=af_nicole speed=0.97 pitch=-3 range=0.9 style=tired:0.45+soft:0.4
+ACTOR truffle: name=Truffle color=#e89ca8 accent=#ffd5dc scale=0.9 voice=am_michael speed=1.03 pitch=2 range=1.25 style=excited:0.45+sad:0.4
+ACTOR hoot: name="Judge Hoot" color=#8c6d53 accent=#e8dec8 scale=0.95 wear=tophat voice=af_bella pitch=-2 range=1.05 style=soft:0.4+angry:0.35
+ACTOR dot: name=Dot color=#dcd6cf accent=#f7b7c6 wear=bow voice=af_heart speed=1.02 pitch=4 range=1.35 style=happy:0.7+excited:0.4
+
+[title | A MANGOSTEEN FEATURE | 3.5]
+
+[set swamp]
+[cam wide 2]
+bog (sleepy): Nothing beats a quiet Tuesday in cold mud.
+[cam bog]
+[act bog nod 0.7]
+bog (smug): No neighbors, no parades, no singing mice.
+bog (neutral): The sign says go away in thick swamp paint.
+bog (smug): Best piece of home decor I ever nailed to a post.
+[cam wide]
+[fx 2]
+[cam bog]
+[face bog smug 1.4]
+bog (smug): Listen to that mud burp, pure peace and zero rent.
+bog (sleepy): Just my stump, my moss, and total silence.
+[hold 1.6]
+
+[set swamp]
+[cam wide 1.2]
+[act dot wave 0.7]
+dot (giddy): Good morning neighbor, your mud has lovely potential!
+[cam bog]
+[face bog furious 1.4]
+bog (shout): Who let a bow-wearing bunny into my marsh?
+[cam truffle]
+[act truffle wiggle 0.7]
+truffle (panicked): They condemned my brick house for unapproved mortar!
+[cam hoot]
+hoot (neutral): Technically, Order Forty-Two makes your stump overflow.
+[cam bog]
+bog (furious): Nobody reclassifies my stump without losing a thumb.
+[cam wide]
+truffle (gloomy): My cousin lost his straw cottage too!
+dot (giddy): Oh wonderful, let us put a gazebo over your puddle!
+[cam bog]
+[act bog bonk 0.7]
+bog (shout): No gazebos, no tea, get off my soggy lawn!
+[cam hoot]
+hoot (smug): Per section nine, off-brand creatures live here now.
+bog (furious): Who put me in charge of a fairy-tale parking lot?
+[cam truffle]
+truffle (panicked): Lord Mane says our whiskers ruin his brochure!
+[cam dot]
+[act dot hop 0.6]
+dot (giddy): He gave us swamp vouchers and a very stern map!
+[cam bog]
+[face bog gloomy 1.4]
+bog (gloomy): I spent nine years perfecting this terrible smell.
+[cam hoot]
+hoot (whisper): Actually, that odor violates municipal clause four.
+[cam wide]
+[fx 2]
+[cam truffle]
+[face truffle panicked 1.2]
+truffle (panicked): Your yard just burped onto my lucky trowel!
+[cam dot]
+dot (giddy): We simply need a welcome mat and pastel cream paint!
+dot (smug): I also elected myself swamp association president!
+[cam bog]
+bog (furious): You held an election in my mud without me?
+bog (furious): Paint one plank cream and I eat the brush.
+[cam hoot]
+hoot (neutral): Only Lord Mane can stamp a wetland exemption.
+bog (furious): Where does this tiny tyrant keep his ink pad?
+hoot (whisper): Brightcrest Keep, past the giant mushroom woods.
+[cam bog]
+[act bog nod 0.7]
+bog (furious): Fine, I am marching to Brightcrest right now.
+[cam wide]
+truffle (shout): Ask about my brick warranty while you yell!
+dot (giddy): Have fun, we will organize your pantry by color!
+[cam bog]
+[face bog furious 1.4]
+bog (shout): Do not touch my pickled beetles or my bucket.
+[title ACT TWO | UNSOLICITED COMPANY | 2]
+
+[set forest]
+[cam wide 1.2]
+bog (sleepy): Giant mushrooms and finally nobody talking at me.
+[cam clop]
+[act clop hop 0.7]
+clop (giddy): Hey big green pal, running from royal security too?
+[cam bog]
+[face bog gloomy 1.3]
+bog (gloomy): Keep trotting, ears, I do not want a sidekick.
+[cam clop]
+clop (giddy): Do not think sidekick, think loyal morale manager!
+bog (sleepy): Does a morale manager come with a mute switch?
+[cam clop]
+[act clop spin 0.7]
+clop (giddy): Whoa, a deep grumpy swamp baritone, love that!
+bog (shout): Listen, I am a terrifying gator on serious business.
+[cam clop]
+clop (smug): Honestly, solid eight out of ten on that roar.
+[cam bog]
+[face bog furious 1.2]
+bog (furious): Why are you not running away screaming?
+[cam clop]
+clop (panicked): Lord Mane booted me from his parade for singing!
+clop (shout): He said a loud mule breaks the mascot code!
+[cam wide]
+bog (smug): Sounds like Lord Mane had one smart rule.
+[cam clop]
+[act clop wiggle 0.7]
+clop (giddy): Wait, going to Brightcrest, I know the shortcut!
+bog (neutral): I can follow a dirt road without a tour guide.
+clop (smug): Sure, straight into the tollgate that charges by the tooth!
+[cam bog]
+[face bog sleepy 1.3]
+bog (whisper): How much do they charge for four big teeth?
+[cam clop]
+clop (giddy): Too much, plus a fine for muddy swamp scales!
+bog (furious): Fine, show me the back path and zip your lip.
+[cam clop]
+[act clop dance 0.8]
+clop (giddy): Deal, I am Clop, and quiet walks are my specialty!
+[cam bog]
+[face bog gloomy 1.4]
+
+[set road]
+[cam wide 1.8]
+clop (giddy): So where should I put my sleeping mat at your swamp?
+[cam bog]
+bog (furious): No mat, Clop, you are not moving into my mud.
+[cam clop]
+clop (giddy): You say that now, then boom, Tuesday waffles!
+bog (gloomy): I eat crunchy pond beetles in complete silence.
+[cam wide]
+clop (smug): Aha, you have a tough crust like a fancy pie!
+bog (shout): I am not a pie, I am a grumpy gator.
+[cam clop]
+clop (giddy): A grumpy gator with deep layers who craves banter!
+[cam bog]
+[act bog shrug 0.7]
+bog (sleepy): My only layer is dry silt and a heavy lock.
+[cam wide]
+[hold 1.5]
+clop (giddy): Hey Bog, quick question, are we at Brightcrest yet?
+bog (gloomy): We left the woods two minutes ago, Clop.
+clop (whisper): Heads up, Lord Mane trademarks every shrub in town.
+bog (neutral): How does a lion trademark a shrub?
+[cam clop]
+clop (panicked): He cuts them into cubes and fines scruffy squirrels!
+clop (shout): Sign a charm waiver or get mailed to your puddle!
+[cam bog]
+bog (furious): So my home is his royal dumpster for weird critters?
+[cam clop]
+clop (smug): He calls it the Rustic Overflow District, slick right?
+[cam bog]
+[face bog furious 1.4]
+bog (furious): That tiny crowned hairball is about to meet me.
+[cam wide]
+clop (giddy): Team swamp on tour, should we pick a theme song?
+bog (shout): Sing one note and I toss you in a bush.
+[cam clop]
+[face clop smug 1.2]
+clop (whisper): Got it, humming only, totally respecting your mystery.
+
+[set village]
+[cam wide 1.2]
+bog (neutral): Why are you two crouched behind the village well?
+[cam truffle]
+[act truffle wiggle 0.7]
+truffle (panicked): I snuck back for my best brick level!
+[cam hoot]
+hoot (whisper): Technically, I am filing Form Nine-B against eviction.
+[cam clop]
+clop (giddy): Hey guys, meet Bog, my new scaly best friend!
+[cam bog]
+bog (furious): He is a loud hitchhiker with zero boundaries.
+[cam hoot]
+hoot (whisper): Wait, Mane is running a knight contest right now.
+[cam truffle]
+truffle (panicked): He needs someone to fetch a princess from Crag Tower!
+[cam bog]
+bog (neutral): Why does a ruler with fifty guards need a contest?
+[cam hoot]
+hoot (smug): Actually, he is only Acting Baron until he weds royalty.
+truffle (gloomy): Plus a dragon up there scorches shiny armor!
+[cam clop]
+[act clop hop 0.6]
+clop (giddy): Wait, a dragon, does she enjoy warm conversation?
+[cam bog]
+bog (furious): I am getting my stamp and walking straight home.
+[cam hoot]
+hoot (whisper): Careful, Mane only signs paper that flatters him.
+[cam wide]
+truffle (panicked): Dot already hung pastel curtains on your swamp door!
+[cam bog]
+[face bog furious 1.4]
+bog (shout): Pastel curtains, that settles it, show me the gate.
+[title ACT THREE | THE CURATED KINGDOM | 2]
+
+[set keep]
+[cam wide 1.5]
+[fx 2]
+[cam mane]
+[act mane wave 0.7]
+mane (smug): Welcome, curated citizens, to our Crown-Ready Showcase!
+mane (shout): One gleaming champion shall fetch my queen today!
+[cam wide]
+bog (neutral): Excuse me, small royal fuzzball, about my swamp.
+[cam mane]
+[face mane panicked 1.3]
+mane (panicked): Guards, why is an unbranded reptile on my cobblestones?
+[cam clop]
+clop (giddy): Whoa, from far away he looked tall, up close he is tiny!
+[cam mane]
+[face mane furious 1.4]
+[act mane hop 0.6]
+mane (furious): We are not short, we are compact for majesty!
+mane (smug): Besides, these boots add three regal inches!
+[cam bog]
+bog (smug): And you still need a stool to see over your moat.
+bog (smug): Your crown is bigger than your head, clear my mud.
+[cam mane]
+mane (smug): Those pests failed Brightcrest color guidelines.
+bog (shout): Evict them tonight or I redecorate your moat.
+[cam clop]
+clop (giddy): Tell him about the pastel curtains, Bog!
+[cam mane]
+[face mane smug 1.3]
+mane (giddy): Wait, observe this giant, completely expendable volunteer!
+[cam wide]
+[fx 2]
+mane (shout): Behold our glorious Royal Rescue Contest winner!
+[cam bog]
+[face bog panicked 1.3]
+bog (furious): Hold on, I did not enter, I came for a stamp!
+[cam mane]
+mane (smug): Fetch Lady Brier from Crag Tower and win your deed!
+mane (neutral): Every pig, bunny, and owl leaves your swamp by dusk.
+[cam clop]
+clop (giddy): Wait, we just stroll up a tower and grab a princess?
+[cam mane]
+mane (smug): Precisely, a simple pickup with minor smoky hazards.
+[cam bog]
+bog (furious): Do I get the big wax seal on my property deed?
+[cam mane]
+mane (giddy): Two seals, even a complimentary velvet ribbon!
+bog (neutral): Keep the ribbon, give me the paper.
+[cam mane]
+[act mane nod 0.7]
+mane (smug): Splendid, downstairs to Compliance for the waiver.
+
+[set dungeon]
+[cam wide 1.2]
+clop (panicked): Whoa, your Compliance room is just a damp dungeon!
+[cam mane]
+mane (smug): We call it our Cozy Accountability Lounge.
+[cam hoot]
+hoot (gloomy): Technically, he jailed me for reading section twelve.
+[cam bog]
+bog (neutral): Judge Hoot, how did you get down here already?
+[cam hoot]
+hoot (gloomy): I filed Form Nine-B without an approved satin vest.
+[cam mane]
+[act mane bonk 0.7]
+mane (shout): Silence, dusty owl, nobody reads the ancient charter!
+[cam bog]
+bog (furious): Hand over the paper, Mane, skip the dungeon tour.
+[cam clop]
+clop (whisper): Wait, why does that bucket have a painted face?
+clop (gloomy): Honestly, that bucket looks exhausted too.
+[cam mane]
+mane (furious): That bucket is our top morale officer, show respect!
+mane (smug): Sign here: no dragon dental and no boot stipend.
+[cam hoot]
+hoot (whisper): Bog, whisper close, Mane needs a voluntary signature!
+hoot (whisper): Also, illegal wetland eviction forfeits his crown!
+[cam bog]
+[face bog smug 1.3]
+bog (smug): Noted, Hoot, hang tight with the bucket.
+[cam mane]
+mane (giddy): Off you go, contractor, do not smudge Lady Brier!
+[cam wide]
+clop (giddy): Bye Hoot, bye bucket supervisor, wish us luck!
+[act clop wave 0.7]
+[title ACT FOUR | CRAG TOWER | 2]
+
+[set bridge]
+[cam wide 1.6]
+[act clop wiggle 0.7]
+clop (panicked): Oh no, this bridge is missing half its planks!
+[cam bog]
+bog (neutral): Stop looking down, Clop, just follow my tail.
+[cam clop]
+clop (shout): Your tail is swaying over ten miles of misty doom!
+bog (smug): It is twenty feet of fog, you loud alarm bell.
+[cam clop]
+[act clop bonk 0.7]
+clop (panicked): Do not bounce the rope, I am too charming to fall!
+[cam wide]
+[hold 1.5]
+clop (whisper): Hey Bog, real talk while I hug this splintery rail.
+bog (sleepy): What now, Clop?
+[cam clop]
+clop (gloomy): Why do you really hate having company so much?
+[cam bog]
+[face bog gloomy 1.5]
+bog (gloomy): Folks see big green teeth and grab pitchforks first.
+bog (gloomy): Nobody in the mud ever grades my scales.
+bog (whisper): A mean sign just saves me the awkward goodbye.
+[cam clop]
+[face clop gloomy 1.3]
+clop (gloomy): Yeah, nobody lets a noisy mule stay either, pal.
+clop (giddy): I never judged your teeth, they look very sturdy!
+[cam bog]
+[face bog neutral 1.2]
+bog (neutral): Thanks, Clop, weirdest compliment I ever got.
+[cam wide]
+clop (giddy): So are we getting matching swamp scarves now?
+bog (furious): Walk faster before I shake the planks again.
+
+[set tower]
+[cam wide 1.5]
+bog (neutral): Door open, all right, where is the weeping princess?
+[cam brier]
+[face brier furious 1.3]
+brier (furious): Unacceptable, you did not knock or sing a ballad!
+[cam bog]
+[face bog panicked 1.2]
+bog (panicked): Wait, Lady Brier is a toad in a tiny crown?
+[cam brier]
+[act brier hop 0.6]
+brier (shout): First of all, I am royal, and where is your armor?
+brier (smug): So far this rescue earns a solid C-minus!
+[cam bog]
+bog (furious): Lady, I am an alligator, not a theater usher.
+[cam ember]
+ember (sleepy): Great, another rescue during my unpaid lunch break.
+ember (neutral): Just so we know, my union nap starts in ten minutes.
+[cam clop]
+[act clop wiggle 0.7]
+clop (panicked): Whoa, giant dragon right behind the canopy bed!
+[cam ember]
+ember (sleepy): Relax, mule, my fire permit expired on Thursday.
+ember (gloomy): Mane owes me forty weeks of guard overtime.
+[cam clop]
+clop (giddy): He skips pay for those shiny emerald scales and gold horns?
+[cam ember]
+[face ember giddy 1.3]
+ember (giddy): Hold on, nobody ever complimented my gold horns.
+[cam clop]
+[act clop spin 0.7]
+clop (smug): Are you kidding, those ruby wings scream style!
+[cam bog]
+bog (shout): Stop flirting with the lizard, Clop, we have work!
+[cam brier]
+brier (furious): I am a princess, not a turnip to haul away!
+brier (shout): Which noble suitor hired a muddy subcontractor?
+[cam bog]
+bog (neutral): Lord Mane sent me so he will clear my swamp.
+[cam brier]
+[face brier smug 1.3]
+brier (smug): Lord Mane, the tiny lion who irons his banners?
+[cam clop]
+clop (panicked): Yep, he wants to pave the wetlands into velvet!
+[cam brier]
+[face brier furious 1.4]
+brier (furious): Pave the wetlands, does he know I am a toad?
+brier (shout): Three miserable years on dry stone floors!
+brier (giddy): All I want is cold mud, bugs, and zero marble!
+[cam bog]
+[face bog giddy 1.3]
+bog (neutral): Wait, you actually like cold mud and quiet reeds?
+[cam brier]
+brier (smug): Dry towers are awful for royal toad skin!
+[cam ember]
+ember (smug): If she walks out free, I am clocking off shift.
+[cam clop]
+clop (giddy): Awesome, Ember, after this I make blueberry waffles!
+[cam ember]
+[act ember nod 0.7]
+ember (giddy): Waffles plus back pay, count this dragon in.
+[cam wide]
+brier (shout): Lead the way, gator, I have a charter to enforce!
+
+[set road]
+[cam wide 1.6]
+brier (smug): Awful posture, Bog, yet surprisingly brisk pacing.
+[cam bog]
+bog (smug): For royalty, you gripe with great swamp volume.
+[cam clop]
+clop (giddy): Ooh, listen to them trading mud banter!
+[cam ember]
+ember (neutral): Walking outside beats staring at one mossy turret.
+[cam brier]
+brier (giddy): Tell me about your swamp, Bog, how is the shade?
+[cam bog]
+bog (smug): Droopy trees, deep pools, and a daily mud burp.
+[cam brier]
+brier (giddy): A daily mud burp, better than any palace spa!
+[cam wide]
+[hold 1.4]
+brier (neutral): Once Mane falls, I will protect your marsh forever.
+[cam bog]
+[face bog furious 1.3]
+bog (furious): Hold on, I do not need a royal sponsor hovering!
+[cam brier]
+brier (shout): I offered legal aid, not moving into your stump!
+bog (furious): Help always ends with pastel curtains on my door!
+[cam brier]
+[face brier gloomy 1.3]
+brier (gloomy): You build fences just like Mane builds castle walls.
+brier (whisper): His walls block mud, and yours block friends.
+[cam bog]
+[face bog gloomy 1.6]
+[cam ember]
+ember (whisper): Direct hit, and she did not even breathe fire.
+[cam clop]
+clop (panicked): Bog, breathe, she likes mud burps, do not blow it!
+[cam bog]
+[act bog shrug 0.7]
+bog (gloomy): Fine, I yelled too fast, my fence is a bit tall.
+[cam brier]
+[face brier smug 1.2]
+brier (smug): Apology logged, now let us ruin Mane's brochure.
+[title ACT FIVE | THE ROYAL AUDIT | 2]
+
+[set throne]
+[cam wide 1.5]
+[fx 2]
+[cam mane]
+[act mane dance 0.8]
+mane (giddy): Marvelous, my bride arrived for afternoon confetti!
+mane (smug): Step forward so we may inspect your pastel aura!
+[cam brier]
+[act brier hop 0.6]
+brier (smug): Hello, Acting Baron, am I pastel enough for you?
+[cam mane]
+[face mane panicked 1.5]
+mane (panicked): Gasp, she is green, warty, and completely satin-free!
+mane (shout): Branding disaster, return her to the tower now!
+[cam bog]
+bog (furious): Not so fast, tiny lion, hand over my swamp deed.
+[cam mane]
+mane (smug): Fine print, gator, brides must match our color swatch!
+mane (shout): No swatch, no deed, I am doubling your swamp crowd!
+[cam brier]
+[face brier smug 1.3]
+brier (smug): Actually, Mane, let us read your own charter.
+brier (neutral): First, your throne needs a voluntary royal signature.
+brier (shout): Second, unlawful wetland eviction voids your crown!
+[cam mane]
+[act mane wiggle 0.7]
+mane (panicked): Nonsense, did that dusty lounge owl tell you that?
+[cam bog]
+bog (smug): Hoot says hello, and the bucket agrees with us.
+[cam mane]
+mane (furious): Guards, arrest this gator, this toad, and that mule!
+[cam clop]
+[act clop wave 0.7]
+clop (giddy): Tiny issue, your guards quit when Ember sat outside!
+clop (smug): She has an overtime bill and serious heartburn!
+[cam mane]
+[face mane panicked 1.5]
+[act mane bonk 0.7]
+mane (panicked): The dragon unionized, nobody briefed me on dragon law!
+mane (panicked): Wait, mule, take a shiny parade ribbon and help me!
+[cam clop]
+clop (smug): Too late, tiny boss, I am team waffle now!
+[cam brier]
+brier (furious): Sign three orders now or Ember inspects your carpet.
+[cam bog]
+bog (smug): One, Bog owns his swamp forever, zero overflow.
+[cam brier]
+brier (shout): Two, rebuild Truffle's bricks, free Hoot, pay Ember.
+[cam clop]
+clop (giddy): Three, give Dot a sunny meadow three miles east!
+[cam mane]
+[face mane gloomy 1.4]
+mane (gloomy): Take the wax seal, just keep fire off my velvet!
+[cam wide]
+[fx 2]
+[act clop dance 0.8]
+clop (giddy): Paperwork victory, confetti tastes great when tyrants lose!
+
+[set swamp]
+[cam wide 2]
+bog (smug): Truffle has his bricks, Hoot is Clerk, Dot has grass.
+[cam bog]
+bog (sleepy): No pastel curtains, and my stump smells awful again.
+[cam brier]
+brier (smug): Your go away sign is still up, should I leave?
+[cam bog]
+[face bog neutral 1.3]
+bog (smug): That sign is for landlords, not for mud experts.
+bog (neutral): The sunny moss bank is yours whenever you like.
+[cam brier]
+[act brier hop 0.7]
+brier (giddy): Careful, gator, that sounded almost welcoming.
+[cam ember]
+ember (smug): With Mane's gold, I bought a warm cave nearby.
+[cam clop]
+[act clop spin 0.7]
+clop (giddy): And I visit Tuesdays, Thursdays, and every weekend!
+[cam bog]
+bog (furious): Tuesdays only, Clop, and bring blueberry waffles.
+[cam clop]
+clop (giddy): Ha, he admitted he wants the waffles, victory!
+[cam wide]
+[fx 2.2]
+[cam brier]
+[face brier giddy 1.3]
+brier (giddy): Ten out of ten on that mud burp, superb acoustics!
+[cam ember]
+ember (smug): Way better than royal trumpets, and completely free.
+[cam bog]
+[face bog smug 1.6]
+bog (smug): The swamp is still full, just with the right crowd.
+[cam clop]
+clop (giddy): Aw, somebody grab a napkin, Bog had a feeling!
+[cam bog]
+bog (furious): Go flip the waffles before I revoke Tuesday, Clop.
+[cam wide 1.8]
+[title THE END | PLEASE RESPECT THE MUD | 3.5]

@@ -1,0 +1,31 @@
+TITLE: THE COOLING FEE
+EP: S1E1 The Cooling Fee
+CHANNEL: 72
+SET: diner
+SEED: 2
+FOOD: fries
+CAST: penguin=penguin, turtle=turtle
+ACTOR penguin: name=PENGUIN color=#2f4270 scale=1 glasses=false speed=0.95
+ACTOR turtle: name=TURTLE color=#5aaa4a scale=1 glasses=false speed=1.06
+
+[title diner]
+[cam auto]
+penguin (shout): Welcome to the diner where the fries are hot and the clock is hotter!
+[fx 2]
+turtle (smug): New policy. Cooling time is billed at one shell coin per minute.
+penguin (panicked): You are charging the fries for existing at a reasonable temperature?
+turtle (neutral): The fries are not paying. You are paying for their leisure.
+penguin (furious): They are potatoes! Leisure is their whole personality!
+turtle (gloomy): I have a spreadsheet. It is laminated. It is very sad.
+penguin (whisper): What happens if the fries cool before I even sit down?
+turtle (smug): Then you are billed for anticipation. It is our most popular fee.
+penguin (panicked): I am being invoiced by a vegetable's mood!
+turtle (neutral): The mood is room temperature. That is the premium tier.
+penguin (gloomy): My wallet is now a napkin holder with anxiety.
+turtle (sleepy): There is also a fee for sighing near the salt.
+penguin (shout): Then bill me for this sigh! It is a masterpiece!
+turtle (smug): Noted. That one had structure. I am charging extra for craft.
+penguin (neutral): Fine. I will eat the fries at the speed of panic.
+turtle (giddy): Panic is free! It is the only thing here that is free!
+penguin (giddy): Then I will panic so hard the fries stay hot out of fear!
+turtle (whisper): The fries have filed a complaint. They say you are intense.

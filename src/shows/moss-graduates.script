@@ -1,0 +1,66 @@
+TITLE: TOAD HELLO
+EP: S1E3 The School Of Sitting
+CHANNEL: 61
+SET: yard
+SEED: 127
+CAST: grumble=toad, pebble=toad, moss=toad
+ACTOR grumble: color=#7a6a38 accent=#c4b06a scale=1.15 voice=EN_M1 speed=0.97 pitch=-5 range=0.55 style=tired:0.4+sad:0.3
+ACTOR pebble: color=#8a7844 accent=#d8c888 scale=0.9 voice=EN_F2 pitch=3 range=1.3 style=excited:0.5+happy:0.4
+ACTOR moss: color=#5e6a32 accent=#b7c46a scale=1.05 voice=EN_F1 pitch=-2 range=0.8 style=soft:0.6+tender:0.4
+
+[title S1E3  THE SCHOOL OF SITTING]
+[cam wide]
+moss (whisper): I have opened a school of sitting still, gently, today.
+[cam grumble]
+grumble (gloomy): Schools are traps with bells. What is the tuition, Moss?
+[cam pebble]
+pebble (giddy): The tuition is attention, and I have so much of it!
+[cam moss]
+moss (neutral): Tuition is one calm minute. Tuesday has already paid.
+[cam pebble]
+pebble (shout): Tuesday is the first student? A rock is born seated!
+[cam grumble]
+grumble (smug): Then Tuesday is top of the class by doing nothing new.
+[cam moss]
+moss (sleepy): Nothing new is the whole lesson. Tuesday is a genius.
+[cam pebble]
+pebble (giddy): Enroll me too! I can sit! I once sat for a whole hop!
+[act pebble hop 0.8]
+[cam grumble]
+grumble (neutral): I will grade everything. My grade is adequate, always.
+[cam wide]
+grumble (furious): Class! Sitting means staying down! Pebble, you hopped!
+[cam pebble]
+pebble (panicked): That was a proud hop! Sitting proudly is a technique!
+[act pebble wiggle 0.8]
+[cam grumble]
+grumble (smug): Pride is not a technique. It is a hat with no hat.
+[cam moss]
+moss (neutral): Pebble, try sitting like Tuesday, who is extremely calm.
+[cam pebble]
+pebble (giddy): I am sitting! Look how much sitting I am doing right now!
+[act pebble spin 1]
+[cam grumble]
+grumble (gloomy): Telling us you are sitting is a hop with extra steps.
+[act grumble shrug 0.8]
+[cam moss]
+moss (sleepy): The exam is to sit through one whole compliment quietly.
+[cam pebble]
+pebble (panicked): A compliment? I am going to pop. Compliments are loud!
+[cam grumble]
+grumble (smug): Pebble, your rock is better at this than you. Adequate.
+[act grumble nod 0.8]
+[cam moss]
+moss (whisper): Tuesday, well done. You did not even hear me say it.
+[cam pebble]
+pebble (shout): I passed! I held one whole compliment inside my body!
+[act pebble hop 0.8]
+[cam grumble]
+grumble (neutral): That shout was your degree arriving. It said adequate.
+[cam wide]
+moss (smug): Graduation is held sitting down, which is traditional.
+[act moss nod 0.8]
+[cam pebble]
+pebble (giddy): Next time, we plan the winter nap, and I brought pencil!
+[cam grumble]
+grumble (sleepy): I have been ready for that nap since last Tuesday.

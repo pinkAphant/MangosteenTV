@@ -1,0 +1,71 @@
+TITLE: THE TINY LIGHTHOUSE
+EP: S1E6 The Wrong Bell
+CHANNEL: 60
+SET: harbor
+SEED: 606
+CAST: wick=owl, marina=seal, ledger=raccoon
+ACTOR wick: color=#8b6a4a accent=#f2e2c0 scale=0.9 wear=bowtie voice=EN_F2 speed=1.04 pitch=4 range=1.6 style=excited:0.6+soft:0.4
+ACTOR marina: color=#8e9aa8 accent=#e9eef2 scale=1.05 wear=bow voice=EN_F1 speed=0.98 pitch=-2 range=1.3 style=tender:0.7+happy:0.4
+ACTOR ledger: color=#868a93 accent=#e1e3e8 scale=0.95 wear=scarf voice=EN_M1 speed=0.99 pitch=-3 range=0.7 style=tired:0.35+soft:0.3
+
+[title S1E6  THE WRONG BELL]
+[cam wide]
+wick (neutral): The new bell has no label. That means it is for emergencies.
+marina (giddy): It means it was delivered because I look magnificent in this bow.
+ledger (sleepy): It means I have a complaint pile with a bell on top.
+[act ledger shrug 0.8]
+[cam wick]
+wick (panicked): Emergency! The complaints have become furniture!
+[act wick hop 0.8]
+[cam ledger]
+ledger (neutral): I read them. Bell, crowd, smoke, flames. Seventeen times.
+[cam marina]
+marina (smug): That is not a complaint. That is a parade.
+[cam wick]
+wick (smug): A parade is just a fire that learned to march.
+[act wick nod 0.8]
+[cam wide]
+ledger (neutral): I made a chart. Every ring brings more people and more smoke.
+marina (giddy): Perhaps the smoke admires me too.
+[act marina wiggle 0.9]
+[cam ledger]
+ledger (gloomy): The smoke is coming from the harbor.
+[cam wick]
+wick (shout): Then the harbor is smoking. That is a job for the bell!
+[act wick spin 0.9]
+[cam marina]
+marina (smug): I am ringing it because this is my best side.
+[act marina hop 0.8]
+[cam wide]
+ledger (whisper): The crowd is cheering. The flames are also cheering.
+[cam wick]
+wick (furious): A cheering fire is still an emergency, Marina!
+[cam marina]
+marina (neutral): The green captain would understand. He sent me a sandwich.
+[cam ledger]
+ledger (smug): That sandwich was a treaty. I ate the evidence.
+[act ledger shrug 0.8]
+[cam wide]
+wick (panicked): We must label the bell before the harbor becomes famous.
+marina (giddy): Label it 'Marina's Fan Club.'
+[cam ledger]
+ledger (neutral): I have a better label. 'Fire bell.'
+[cam wick]
+wick (whisper): That is too clear. People might learn something.
+[act wick bonk 0.8]
+[cam marina]
+marina (smug): Fine. Ring it for emergencies only.
+[cam wide]
+ledger (sleepy): Too late. The harbor has become a very popular fire.
+[fx 2]
+[cam wick]
+wick (shout): Emergency! The fire is more popular than the lighthouse!
+[act wick dance 1]
+[cam marina]
+marina (furious): I am not jealous of a bell. I am ringing it.
+[act marina wave 0.8]
+[cam ledger]
+ledger (gloomy): Now the fire has filed a complaint. It says the bell is too loud.
+[cam wide]
+wick (giddy): Good. Now the bell is blinking three times.
+[act ledger bonk 0.8]

@@ -1,0 +1,69 @@
+TITLE: OPEN MIC AT THE DRY HAM
+EP: S1E3 Guest Night
+CHANNEL: 51
+SET: club
+SEED: 146
+CAST: wallace, pickles, marge
+ACTOR wallace: name=Wallace wear=bowtie+tophat
+ACTOR pickles: name=Pickles
+ACTOR marge: name=Marge
+
+[title S1E3  GUEST NIGHT]
+[cam wide]
+wallace (shout): Dry Ham! Guest night! Tonight my guest needs no introduction!
+[cam pickles]
+pickles (sleepy): There is a stool on the stage. The stool is the guest.
+[cam wallace]
+wallace (giddy): Please welcome him anyway! He has sat through everything!
+[cam wide]
+[fx 1.6]
+[cam marge]
+marge (neutral): An empty stool is the most honest booking this club has made.
+[cam wallace]
+wallace (neutral): Sir, how does it feel to be the quietest man in comedy?
+[cam pickles]
+pickles (smug): He is not answering. Classic diva move. Respect it.
+[cam wallace]
+wallace (gloomy): See? He listens! I have never listened once in my life!
+[act wallace bonk 0.8]
+[cam marge]
+marge (furious): The stool has better presence. I rate the stool four stars.
+[cam wallace]
+wallace (giddy): And I get three? That is generous! Thank you, madam!
+[cam marge]
+marge (smug): Two. I was rounding up for the hat. The hat did the work.
+[cam wide]
+[fx 1.6]
+[cam pickles]
+pickles (whisper): I want to meet the stool's agent. Is the agent also furniture?
+[cam wallace]
+wallace (whisper): His agent is the floor. They have been together for years.
+[cam pickles]
+pickles (giddy): The floor! Of course! Everything funny stands on it!
+[act pickles wiggle 0.8]
+[cam wallace]
+wallace (neutral): I asked him about his childhood. He kept it all in.
+[cam marge]
+marge (sleepy): Deep. Rounded. Four legs and no scandals. I am moved.
+[act marge nod 0.8]
+[cam wallace]
+wallace (shout): He is hired! Guest night, every week, forever and ever!
+[cam wide]
+[fx 1.6]
+[cam pickles]
+pickles (smug): Booked! And I am his opener now. I open for furniture.
+[cam wallace]
+wallace (giddy): What an interview. I barely spoke. My best set ever!
+[act wallace spin 0.8]
+[cam marge]
+marge (neutral): Correct. It was your best set. Keep not speaking, please.
+[cam pickles]
+pickles (sleepy): The stool demands a water bottle. It is tradition now.
+[cam wallace]
+wallace (shout): One water for my guest! I will drink it and describe it!
+[act wallace hop 0.8]
+[cam marge]
+marge (whisper): He accepted it by not moving. That is show business.
+[cam pickles]
+pickles (smug): Good night from the Dry Ham! Tip the stool, not Wallace!
+[act pickles wave 0.8]

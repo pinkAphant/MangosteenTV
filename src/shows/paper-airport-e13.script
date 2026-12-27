@@ -1,0 +1,71 @@
+TITLE: PAPER WINGS AIRPORT
+EP: S1E13 The Time Zone Desk
+CHANNEL: 68
+SET: rooftop
+SEED: 1313
+CAST: trio=penguin, waddle, russet
+ACTOR trio: name="Three Penguins" color=#3f4a5c accent=#f4f4ee scale=1 voice=EN_M1 speed=1.02 pitch=2 range=1.3 style=excited:0.5+sad:0.3
+ACTOR waddle: name=Waddle accent=#fff4c4 scale=0.95
+ACTOR russet: name=Russet color=#d9682f accent=#fff1dc scale=1.05 wear=none
+
+[title S1E13  THE TIME ZONE DESK]
+[cam wide]
+trio (neutral): Russet, why is the lost-and-found box behind a ruler?
+[cam russet]
+russet (smug): I opened a time zone desk. This ruler is the border between now and Thursday.
+[cam waddle]
+waddle (giddy): Thursday is Wednesday wearing a hat.
+[act waddle hop 0.8]
+[cam trio]
+trio (gloomy): That hat is the water tower. We lost it in pilot school.
+[cam russet]
+russet (neutral): Then Wednesday is trespassing on airport property.
+[cam waddle]
+waddle (shout): Put the box on the desk and I will stamp it NOW.
+[cam russet]
+russet (panicked): The stamp says TOMORROW. It has done that since customs.
+[cam wide]
+trio (furious): You stamped the lost-and-found box into next Thursday!
+[act russet shrug 0.8]
+[cam russet]
+russet (whisper): I thought that was express delivery.
+[cam waddle]
+waddle (smug): It is! The box left before it arrived.
+[act waddle wiggle 0.8]
+[cam trio]
+trio (neutral): We must fly through the ruler and bring the box back.
+[cam russet]
+russet (giddy): The ruler is also our runway. Mind the inches.
+[cam trio]
+trio (smug): Penguins cannot fly. We can fall with excellent posture.
+[act trio nod 0.8]
+[cam waddle]
+waddle (giddy): I will be your plane. I am already shaped like a hat.
+[cam trio]
+trio (sleepy): You are shaped like a duck.
+[cam waddle]
+waddle (whisper): Every plane starts with an important fold.
+[act waddle spin 0.9]
+[cam russet]
+russet (neutral): The spoon says the Thursday flight is boarding at Gate Number Maybe.
+[cam trio]
+trio (shout): The spoon is not in charge. It is soup equipment.
+[cam russet]
+russet (gloomy): It has pointed at every flight since the storm.
+[cam waddle]
+waddle (panicked): Fold me through the ruler. I will meet you on Wednesday's hat.
+[act trio dance 1.1]
+[cam wide]
+trio (giddy): We are through! The box is here, and it is full of lost umbrellas.
+[cam russet]
+russet (smug): Did any of them declare themselves?
+[cam waddle]
+waddle (whisper): They all declared Thursday. Then they declared themselves hats.
+[act russet bonk 0.8]
+[cam trio]
+trio (panicked): We brought the box back, but the ruler came with it.
+[cam russet]
+russet (giddy): Good. Now the time zone desk is open on time.
+[cam waddle]
+waddle (smug): Tomorrow, we close yesterday.
+[act waddle wave 1]

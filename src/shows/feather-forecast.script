@@ -1,0 +1,61 @@
+TITLE: NEST NEWS
+EP: S1E4 The Feather Forecast
+CHANNEL: 54
+SET: yard
+SEED: 170
+CAST: rio, cluck, waddle
+ACTOR rio: name=Rio accent=#ffe14d wear=bowtie
+ACTOR cluck: name=Cluck accent=#fff8ee
+ACTOR waddle: name=Waddle accent=#fff4c4
+
+[title S1E4  THE FEATHER FORECAST]
+[cam wide]
+rio (smug): Live weather! Cluck has the long-range feather forecast.
+[cam cluck]
+cluck (giddy): Tomorrow: light feathers from the east, heavier ones later.
+[cam waddle]
+waddle (panicked): Feathers are not weather! Feathers are birds leaving!
+[cam cluck]
+cluck (shout): The feathers came from me! I am the weather! I am molting!
+[act cluck wiggle 0.8]
+[cam rio]
+rio (neutral): Fact check: Cluck is shedding, and that is basically sky.
+[cam waddle]
+waddle (smug): Sky does not molt. I dispute this forecast on the record.
+[cam cluck]
+cluck (furious): You are on air! Disputing me is my entire forecast!
+[cam rio]
+rio (panicked): Stop agreeing! Disagreement is the spine of this desk!
+[cam waddle]
+waddle (giddy): Then we agree! The forecast is chaos with great feathers!
+[act waddle hop 0.8]
+[cam wide]
+rio (shout): Ratings! I am moving this segment to sports immediately!
+[act rio dance 1]
+[cam cluck]
+cluck (panicked): Sports? Feathers are not sports! Where do I even stand?
+[cam rio]
+rio (smug): In sports, a chicken is falling on the yard in feathers.
+[cam waddle]
+waddle (neutral): Scoring is easy. One point per feather, and she is winning.
+[cam cluck]
+cluck (gloomy): I lose feathers and gain points. That is balanced coverage.
+[cam wide]
+rio (shout): The league says molting is legal! The league is a birdbath!
+[cam waddle]
+waddle (whisper): The birdbath has no comment. It is holding water for later.
+[act waddle wave 0.8]
+[cam cluck]
+cluck (smug): Updated forecast: one hundred percent chance of more feathers.
+[cam rio]
+rio (panicked): More? Cluck, how many feathers are even left up there?
+[cam cluck]
+cluck (giddy): Enough! The forecast has never been wrong about feathers!
+[act cluck spin 0.9]
+[cam waddle]
+waddle (smug): It is accurate about one thing, and the thing is chaos.
+[cam rio]
+rio (neutral): That was weather in sports. Nobody netted anything.
+[act rio nod 0.7]
+[cam cluck]
+cluck (shout): Tune in next time, when the desk covers the worm league!

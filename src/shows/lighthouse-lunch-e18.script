@@ -1,0 +1,56 @@
+TITLE: THE TINY LIGHTHOUSE
+EP: S1E18 The Anchor Election
+CHANNEL: 60
+SET: harbor
+SEED: 118
+CAMERA: manual
+CAST: wick=owl, marina=seal, ledger=raccoon
+ACTOR wick: color=#8b6a4a accent=#f2e2c0 scale=0.9 wear=bowtie voice=EN_F2 speed=1.04 pitch=4 range=1.6 style=excited:0.6+soft:0.4
+ACTOR marina: color=#8e9aa8 accent=#e9eef2 scale=1.05 wear=bow voice=EN_F1 speed=0.98 pitch=-2 range=1.3 style=tender:0.7+happy:0.4
+ACTOR ledger: color=#868a93 accent=#e1e3e8 scale=0.95 wear=scarf voice=EN_M1 speed=0.99 pitch=-3 range=0.7 style=tired:0.35+soft:0.3
+
+[title S1E18  THE ANCHOR ELECTION]
+[cam wide]
+wick (excited): Crew, the captain has sent us his anchor. He sounded hurt in the letter.
+marina (gloomy): He wrote, nobody ever borrows the anchor. Not once. I am fine.
+[act marina shrug 0.9]
+[cam ledger]
+ledger (neutral): There is a note on the chain. It just says, vote for me.
+[cam wick]
+wick (giddy): Then it is official! The anchor has more anchoring experience than the lamp!
+[act wick spin 1]
+marina (furious): Wick, you cannot crown the anchor. The lamp ran a clean election in season one.
+[cam wide]
+ledger (smug): Technically the ship won that one by blinking. The lamp only came second.
+marina (shout): Fine. Then the anchor needs an opponent. I nominate the very committed rock.
+[act marina nod 0.8]
+[cam wick]
+wick (panicked): The rock? Marina, the rock has never moved. That is not leadership.
+marina (smug): It is commitment, Wick. The anchor drifts. The rock stays. Ask the rock.
+[cam wide]
+ledger (sleepy): I counted the anchor's votes. It keeps abstaining by drifting out to sea.
+[act ledger shrug 0.9]
+[cam marina]
+marina (giddy): See? A true leader would not float away from its own ballot.
+[cam wick]
+wick (smug): Or, hear me out, it is gathering votes from the fish. That is outreach.
+ledger (neutral): The fish have voted. They said, please stop dropping heavy things on us.
+[act marina hop 0.8]
+[cam wide]
+marina (giddy): The rock accepts the fish endorsement. The rock told me. I am the campaign.
+wick (shout): Then we settle it the old way. Whoever holds the harbor wins the harbor.
+[cam ledger]
+ledger (gloomy): The anchor held the pier, then the dock, then my scarf. I am now anchored.
+[act ledger bonk 0.8]
+[cam wide]
+wick (neutral): By the power of the tiny lighthouse, I declare the election a tie at sea.
+marina (furious): A tie? Wick, the rock is not even floating. That is a rock victory.
+[act wick wave 1]
+[cam ledger]
+ledger (sleepy): Relax. The anchor drifted home with a message. It says, rock can keep it.
+[cam wide]
+wick (giddy): The anchor has resigned to spend more time with the ocean. How dignified.
+marina (giddy): So the rock rules the harbor, and the anchor rules the ocean. Perfect.
+ledger (gloomy): One more thing. The captain billed us for the anchor's campaign snacks.
+[act ledger nod 0.8]
+wick (whisper): Then next week we elect the bill. It has more experience being owed.

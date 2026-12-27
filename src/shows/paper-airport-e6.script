@@ -1,0 +1,75 @@
+TITLE: PAPER WINGS AIRPORT
+EP: S1E6 Security Checks the Shadows
+CHANNEL: 68
+SET: rooftop
+SEED: 606
+CAST: trio=penguin, waddle, russet
+ACTOR trio: name="Three Penguins" color=#3f4a5c accent=#f4f4ee scale=1 voice=EN_M1 speed=1.02 pitch=2 range=1.3 style=excited:0.5+sad:0.3
+ACTOR waddle: name=Waddle accent=#fff4c4 scale=0.95
+ACTOR russet: name=Russet color=#d9682f accent=#fff1dc scale=1.05 wear=none
+
+[title S1E6  SECURITY CHECKS THE SHADOWS]
+[cam wide]
+russet (neutral): Welcome to Paper Wings security. Every shadow must show identification.
+trio (giddy): We are the Three Penguins. We have three passports and one photograph.
+[cam waddle]
+waddle (smug): I have no shadow. Does that make me first class?
+[cam russet]
+russet (smug): It makes you a hole with a boarding pass.
+[act waddle bonk 0.8]
+[cam trio]
+trio (gloomy): We object. Our photograph is mostly elbows.
+[cam wide]
+waddle (giddy): Security is easy. I once caught a napkin loitering.
+russet (neutral): Where is this napkin now?
+[cam trio]
+trio (whisper): We confiscated it. It was hiding behind a crumb.
+[act trio shrug 0.8]
+[cam russet]
+russet (furious): A crumb is not contraband. It is an unpaid meal.
+[cam waddle]
+waddle (shout): The napkin had a map on it! That is how napkins travel.
+[act waddle hop 0.8]
+[cam wide]
+trio (panicked): It unfolded by itself into a map to Gate Number Maybe.
+[cam russet]
+russet (shout): The map points beneath the water tower. That shadow has loitered since Tuesday.
+[cam waddle]
+waddle (neutral): Maybe it is waiting for Gate Number Maybe.
+[cam trio]
+trio (smug): Gate Number Maybe was a puddle. We dried it for questioning.
+[act trio nod 0.8]
+[cam wide]
+russet (gloomy): You cannot question a puddle. It has already lawyered up.
+waddle (whisper): Then we questioned its shadow. It confessed to being taller.
+[act russet shrug 0.8]
+[cam trio]
+trio (giddy): The napkin says the tower shadow has identification.
+[cam russet]
+russet (smug): Excellent. I shall demand it immediately.
+[act russet wave 0.8]
+[cam wide]
+trio (neutral): What if the shadow shows a passport from tomorrow?
+[cam russet]
+russet (neutral): Then it is expired. Tomorrow is next week now.
+[act trio bonk 0.8]
+[cam waddle]
+waddle (panicked): Look! The tower shadow just showed us a stamp.
+[cam trio]
+trio (furious): It says maybe. That is not a country. We checked.
+[cam russet]
+russet (panicked): It also says ID, but the letters are facing the wall.
+[cam waddle]
+waddle (shout): Turn the wall around! No, wait. Turn the shadow.
+[act waddle spin 1]
+[cam wide]
+trio (giddy): The shadow showed its other side. It is a paper airplane.
+[act trio hop 0.8]
+[cam russet]
+russet (sleepy): Fine. Clear it for takeoff. It is the only passenger with a valid shadow.
+[cam waddle]
+waddle (giddy): Gate Number Maybe, this way! Bring your napkin.
+[act waddle wave 0.9]
+[cam wide]
+trio (smug): Next flight to tomorrow. Please keep all crumbs seated.
+[act russet nod 0.8]

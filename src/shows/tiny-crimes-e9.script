@@ -1,0 +1,73 @@
+TITLE: TINY FOREST DETECTIVES
+EP: S1E9 The Forest With Two Lefts
+CHANNEL: 66
+SET: forest
+SEED: 909
+CAST: truffle, squeak, prickle
+ACTOR truffle: name=Truffle color=#f2a6b3 accent=#ffd9df scale=1 wear=bowtie
+ACTOR squeak: name=Squeak color=#b9b4ad accent=#f3d6cf scale=0.82
+ACTOR prickle: name=Prickle color=#8a6a4a accent=#e8d2a8 scale=0.86 wear=shades
+
+[title S1E9  THE FOREST WITH TWO LEFTS]
+[cam wide]
+truffle (neutral): Detectives, the forest has grown a second forest beside itself.
+[cam squeak]
+squeak (panicked): It has two lefts! Every tree leans the wrong way.
+[cam prickle]
+prickle (sleepy): And every puddle says hello. This is not normal water.
+[cam truffle]
+truffle (smug): Stand back. I am placing this forest under arrest.
+[act truffle bonk 0.8]
+[cam wide]
+squeak (neutral): You cannot arrest a forest. It has no pockets.
+truffle (furious): Then it is resisting arrest by being very wide.
+[cam prickle]
+prickle (neutral): The map says there is only one forest. The other one is a fake.
+[cam truffle]
+truffle (giddy): A forged forest! I knew the trees looked too tree-ish.
+[act truffle spin 0.9]
+[cam squeak]
+squeak (giddy): The fake trees have no shadows. They are only bark and paint.
+[cam prickle]
+prickle (whisper): No. They have our missing shadow underneath them.
+[cam wide]
+squeak (panicked): That is impossible. The shadow was stolen last week.
+prickle (smug): Exactly. Somebody is using it as a floor.
+[act prickle nod 0.8]
+[cam truffle]
+truffle (neutral): And the puddles? Are they counterfeit water?
+[cam squeak]
+squeak (whisper): Listen. They are not saying hello. They are repeating me.
+[cam prickle]
+prickle (neutral): Our stolen echo. It is hiding in the puddles.
+[cam truffle]
+truffle (smug): Then the echo is loitering in public water. Shameful.
+[act truffle shrug 0.8]
+[cam wide]
+squeak (panicked): Wait. The fake forest is folding inward. It is a map!
+[cam prickle]
+prickle (gloomy): Not a map. A packing box made from shadow.
+[cam truffle]
+truffle (shout): Aha! This whole forest is evidence. I arrest the map for forgery.
+[act truffle hop 0.8]
+[cam squeak]
+squeak (gloomy): That is the map in your hoof. The forest is over there.
+[cam prickle]
+prickle (sleepy): The map did not copy the forest. It built a house for Tuesday.
+[cam truffle]
+truffle (furious): Tuesday is still packing material. It cannot own property.
+[cam wide]
+squeak (neutral): Then who owns the box? The oldest tree?
+prickle (neutral): No. The acorn. It has been carrying one forest all along.
+[act squeak bonk 0.8]
+[cam truffle]
+truffle (neutral): Stop the acorn! It is leaving with a very small Wednesday.
+[cam squeak]
+squeak (smug): Too late. It grew legs and walked into the first forest.
+[cam prickle]
+prickle (smug): Then we follow it. Nobody arrest a tree without a warrant.
+[act prickle wave 0.9]
+[cam truffle]
+truffle (gloomy): Fine. But I am bringing the map in for questioning.
+[cam wide]
+squeak (whisper): The map is talking. It wants a lawyer.

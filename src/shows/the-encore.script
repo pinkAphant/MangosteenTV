@@ -1,0 +1,69 @@
+TITLE: OPEN MIC AT THE DRY HAM
+EP: S1E5 The Encore
+CHANNEL: 51
+SET: club
+SEED: 148
+CAST: wallace, pickles, marge
+ACTOR wallace: name=Wallace wear=bowtie+tophat
+ACTOR pickles: name=Pickles
+ACTOR marge: name=Marge
+
+[title S1E5  THE ENCORE]
+[cam wide]
+wallace (shout): Dry Ham! You asked for nothing, so here is the encore!
+[cam pickles]
+pickles (sleepy): Nobody asked. I am leaving. I am leaving right now.
+[cam wallace]
+wallace (giddy): The encore! Joke one, part two! The wings are STILL tired!
+[cam wide]
+[fx 1.6]
+[cam pickles]
+pickles (smug): I have not left. I want to see how bad this gets.
+[cam wallace]
+wallace (shout): Joke two, part two! The egg's son demands the manager!
+[cam marge]
+marge (furious): The premise is flawed. Eggs do not have sons, Wallace.
+[cam wallace]
+wallace (giddy): They do if the first egg hatched! It is continuity!
+[act wallace spin 0.8]
+[cam marge]
+marge (sleepy): Continuity is not biology. I am heckling the premise only.
+[cam pickles]
+pickles (neutral): This is it. I am leaving for real. Watch the door, all.
+[cam wallace]
+wallace (shout): And now the twist! The egg's son meets the tired wings!
+[cam wide]
+[fx 1.6]
+[cam pickles]
+pickles (gloomy): The door is stuck. I live here now. Tell my agent, no.
+[act pickles wiggle 0.8]
+[cam marge]
+marge (furious): The encore has no structure. It is just more Wallace.
+[cam wallace]
+wallace (giddy): Structure! There is a beginning, a middle, and an egg!
+[act wallace hop 0.8]
+[cam wallace]
+wallace (panicked): The lights are blinking! Is that applause or a fire?
+[cam marge]
+marge (smug): The lights gave up first. Even the wiring has taste.
+[act marge nod 0.8]
+[cam pickles]
+pickles (sleepy): The lights quit. The door quit. I respect them both.
+[cam wallace]
+wallace (shout): An encore is never over! It rests and encores again!
+[cam marge]
+marge (neutral): I am invoicing you for the second encore. Pay in jokes.
+[cam wide]
+[fx 1.6]
+[cam wallace]
+wallace (panicked): I will pay in jokes! I have one left! I am saving it!
+[cam pickles]
+pickles (smug): You have a third joke? Wallace, that changes everything.
+[cam wallace]
+wallace (giddy): It does! Next season! The third joke, live, at the Ham!
+[act wallace dance 0.9]
+[cam marge]
+marge (whisper): Booked. The stool opens, the lights close, I do taxes.
+[cam pickles]
+pickles (sleepy): Good night! I am leaving now. I mean it this time.
+[act pickles wave 0.8]

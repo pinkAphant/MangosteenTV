@@ -1,0 +1,35 @@
+TITLE: THE APPLE THAT WAS SOLD TWICE
+EP: S1E1 The Apple That Was Sold Twice
+CHANNEL: 74
+SET: market
+SEED: 2
+FOOD: apple
+CAST: raccoon=raccoon, otter=otter
+ACTOR raccoon: name=RACCOON color=#8b8f99 scale=1 glasses=false speed=0.95
+ACTOR otter: name=OTTER color=#8a5a3a scale=1 glasses=false speed=1.06
+
+[title market]
+[cam auto]
+raccoon (shout): Fresh apples! One coin! This one is the finest apple in the market!
+raccoon (smug): I call it the Golden Crunch. It has never been bitten by anyone.
+otter (neutral): I am a detective. I will buy it and inspect it for crimes.
+[act otter nod 0.8]
+[fx 2]
+otter (neutral): Sold. Here is one coin for the apple.
+raccoon (giddy): Thank you! It is the best apple. Do not eat it too fast.
+otter (neutral): I will eat it slowly, like a professional.
+[act otter wiggle 1]
+raccoon (whisper): Now that the apple is sold, I will sell it again to someone else.
+otter (panicked): Wait. I am still holding the apple. It is in my paw.
+raccoon (smug): That is a different apple. This one is also the Golden Crunch.
+otter (furious): There cannot be two Golden Crunches. That is apple fraud.
+raccoon (giddy): There can be four. I have a whole basket of Golden Crunches.
+otter (neutral): Then I am arresting the basket. It is an accomplice.
+[act raccoon bonk 0.8]
+raccoon (panicked): Not the basket! The basket is innocent! It only holds things!
+otter (smug): Baskets that hold things are the most dangerous kind of basket.
+raccoon (gloomy): Fine. I confess. I sold one apple twice and felt powerful.
+otter (neutral): Confession accepted. Your sentence is one honest apple.
+[act raccoon nod 0.8]
+raccoon (neutral): Here. One honest apple. It has never lied to anyone.
+otter (giddy): Perfect. I will question it gently and then eat the evidence.

@@ -1,8 +1,8 @@
 import fs from 'node:fs'
 import assert from 'node:assert/strict'
 import { createHash } from 'node:crypto'
-import { toScript, parseScript, LOOK_EMOJI } from '../../src/engine/screenplay.ts'
-import { validateShow, validateMovie } from '../../src/engine/showScript.ts'
+import { parseScript, LOOK_EMOJI } from '../../src/engine/screenplay.ts'
+import { PRESETS, validateShow, validateMovie } from '../../src/engine/showScript.ts'
 import { designs } from './examples.mjs'
 import { assembly, compileCAD } from '../../src/engine/cadAssembly.ts'
 import { prompt, tests } from './prompts.mjs'
@@ -10,6 +10,43 @@ import scripts from './scripts.json' with { type: 'json' }
 import { validateKhrGlb, loadKhrGlb, disposeKhrBundle } from '@khr3/core'
 const out = process.argv.includes('--verify') ? '.training/dual-check/' : '.training/dual/'
 fs.mkdirSync(out, { recursive: true })
+// Frozen pilot adapter mangosteen-cad-tv-504cbdcdc3 predates wildlife emoji remaps,
+// Boring Bob PRESETS promotion, and extended .script headers/title pipes.
+const PILOT_EMOJI = { ...LOOK_EMOJI, bug: '🐞', reindeer: '🦌', gingerbread: '🍪' }
+const PILOT_NEW_PRESETS = new Set(['bobby', 'clod', 'ant', 'tun'])
+function pilotToScript(show) {
+  const movie = show.format === 'mangosteen-movie/1'
+  const lines = [`TITLE: ${show.title}`]
+  if (show.episode) lines.push(`EP: ${show.episode}`)
+  if (movie && show.rating) lines.push(`RATING: ${show.rating}`)
+  if (!movie && show.channel != null) lines.push(`CHANNEL: ${show.channel}`)
+  if (!movie && show.set) lines.push(`SET: ${show.set}`)
+  if (show.seed != null) lines.push(`SEED: ${show.seed}`)
+  const ids = Object.entries(show.cast ?? {}).map(([id, m]) =>
+    !PILOT_NEW_PRESETS.has(id) && PRESETS[id]?.look === m.look ? id : `${id}=${m.look}`,
+  )
+  lines.push(`CAST: ${ids.join(', ')}`, '')
+  for (const cue of show.cues ?? []) {
+    const hold = cue.hold != null ? ` ${cue.hold}` : ''
+    if (cue.do === 'title') lines.push(`[title ${cue.sub ?? cue.text}]`)
+    else if (cue.do === 'set') lines.push('', `[set ${cue.name}]`)
+    else if (cue.do === 'cam') lines.push(`[cam ${cue.shot}]`)
+    else if (cue.do === 'act') lines.push(`[act ${cue.who} ${cue.anim}${hold}]`)
+    else if (cue.do === 'face') lines.push(`[face ${cue.who} ${cue.emote}${hold}]`)
+    else if (cue.do === 'fx') lines.push(`[fx${hold}]`)
+    else if (cue.do === 'hold') lines.push(`[hold${hold}]`)
+    else if (cue.do === 'say') lines.push(`${cue.who}${cue.emote ? ` (${cue.emote})` : ''}: ${cue.text}`)
+  }
+  return lines.join('\n') + '\n'
+}
+function readProgram(dir, file) {
+  const jsonPath = 'src/' + dir + '/' + file
+  if (fs.existsSync(jsonPath)) return JSON.parse(fs.readFileSync(jsonPath, 'utf8'))
+  const scriptPath = jsonPath.replace(/\.json$/, '.script')
+  const parsed = parseScript(fs.readFileSync(scriptPath, 'utf8'))
+  assert.deepEqual(parsed.problems, [], scriptPath)
+  return parsed.show
+}
 const cad = [],
   shows = []
 function add(rows, id, task, brief, text) {
@@ -45,7 +82,7 @@ for (const [i, [brief, source]] of designs.entries()) {
 for (const dir of ['movies', 'shows']) {
   const files = scripts[dir === 'movies' ? 'movie' : 'episode']
   for (const f of files) {
-    const data = JSON.parse(fs.readFileSync('src/' + dir + '/' + f))
+    const data = readProgram(dir, f)
     const movie = dir === 'movies'
     if (movie) {
       let scenes = 0
@@ -54,7 +91,7 @@ for (const dir of ['movies', 'shows']) {
       const ids = new Set(data.cues.map((c) => c.who))
       data.cast = Object.fromEntries(Object.entries(data.cast).filter(([id]) => ids.has(id)))
     }
-    const text = toScript(data)
+    const text = pilotToScript(data)
       .replace(/^(?:SEED|CHANNEL): .*\n/gm, '')
       .trim()
     const parsed = parseScript(text)
@@ -65,7 +102,7 @@ for (const dir of ['movies', 'shows']) {
     const task = movie ? 'movie' : 'episode'
     const cast = text.match(/^CAST: (.*)$/m)[1]
     const emoji = Object.values(show.cast)
-      .map((c) => LOOK_EMOJI[c.look])
+      .map((c) => PILOT_EMOJI[c.look])
       .join('')
     const sets = movie
       ? show.cues

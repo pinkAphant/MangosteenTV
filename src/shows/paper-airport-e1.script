@@ -1,0 +1,71 @@
+TITLE: PAPER WINGS AIRPORT
+EP: S1E1 The Runway Is a Ruler
+CHANNEL: 68
+SET: rooftop
+SEED: 154
+CAST: trio=penguin, waddle, russet
+ACTOR trio: name="Three Penguins" color=#3f4a5c accent=#f4f4ee scale=1 voice=EN_M1 speed=1.02 pitch=2 range=1.3 style=excited:0.5+sad:0.3
+ACTOR waddle: name=Waddle accent=#fff4c4 scale=0.95
+ACTOR russet: name=Russet color=#d9682f accent=#fff1dc scale=1.05 wear=none
+
+[title S1E1  THE RUNWAY IS A RULER]
+[cam wide]
+trio (neutral): Welcome to Paper Wings Airport. Our runway is a ruler, so departures are very exact.
+[cam waddle]
+waddle (giddy): We have our first plane! Nobody remembers sending it.
+[act waddle hop 0.8]
+[cam russet]
+russet (smug): It is folded from a parking ticket. It says FIRST CLASS.
+[cam trio]
+trio (smug): Triangle is the strongest shape. Everybody knows that.
+[act trio nod 0.8]
+[cam wide]
+waddle (neutral): It just landed behind the water tower.
+russet (neutral): Then it is a successful return. That counts as landing.
+trio (neutral): Check the stamp. A proper airport loves paperwork.
+[cam waddle]
+waddle (panicked): The stamp says TOMORROW.
+[act waddle wiggle 0.8]
+[cam russet]
+russet (gloomy): That is impossible. Tomorrow has not been built yet.
+[cam trio]
+trio (whisper): Maybe it landed there and got a connecting flight.
+[cam wide]
+waddle (smug): Did future me look happy?
+russet (smug): Future you is a stamp. It looks very official.
+[act russet shrug 0.8]
+trio (shout): Bring me the passenger list.
+[cam waddle]
+waddle (whisper): One passenger. A crumb.
+[cam russet]
+russet (whisper): Did we send the crumb, or did the crumb send us?
+[cam trio]
+trio (smug): Crumbs cannot fly. They lack the proper paperwork.
+[act trio bonk 0.8]
+[cam waddle]
+waddle (shout): The crumb is in the cockpit. He is wearing a tiny bowtie.
+[cam russet]
+russet (neutral): That is not a crumb. That is the pilot.
+[cam wide]
+trio (gloomy): Then the plane is not empty. It is merely understaffed.
+[act trio shrug 0.8]
+[cam waddle]
+waddle (sleepy): Pilot, where did you come from?
+[cam russet]
+russet (whisper): He says he mailed himself from tomorrow.
+[cam trio]
+trio (neutral): Then charge him for the return trip. Airport rules.
+[cam wide]
+waddle (giddy): He paid one crumb. We are rich!
+[act waddle dance 1.1]
+russet (furious): No, Waddle. We now owe tomorrow one plane.
+[act russet bonk 0.8]
+[cam trio]
+trio (giddy): We will send yesterday a receipt.
+[cam waddle]
+waddle (neutral): Can I fold the receipt?
+[cam russet]
+russet (smug): No. That receipt is our new runway.
+[cam wide]
+trio (sleepy): It is exactly one inch long. Everybody aboard.
+[act trio wave 1.1]

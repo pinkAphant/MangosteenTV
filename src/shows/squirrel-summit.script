@@ -1,0 +1,71 @@
+TITLE: DOGS AND BUGS
+EP: S1E5 The Squirrel Summit
+CHANNEL: 45
+SET: yard
+SEED: 101
+CAST: biscuit, mortimer, pip, beatrice
+ACTOR biscuit: name=Biscuit
+ACTOR mortimer: name=Mortimer
+ACTOR pip: name=Pip
+ACTOR beatrice: name="Lady Beatrice"
+
+[title S1E5  THE SQUIRREL SUMMIT]
+[cam wide]
+biscuit (giddy): The acorn bowl is empty, so I call an emergency summit!
+[act biscuit spin 1]
+[cam mortimer]
+mortimer (sleepy): There is no squirrel. There are fewer acorns. Done.
+[cam pip]
+pip (panicked): Fewer acorns is a trend! Trends eat neighborhoods!
+[act pip wiggle 0.8]
+[cam beatrice]
+beatrice (furious): A summit needs protocol, darling, or it is a picnic.
+[cam wide]
+biscuit (shout): Then I declare these minutes official! My tail notarizes!
+[act biscuit bonk 0.9]
+[cam mortimer]
+mortimer (neutral): Your tail signed the napkin. That is our whole charter.
+[cam pip]
+pip (giddy): I drafted a treaty! It is one word long and it is please!
+[act pip hop 0.8]
+[cam beatrice]
+beatrice (smug): Please is a mood, not a clause. We need clauses.
+[cam biscuit]
+biscuit (panicked): Wait, who invited the squirrel? Nobody, I checked!
+[cam mortimer]
+mortimer (gloomy): Nobody, because there is no squirrel. I checked twice.
+[cam pip]
+pip (shout): I saw the tail! The tail was organized and smug!
+[act pip spin 0.9]
+[cam beatrice]
+beatrice (whisper): Rumors do not carry acorns, darling. Tails do.
+[cam wide]
+biscuit (giddy): Then we guard the bowl with pure loving feelings!
+[act biscuit bonk 0.9]
+[cam pip]
+pip (panicked): The spare bowl is empty too, and arranged neatly!
+[act pip bonk 0.8]
+[cam beatrice]
+beatrice (gloomy): A neatly emptied bowl is a message, and it is smug.
+[cam wide]
+biscuit (shout): Twist! A tidy gentleman is robbing us with manners!
+[act biscuit wiggle 0.9]
+[cam mortimer]
+mortimer (sleepy): Or we miscounted. I once miscounted a nap as two naps.
+[cam pip]
+pip (whisper): What if the squirrel counts us back? Are we the rumor?
+[act pip hop 0.8]
+[cam beatrice]
+beatrice (furious): I refuse to be a rumor. I have posture and presence.
+[cam wide]
+biscuit (smug): Resolved! We call the summit a triumph and eat snacks.
+[act biscuit dance 1]
+[cam mortimer]
+mortimer (gloomy): The snacks are gone as well. Triumphs get raided fast.
+[cam pip]
+pip (panicked): He took the plate and left a note! It says thank you!
+[act pip wiggle 0.8]
+[cam beatrice]
+beatrice (smug): Well, the rumor has manners. Next time I invite him.
+[cam wide]
+biscuit (giddy): Next summit, we elect a mayor! I am already running!

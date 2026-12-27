@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict'
 import { readdirSync, readFileSync } from 'node:fs'
+import { parseScript } from '../src/engine/screenplay.ts'
 import { runtimeOf, validateShow, validateMovie, stations } from '../src/engine/showScript.ts'
 import { shotsOf } from '../src/engine/camera.ts'
 import { locate, timeline } from '../src/engine/timeline.ts'
@@ -7,8 +8,16 @@ import { locate, timeline } from '../src/engine/timeline.ts'
 const titles = new Set()
 let programs = 0, jumps = 0
 for (const folder of ['movies', 'shows']) {
-  for (const file of readdirSync('src/' + folder).filter(name => name.endsWith('.json'))) {
-    const raw = JSON.parse(readFileSync(`src/${folder}/${file}`, 'utf8'))
+  for (const file of readdirSync('src/' + folder).filter(name => name.endsWith('.json') || name.endsWith('.script'))) {
+    const text = readFileSync(`src/${folder}/${file}`, 'utf8')
+    let raw
+    if (file.endsWith('.script')) {
+      const parsed = parseScript(text)
+      assert.deepEqual(parsed.problems, [], file)
+      raw = parsed.show
+    } else {
+      raw = JSON.parse(text)
+    }
     const movie = folder === 'movies'
     const show = movie ? validateMovie(raw) : validateShow(raw)
     if (!movie) {

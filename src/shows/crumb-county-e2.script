@@ -1,0 +1,74 @@
+TITLE: THE TINY CRUMB
+EP: S1E2 Bread With a Schedule
+CHANNEL: 64
+SET: bakery
+SEED: 202
+CAST: nib, fluff, daisy
+ACTOR nib: name=Nib color=#b9a27c accent=#f1e2c4 scale=0.95 wear=chefhat
+ACTOR fluff: name=Fluff color=#f3ead8 accent=#d9c7b0 scale=1 wear=scarf
+ACTOR daisy: name=Daisy color=#f1e7d2 accent=#6f5646 scale=1.2 wear=bowtie
+
+[title S1E2  BREAD WITH A SCHEDULE]
+[cam wide]
+daisy (neutral): A customer ordered bread that will be ready tomorrow.
+[cam nib]
+nib (neutral): Then she may collect it tomorrow.
+[cam fluff]
+fluff (neutral): Bread does not like being rushed.
+[cam wide]
+daisy (smug): She wants it delivered today.
+nib (shout): That is against the calendar!
+[cam daisy]
+daisy (giddy): Too late. I delivered tomorrow's bread.
+[cam nib]
+nib (neutral): Delivered what?
+[cam daisy]
+daisy (smug): Tomorrow's bread. It is only resting.
+[cam fluff]
+fluff (whisper): It looks like a loaf to me.
+[cam nib]
+nib (furious): A loaf cannot rest until tomorrow if it leaves today.
+[cam daisy]
+daisy (whisper): It can if it carries a schedule.
+[act daisy shrug 0.8]
+[cam fluff]
+fluff (giddy): I respect its ambitions. I plan to become a cloud.
+[cam nib]
+nib (neutral): You are a sheep.
+[cam fluff]
+fluff (smug): Clouds are sheep that learned to float.
+[act fluff hop 0.8]
+[cam daisy]
+daisy (gloomy): My mother became rain. She has never been the same.
+[cam wide]
+nib (shout): New hours. Six, knead. Seven, rise. Eight, loaf. Nine, open.
+[act nib nod 0.8]
+[cam fluff]
+fluff (giddy): Nine, float away.
+[act fluff spin 0.9]
+[cam nib]
+nib (furious): Nine, stop floating!
+[cam wide]
+daisy (neutral): What about the bread? It is still resting.
+fluff (whisper): It has been resting for one tomorrow already.
+[act fluff wiggle 0.8]
+[cam nib]
+nib (neutral): Fine. Put the strange order in the ledger.
+[cam daisy]
+daisy (giddy): Under what name?
+[cam fluff]
+fluff (neutral): Tuesday.
+[cam nib]
+nib (whisper): The customer's name is Tuesday?
+[cam daisy]
+daisy (neutral): No. The bread's name is Tuesday.
+[act nib bonk 0.8]
+[cam nib]
+nib (smug): Then tomorrow, Tuesday must report for duty.
+[cam wide]
+daisy (whisper): The ledger says Tuesday paid with one crumb.
+[cam fluff]
+fluff (panicked): The missing crumb?
+[cam daisy]
+daisy (smug): Then it was not missing. It was early.
+[act nib bonk 0.8]

@@ -1,0 +1,65 @@
+TITLE: NUT COURT
+EP: S1E2 The Pinecone Trial
+CHANNEL: 53
+SET: camp
+SEED: 157
+CAST: nutmeg, fern, howl, puff
+ACTOR nutmeg: name=Nutmeg accent=#f3d7b0
+ACTOR fern: name=Fern accent=#f0d8b0
+ACTOR howl: name=Howl accent=#e8edf2
+ACTOR puff: name=Puff accent=#fff1d4
+
+[title S1E2  THE PINECONE TRIAL]
+[cam wide]
+nutmeg (shout): Court is open! A pinecone is sued for falling on the tent!
+[cam fern]
+fern (neutral): I defend the pinecone's right to fall. Gravity has counsel.
+[cam howl]
+howl (sleepy): I will hear this case lying down. The moss is my bench.
+[cam puff]
+puff (panicked): Exhibit one is me! I was entered into evidence at breakfast!
+[act puff wiggle 0.8]
+[cam wide]
+nutmeg (furious): The tent has a dent! Dents do not fall out of the sky alone!
+[cam fern]
+fern (smug): Dents are tents opening their minds. I have case law on it.
+[cam puff]
+puff (giddy): Also I am round, and the pinecone is round. We are twins!
+[act puff hop 0.8]
+[cam howl]
+howl (neutral): If the exhibit matches the pinecone, the tent dented itself.
+[cam nutmeg]
+nutmeg (panicked): Then I must arrest the pinecone AND the concept of round!
+[act nutmeg spin 0.9]
+[cam fern]
+fern (furious): You cannot arrest round! Half of the forest would flee!
+[cam puff]
+puff (smug): I would stay and be arrested politely. I love procedure.
+[cam howl]
+howl (sleepy): Wait. I fell asleep during the word round. Start the nap over.
+[cam fern]
+fern (neutral): Let the record show the pinecone fell with great dignity.
+[cam wide]
+nutmeg (giddy): Filed! Also filed: the moss, the dent, and one confused moth!
+[act nutmeg bonk 0.9]
+[cam puff]
+puff (panicked): The moth is my co-counsel! He has been in my cheek all day!
+[cam howl]
+howl (gloomy): Everyone in this court is evidence. I am a wolf with papers.
+[cam fern]
+fern (smug): Motion to release the pinecone on its own gravity.
+[cam nutmeg]
+nutmeg (furious): Overruled by me! Wait, can the clerk overrule the judge?
+[act nutmeg wiggle 0.8]
+[cam howl]
+howl (neutral): No. But I will allow it, because I never hear anything anyway.
+[cam puff]
+puff (giddy): The pinecone is free! It rolled away in a dignified manner!
+[act puff hop 0.8]
+[cam fern]
+fern (whisper): The dent stays as a skylight. The tent will love the moon.
+[cam nutmeg]
+nutmeg (smug): Court is adjourned until the next thing falls on something!
+[act nutmeg spin 0.9]
+[cam puff]
+puff (whisper): Next time, an owl testifies in hoots and I translate freely!

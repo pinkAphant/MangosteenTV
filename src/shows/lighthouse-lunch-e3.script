@@ -1,0 +1,65 @@
+TITLE: THE TINY LIGHTHOUSE
+EP: S1E3 Fog Count
+CHANNEL: 60
+SET: harbor
+SEED: 183
+CAST: wick=owl, marina=seal, ledger=raccoon
+ACTOR wick: color=#8b6a4a accent=#f2e2c0 scale=0.9 wear=bowtie voice=EN_F2 speed=1.04 pitch=4 range=1.6 style=excited:0.6+soft:0.4
+ACTOR marina: color=#8e9aa8 accent=#e9eef2 scale=1.05 wear=bow voice=EN_F1 speed=0.98 pitch=-2 range=1.3 style=tender:0.7+happy:0.4
+ACTOR ledger: color=#868a93 accent=#e1e3e8 scale=0.95 wear=scarf voice=EN_M1 speed=0.99 pitch=-3 range=0.7 style=tired:0.35+soft:0.3
+
+[title S1E3  FOG COUNT]
+[cam wide]
+wick (giddy): The fog is here, and the green ship's bell is ringing. That is a greeting!
+[cam marina]
+marina (smug): A greeting does not ring fourteen times, pause, then ring once.
+[cam ledger]
+ledger (sleepy): It rang fourteen, one, thirteen, five. I wrote it down. My wrist is tired.
+[cam wick]
+wick (panicked): Then it is a threat! Fourteen is how many ways I can be eaten.
+[act wick hop 0.8]
+[cam marina]
+marina (neutral): No, it is a bill. Bells are how rich ships say pay up.
+[cam wide]
+ledger (neutral): The pauses matter. Each group of rings is a number.
+wick (smug): We should answer. I will flash my bow tie at it.
+[act wick wiggle 0.9]
+[cam marina]
+marina (giddy): The ship's lantern is green, and it is getting closer. That means romance.
+[cam ledger]
+ledger (gloomy): It means we are running out of fog.
+[cam wide]
+wick (shout): Then count faster!
+ledger (smug): I did. Fourteen is N. One is A. Thirteen is M. Five is E.
+[act ledger nod 0.8]
+[cam marina]
+marina (whisper): Numbers can be threatening. My cousin was once arrested by a seven.
+[cam wick]
+wick (giddy): N, A, M, E. It is spelling NAME! The ship wants our name!
+[act wick spin 1]
+[cam wide]
+marina (smug): How polite. I shall tell it we are Marina.
+[cam wick]
+wick (neutral): It wants the harbor's name, not the loudest seal's name.
+[act marina bonk 0.8]
+[cam ledger]
+ledger (sleepy): The harbor is called Pebble Rest. I have rung that back.
+[cam marina]
+marina (panicked): Wait. If we give it our name, it will know where to send the bill.
+[cam wick]
+wick (giddy): Good. I have always wanted a bill. It will make us important.
+[act wick dance 1.1]
+[cam wide]
+ledger (neutral): The bell is ringing again. Sixteen, nine, five.
+[cam wick]
+wick (shout): Sixteen is P. Nine is I. Five is E. It says PIE!
+[cam marina]
+marina (furious): A pie? In fog? That is reckless.
+[cam ledger]
+ledger (gloomy): It is also a bill. We owe one pie to the green ship.
+[act ledger shrug 0.8]
+[cam wide]
+marina (whisper): We have no pie.
+wick (smug): Everybody lie. This harbor is called No Pie.
+[act wick wave 0.9]
+ledger (sleepy): I will write that down as weather.

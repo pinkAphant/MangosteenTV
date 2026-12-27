@@ -1,0 +1,27 @@
+TITLE: POND HELLO
+EP: A short pond scene
+CHANNEL: 57
+SET: yard
+SEED: 61
+CAST: dot=frog, ripple=frog, waffle=frog
+ACTOR dot: color=#3d9a45 accent=#c8e86a scale=1.05 voice=EN_F2 pitch=4 range=1.4 style=happy:0.7+excited:0.4
+ACTOR ripple: color=#2f7f78 accent=#b7e3c8 scale=0.95 voice=EN_M1 speed=1 pitch=2 range=1.1 style=happy:0.5
+ACTOR waffle: color=#7aaa3a accent=#efe08a scale=1.1 voice=EN_F1 speed=0.98 pitch=-1 range=1 style=tender:0.6+happy:0.3
+
+[title | A SHORT POND SCENE | 2.4]
+[cam wide]
+dot (giddy): Hello pond, I am Dot and I bounce on purpose!
+[act dot hop 0.8]
+ripple (smug): I counted two hops, plus one secret hop.
+[act ripple wave 0.9]
+[cam waffle]
+waffle (giddy): If a lily pad is round, then lunch is also round.
+[act waffle spin 1]
+[cam wide]
+dot (whisper): Then we wave at lunch, in case lunch is shy.
+[act dot wave 0.8]
+waffle (gloomy): I waved at a cloud and the cloud did not bounce back.
+[act ripple hop 0.7]
+ripple (neutral): I counted one busy cloud.
+waffle (sleepy): I will nap on the round lunch and call it science.
+dot (neutral): Pond meeting adjourned, so please hop responsibly.

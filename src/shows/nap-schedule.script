@@ -1,0 +1,67 @@
+TITLE: NEW NEIGHBORS
+EP: S1E3 The Nap Schedule
+CHANNEL: 55
+SET: yard
+SEED: 107
+CAST: waddle, hoot, truffle, squeak
+ACTOR waddle: name=Waddle accent=#fff4c4
+ACTOR hoot: name=Hoot accent=#f3e2c0
+ACTOR truffle: name=Truffle accent=#ffd5e0
+ACTOR squeak: name=Squeak accent=#f6eef4
+
+[title S1E3  THE NAP SCHEDULE]
+[cam wide]
+hoot (sleepy): I have posted the official nap schedule on the fence.
+[cam waddle]
+waddle (shout): I will attend every nap! Attendance is my middle name!
+[act waddle hop 0.8]
+[cam squeak]
+squeak (panicked): The schedule says I sleep at noon! I woke at noon!
+[cam truffle]
+truffle (smug): You are not breaking the schedule, you are the news.
+[cam wide]
+hoot (gloomy): My nap was interrupted by applause. Whose applause?
+[cam waddle]
+waddle (giddy): Mine! I clap for sleeping! It is a beautiful sport!
+[act waddle spin 0.9]
+[cam squeak]
+squeak (shout): I woke to watch him clap! Now nobody can nap twice!
+[cam truffle]
+truffle (whisper): I declare napping an important meeting, so silence.
+[cam squeak]
+squeak (panicked): But meetings wake me up! Then I miss the meeting!
+[cam hoot]
+hoot (neutral): Then you attend by sleeping. That is the whole point.
+[act squeak wiggle 0.7]
+[cam wide]
+waddle (smug): I brought a snack for the meeting and ate the agenda.
+[cam truffle]
+truffle (furious): You ate the agenda! The agenda was a leaf of state!
+[cam squeak]
+squeak (giddy): The leaf was my badge! My badge has been promoted!
+[act squeak hop 0.7]
+[cam hoot]
+hoot (whisper): Quiet now. The meeting is entering its sleeping part.
+[cam wide]
+waddle (shout): This meeting is going great! Louder! Much, much louder!
+[act waddle bonk 0.9]
+[cam squeak]
+squeak (panicked): I fell asleep standing up! Is that legal at meetings?
+[cam truffle]
+truffle (smug): It is the most legal thing a member can do, dear.
+[cam hoot]
+hoot (neutral): You are dreaming of the schedule. Motion carries.
+[cam wide]
+waddle (giddy): Motion carried! I shall celebrate at a polite volume!
+[act waddle dance 1]
+[cam squeak]
+squeak (whisper): Shh. The schedule says this minute belongs to sleep.
+[cam truffle]
+truffle (neutral): For once the schedule and Squeak agree. Historical.
+[cam squeak]
+squeak (giddy): I napped! It counted! The committee saw the whole thing!
+[act squeak spin 0.8]
+[cam hoot]
+hoot (gloomy): Next meeting, Waddle defends a puddle. I will be awake.
+[cam waddle]
+waddle (shout): I will bring snacks, applause, and my loudest whisper!

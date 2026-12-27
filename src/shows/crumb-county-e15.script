@@ -1,0 +1,58 @@
+TITLE: THE TINY CRUMB
+EP: S1E15 The Crumb's Vacation
+CHANNEL: 64
+SET: bakery
+SEED: 115
+CAST: nib, fluff, daisy
+ACTOR nib: name=Nib color=#b9a27c accent=#f1e2c4 scale=0.95 wear=chefhat
+ACTOR fluff: name=Fluff color=#f3ead8 accent=#d9c7b0 scale=1 wear=scarf
+ACTOR daisy: name=Daisy color=#f1e7d2 accent=#6f5646 scale=1.2 wear=bowtie
+
+[title S1E15  THE CRUMB'S VACATION]
+[cam wide]
+fluff (giddy): Everyone, the crumb has requested one full day off. It left a very tiny note.
+[act fluff wave 0.8]
+[cam nib]
+nib (furious): A day off? Crumbs do not take days off. Crumbs get swept.
+nib (shout): Nobody rests in my bakery without a signed holiday form.
+[cam fluff]
+fluff (gloomy): It is one crumb, Nib. The form is bigger than the crumb.
+[cam wide]
+nib (neutral): Then we shrink the form. Daisy, fetch the tiny pen.
+daisy (smug): I cannot, Nib. I am on security duty. Security does not fetch.
+[act daisy nod 0.8]
+[cam daisy]
+daisy (neutral): I am guarding this photograph of the crumb. If the real one escapes, we still have proof.
+[cam fluff]
+fluff (giddy): Meanwhile I packed its suitcase. It is made of crust, with a little butter handle.
+[act fluff hop 0.8]
+[cam wide]
+nib (furious): Butter? That butter belongs in the ledger, not on luggage.
+daisy (smug): Already logged. One butter, missing, presumed vacationing.
+[cam nib]
+nib (shout): Fine. The crumb may go. But it must fill out form number one.
+nib (neutral): Question one: are you a crumb, a loaf, or a very ambitious dust?
+[act nib wiggle 0.9]
+[cam wide]
+fluff (giddy): It ticked the third box. It also ticked your name for some reason.
+[cam daisy]
+daisy (giddy): That means you are legally traveling too, Nib. Enjoy the beach.
+[act nib bonk 0.8]
+[cam nib]
+nib (furious): I am not going to the beach. I am going to stand here and worry loudly.
+[cam fluff]
+fluff (giddy): We will cover your shifts. Fluff becomes the bread, Daisy becomes the counter.
+[cam wide]
+daisy (giddy): And the ledger says the bakery earned one loaf of nothing today.
+daisy (neutral): First paid loaf of nothing in bakery history. I am so proud.
+[act fluff dance 1.1]
+[cam nib]
+nib (panicked): Wait. If the crumb is on vacation, who is eating the orders?
+[cam wide]
+fluff (smug): Relax, Nib. Every customer only orders the same crumb anyway.
+nib (smug): Then the crumb is not on vacation. The crumb is on a delivery.
+[act daisy clap 0.9]
+[cam daisy 0.5]
+daisy (giddy): Business trip. I am billing it as a business trip.
+[cam nib]
+nib (neutral): Approved. Next week, the muffin requests a funeral.

@@ -1,0 +1,76 @@
+TITLE: PAPER WINGS AIRPORT
+EP: S1E11 Night Flight to the Moon
+CHANNEL: 68
+SET: rooftop
+SEED: 317
+CAST: trio=penguin, waddle, russet
+ACTOR trio: name="Three Penguins" color=#3f4a5c accent=#f4f4ee scale=1 voice=EN_M1 speed=1.02 pitch=2 range=1.3 style=excited:0.5+sad:0.3
+ACTOR waddle: name=Waddle accent=#fff4c4 scale=0.95
+ACTOR russet: name=Russet color=#d9682f accent=#fff1dc scale=1.05 wear=none
+
+[title S1E11  NIGHT FLIGHT TO THE MOON]
+[cam wide]
+trio (neutral): Next week has arrived, and it is much too wide for our runway.
+waddle (gloomy): The ruler says we need forty feet. The roof says no.
+[cam russet]
+russet (smug): Then we need a runway with more roof. The moon is available.
+[cam trio]
+trio (shout): The moon is not a runway. It is a lamp for nocturnal geese.
+[cam waddle]
+waddle (giddy): Those geese have been circling for years. They need a place to land.
+[act waddle nod 0.8]
+[cam wide]
+russet (neutral): We will send the paper plane tonight. It can nap on the way.
+[cam trio]
+trio (smug): We passed pilot school. Well, Waddle became a hat and graduated.
+[cam waddle]
+waddle (giddy): I can fold myself again. This time I will be the luggage.
+[cam russet]
+russet (whisper): No. You are the only one here with enough confidence to be a tail.
+[cam trio]
+trio (furious): We are the fuselage. We demand three seats and one window.
+[cam waddle]
+waddle (smug): The window is folded shut. That is how planes stay loyal.
+[act trio shrug 0.8]
+[cam wide]
+russet (shout): Launch the flight before the moon changes its mind.
+[act waddle hop 0.9]
+[cam trio]
+trio (giddy): Paper plane away! Please keep arms and snacks inside the crease.
+[cam waddle]
+waddle (panicked): It is flying! It is also immediately very small.
+[cam russet]
+russet (neutral): That means it is gaining altitude. Tiny things are always higher.
+[cam wide]
+trio (gloomy): Now it has vanished. Either it reached the moon or it lost a bet.
+[act trio bonk 0.8]
+[cam waddle]
+waddle (giddy): Look! It is coming back, and it is carrying a suitcase.
+[cam russet]
+russet (smug): Moon customs. I will inspect it for illegal gravity.
+[cam trio]
+trio (panicked): The label says WATER TOWER. That is our water tower.
+[cam waddle]
+waddle (neutral): Maybe the moon borrowed it and returned it with interest.
+[cam russet]
+russet (whisper): It is very small. Our tower was much taller and wetter.
+[cam trio]
+trio (neutral): Open it carefully. Moon luggage may contain stairs.
+[act russet wiggle 0.9]
+[cam waddle]
+waddle (shout): The suitcase is unfolding! It has hinges and little carpet!
+[cam russet]
+russet (gloomy): Those are stairs. They are pointing straight down.
+[cam trio]
+trio (smug): Down is an excellent direction. It means the water tower is upstairs.
+[act trio dance 1]
+[cam waddle]
+waddle (giddy): Then our airport has a basement. We should charge it rent.
+[cam russet]
+russet (neutral): The staircase ends at the roof. That is our floor.
+[cam wide]
+trio (furious): No. It is a runway. It came back from the moon labeled and everything.
+[act russet nod 0.8]
+[cam waddle]
+waddle (whisper): Next week is in the basement. I will go warn the umbrella.
+[act waddle wave 1]

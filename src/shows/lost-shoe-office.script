@@ -1,0 +1,63 @@
+TITLE: DOGS AND BUGS
+EP: S1E3 The Lost Shoe Office
+CHANNEL: 45
+SET: yard
+SEED: 86
+CAMERA: manual
+CAST: biscuit, mortimer, pip, beatrice
+ACTOR biscuit: name=Biscuit
+ACTOR mortimer: name=Mortimer
+ACTOR pip: name=Pip
+ACTOR beatrice: name="Lady Beatrice"
+
+[title S1E3  THE LOST SHOE OFFICE]
+[cam wide]
+biscuit (giddy): Good morning! I found a shoe, and I love it already!
+[act biscuit hop 0.8]
+[cam mortimer]
+mortimer (sleepy): That is one shoe. One shoe is not a pair. It is a rumor.
+[cam pip]
+pip (panicked): A rumor with laces! What if the other shoe is hiding?
+[act pip wiggle 0.8]
+[cam beatrice]
+beatrice (smug): Lost property must be labeled, darling, or it becomes folklore.
+[cam wide]
+biscuit (shout): Then I am the Lost Shoe Office! I have a very official tail!
+[act biscuit spin 1]
+mortimer (gloomy): Offices need desks. We have a doghouse and a damp Tuesday.
+[cam pip]
+pip (giddy): Tuesday lost the shoe! Tuesday is always losing something!
+beatrice (furious): If Tuesday lost it, Tuesday must claim it in writing.
+[cam biscuit]
+biscuit (panicked): Tuesday cannot write. Tuesday is a day, and days have no thumbs!
+[act biscuit shrug 0.8]
+[cam mortimer]
+mortimer (neutral): Then the shoe can claim Tuesday. Lost things get lonely.
+[cam pip]
+pip (shout): The shoe wrote a note! It says please return my foot!
+[act pip hop 0.8]
+[cam beatrice]
+beatrice (smug): A shoe with a foot is just a person who sat down.
+[cam wide]
+biscuit (giddy): I will try the shoe on and become a very small Tuesday!
+[act biscuit bonk 0.9]
+mortimer (sleepy): Your paw is not a foot. Your paw is a committee.
+[cam pip]
+pip (panicked): Wait! If we return the shoe, the yard will be uneven!
+beatrice (furious): Uneven yards are how gossip starts, and I will not have it.
+[cam wide]
+biscuit (shout): Then we keep the shoe and invent a second shoe out of hope!
+[act mortimer shrug 0.8]
+[cam mortimer]
+mortimer (gloomy): Hope is not footwear. I checked the doghouse twice.
+[cam pip]
+pip (giddy): The hose is wearing a puddle! Maybe the puddle is the other shoe!
+beatrice (whisper): A puddle is a shoe that gave up on walking.
+[cam wide]
+biscuit (shout): Case closed! We will put the shoe on the fence for Tuesday!
+[act biscuit wave 0.9]
+mortimer (neutral): If Tuesday comes back, tell it the office is closed for snacks.
+[cam pip]
+pip (whisper): Tune in next time, when the other shoe files a complaint!
+[cam beatrice]
+beatrice (smug): And label the complaint, or it will wander off again.

@@ -1,0 +1,38 @@
+TITLE: THE LAST TICKET
+SEED: 2
+FOOD: sushi
+CAST: octopus=octopus, crab=crab
+ACTOR octopus: name=OCTOPUS color=#884cc8 scale=1 glasses=false speed=0.95
+ACTOR crab: name=CRAB color=#e84838 scale=1 glasses=false speed=1.06
+
+[title train - harbor - seabed]
+[cam auto]
+
+[set train]
+[hold 0.6]
+octopus (shout): All aboard the tide express! Final stop, the moon!
+crab (panicked): Sir! You gave me a ticket for a train that is not here!
+octopus (smug): Not here? The platform is simply running late.
+crab (furious): Platforms do not run! I checked with a bucket!
+octopus (gloomy): Then the bucket knows more than the timetable.
+
+[set harbor]
+[hold 0.6]
+crab (neutral): I would like a refund, a map, and an apology.
+octopus (whisper): The refund is a seashell. The map is a napkin.
+crab (giddy): This napkin says the station sank in 1902!
+octopus (sleepy): Sank, relocated, or renamed. The sea is flexible.
+crab (smug): Then I am flexible too. I am boarding the bucket.
+octopus (panicked): The bucket is not certified for passengers!
+crab (shout): Neither is this ticket, yet here we both are!
+octopus (giddy): Fine! Bucket class, one seat, unlimited drip.
+crab (neutral): I accept. I have been drip certified since Tuesday.
+
+[set seabed]
+[hold 0.6]
+octopus (whisper): Then punch your own ticket. You have claws.
+[fx 2]
+crab (gloomy): I punched it. Now it is two tickets and a hole.
+octopus (furious): That hole is a window! You are upgraded!
+crab (sleepy): To where? The bucket has no schedule.
+octopus (smug): Exactly. We are early for everywhere.

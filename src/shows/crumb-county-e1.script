@@ -1,0 +1,67 @@
+TITLE: THE TINY CRUMB
+EP: S1E1 The Missing Crumb
+CHANNEL: 64
+SET: bakery
+SEED: 107
+CAST: nib, fluff, daisy
+ACTOR nib: name=Nib color=#b9a27c accent=#f1e2c4 scale=0.95 wear=chefhat
+ACTOR fluff: name=Fluff color=#f3ead8 accent=#d9c7b0 scale=1 wear=scarf
+ACTOR daisy: name=Daisy color=#f1e7d2 accent=#6f5646 scale=1.2 wear=bowtie
+
+[title S1E1  THE MISSING CRUMB]
+[cam wide]
+nib (neutral): Good morning, customers. One crumb is missing from the display.
+fluff (gloomy): It has wandered off to seek a better life.
+daisy (neutral): One crumb, please. For here or to go?
+[act daisy shrug 0.8]
+[cam nib]
+nib (shout): Daisy, that is the missing crumb. We are not selling the evidence.
+[cam daisy]
+daisy (smug): I have written it down. The order is now legally a crumb.
+[act daisy nod 0.8]
+[cam fluff]
+fluff (whisper): Did it leave a note? I packed it a tiny bag.
+[act fluff hop 0.8]
+[cam nib]
+nib (gloomy): Crumbs do not pack bags. They barely pack themselves.
+[cam wide]
+daisy (panicked): There are flour footprints leading toward the counter.
+[fx 2]
+[cam fluff]
+fluff (giddy): Tiny shoes. The crumb has made responsible choices.
+[cam nib]
+nib (furious): Those are my footprints! I am the baker!
+[act nib bonk 0.8]
+[cam daisy]
+daisy (smug): A likely story. What size shoe does a baker wear?
+[cam wide]
+fluff (whisper): The loaf is hiding something. Look at that guilty crust.
+[cam nib]
+nib (neutral): That is a baguette, and it has nothing to confess.
+[act nib shrug 0.8]
+[cam daisy]
+daisy (neutral): I will question the croissant. It has been flaky since breakfast.
+[cam fluff]
+fluff (gloomy): Ask softly. It is only a baby crescent.
+[cam wide]
+nib (panicked): Nobody move. The oven door is open.
+[act fluff wiggle 0.8]
+[cam daisy]
+daisy (giddy): The crumb escaped through the heat. Or it has become a biscuit.
+[cam fluff]
+fluff (smug): A biscuit would stay. It has a roof and a pension.
+[act fluff nod 0.8]
+[cam nib]
+nib (neutral): We need the tiny ledger. Every crumb is accounted for.
+[cam daisy]
+daisy (whisper): This page says one crumb, paid in full, by a mysterious customer.
+[act daisy spin 0.9]
+[cam fluff]
+fluff (panicked): Then the crumb did not leave. It was invited.
+[cam wide]
+nib (sleepy): That explains the tiny bag, the shoes, and the flour on my hat.
+[cam daisy]
+daisy (neutral): I will mark the case solved and the customer still hungry.
+[act daisy wave 0.8]
+[cam fluff]
+fluff (giddy): Good. Now the next crumb is asking for a better life.

@@ -1,0 +1,61 @@
+TITLE: TECHNICALLY BEARS
+EP: S1E5 The Snack Census
+CHANNEL: 48
+SET: camp
+SEED: 116
+CAST: hank, domino, kevin
+ACTOR hank: name=Hank wear=partyhat
+ACTOR domino: name=Domino
+ACTOR kevin: name=Kevin
+
+[title S1E5  THE SNACK CENSUS]
+[cam wide]
+hank (neutral): Bears, the official snack census starts now. Count honestly.
+[act hank nod 0.8]
+[cam kevin]
+kevin (giddy): Census day! I counted myself twice, once per excited arm!
+[cam domino]
+domino (gloomy): I found one cracker, a dream about jam, and a feeling.
+[cam kevin]
+kevin (smug): Write the feeling down! Feelings are slow snacks, technically.
+[cam hank]
+hank (panicked): Slow snacks! Kevin, do not redefine the snack charter!
+[cam domino]
+domino (whisper): Then I am the richest bear here. I have eleven sad feelings.
+[act domino nod 0.8]
+[cam hank]
+hank (furious): Feelings are not snacks! Snacks have wrappers or fur!
+[cam kevin]
+kevin (neutral): Then count my belly. It holds snacks that never came out.
+[cam hank]
+hank (sleepy): Nobody audit the belly, Kevin. The belly is personal space.
+[cam kevin]
+kevin (smug): The belly says thank you. It also says four, maybe nine.
+[act kevin wiggle 0.8]
+[cam domino]
+domino (neutral): I counted the tree. It has zero snacks and infinite shade.
+[act domino shrug 0.8]
+[cam kevin]
+kevin (giddy): Shade is a snack for the soul. Add it to the shade column!
+[cam hank]
+hank (shout): Census totals! Feelings, one belly, a tree, and one Kevin!
+[cam domino]
+domino (giddy): Wait, behind the log there is something glass and very brave.
+[cam kevin]
+kevin (shout): The honey jar! The census found the honey jar, technically!
+[act kevin hop 0.8]
+[cam domino]
+domino (gloomy): It is still empty. Empty things make the best echo homes.
+[cam kevin]
+kevin (neutral): I knocked on it. It said nothing, bravely, in jar language.
+[cam hank]
+hank (smug): Then record it as brave, empty, and loudly ours. Magnificent.
+[act hank wave 0.9]
+[cam domino]
+domino (smug): The census is a triumph. I am filing it under feelings.
+[cam kevin]
+kevin (whisper): I will guard the jar forever, by napping on it, technically.
+[cam domino]
+domino (sleepy): Goodnight, brave jar. Goodnight, census. Goodnight, everyone.
+[cam hank]
+hank (sleepy): And goodnight to the feelings. They are the healthiest snacks.

@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict'
 import test from 'node:test'
-import { buildCatalog, readScripts } from './build-catalog.mjs'
+import { buildCatalog, pixelProgram, readScripts } from './build-catalog.mjs'
 import { gateMovie } from './movie-gate.mjs'
 import { readTvManifest } from './tv-manifest.mjs'
 import { parseScript, toScript } from '../src/engine/screenplay.ts'
@@ -115,16 +115,35 @@ test('flat .script episodes load natively and custom title cards round-trip loss
   const manifest = readTvManifest()
   assert.ok(manifest.shows.some((s) => s.slug === 'boring-bob-e1' && s.channel === 76))
 
-  for (const slug of ['bobby-orders-a-bagel', 'bobby-and-the-beige-bugatti', 'bobby-and-the-brochure-apple']) {
+  for (const slug of ['bobby-orders-a-bagel', 'bobby-and-the-beige-bugatti', 'bobby-and-the-brochure-apple', 'christmas-cats']) {
     const movie = records.find((r) => r.slug === slug)
     assert.ok(movie, slug)
-    const roundTripped = parseScript(toScript(movie.json)).show
-    const pickTitle = (cues) => cues.filter((c) => c.do === 'title').map(({ text, sub }) => ({ text, ...(sub ? { sub } : {}) }))
+    const script = toScript(movie.json)
+    assert.equal(script.includes('{') || script.includes('}'), false, `${slug}: emitted braces`)
+    const parsed = parseScript(script)
+    assert.deepEqual(parsed.problems, [], `${slug}: parse problems`)
+    const vBefore = validateMovie(movie.json)
+    const vAfter = validateMovie(parsed.show)
+    assert.deepEqual(vAfter, vBefore, `${slug}: validated Show differed on toScript -> parseScript`)
     assert.deepEqual(
-      pickTitle(roundTripped.cues),
-      pickTitle(movie.json.cues),
-      `${slug}: title cards lost headline or subtitle on toScript -> parseScript`,
+      pixelProgram(vAfter, parsed.show),
+      pixelProgram(vBefore, movie.json),
+      `${slug}: pixelProgram differed on toScript -> parseScript`,
     )
+  }
+})
+
+test('every checked-in program round-trips losslessly through flat zero-brace .script', () => {
+  for (const { slug, movie, json } of readScripts()) {
+    const script = toScript(json)
+    assert.equal(script.includes('{') || script.includes('}'), false, `${slug}: emitted braces`)
+    const parsed = parseScript(script)
+    assert.deepEqual(parsed.problems, [], `${slug}: ${JSON.stringify(parsed.problems)}`)
+    assert.equal(parsed.movie, movie, slug)
+    const vBefore = movie ? validateMovie(json) : validateShow(json)
+    const vAfter = movie ? validateMovie(parsed.show) : validateShow(parsed.show)
+    assert.deepEqual(vAfter, vBefore, `${slug}: validated Show differed`)
+    assert.deepEqual(pixelProgram(vAfter, parsed.show), pixelProgram(vBefore, json), `${slug}: pixelProgram differed`)
   }
 })
 

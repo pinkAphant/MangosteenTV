@@ -1,0 +1,69 @@
+TITLE: PAPER WINGS AIRPORT
+EP: S1E9 Pilot School
+CHANNEL: 68
+SET: rooftop
+SEED: 909
+CAST: trio=penguin, waddle, russet
+ACTOR trio: name="Three Penguins" color=#3f4a5c accent=#f4f4ee scale=1 voice=EN_M1 speed=1.02 pitch=2 range=1.3 style=excited:0.5+sad:0.3
+ACTOR waddle: name=Waddle accent=#fff4c4 scale=0.95
+ACTOR russet: name=Russet color=#d9682f accent=#fff1dc scale=1.05 wear=none
+
+[title S1E9  PILOT SCHOOL]
+[cam wide]
+trio (neutral): Welcome to pilot school. The Three Penguins are enrolled.
+waddle (neutral): Why is our teacher asleep on the ledge?
+[cam russet]
+russet (sleepy): He is a paper airplane, and he refuses to fly without a nap.
+[cam trio]
+trio (smug): He says naps are the first part of flying.
+[cam waddle]
+waddle (whisper): Can we wake him?
+[cam wide]
+russet (gloomy): We tried. He delayed the lesson until next week.
+trio (giddy): Then we teach ourselves. Lesson one is folding.
+[cam waddle]
+waddle (giddy): I can fold.
+[cam russet]
+russet (neutral): You are a duck.
+[cam waddle]
+waddle (smug): Ducks are already folded.
+[act waddle wiggle 0.8]
+[cam trio]
+trio (neutral): Excellent. Fold yourself along the dotted line.
+[cam wide]
+waddle (neutral): Where is the dotted line?
+russet (smug): Use the runway ruler.
+[cam trio]
+trio (gloomy): The ruler stretched all the way to next week.
+[cam waddle]
+waddle (giddy): Then I will fold along Tuesday.
+[cam russet]
+russet (furious): Tuesday is not a crease.
+[cam trio]
+trio (smug): Teacher says a crease is wherever you believe.
+[cam wide]
+waddle (shout): Watch me.
+[act waddle spin 1]
+[cam trio]
+trio (giddy): He has folded himself into a hat.
+[cam russet]
+russet (panicked): That is not possible.
+[cam waddle]
+waddle (smug): I am a hat, and I am flying.
+[act waddle hop 0.8]
+[cam wide]
+russet (shout): The hat is heading for the water tower.
+trio (shout): Splash confirmed. Waddle graduates first.
+[cam waddle]
+waddle (neutral): I am now a boat. Does that count as extra credit?
+[cam russet]
+russet (furious): No. A hat cannot graduate.
+[cam trio]
+trio (smug): Teacher has woken up. He says hats may graduate.
+[cam wide]
+russet (whisper): Did he fly?
+trio (neutral): No. He rolled off the ledge, but he is very confident.
+[act trio shrug 0.8]
+[cam waddle]
+waddle (giddy): Pilot school is now boat school. Bring a napkin.
+[act waddle wave 1]

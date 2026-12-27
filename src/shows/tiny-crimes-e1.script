@@ -1,0 +1,74 @@
+TITLE: TINY FOREST DETECTIVES
+EP: S1E1 The Missing Acorn
+CHANNEL: 66
+SET: forest
+SEED: 101
+CAST: truffle, squeak, prickle
+ACTOR truffle: name=Truffle color=#f2a6b3 accent=#ffd9df scale=1 wear=bowtie
+ACTOR squeak: name=Squeak color=#b9b4ad accent=#f3d6cf scale=0.82
+ACTOR prickle: name=Prickle color=#8a6a4a accent=#e8d2a8 scale=0.86 wear=shades
+
+[title S1E1  THE MISSING ACORN]
+[cam wide]
+truffle (panicked): The forest's most important acorn has vanished.
+squeak (shout): It was supposed to be lunch for the squirrel!
+[cam prickle]
+prickle (smug): Then the squirrel is our suspect.
+[act prickle nod 0.8]
+[cam truffle]
+truffle (giddy): I knew it. He has eaten the evidence.
+[cam squeak]
+squeak (neutral): The acorn was right here. I saw it with my own whiskers.
+[cam prickle]
+prickle (sleepy): Whiskers are witnesses, not cameras.
+[act squeak bonk 0.8]
+[cam wide]
+truffle (smug): Fine. We need clues. Search every mushroom.
+squeak (giddy): This mushroom has a bite taken out!
+[act squeak hop 0.8]
+[cam prickle]
+prickle (gloomy): That is how mushrooms work.
+[cam truffle]
+truffle (furious): Then the mushroom is guilty of being lunch.
+[act truffle shrug 0.8]
+[cam squeak]
+squeak (giddy): I found a crumb! It is exactly acorn shaped.
+[cam prickle]
+prickle (neutral): That is not a crumb. That is a pebble.
+[cam truffle]
+truffle (whisper): The pebble has been lying to us.
+[act prickle shrug 0.8]
+[cam wide]
+squeak (panicked): What about this leaf? It says the squirrel was here.
+[cam prickle]
+prickle (smug): Leaves do not write. That is an S-shaped hole.
+[cam squeak]
+squeak (shout): So the squirrel's name is S!
+[act squeak spin 0.9]
+[cam truffle]
+truffle (giddy): Brilliant. Arrest every snake.
+[act truffle wave 0.8]
+[cam prickle]
+prickle (whisper): Tiny crimes leave one very large footprint.
+[cam wide]
+squeak (panicked): I found it! One enormous footprint!
+[act squeak hop 0.8]
+[cam truffle]
+truffle (smug): The squirrel must have giant feet. Case closed.
+[cam prickle]
+prickle (neutral): No. The footprint is facing away from the acorn.
+[cam squeak]
+squeak (furious): So the acorn walked away? That is impossible!
+[cam truffle]
+truffle (gloomy): Unless the acorn has feet. We never asked it.
+[act truffle nod 0.8]
+[cam prickle]
+prickle (giddy): Exactly. Here is the acorn. It borrowed the squirrel's boots.
+[act prickle wiggle 0.9]
+[cam wide]
+squeak (neutral): Then where is the squirrel?
+[cam truffle]
+truffle (smug): Wearing the acorn. Justice is balanced.
+[act squeak bonk 0.8]
+[cam prickle]
+prickle (sleepy): Tomorrow, we investigate who taught the pebble to lie.

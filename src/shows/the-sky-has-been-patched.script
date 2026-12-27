@@ -1,0 +1,57 @@
+TITLE: TECHNICALLY BEARS
+EP: S1E7 The Sky Has Been Patched
+CHANNEL: 48
+SET: desk
+SEED: 106
+CAST: hank, domino
+ACTOR hank: name=Hank wear=tophat
+ACTOR domino: name=Domino
+
+[title | THE SKY HAS BEEN PATCHED | 2.8]
+[cam wide]
+domino (neutral): Traffic at six. The sky has been patched.
+hank (neutral): Are we expecting delays?
+[cam domino]
+domino (whisper): Hank, the interstate is gone.
+[cam wide]
+[act hank shrug 0.75]
+hank (panicked): The whole hundred and six millimeters?
+domino (neutral): Somebody in Kolmo fixed a gap in a pickup window.
+[cam hank]
+hank (gloomy): My dad built that gap. I still have his little shovel.
+[cam wide]
+domino (gloomy): The last bus out of Pile is stranded by the Moon Juice stand.
+hank (excited): I can see the driver. He's waving a turnip.
+[act hank wave 0.8]
+[cam domino]
+domino (whisper): Hank. Look straight ahead. Past the camera.
+[face domino panicked 1.4]
+[cam hank]
+hank (whisper): Oh. Hi. Are you the one with the enormous hands?
+[cam wide]
+domino (neutral): Could you hold this window still for a second?
+hank (excited): Domino, there's a strip of pavement under my chin.
+domino (neutral): Those are your subtitles.
+[cam hank]
+hank (whisper): How far do they go?
+[cam wide]
+domino (giddy): As far as you can talk.
+[act domino wave 0.65]
+hank (shout): All right, little bus. Take a left at the comma,
+hank (panicked): keep going past the bakery and the big blue mailbox and the
+domino (shout): Hank, breathe! I've got the bridge!
+[act hank hop 0.65]
+domino (panicked): and the very very very very very very very very very
+hank (whisper): small house on the right.
+[face hank giddy 1.2]
+domino (giddy): Everybody made it. Even the blacksmith.
+[act domino clap 0.9]
+[cam hank]
+hank (whisper): Why is the bus still in your living room?
+[cam domino]
+domino (neutral): That's the turnaround. We have to get them home.
+[cam wide]
+hank (panicked): But we're out of words.
+[face domino smug 1.1]
+domino (whisper): Who do you think keeps starting this episode over?
+[act hank wave 1.2]
