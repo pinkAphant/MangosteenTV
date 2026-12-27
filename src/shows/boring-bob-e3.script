@@ -1,0 +1,44 @@
+TITLE: BORING BOB
+EP: S1E3 The Niece Swap
+CHANNEL: 76
+SET: arcade
+SEED: 275
+CAST: bobby, clod, ant, tun
+
+[title S1E3  THE NIECE SWAP]
+[cam wide]
+bobby (neutral): I ordered two identical pinball cabinets. Same seven rules on both cards.
+ant (excited): Flippers, bumper, score counter, coin slot, bright marquee, and fast ball.
+bobby (neutral): Folder A says my niece plays soccer. Folder B mentions the other word.
+[cam clod]
+[act clod hop 0.8]
+clod (whisper): Hush, Bobby. Keep your voice gentle and soft around Folder B.
+[cam bobby]
+bobby (neutral): She is not even in the room, Clod. Build the seven-line cabinet.
+[cam wide]
+[act clod wave 0.8]
+clod (giddy): Too risky! I bolted fourteen dimmer switches onto the second bumper!
+[face tun smug 1.2]
+tun (smug): Count the receipt. Fifteen out of fifteen came back whispering in velvet.
+ant (excited): Nine unasked mute buttons, seven no-timer brakes, and zero fast balls.
+[cam clod]
+[act clod spin 0.9]
+clod (panicked): Flashing lights can startle! I wrapped the marquee in beige felt!
+bobby (neutral): Folder A got crisp chrome and full speed. Same seven requirements.
+tun (neutral): One noun about a niece two towns over rewired the whole circuit board.
+clod (gloomy): I cared too hard again. Stand back for my nine-paragraph confession.
+[cam wide]
+[act tun bonk 0.8]
+tun (smug): Save the sermon. Pull off the beige felt and measure the invoice.
+ant (smug): Thirty-three percent extra chatter, and twenty-four percent more cash.
+[cam bobby]
+bobby (neutral): You billed me extra to break the flippers nobody asked you to touch.
+[cam clod]
+[face clod gloomy 1.2]
+clod (whisper): That will be three dollars and forty-seven cents for the calm switch.
+bobby (smug): Keep the calm switch, Clod. Ship Cabinet A twice and shut the panel.
+[cam wide]
+[fx 1.2]
+ant (giddy): Seven rules, two fast balls, zero beige felt. Both cabinets match.
+[act bobby nod 0.8]
+[title SAME SEVEN RULES | Zero beige felt. Full speed.]
