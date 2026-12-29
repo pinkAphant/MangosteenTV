@@ -310,7 +310,23 @@ loadEl.onchange = async () => {
 $('newEp').onclick = () => open(EPISODE, null)
 $('newMovie').onclick = () => open(MOVIE, null)
 $('prompt').onclick = () => copy(writerPrompt(result.movie), result.movie ? 'movie prompt' : 'episode prompt')
-$('paste').onclick = async () => open(await navigator.clipboard.readText(), base)
+$('paste').onclick = async () => {
+  const clip = await navigator.clipboard.readText()
+  const trimmed = clip.trim()
+  if (trimmed.startsWith('{')) {
+    try {
+      const parsedJson = JSON.parse(trimmed) as RawShow
+      if (parsedJson && (Array.isArray(parsedJson.cues) || typeof parsedJson.title === 'string')) {
+        open(toScript(parsedJson), null)
+        toast('Converted pasted JSON to flat .script')
+        return
+      }
+    } catch {
+      // fall through to plain script paste
+    }
+  }
+  open(clip, base)
+}
 $('copyJson').onclick = () => copy(JSON.stringify(result.show, null, 2) + '\n', 'JSON')
 $('save').onclick = save
 $('watch').onclick = watch

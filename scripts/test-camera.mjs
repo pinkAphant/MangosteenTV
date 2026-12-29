@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict'
-import { readFileSync } from 'node:fs'
+import { existsSync, readFileSync } from 'node:fs'
 import { shotsOf } from '../src/engine/camera.ts'
 import { parseScript, toScript } from '../src/engine/screenplay.ts'
 import { cueSeconds, validateMovie } from '../src/engine/showScript.ts'
@@ -48,7 +48,13 @@ for (const [i, cue] of short.cues.entries()) if (cueSeconds(cue)) assert.equal(l
 console.log('ok  script, validator, playback and seeking agree')
 
 // The same feature can follow the speakers without losing its original cut or voice timings.
-const movie = validateMovie(JSON.parse(readFileSync('src/movies/christmas-cats.json', 'utf8')))
+const christmasCatsPath = existsSync('src/movies/christmas-cats.script')
+  ? 'src/movies/christmas-cats.script'
+  : 'src/movies/christmas-cats.json'
+const christmasCatsRaw = readFileSync(christmasCatsPath, 'utf8')
+const movie = validateMovie(
+  christmasCatsPath.endsWith('.script') ? parseScript(christmasCatsRaw).show : JSON.parse(christmasCatsRaw),
+)
 const feature = shotsOf(movie.cues, true)
 const directed = shotsOf(movie.cues)
 assert.notDeepEqual(feature, directed)

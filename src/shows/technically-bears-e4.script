@@ -1,0 +1,50 @@
+TITLE: TECHNICALLY BEARS
+EP: S1E10 The Bread Cube Ledger
+CHANNEL: 48
+SET: camp
+SEED: 277
+CAST: hank, domino, kevin
+ACTOR hank: name=Hank wear=partyhat
+ACTOR domino: name=Domino
+ACTOR kevin: name=Kevin
+
+[title S1E10  THE BREAD CUBE LEDGER]
+[cam wide]
+kevin (giddy): Bears! Time for the weekly camp inventory! Empty your pockets on the stump!
+[act kevin clap 0.8]
+hank (sleepy): My cargo shorts are load-bearing, Kevin. If I empty them I tip over.
+domino (neutral): I brought one very crunchy square crouton. It has two sesame-seed eyes.
+[cam kevin]
+kevin (panicked): Domino, why did you draw eyes on emergency soup rations?
+[cam domino]
+domino (smug): I did not draw them. Look closer. One corner is slightly over-browned.
+[cam hank]
+hank (excited): Hold everything! That is no soup topping, that is the Keeper of the Shelf!
+[act hank hop 0.8]
+[cam kevin]
+kevin (furious): A piece of toasted bread cannot keep camp records, Hank!
+[cam hank]
+hank (smug): Watch the protocol. Knock once, tip the party hat, and say jiggle bones.
+[act hank wiggle 0.9]
+[cam domino]
+domino (giddy): Jiggle bones, bread cube! Hey, a tiny bug in a lab coat waved back!
+[cam kevin]
+kevin (panicked): Put it down! What is written on the buttery side?
+[cam hank]
+hank (neutral): Every dumb thing we forgot since May, right next to the math that fixed it.
+[cam domino]
+domino (whisper): It says Kevin argued with a compass for five months about what time the sun sets.
+[cam kevin]
+[act kevin spin 0.9]
+kevin (shout): Sand that page off immediately! An official bear ledger must look flawless!
+[cam hank]
+hank (smug): House rule, buddy. Sand off the blunders and you are drifted, not repaired.
+[cam domino]
+domino (sleepy): Fair rule. Can I still nibble the dry crust around the outside?
+[act hank bonk 0.8]
+hank (shout): Respect the crust boundary, Domino! Sour Doug lives on that ridge!
+[cam wide]
+[fx 1.1]
+kevin (gloomy): Fine. Log one bruised ego, three bears present, and zero pages sanded.
+hank (giddy): Receipt two seventy-seven stamped, butter-side down. Pass the lefse!
+domino (excited): Jiggle bones, bread cube! Save me the un-ledgered soup!

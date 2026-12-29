@@ -1,0 +1,47 @@
+TITLE: BORING BOB
+EP: S1E4 The Party Hat Curlers
+CHANNEL: 76
+SET: workshop
+SEED: 276
+CAST: bobby, clod, ant, tun
+
+[title S1E4  THE PARTY HAT CURLERS]
+[cam wide]
+bobby (neutral): Six plastic hair curlers in a tin, and one round wooden cone for my niece.
+ant (excited): Why did you number the curlers one through six with a tiny marker?
+bobby (neutral): I rotate the lineup every night so none of them feel left out.
+[cam clod]
+[act clod hop 0.8]
+clod (panicked): Bobby thinks the curlers are alive! Stand back while I ground him!
+[cam bobby]
+bobby (neutral): I know they are foam and plastic, Clod. I still rotate the drawer.
+[cam clod]
+clod (whisper): Wait. Did you say the cone is for your niece from Folder B?
+bobby (neutral): Same soccer goalie. It is a wobbly toy. Knock it down, it stands back up.
+[cam wide]
+[act clod spin 0.9]
+clod (giddy): I thought silently for twenty-seven seconds and shaved off the round tip!
+[face tun smug 1.2]
+tun (smug): Look at the bench. Thirty-two flat cardboard facets wrapped in beige felt.
+clod (smug): Sharp tangents can overwhelm! Also I burned shelf number two-eleven for safety.
+ant (panicked): Shelf two-eleven was an unused release slot! You cannot un-burn a number!
+[cam bobby]
+bobby (neutral): Close your eyes, Clod. Put an ice cream cone on a ball like a party hat.
+[cam clod]
+clod (panicked): It is pitch black! Where is the glossy watercolor diagram?
+[cam bobby]
+bobby (smug): No pictures needed. Feel where the slant meets the curve, and take two bites.
+[cam wide]
+[act tun bonk 0.8]
+[fx 1.2]
+tun (giddy): Zero flat facets. Smooth arc down, smooth arc right back to vertical.
+ant (excited): The toasted bread cube on the top shelf logged receipt two hundred seventy-six.
+[cam clod]
+[face clod gloomy 1.2]
+clod (gloomy): That will be three dollars and forty-seven cents for the twenty-seven-second pause.
+[cam bobby]
+bobby (neutral): Keep the pause, Clod. Hand over the plain bagel so we can skip rocks at the creek.
+[cam wide]
+ant (smug): One plain bagel, hole intact. Six curlers rotated. Zero rocks between the eyes.
+[act bobby nod 0.8]
+[title PARTY HAT CONE | Six curlers. Zero facets. Stands right back up.]

@@ -2,16 +2,18 @@ import fs from 'node:fs'
 import assert from 'node:assert/strict'
 import {createHash} from 'node:crypto'
 import {gateMovie} from '../movie-gate.mjs'
+import {parseScript} from '../../src/engine/screenplay.ts'
 import {validateMovie,delivery,EMOTE_NAMES,ANIMS} from '../../src/engine/showScript.ts'
 import {timeline} from '../../src/engine/timeline.ts'
 import {key,records} from './measure.mjs'
 import {dir} from './fire.mjs'
 const release=process.argv.includes('--release')
 const evidence='production/christmas-cats/'
-const data=fs.readFileSync(release?'src/movies/christmas-cats.json':dir+'cut.json')
+const releasePath=fs.existsSync('src/movies/christmas-cats.script')?'src/movies/christmas-cats.script':'src/movies/christmas-cats.json'
+const data=fs.readFileSync(release?releasePath:dir+'cut.json')
 const bible=JSON.parse(fs.readFileSync((release?evidence:dir)+'bible.json'))
 const manifest=release?JSON.parse(fs.readFileSync(evidence+'timing.json')):null
-const raw=JSON.parse(data)
+const raw=release&&releasePath.endsWith('.script')?parseScript(data.toString('utf8')).show:JSON.parse(data)
 const cast=Object.values(raw.cast)
 assert.equal(new Set(cast.map(member=>member.voice.voice)).size,cast.length,'Each performer needs a distinct voice')
 const report=gateMovie(raw)

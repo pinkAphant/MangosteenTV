@@ -120,9 +120,10 @@ node --experimental-strip-types scripts/validate-show.mjs src/shows/boring-bob-e
 # Validate a movie draft or enforce the production asset gate (.script or .json)
 node --experimental-strip-types scripts/validate-movie.mjs --gate src/movies/bobby-orders-a-bagel.script
 
-# Convert between .json and flat .script
-node --experimental-strip-types scripts/show-script.mjs to-script src/movies/christmas-cats.json
-node --experimental-strip-types scripts/show-script.mjs to-json src/shows/boring-bob-e1.script --strict
+# Convert back and forth between flat .script and .json (single file or whole directory)
+node --experimental-strip-types scripts/show-script.mjs to-json src/shows/boring-bob-e1.script --strict --out /tmp/boring-bob-e1.json
+node --experimental-strip-types scripts/show-script.mjs to-script /tmp/boring-bob-e1.json
+node --experimental-strip-types scripts/show-script.mjs verify-roundtrip
 
 # Run catalog, manifest, and timeline verification tests
 npm run test:tv

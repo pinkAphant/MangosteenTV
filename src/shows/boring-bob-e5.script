@@ -1,0 +1,46 @@
+TITLE: BORING BOB
+EP: S1E5 The Front Right Wheen
+CHANNEL: 76
+SET: beigecar
+SEED: 277
+CAST: bobby, clod, ant, tun
+
+[title S1E5  THE FRONT RIGHT WHEEN]
+[cam wide]
+bobby (neutral): Four rubber tires on the beige Bugatti. One latched door. Ready to roll.
+ant (excited): Front left, rear left, rear right, and front right spelled with an N.
+[cam clod]
+[act clod hop 0.8]
+clod (panicked): Stop the garage! Somebody typed wheen! Drink some water, honey!
+[cam bobby]
+bobby (neutral): It is a round rubber cylinder, Clod. The axle does not read spelling.
+[cam clod]
+[act clod spin 0.9]
+clod (gloomy): Six hours I suffered in the dark! It is spelled wheel, not wheen!
+[face tun smug 1.2]
+tun (smug): You stared at a regex for six hours while all four tires rowed like oars.
+ant (smug): Then he painted the whole Bugatti eye-bleed red and billed us for a sidecar.
+[cam wide]
+[act clod wave 0.8]
+clod (giddy): Behold my new workshop! One green dot labeled rake, and one solid brick!
+bobby (neutral): You welded the trigger, the handle, and the bumper into one collider.
+clod (whisper): Fewer moving parts means gentler feelings for your niece in Folder B.
+[act tun bonk 0.8]
+tun (neutral): Nobody asked for a museum brick. Watch what happens when you name it baboon.
+[cam ant]
+[act ant hop 0.7]
+ant (giddy): Four shape-cast wheels! Zero magic names! The cab door unlatches and swings!
+[cam clod]
+clod (panicked): It is flopping in the breeze! Where is my nine-hundred-line door script?
+[cam bobby]
+bobby (smug): Watch the turn, Clod. Crank the wheel hard left and let inertia finish.
+[cam wide]
+[fx 1.2]
+tun (giddy): Click. Caught the fifteen-newton-meter latch right on the apex.
+[face clod gloomy 1.2]
+clod (gloomy): That will be three dollars and forty-seven cents for three weeks of reminders.
+bobby (neutral): Keep the sidecar, Clod. Hop in the cab, Ant, we are crossing Narrows Bridge.
+[act ant clap 0.8]
+ant (excited): Four tires spinning, one door latched, and wheen rides up front.
+[act bobby nod 0.8]
+[title CLICK AND DRIVE | Zero magic names. Door latched.]

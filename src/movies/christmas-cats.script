@@ -1,0 +1,2785 @@
+TITLE: CHRISTMAS CATS
+RATING: G
+SEED: 122524
+CAMERA: manual
+CAST: pickles, tinsel=cat, smoke=cat, gus, dolly, slip
+ACTOR pickles: wear=santahat voice=am_michael native=true speed=1 pitch=none range=none style=none
+ACTOR tinsel: color=#fff1db accent=#ffbcc8 scale=0.84 wear=bow voice=af_bella native=true pitch=none range=none style=none
+ACTOR smoke: color=#737e96 accent=#d4dae4 scale=1.05 wear=scarf voice=am_fenrir native=true speed=1 pitch=none range=none style=none
+ACTOR gus: native=true pitch=none range=none style=none
+ACTOR dolly: voice=bf_emma native=true speed=1 pitch=none range=none style=none
+ACTOR slip: voice=af_nicole native=true pitch=none range=none style=none
+
+[title The Long Line of Little Wick]
+
+[set fireside dark]
+pickles (smug 2.7s): Watch the star. Watch it. Watch it — now.
+[cam tinsel]
+tinsel (neutral 4.25s): That was the north star, Pickles. The one that doesn't move.
+[cam pickles]
+pickles (smug 1.125s): It moved.
+[cam tinsel]
+tinsel (neutral 4.375s): Everything you touch moves. That's the whole problem with you.
+[cam pickles]
+pickles (smug 5.7s): Or the whole gift. The tree can spare one star. Trees have too many stars, statistically.
+[cam tinsel]
+tinsel (neutral 3.9s): That's not a statistic. You made that up on the spot.
+[cam pickles]
+pickles (smug 4.075s): I make up one statistic a day. Today's is done early.
+[cam wide]
+tinsel (neutral 3.825s): You did that off the mantel. And the bookshelf. And the —
+[cam pickles]
+pickles (smug 5.175s): I didn't knock it. I relocated it. There's a difference and it's dignified.
+[cam smoke]
+smoke (neutral 3.225s): Put it back before the tree notices.
+[cam tinsel]
+tinsel (neutral 3.7s): Trees don't notice. That's not how trees work.
+[cam pickles]
+pickles (smug 4.5s): This one does. I've had my eye on it all morning. Shifty tree.
+[cam smoke]
+smoke (sleepy 4.05s): Trees can't get smug, Pickles. Believe me. I've checked.
+[cam wide]
+tinsel (neutral 1.7s): When did you check?
+[cam smoke]
+smoke (sleepy 5.55s): Every December for forty years. That's what walking the String teaches you.
+[cam pickles]
+pickles (excited 4.225s): Hold on. You walk it? The one outside? In the cold? On purpose?
+[cam wide]
+smoke (neutral 2.875s): Somebody has to. Come here. Look.
+tinsel (neutral 4.675s): Smoke, look! The whole square's gone dark. Even the glass stars.
+[cam smoke]
+[face smoke gloomy 0.85]
+smoke (gloomy 5.55s): Dark means nobody's walked it yet tonight. Dark String's my job.
+[cam wide]
+pickles (smug 1.225s): Your job?
+smoke (sleepy 1.825s): Our job. Soon.
+[cam tinsel]
+tinsel (excited 5.675s): Can I do it? I have excellent balance and I remember things in threes.
+[cam pickles]
+pickles (furious 3.55s): Whoa, whoa. I asked first. I'm the one with the flick.
+[cam wide]
+[act tinsel wiggle 0.7]
+tinsel (neutral 5.025s): Your flick knocks things down. Walking the String is about not doing that.
+[cam pickles]
+pickles (smug 3.875s): I could not-do that. I could be great at not doing it.
+[cam smoke]
+smoke (neutral 5.125s): Maybe you both can. It's a long String and I'm not getting younger.
+[cam tinsel]
+tinsel (giddy 4.275s): You're not getting older either. You're just... settling. Like gravy.
+[cam smoke]
+smoke (sleepy 4.45s): That's the nicest insult anyone's ever given me, Tinsel.
+[cam pickles]
+pickles (excited 4.575s): So when do we start? Tonight? I'm free tonight. I'm free every night.
+[cam smoke]
+smoke (neutral 5.525s): Tomorrow. Tonight you practice not touching anything. Starting with that star.
+[cam pickles]
+pickles (smug 4.7s): The star and I have an understanding. It stays down, I stay down.
+[cam wide]
+tinsel (neutral 3.025s): Put the star back on the tree, Pickles.
+[cam pickles]
+[act pickles nod 0.7]
+pickles (smug 4.25s): Fine. But only because we're colleagues now. Colleagues respect trees.
+[cam smoke]
+smoke (sleepy 4.775s): It's not a job, by the way. Jobs pay. Duties just matter.
+[cam wide]
+tinsel (giddy 5.175s): That's the most heroic thing I've ever heard. And I heard a dog once.
+
+[set kitchen]
+gus (neutral 3.975s): Careful with that lid, Dolly. It rattles since I put the fish in.
+dolly (neutral 4.05s): It rattles because you never clean the ring. Move your spoon.
+[cam gus]
+gus (smug 3.15s): I'm stirring. A man stirs his own fish, thank you.
+[cam dolly]
+dolly (neutral 2.975s): Your fish. Our pot. My kitchen, technically.
+[cam gus]
+gus (smug 2.45s): Technically. There's the word I married.
+[cam dolly]
+dolly (neutral 2.75s): And you'd have burned the stew without it.
+[cam gus]
+gus (neutral 4.975s): Not stew. Fish for the Fir. Forty years we've hung it the night before the walk.
+[cam dolly]
+dolly (neutral 4.9s): For whoever keeps the lights on. I know the custom. I was at the first one.
+[cam wide]
+gus (smug 1.4s): You were in a pram.
+dolly (smug 3.15s): I remember the pram. It had better weather.
+[cam gus]
+gus (neutral 4.55s): So it's dried cod again. The good cod. The Fir doesn't complain, mind.
+[cam dolly]
+dolly (neutral 3.55s): The Fir doesn't eat. That's rather the point of the custom.
+[cam gus]
+gus (neutral 4.275s): It's for whoever keeps the lights on, whoever that turns out to be.
+[cam wide]
+dolly (neutral 0.85s): Whoever.
+gus (neutral 0.825s): Whoever.
+[cam dolly]
+dolly (neutral 3.65s): Good. Then you won't mind what I found in the hall closet.
+[cam wide]
+gus (neutral 2.3s): Found? Dolly, what did you find?
+[cam dolly]
+dolly (excited 3.75s): Lights. New ones. A string of a hundred, boxed, guaranteed.
+[cam gus]
+gus (neutral 1.45s): Guaranteed by who?
+[cam dolly]
+dolly (smug 3.475s): By a company, Gus. That's how guarantees work now.
+[cam gus]
+gus (gloomy 2.925s): We've always had lights. Good ones. Old ones.
+[cam dolly]
+dolly (neutral 3.05s): Safe. Bright. Nobody has to climb anything.
+[cam wide]
+gus (neutral 3.875s): Nobody climbs anything in this town but cats, and they like it.
+dolly (neutral 2.05s): Do they? Do you ask them?
+[cam gus]
+gus (smug 3.625s): I ask Smoke every year. He says nothing, which is a yes.
+[cam dolly]
+dolly (neutral 2.2s): Silence is not a yes, Gus.
+[cam gus]
+gus (smug 2.425s): In forty years it's been a yes.
+[cam dolly]
+dolly (neutral 5.175s): Then it's a yes until somebody slips on a frosty roof, and then it's tears.
+[cam gus]
+gus (neutral 4s): The old string's held up fine. Hope and squirrels. It's traditional.
+[cam wide]
+dolly (neutral 2.35s): Hope is not a building material.
+gus (smug 2.675s): It held the church roof through two storms.
+[cam dolly]
+dolly (neutral 3.225s): That was nails, Gus. Father Mullins bought nails.
+[cam gus]
+gus (smug 3.4s): He prayed over them first. That's my point exactly.
+[cam dolly]
+dolly (neutral 4.575s): I'm just going to test them. Tomorrow. In the bakery, where it's warm.
+[cam gus]
+gus (neutral 2.375s): Test them where nobody sees, you mean.
+[cam dolly]
+dolly (neutral 3.8s): I mean a fair test. If the old string holds, it holds.
+[cam wide]
+gus (neutral 1.5s): And if it doesn't?
+[cam dolly]
+dolly (neutral 3.65s): Then we hang the fish on a bright tree and sleep well.
+[cam gus]
+[act gus nod 0.7]
+gus (gloomy 4.1s): Fine. Test your hundred. But leave the old string up while you do.
+[cam wide]
+dolly (neutral 3.7s): Tomorrow, then. A fair test. Nothing decided till it's done.
+gus (neutral 3.9s): Tomorrow. Shake on it, then. No, stir first, shake after. The fish.
+
+[set square dark]
+smoke (neutral 3.7s): Up. The strand's waiting, and it won't wait long.
+[cam pickles]
+pickles (smug 3.95s): I heard you. I'm stretching. Strands respect a warm cat.
+[cam tinsel]
+tinsel (excited 5.775s): I'm ready. I counted my steps already. Three to the lip, four across.
+[cam smoke]
+smoke (neutral 4.375s): Don't count. Listen. The strand talks before it moves.
+[cam wide]
+tinsel (neutral 1.15s): It talks?
+smoke (neutral 3.9s): Everything talks. Most cats just interrupt.
+[cam tinsel]
+[act tinsel nod 0.7]
+tinsel (neutral 2.1s): Okay. Listening. Listening.
+[cam smoke]
+smoke (neutral 5.375s): Out you go, cream one. Purr through your paws. That's what wakes the glass.
+[cam tinsel]
+tinsel (panicked 3.975s): Oh. The wool's purring back at me! And it sways.
+[cam smoke]
+smoke (neutral 3.9s): Let it. Whiskers flat. Move with it, not against.
+[cam wide]
+tinsel (giddy 2.35s): With it, with it — there. There!
+smoke (neutral 2.1s): Again. Same strand.
+tinsel (excited 2.05s): Nailed it. Twice. Twice!
+[cam pickles]
+pickles (smug 5.4s): Cute. Watch a professional. Pickles doesn't sway on strands. Strands sway under Pickles.
+[cam smoke]
+smoke (neutral 3s): You're strutting. Strutting is arguing.
+[cam pickles]
+pickles (smug 2.3s): This is confidence, old man.
+[cam wide]
+[act smoke wiggle 0.7]
+smoke (neutral 3.1s): This is a wobble with a hat on.
+[cam tinsel]
+tinsel (neutral 3.9s): Pickles, your back end's ahead of your front end.
+[cam wide]
+pickles (smug 2.025s): It's called style. Whoa — whoa —
+tinsel (panicked 2.9s): Drop your whiskers! Whiskers flat!
+[cam pickles]
+pickles (panicked 2.725s): I don't take instructions mid — HUP —
+pickles (neutral 2.175s): ...Saved it. Ugly, but saved.
+[cam tinsel]
+tinsel (smug 3.05s): That was mostly falling with confidence.
+[cam pickles]
+pickles (smug 2.875s): Confidence is the whole trick, cream puff.
+[cam smoke]
+smoke (neutral 3s): No. Her feet listen. Yours argue.
+[cam pickles]
+[face pickles furious 0.85]
+pickles (furious 1.375s): Say that again?
+[cam wide]
+smoke (neutral 3.7s): You heard me. Down off the strand, orange one.
+[cam tinsel]
+tinsel (neutral 3.975s): He didn't mean it mean, Pickles. He meant your feet.
+[cam pickles]
+pickles (furious 2.825s): My feet are excellent. Ask my feet.
+[cam tinsel]
+tinsel (neutral 4.25s): I could teach you the wiggle. It's easy. Three counts —
+[cam pickles]
+[face pickles furious 0.85]
+pickles (furious 4.25s): I don't need counting lessons from somebody half a cat tall.
+[cam tinsel]
+tinsel (neutral 3s): I'm the right size for the strand, though.
+[cam wide]
+smoke (neutral 1.175s): She is.
+[cam pickles]
+pickles (gloomy 3.775s): Fine. She's the strand cat. I'll be the... whatever's better.
+[cam smoke]
+[face smoke gloomy 0.85]
+smoke (gloomy 4.125s): There's nothing better. There's the Line, and there's the ground.
+[cam wide]
+pickles (furious 3.775s): Then watch the ground, Smoke. It's where I do my best work.
+tinsel (neutral 1.425s): Pickles, wait —
+[cam smoke]
+smoke (neutral 3.325s): Let him go. Pride walks itself home.
+[cam tinsel]
+tinsel (gloomy 3s): He'll come back for the next lesson. Right?
+[cam wide]
+smoke (neutral 3.175s): When his feet get tired of arguing.
+
+[set bakery]
+dolly (neutral 1.55s): Don't touch the case.
+tinsel (neutral 2.975s): I wasn't going to touch the case.
+[cam dolly]
+dolly (smug 2.05s): You were thinking about it.
+[cam wide]
+tinsel (neutral 2.2s): I'm practicing stillness.
+[act dolly shrug 0.7]
+dolly (neutral 1s): For what?
+[cam tinsel]
+tinsel (neutral 5.8s): For the strand. Smoke says a walker holds still inside, even when the strand swings.
+[cam wide]
+dolly (neutral 0.625s): Hmm.
+dolly (neutral 2.775s): Smoke's walked those strands forty years.
+[cam tinsel]
+tinsel (neutral 4.45s): Forty. He never says the number. He just says a long time.
+[cam dolly]
+dolly (smug 5.075s): Forty. I've sold him a fish bun every solstice since I was sixteen.
+dolly (smug 3.475s): He pays in dead mice. I pretend that's money.
+[cam wide]
+tinsel (neutral 1.625s): That's not money.
+dolly (smug 1.2s): It's the thought.
+[cam tinsel]
+tinsel (neutral 4.575s): His knees click. On cold mornings. He thinks nobody hears.
+[cam dolly]
+dolly (neutral 4.4s): I hear everything in this town. That's the whole job of a bakery.
+dolly (neutral 3.675s): Somebody small has to learn before his knees quit.
+[cam tinsel]
+tinsel (excited 2.225s): Small. You said small.
+[cam wide]
+dolly (smug 2.8s): I said it to the buns, mostly.
+[cam tinsel]
+tinsel (excited 5.975s): You said small and I'm the small one. Pickles is big. Pickles is mostly hat.
+[cam dolly]
+dolly (neutral 2.825s): I'm not naming anyone. I'm frosting.
+[cam tinsel]
+tinsel (excited 4.225s): You said learn. That's naming. That's practically a ceremony.
+[cam wide]
+dolly (smug 5s): If it's a ceremony, there'd be a bun with your name on it, wouldn't there.
+[cam tinsel]
+[face tinsel gloomy 0.85]
+tinsel (gloomy 1.8s): There isn't one.
+[cam wide]
+dolly (neutral 0.725s): No.
+tinsel (neutral 0.875s): Yet.
+dolly (smug 2.45s): Here. Cat-shaped. Don't read into it.
+[cam tinsel]
+[act tinsel clap 0.7]
+tinsel (giddy 2s): I'm reading into it.
+[cam wide]
+dolly (smug 0.975s): I know.
+tinsel (neutral 3.325s): I won't tell him you said the knees thing.
+[cam dolly]
+dolly (neutral 4.35s): Tell him the fish bun's on the house. That's all he needs to hear.
+[cam wide]
+tinsel (neutral 1.975s): And the small thing?
+[cam dolly]
+dolly (smug 2.525s): That one you keep. Grow into it.
+
+[set ridge]
+smoke (neutral 2.55s): Wind's from the north today.
+pickles (smug 3.175s): I smelled it. I smell everything first.
+[cam smoke]
+smoke (neutral 4.075s): You smelled the fish, not the wind. Different noses.
+[cam wide]
+smoke (neutral 3.5s): Careful here. The snow lies about the ledge.
+pickles (smug 1.175s): You're slow.
+[cam smoke]
+smoke (neutral 1.55s): I'm thorough.
+[cam pickles]
+pickles (smug 1.875s): Same thing, from behind.
+[cam wide]
+smoke (neutral 3.35s): Rest your paws. This drift eats heat.
+pickles (neutral 1.425s): I don't rest.
+[cam smoke]
+smoke (neutral 4.8s): You will. Everyone rests on the ridge. It's a rule I invented.
+[cam wide]
+smoke (neutral 3.175s): Sit a moment. I have something for you.
+pickles (smug 1.025s): A medal?
+[cam smoke]
+smoke (neutral 1.325s): Better. Heavier.
+smoke (neutral 3.425s): Second on the Line. She leads; you carry.
+[cam pickles]
+pickles (neutral 1.95s): Say the first part again.
+[cam smoke]
+smoke (neutral 2s): Second on the Line.
+[cam wide]
+pickles (smug 1.35s): And the middle.
+[cam smoke]
+smoke (neutral 3.85s): She leads. You carry. It's three parts, not a ladder.
+[cam pickles]
+pickles (smug 3.5s): You misheard yourself. You said I lead, she carries.
+[cam smoke]
+smoke (neutral 1.35s): I did not.
+[cam pickles]
+pickles (smug 3.475s): The wind took the middle. I only kept the good part.
+[cam smoke]
+smoke (neutral 2.975s): The middle is the whole post, Pickles.
+[cam pickles]
+pickles (neutral 2.075s): I don't carry. I lead.
+[cam smoke]
+[face smoke gloomy 0.85]
+smoke (gloomy 3.575s): Then you walk alone, and alone is cold.
+[cam pickles]
+pickles (smug 2.575s): I like cold. Cold is honest.
+[cam smoke]
+smoke (neutral 4.15s): Cold doesn't clap for you. That's why you like it.
+[cam wide]
+smoke (neutral 4.275s): Take the pouch. Wear it wrong if you must, but wear it.
+[cam pickles]
+pickles (neutral 3.925s): Give it to her, then. She counts in threes. She'll love a bag.
+[cam smoke]
+smoke (neutral 3.425s): I offered it to you. Nobody twice.
+[cam wide]
+pickles (smug 1.8s): Then it's nobody's.
+[cam smoke]
+[face smoke gloomy 0.85]
+smoke (gloomy 4.225s): It's mine until someone's brave enough to be second.
+[cam pickles]
+pickles (smug 3.1s): Second isn't brave. Second is first, late.
+[cam smoke]
+smoke (gloomy 4.8s): Forty years I walked with no one behind me. It got quiet.
+[cam wide]
+pickles (neutral 1.2s): Good quiet.
+[cam smoke]
+[face smoke gloomy 0.85]
+smoke (gloomy 2.875s): Quiet you can't come home from.
+[cam pickles]
+pickles (neutral 4.2s): Keep your bag, old cat. I'll take the whole Line when you're done.
+[cam smoke]
+smoke (neutral 4.65s): The Line doesn't belong to anyone. That's the trick of it.
+[cam pickles]
+pickles (smug 2.625s): Then nobody gets it. Including her.
+[cam wide]
+[face smoke gloomy 0.85]
+smoke (gloomy 4.3s): Walk ahead, then. The flags will tell me where you stopped.
+pickles (neutral 1.525s): I won't stop.
+
+[set rink]
+pickles (gloomy 4.45s): I'm not sulking. I'm surveying. From a distance. A wet, useless distance.
+slip (excited 1.75s): Cold! Cold cold cold.
+[cam pickles]
+pickles (neutral 2.025s): What in the fish was that.
+[cam slip]
+slip (giddy 2.6s): Me. Hello. You sat on my pond.
+[cam pickles]
+pickles (smug 2.85s): Your pond? This is the town rink, seal.
+[cam slip]
+slip (neutral 3.55s): Town rink is on my pond. Same water. Mine.
+[cam wide]
+pickles (neutral 3.55s): I don't have to listen to a — do that again.
+slip (excited 1.225s): Cold! Sit? SIT.
+[cam pickles]
+pickles (smug 2.075s): I don't sit on strangers.
+[cam slip]
+[act slip clap 0.7]
+slip (giddy 2s): Warm stranger. Ferry. Free.
+[cam wide]
+pickles (neutral 1.325s): Free of what?
+[cam slip]
+slip (neutral 2.375s): Free of walking. Boots. Boring. Hop.
+[cam wide]
+pickles (neutral 1.925s): I'm not hopping on a —
+[act slip hop 0.7]
+slip (excited 0.975s): Hop hop.
+[cam pickles]
+pickles (neutral 3.35s): Fine. But if I drown, it's your funeral too.
+[cam wide]
+slip (giddy 1.2s): Sit. Good. Go.
+[cam pickles]
+pickles (smug 3s): Steady. Steady! You wobble like Dolly's pudding.
+[cam wide]
+[act slip wiggle 0.7]
+slip (giddy 2.25s): Pudding doesn't wobble. It shivers.
+[cam pickles]
+pickles (smug 3.7s): That's not — never mind. Faster. I want the far bench.
+[cam slip]
+slip (excited 3.3s): Far bench has the best hole. My hole. Warm hole.
+[cam pickles]
+pickles (furious 3.075s): Your holes are why I'm wet to the ribs.
+[cam wide]
+slip (neutral 3.5s): You sat near it. Sitting is asking. I answered.
+[cam pickles]
+pickles (smug 2.425s): Nobody asked you to erupt.
+[cam slip]
+slip (giddy 2.675s): Erupting is greeting. Greeting! You're greeted.
+[cam pickles]
+pickles (smug 3.575s): I'm ignored. That's what I'm doing tonight. Ignoring.
+[cam slip]
+slip (neutral 2.125s): You're very loud for ignoring.
+[cam wide]
+pickles (smug 4.725s): Watch this. See the reflector on the cocoa stand? Shiny. Begging for it.
+slip (excited 2.175s): Begging? Who begs? I'll fetch it —
+pickles (smug 3.275s): Don't touch — there. Off the stand. Look at it spin.
+[cam slip]
+[act slip clap 0.7]
+slip (giddy 3.65s): It's still going. Still going! Round and round and round.
+[cam pickles]
+pickles (smug 3.8s): Forever, technically. I flick, it obeys. Some things do.
+[cam wide]
+slip (excited 3.35s): Do me. Flick me. I want to spin like the shiny.
+[cam pickles]
+pickles (smug 3.625s): You'd slide into your own hole and never come out.
+[cam slip]
+slip (excited 2.575s): I'd come out. Probably. Once. Do it.
+[cam pickles]
+pickles (smug 4.15s): No. The reflector spins. That's enough showing off for one pond.
+[cam wide]
+slip (giddy 2.925s): More! More more more. Again, orange one, again!
+[cam pickles]
+pickles (smug 3.65s): It's not a trick for an audience. It's a talent. Mine.
+[cam slip]
+slip (giddy 2.875s): Audience of one! Best audience. Wettest.
+[cam pickles]
+pickles (neutral 3.65s): You clap like a fish hitting a door. It's oddly nice.
+[cam wide]
+slip (excited 3.375s): Again tomorrow? Same hole. I'll erupt for you.
+pickles (neutral 3.2s): Same hole. Don't tell the square I was here.
+[cam slip]
+slip (neutral 3.075s): Tell who? I only know wet and cold and you.
+[cam pickles]
+pickles (smug 2.4s): Perfect. Keep it that way, seal.
+
+[set cottage]
+gus (neutral 4.4s): Third nail's loose. Hand me the hammer before the whole mantel gives up.
+dolly (neutral 2.225s): Don't say give up. Not tonight.
+[cam gus]
+gus (smug 2.975s): It's a nail, Dolly. Nails don't have feelings.
+[cam dolly]
+dolly (neutral 4s): Everything in this house has feelings. You married into that.
+[cam wide]
+gus (neutral 0.975s): Fair. Hammer?
+dolly (neutral 2.9s): Here. Gently. It's not a personal enemy.
+[cam gus]
+gus (smug 3.175s): Swing first, apologize after. That's my method.
+[cam dolly]
+[face dolly gloomy 0.85]
+dolly (gloomy 2.45s): Your method broke the good teapot.
+[cam gus]
+gus (smug 4.2s): The teapot was already cracked. I finished it. There's a difference.
+[cam wide]
+dolly (neutral 1.775s): There truly is not.
+[cam gus]
+gus (neutral 4.125s): Three stockings. Mine, yours, and... this little knitted one. Whose is this?
+[cam wide]
+dolly (furious 1.2s): Give it here.
+[cam gus]
+gus (neutral 4.575s): I'm just asking. It's very small. Somebody with very small feet.
+[cam dolly]
+[face dolly gloomy 0.85]
+dolly (gloomy 4.725s): It was Mum's. For the mouser. Hang it or don't, but hand it over first.
+[cam gus]
+gus (neutral 3.2s): For the cat. Your mother knitted a stocking for a cat.
+[cam dolly]
+dolly (neutral 3.975s): She knitted one for anything that stayed the winter. The cat stayed.
+[cam gus]
+gus (smug 3.8s): That's the nicest thing you've said about her in eleven years.
+[cam wide]
+dolly (furious 1.625s): Don't push it, Gus.
+[cam gus]
+gus (neutral 4.3s): I'll hang it in the middle. Between ours. Like the cat's one of us.
+[cam dolly]
+dolly (neutral 2.35s): It is. It pays rent in mice.
+[cam gus]
+gus (smug 2.125s): Which we pretend we don't see.
+[cam dolly]
+dolly (neutral 3.8s): Which we leave on the doorstep like civilized people.
+[cam wide]
+gus (neutral 3.25s): There. Level. Mostly level. Level enough for a cat.
+dolly (neutral 2.7s): Cats don't check levels. Cats check cream.
+gus (neutral 2.25s): Cream. Right. I forgot the cream.
+[cam dolly]
+dolly (neutral 2.95s): You forget the cream every night this week.
+[cam gus]
+gus (smug 3.725s): And every night somebody drank it. So I'll keep forgetting.
+[cam dolly]
+dolly (neutral 3.225s): It's for the orange one. In case he's cold.
+[cam gus]
+gus (smug 3.875s): He's never cold. He's never anything but pleased with himself.
+[cam dolly]
+dolly (gloomy 3.15s): Pleased and cold can live in the same cat, Gus.
+[cam wide]
+gus (neutral 3.575s): ...I'll set the saucer by the door. Where the draft comes in.
+dolly (neutral 2.075s): Where the draft comes in. Yes.
+[cam gus]
+gus (neutral 4.3s): Now, this string business. People at the shop saying it comes down.
+[cam dolly]
+[face dolly gloomy 0.85]
+dolly (gloomy 3.25s): It goes down this week. I've said so myself.
+[cam gus]
+gus (neutral 2.85s): You've said so. Has anyone asked the string?
+[cam dolly]
+dolly (gloomy 4.425s): It's held up by hope and squirrels, Gus. It goes down this week.
+[cam wide]
+gus (gloomy 2.625s): Hope's heavier than it looks, though. Isn't it.
+dolly (furious 0.8s): ...Don't.
+gus (neutral 1.925s): I didn't say anything.
+[cam dolly]
+[face dolly furious 0.85]
+dolly (furious 2.475s): You said it with your whole face.
+
+[set attic]
+tinsel (neutral 2.925s): Smoke. The dust up here has dust.
+smoke (neutral 4.775s): Forty years of dust. Walk light, or it snows indoors.
+[cam tinsel]
+[act tinsel nod 0.7]
+tinsel (excited 3.35s): Three boxes stacked, then the sign. One, two —
+[cam smoke]
+smoke (neutral 3.45s): Don't count the fourth one. The fourth one leans.
+[cam tinsel]
+tinsel (smug 3.925s): You could've said that before I put a paw on it.
+[cam smoke]
+smoke (smug 4.075s): I said it before you put a whole paw on it.
+[cam wide]
+tinsel (neutral 3.85s): It's the hats sign. Old hats only. Are we hats?
+smoke (neutral 3.025s): We're hats tonight. Under it. Go on.
+[cam tinsel]
+tinsel (excited 3.425s): Here. The box. It's lighter than a box should be.
+[cam smoke]
+[face smoke gloomy 0.85]
+smoke (gloomy 3.15s): That's the weight of being nearly last.
+[cam tinsel]
+tinsel (excited 4.325s): Tissue paper. One layer. Two. Smoke — there's one. One bulb.
+[cam smoke]
+smoke (neutral 3.2s): One's enough. One's always been enough.
+[cam tinsel]
+tinsel (neutral 4.175s): One isn't spare. Spare means there's another one somewhere.
+[cam smoke]
+[act smoke nod 0.7]
+smoke (neutral 3.95s): One is spare if nothing breaks. So nothing breaks.
+[cam tinsel]
+tinsel (smug 4.175s): Then give it to me. I'm quick. I barely wake the dust.
+[cam smoke]
+smoke (neutral 2.8s): You sneeze in fields, Tinsel.
+[cam tinsel]
+tinsel (furious 4.025s): I sneeze in one field. Once. Give me the pouch.
+[cam wide]
+smoke (neutral 3.525s): It's already yours. Hold still your neck.
+[act tinsel clap 0.7]
+tinsel (giddy 4.525s): It's warm. It smells like wool and — wait. You're taking it back.
+[cam smoke]
+smoke (neutral 2.95s): Not back. Just mine a while longer.
+[cam tinsel]
+tinsel (neutral 4.425s): You gave it. I felt it. Twice around, even. That's a promise.
+[cam smoke]
+smoke (neutral 3.75s): Twice around is a fitting. Promises come later.
+[cam tinsel]
+[face tinsel furious 0.85]
+tinsel (furious 3.8s): But I'm learning the Line. You said my feet listen.
+[cam wide]
+smoke (neutral 4.1s): They do. This isn't about feet. It's about the pouch.
+[cam tinsel]
+tinsel (neutral 4.15s): Then let me carry it wrong. I'd rather carry it wrong.
+[cam smoke]
+smoke (neutral 3.35s): Nobody carries it wrong. That's the whole trick.
+[cam tinsel]
+tinsel (neutral 3.675s): What if it breaks, up there, in the dark, on the walk?
+[cam smoke]
+smoke (neutral 3.375s): Then we're a dark town with good memories.
+[cam wide]
+[act tinsel wave 0.7]
+tinsel (gloomy 4.15s): That's not an answer. That's a goodbye wearing an answer.
+smoke (neutral 1.875s): Hm. It might be both.
+[cam tinsel]
+tinsel (smug 4s): Say it's about my whiskers. I'd accept whiskers.
+[cam smoke]
+smoke (neutral 3.975s): It's about night of the walk. Not yet. Night of the walk.
+[cam wide]
+[act tinsel nod 0.7]
+tinsel (neutral 3.675s): Fine. I'll put the empty box back under the hats.
+smoke (neutral 2.8s): Mind the leaning one. And the dust.
+[cam tinsel]
+tinsel (furious 4.15s): I know about the dust. I'm standing in all of it.
+[cam smoke]
+smoke (neutral 4.675s): Good. Leave it exactly so. Then nobody knows we came.
+[cam tinsel]
+tinsel (neutral 3.625s): Except the dust knows. Dust remembers everything.
+[cam smoke]
+smoke (neutral 3.875s): Then the dust keeps our secret. Down we go.
+[cam wide]
+tinsel (neutral 4.55s): Smoke? The round window. The square ropes are dark already.
+smoke (neutral 3.85s): Dark is just the stars waiting. Come along, hat.
+
+[set square dark]
+gus (smug 3.9s): Up we go. High as the star, where nobody's paw can reach it.
+dolly (neutral 1.85s): The ladder's wobbling, Gus.
+[cam gus]
+gus (smug 2.925s): It's not wobbling. It's breathing. Ladders breathe.
+[cam dolly]
+dolly (neutral 4.3s): Then hook the fish and come down before you write a new custom.
+[cam wide]
+[act gus clap 0.7]
+gus (giddy 3.8s): There. One fish, one fir, one very brave man on a ladder.
+[cam dolly]
+dolly (neutral 4.05s): Announce it, then. You've been rehearsing the announcement all week.
+[cam gus]
+gus (giddy 4.4s): Smell that? Whole square smells of dried fish. Best smell of the year.
+[cam dolly]
+dolly (neutral 3.575s): You said that at the pond. And at the bakery. Twice.
+[cam gus]
+gus (smug 3.475s): It stays true, Dolly. That's what makes it a custom.
+[cam wide]
+pickles (neutral 1.875s): He's going to fall.
+tinsel (neutral 5.725s): He's not going to fall. He's going to climb down and make an announcement.
+[cam pickles]
+pickles (neutral 3.275s): I heard the box this morning. Rattling like teeth.
+[cam tinsel]
+tinsel (neutral 3.225s): Boxes rattle. That's what boxes do.
+[cam dolly]
+dolly (neutral 3.45s): Then hear this one, because I'll only test them once.
+[cam wide]
+dolly (neutral 5.425s): New lights get tested tomorrow morning. Bakery first, then every post in the square.
+[cam gus]
+gus (neutral 2.35s): Every post? I thought just the —
+[cam dolly]
+dolly (neutral 4.325s): Every post. If they test well, the old String comes down for good.
+[cam gus]
+[face gus gloomy 0.85]
+gus (gloomy 3.075s): Down. The whole String? The wool one, with the stars?
+[cam dolly]
+dolly (neutral 4.225s): It's held up by hope and squirrels, Gus. I said what I said.
+[cam gus]
+gus (gloomy 3.7s): But the fish. Who's the fish for if there's no String to keep lit?
+[cam wide]
+dolly (neutral 5.225s): The fish is for whoever keeps the lights on. The new lights will need keeping too.
+[cam gus]
+gus (neutral 3.45s): New lights don't need keeping. That's the whole point of them.
+[cam wide]
+dolly (neutral 4.025s): Then the fish hangs for nobody, and we eat it ourselves.
+[cam gus]
+[face gus gloomy 0.85]
+gus (gloomy 1.775s): That's a terrible custom.
+[cam dolly]
+dolly (neutral 4.35s): It's tomorrow's custom, unless the old one argues back tonight.
+[cam wide]
+pickles (whisper 1.825s): She said comes down.
+tinsel (whisper 3.425s): I heard her. Stop mouthing it at me.
+[cam pickles]
+pickles (whisper 3.65s): All of it. The ridge strand. The square strand. The whole —
+[cam tinsel]
+[face tinsel furious 0.85]
+tinsel (furious 2.95s): I know which strands there are, Pickles.
+[cam wide]
+gus (neutral 3.35s): Look at them under the tree. They know it's fish night.
+dolly (neutral 3.95s): They're not listening to us, Gus. They're listening to each other.
+[cam gus]
+gus (neutral 3s): Cats can't listen to each other. They're cats.
+[cam dolly]
+dolly (neutral 4.375s): And that fish is out of your reach, so stop staring at it.
+[cam pickles]
+pickles (neutral 3.075s): It can stare back. It's got eyes. Sort of.
+[cam wide]
+tinsel (whisper 3.875s): Don't. Whatever you're thinking, don't flick anything tonight.
+[cam pickles]
+[face pickles whisper 0.85]
+pickles (whisper 3.95s): I'm thinking about the String. Tomorrow it's ours or never.
+[cam tinsel]
+tinsel (whisper 4.675s): Ours is a strong word for two cats and one old teacher.
+[cam wide]
+dolly (neutral 2.8s): Then the fish wins. Come on, cocoa's on.
+gus (gloomy 3.5s): One more night of the old smell, then. For the custom's sake.
+[cam tinsel]
+tinsel (gloomy 4.45s): Eviction. That's the word. The whole world's got an eviction date.
+
+[set ice]
+smoke (neutral 3.85s): Snow's early. Good. Ice tells the truth early too.
+[cam pickles]
+pickles (smug 3.675s): Say the thing. You called us out here to say the thing.
+[cam smoke]
+smoke (neutral 2.725s): The Long Line walks tomorrow night.
+[cam pickles]
+pickles (excited 3.175s): Yes. Finally. I've been stretching since Tuesday.
+[cam wide]
+smoke (neutral 3.15s): Tinsel walks it. Front of the line.
+[cam tinsel]
+[act tinsel clap 0.7]
+tinsel (giddy 5.425s): Me? I counted the towers twice. Both times it came out the same.
+[cam pickles]
+pickles (furious 4.3s): She's half a cat. You're sending half a cat up the ridge in December.
+[cam wide]
+smoke (neutral 2.975s): She's the right size for the strand.
+[cam tinsel]
+tinsel (giddy 5.15s): The String holds me. I don't hold the String. That's the whole job.
+[cam pickles]
+pickles (neutral 2.925s): And me? Front too? Middle? Tell me where.
+[cam wide]
+smoke (neutral 2.725s): Behind her. Carrying the pouch.
+[cam pickles]
+[face pickles gloomy 0.85]
+pickles (gloomy 1.675s): Carrying. Like a bag.
+[cam smoke]
+smoke (neutral 4.5s): Like the spare. Which matters more than anything on the strand.
+[cam pickles]
+pickles (furious 6.025s): Then give the spare to her and let me walk. I saved it ugly in front of you, didn't I?
+[cam wide]
+tinsel (neutral 3.95s): You did. Ugly counts. He told me ugly counts.
+pickles (furious 1.95s): Nobody asked, Tinsel.
+[cam smoke]
+smoke (neutral 5.75s): Forty years I carried that pouch. Nobody clapped once. It's not a clap job.
+[cam pickles]
+[face pickles gloomy 0.85]
+pickles (gloomy 2.375s): Then it's not my job either.
+[cam smoke]
+smoke (neutral 2.125s): It's the only job.
+[cam tinsel]
+tinsel (neutral 2.675s): Maybe he could walk the high part.
+tinsel (neutral 4.5s): We could trade halfway, like the fish gets passed at the square.
+[cam wide]
+pickles (furious 1.775s): Trade. Like it's buns.
+[cam tinsel]
+[face tinsel gloomy 0.85]
+tinsel (gloomy 4.45s): I was trying to help. You could still say no nicely.
+[cam smoke]
+smoke (neutral 5.7s): No trading. One strand. One walker. One carrier. That's the shape of the thing.
+[cam pickles]
+pickles (furious 4.7s): Then I don't come. Walk your Long Line with your half cat and your shape.
+[cam wide]
+smoke (neutral 1.375s): You'll come.
+pickles (smug 1.575s): You don't know that.
+[cam smoke]
+smoke (neutral 5.575s): You were the first one up when the chapel star went out. You always are.
+[cam tinsel]
+tinsel (neutral 5.6s): He means you're good at this. Even the pouch part. Even the parts nobody sees.
+[cam pickles]
+pickles (gloomy 4.925s): I heard front of the line go to somebody who learned the wiggle last week.
+[cam smoke]
+smoke (neutral 2.9s): Last week is when it counted.
+[cam pickles]
+[face pickles gloomy 0.85]
+pickles (gloomy 4.375s): I'll think about that pouch. You can tell everybody I'm thinking.
+[cam smoke]
+smoke (neutral 3.875s): They'll know you showed up. That's the part they'll know.
+[cam wide]
+smoke (neutral 6.25s): Rest. Both of you. The Line doesn't need legs tonight. It needs them tomorrow.
+[cam pickles]
+pickles (smug 2.375s): I don't rest when I'm told.
+[cam smoke]
+smoke (neutral 3.75s): Then don't. But be at the square at dusk.
+[cam tinsel]
+tinsel (excited 4.8s): Dusk. Front of the line. I'll be early. I'm always early now.
+[cam pickles]
+pickles (neutral 4.075s): Don't be early. Be exactly on time. Early looks hungry.
+[cam wide]
+[act tinsel clap 0.7]
+tinsel (giddy 2.25s): I am a little hungry.
+smoke (neutral 5.5s): Then it's settled. Dusk. Square. One strand, and one small cat on it.
+
+[set aurora]
+pickles (furious 3.325s): Walk faster, old man. The wind's winning already.
+[cam smoke]
+smoke (neutral 3.7s): I'm not racing the wind. It always wins.
+[cam pickles]
+[face pickles furious 0.85]
+pickles (furious 3.8s): Then why did you drag me out here? Say it and we're done.
+[cam smoke]
+smoke (neutral 4.25s): Dragged nobody. You followed me like a hungry shadow.
+[cam pickles]
+pickles (smug 4.2s): I followed to give you a piece of my mind. Where's the igloo?
+[cam wide]
+smoke (neutral 4.55s): There. But we're not going in yet. Sit. Watch the sky a minute.
+pickles (furious 2.275s): I don't sit when I'm told.
+[cam smoke]
+smoke (neutral 5.225s): I know. I remember being that young once. Bright, and loud about it.
+[cam pickles]
+pickles (smug 3.775s): Careful. That sounded like a compliment with a thorn in it.
+[cam smoke]
+smoke (neutral 4.325s): Take it how you like. The lights don't care who's loud.
+[cam pickles]
+[face pickles furious 0.85]
+pickles (furious 3.975s): The lights care who's FAST. And that's not you anymore, is it?
+[cam smoke]
+smoke (gloomy 4.125s): No. Not anymore. Say it plainer if it helps you.
+[cam pickles]
+pickles (furious 4.075s): I'm saying retire, and hand the Line to somebody better.
+[cam wide]
+smoke (neutral 5.1s): That's tomorrow's business. Tonight the sky is doing its free show.
+[cam pickles]
+pickles (furious 4.5s): I didn't come for the sky. I came because you chose HER.
+[cam smoke]
+smoke (neutral 5.45s): I chose the right feet. The Line doesn't care whose heart is in them.
+[cam pickles]
+[face pickles furious 0.85]
+pickles (furious 2.625s): So mine's just decoration? A hat?
+[cam smoke]
+smoke (neutral 5.65s): Your heart is plenty. Your feet argue. I said that already, didn't I.
+[cam pickles]
+pickles (gloomy 3.4s): You said it in front of everyone. At the square.
+[cam smoke]
+smoke (neutral 4.625s): Then you've been carrying that all day. Set it down a minute.
+[cam pickles]
+pickles (furious 4.475s): I can't set things down. I flick things. That's the whole of me, right?
+[cam smoke]
+smoke (neutral 6.1s): Nobody said the whole of anybody. Not even the Line is the whole of anything.
+[cam pickles]
+[face pickles furious 0.85]
+pickles (furious 3.65s): Then say the rest. What am I FOR, Smoke? Go on.
+[cam smoke]
+smoke (neutral 4.5s): You're for the night the wind is too strong for careful feet.
+[cam wide]
+pickles (furious 2.8s): That's not a plan. That's a weather report.
+smoke (neutral 4.125s): It's the truth. Truths don't always arrive tidy.
+[cam pickles]
+[act pickles nod 0.7]
+pickles (furious 4.025s): Fine. Then answer the real question. Why do YOU still walk it?
+[cam smoke]
+smoke (neutral 4.85s): Somebody's window is dark otherwise. That's the whole speech.
+[cam pickles]
+pickles (gloomy 2.475s): That's it? Forty years, and that's it?
+[cam wide]
+smoke (neutral 4.425s): It's a good reason. It doesn't grow old like knees do.
+[cam pickles]
+[face pickles furious 0.85]
+pickles (furious 4.425s): You can't just SAY a small thing and expect it to be enough.
+[cam wide]
+smoke (neutral 4.05s): Watch the green, boy. It's doing that slow ripple thing.
+[cam pickles]
+pickles (furious 3.125s): I'm not your friend. I'm your REPLACEMENT.
+[cam smoke]
+smoke (neutral 4.95s): No. She's the replacement. You're something the Line hasn't named yet.
+[cam pickles]
+pickles (furious 3.9s): Stop being kind to me. I came here to be FURIOUS.
+[cam smoke]
+smoke (neutral 4.875s): I know. Furious travels badly on ice. Sit a moment anyway.
+[cam pickles]
+[face pickles furious 0.85]
+pickles (furious 3.325s): No. Keep your sky. Keep your quiet. I'm going.
+[cam wide]
+smoke (neutral 4.7s): Go on then. The igloo's warm if you change your mind.
+[cam pickles]
+pickles (smug 3.85s): I won't change my mind. I change everything ELSE.
+[cam smoke]
+smoke (neutral 4.025s): Careful on the slope. The snow lies near the pines.
+[cam wide]
+[act pickles wave 0.7]
+pickles (furious 4.4s): Goodnight, old man. Walk your strand tomorrow and see what happens.
+[cam smoke]
+smoke (gloomy 4.7s): I'll walk it slow. Somebody's window is dark otherwise.
+[cam wide]
+pickles (furious 2.325s): I HEARD you the first time.
+
+[set bakery]
+dolly (neutral 4.825s): Watch the counter, hat. Testing the new lights. Step back, they spark sideways.
+[cam pickles]
+[face pickles furious 0.85]
+pickles (furious 1.825s): New lights. In the SQUARE?
+[cam dolly]
+dolly (smug 3.9s): Across the bakery first. Then the square, if they test well.
+[cam wide]
+dolly (smug 4.275s): Plug, click. There. Idiot-proof. Even you could hang them, hat and all.
+dolly (giddy 0.475s): Ha!
+[cam pickles]
+pickles (neutral 2.2s): Funny. Dolly the funny baker.
+[cam dolly]
+dolly (smug 3.85s): No climbing. No whisker work. No forty-year knees.
+[cam pickles]
+[face pickles gloomy 0.85]
+pickles (gloomy 2.325s): So the old string comes down.
+[cam wide]
+dolly (neutral 2.15s): If the new ones hold, yes.
+[cam pickles]
+pickles (furious 3.35s): And the cats who held it up? Forty years of them?
+[cam dolly]
+dolly (neutral 3.95s): Cats get cream either way. Don't pretend it's about the fish.
+[cam pickles]
+pickles (furious 5.15s): It's about the Line. The whole town glows off one grey cat's back and nobody —
+[cam dolly]
+dolly (smug 4.675s): Nobody thanks him. I know. I frost his bun every year, don't I.
+[cam wide]
+dolly (neutral 1.725s): Sit. Have a burnt one.
+[cam pickles]
+[face pickles furious 0.85]
+pickles (furious 2.8s): I don't want a bun. I want the string.
+[cam dolly]
+dolly (smug 1.825s): The string wants Tinsel.
+[cam wide]
+pickles (furious 1.7s): She's KITTEN-SIZED.
+[cam dolly]
+dolly (smug 4.6s): She's the right size for it. Smoke said so, and Smoke forgets nothing.
+[cam pickles]
+pickles (neutral 3.15s): Smoke forgets where he puts his own scarf.
+[cam dolly]
+dolly (smug 4.425s): He remembers what counts. Why else would he trust you with the pouch?
+[cam pickles]
+[face pickles gloomy 0.85]
+pickles (gloomy 1.925s): The pouch. Yes. The pouch.
+[cam wide]
+dolly (smug 1.725s): There it is. That look.
+dolly (neutral 2.975s): Pickles. The Line needs a carrier, not a hero.
+[cam pickles]
+pickles (excited 2.9s): I don't carry. I flick. Watch. One flick.
+[cam wide]
+dolly (smug 2.375s): Catch it and maybe I'm impressed.
+pickles (smug 0.8s): Caught.
+[cam dolly]
+dolly (smug 2.525s): And that's why you're not on the Line.
+[cam pickles]
+[face pickles furious 0.85]
+pickles (furious 2.15s): Because I CATCH things?
+[cam dolly]
+dolly (neutral 5.275s): Because the Line doesn't need catching. It needs steady feet and a quiet mouth.
+dolly (smug 2.7s): Two of those. You've got the mouth.
+[cam pickles]
+pickles (neutral 4.95s): Tinsel talked you into this, didn't she. Sat up straight. Bun and everything.
+[cam wide]
+[act dolly wiggle 0.7]
+dolly (neutral 3.575s): Nobody talked me anywhere. I watched her walk the
+dolly (neutral 3.125s): clock tower twice without wobbling. You wobbled.
+[cam pickles]
+pickles (furious 2.5s): I SAVED it. Ugly counts.
+[cam dolly]
+dolly (smug 4.2s): Ugly counts on the clock tower. The Long Line's another animal.
+[cam pickles]
+pickles (gloomy 4.175s): Then maybe the Long Line doesn't need the old stars at all.
+[cam wide]
+dolly (neutral 1.825s): Now what does THAT mean.
+[cam pickles]
+pickles (smug 4.2s): Means your idiot-proof lights better be as good as you say.
+[cam dolly]
+dolly (smug 4.375s): They will be. Safer for everyone. Nobody falls off anything.
+[cam pickles]
+[face pickles furious 0.85]
+pickles (furious 5.15s): Nobody climbs anything either. Nobody walks anything. Nobody's ANYTHING.
+[cam wide]
+dolly (smug 2.375s): Careful with that cupcake, hero.
+pickles (gloomy 2s): Keep it. I'm not hungry.
+[cam dolly]
+dolly (neutral 3.275s): Where's he going. Pickles. Door's for customers.
+
+[set kitchen]
+pickles (smug 2.75s): Change of plan. Smoke says go now.
+[cam tinsel]
+tinsel (neutral 2.425s): Now? It's snowing sideways.
+[cam pickles]
+pickles (smug 2.875s): That's why it's now. Nobody's watching.
+[cam tinsel]
+tinsel (neutral 2.8s): Smoke doesn't care who's watching.
+[cam pickles]
+pickles (smug 3.35s): He does tonight. He was very calm about it.
+[cam wide]
+tinsel (neutral 2.2s): Calm is his whole face.
+[cam pickles]
+pickles (smug 4.05s): He took the bulb back upstairs this afternoon. New plan.
+[cam tinsel]
+tinsel (neutral 2.15s): He said night of the walk.
+[cam pickles]
+pickles (smug 3s): He changed it. This afternoon. New Smoke.
+[cam tinsel]
+tinsel (neutral 4.35s): There is no new Smoke. Why alone? We check in threes.
+[cam pickles]
+pickles (smug 4.35s): He said threes make noise. You know how he feels about noise.
+[cam wide]
+tinsel (neutral 1.875s): He naps in noise.
+pickles (smug 1.975s): Then you see the problem.
+[cam tinsel]
+tinsel (neutral 4.15s): I see a problem. I'm not sure it's the one you mean.
+[cam pickles]
+pickles (smug 3.3s): You want to be ready, don't you? Three checks.
+[cam wide]
+tinsel (neutral 2.15s): Ready for what, exactly?
+[cam pickles]
+pickles (smug 3.75s): The walk. Which is late now. Very late. Practically morning.
+[cam tinsel]
+tinsel (neutral 1.6s): You said tonight.
+[cam pickles]
+pickles (smug 2.3s): Fetch tonight. Walk late. Keep up.
+[cam tinsel]
+tinsel (neutral 2.075s): Why can't you fetch it?
+[cam wide]
+pickles (smug 3.275s): I'm on the square strand. Standing by. Guarding.
+tinsel (neutral 1.3s): Guarding what?
+[cam pickles]
+pickles (smug 3.25s): Everything. It's a big job. Nobody thanks you.
+[cam tinsel]
+tinsel (neutral 3.5s): That's usually a sign you invented it.
+[cam wide]
+pickles (smug 3.8s): Go. Before the snow fills your tracks. He said that too.
+[cam tinsel]
+tinsel (neutral 5.425s): He'd never say that. He leaves prints on purpose. So we can find him.
+[cam wide]
+pickles (smug 1.625s): Changed Smoke. Go.
+[cam tinsel]
+tinsel (neutral 3.525s): Say it back to me. The whole plan, once, slow.
+[cam pickles]
+pickles (smug 3.725s): Attic. Bulb. Alone. Tonight. Back before the walk. Which is late.
+[cam wide]
+tinsel (neutral 2.5s): That's five things. Three checks.
+pickles (smug 2.35s): Then check three times faster.
+[cam tinsel]
+tinsel (neutral 3.675s): If Smoke asks, I'm telling him you sent me.
+[cam pickles]
+pickles (smug 3.65s): He knows. He sent me to send you. Circle complete.
+[cam tinsel]
+tinsel (neutral 3.1s): Circles don't complete. They go around.
+[cam wide]
+pickles (smug 2.5s): Yours especially. Door's that way.
+[act tinsel nod 0.7]
+tinsel (neutral 3.925s): Fine. Fine fine fine. But if this is wrong, Pickles —
+[cam pickles]
+pickles (smug 1.625s): It's not wrong. Go.
+
+[set attic]
+tinsel (neutral 5.225s): Okay. Attic. Old hats only. And there's the box, right where Smoke left it.
+[act tinsel nod 0.7]
+tinsel (excited 3.9s): One fold in the tissue. Check one. Careful, careful.
+[cam tinsel]
+tinsel (panicked 4.4s): The box is empty. Empty empty empty. Where's the one bulb?
+tinsel (neutral 4.7s): He moved it. Obviously. Plans change. Three checks. Check two.
+[cam wide]
+tinsel (panicked 4.35s): The door just shut. That's fine. That's a fine door. Doors open.
+[cam tinsel]
+[face tinsel furious 0.85]
+tinsel (furious 4.925s): Pickles! Pickles, open the door. I found the box and the box is —
+[cam pickles]
+pickles (smug 1.325s): Wind. Honest.
+[cam tinsel]
+tinsel (panicked 3.35s): It wasn't wind, it was you. Where's the bulb?
+[cam pickles]
+pickles (smug 4.3s): Never mind the box. You're not coming out till I've had my turn.
+[cam tinsel]
+[face tinsel furious 0.85]
+tinsel (furious 3.2s): Then why are your footsteps going down?
+[cam pickles]
+pickles (smug 4.45s): Downstairs. Then out. You know how hallways work. You counted one once.
+[cam tinsel]
+tinsel (furious 5.225s): Smoke said night of the walk. He said it twice. I count things, Pickles. Twice.
+[cam pickles]
+pickles (smug 4.8s): Plans improve. You want to be ready, don't you? For him? For his knees?
+[cam tinsel]
+[face tinsel furious 0.85]
+tinsel (furious 3.675s): Don't you use his knees at me. Pickles! Pickles!
+[cam wide]
+tinsel (gloomy 4.975s): Front door. Cold air. Gone. He's gone. Okay. Okay okay okay.
+tinsel (furious 2.375s): Open! Open open open!
+[cam tinsel]
+tinsel (gloomy 5.35s): The latch didn't even rattle. Two tries. One attempt and a half. Waste of a half.
+tinsel (neutral 5.325s): Somewhere below the town is making its small evening noises without me.
+[cam wide]
+tinsel (neutral 3.7s): Stop. Stop being a battering ram. Be a cat again.
+[cam tinsel]
+tinsel (excited 4.575s): The round window. Small. Round. Exactly round. Exactly small.
+tinsel (excited 3.375s): Small fits me. Small has always fit me.
+[cam wide]
+[act tinsel nod 0.7]
+tinsel (neutral 3.3s): Three checks. One: I'm mad. Check complete.
+[cam tinsel]
+tinsel (excited 1.65s): Two: I'm going.
+tinsel (neutral 5.425s): That's a very long drop and a very white street. Don't look down. Look across.
+[cam wide]
+tinsel (excited 4s): Three: he's going to be sorry. Check, check, and check.
+tinsel (neutral 4.7s): There. Dust puffs where the boxes are. That's a path. Barely. It counts.
+[cam tinsel]
+tinsel (panicked 2.8s): Paw on the sill. One. Two. Three. Go.
+tinsel (excited 3.1s): Made it. I made it. Small fits me.
+[cam wide]
+tinsel (neutral 6.05s): Empty box in the dark where an old cat's trust used to be. That one's for later.
+[cam tinsel]
+tinsel (neutral 4.875s): He went toward the square. Everyone always goes toward the square.
+tinsel (neutral 2.625s): That's not a plan, that's a compass.
+[act tinsel nod 0.7]
+tinsel (excited 5.7s): Fine. I'll find my own way, and it will be three ways, all of them correct.
+[cam wide]
+tinsel (neutral 4.7s): First stop, the pond. Slip knows things. Slip tells everyone things.
+tinsel (excited 3.425s): Three checks, all done. Now run, Tinsel. Run.
+
+[set square dark]
+pickles (smug 3.825s): The Long Line starts tonight. I'll lead it. Somebody has to.
+smoke (neutral 0.675s): Mm.
+[cam pickles]
+pickles (smug 3.425s): Somebody has to, Smoke. That's all I'm saying.
+[cam wide]
+smoke (neutral 1.35s): Where is she.
+pickles (neutral 0.775s): Who?
+[cam smoke]
+[face smoke gloomy 0.85]
+smoke (gloomy 4.05s): The cream cat. The one who listens to her feet.
+[cam wide]
+pickles (smug 0.775s): Safe.
+smoke (neutral 2.75s): Safe is a place. Name the place.
+[cam pickles]
+pickles (furious 4.225s): You're stalling. You don't want me on the Line, that's the real problem.
+[cam smoke]
+smoke (gloomy 4s): I don't want her gone. Those are different things.
+[cam pickles]
+pickles (smug 2.725s): She's fine. She's probably napping.
+[cam smoke]
+smoke (neutral 3.4s): Napping cats don't make you lie about it.
+[cam pickles]
+pickles (smug 2.175s): I'm not lying. I'm leading.
+[cam smoke]
+smoke (neutral 2.975s): You're loud. That's not the same animal.
+[cam pickles]
+[act pickles nod 0.7]
+pickles (furious 4.125s): Fine. Walk it yourself, old cat. See how far your knees get.
+[cam smoke]
+smoke (sleepy 3.55s): Don't tempt me. I might sit down right here.
+[cam wide]
+pickles (smug 2.325s): Then I take the pouch and go.
+[cam smoke]
+smoke (neutral 2.65s): You don't know where the catch is.
+[cam pickles]
+pickles (smug 2.475s): I'll find it. I find things.
+[cam wide]
+[act smoke shrug 0.7]
+smoke (neutral 4.15s): You knock things off things. That's finding, maybe, backwards.
+[cam pickles]
+pickles (panicked 3.025s): I can't tell you where she is. I promised.
+[cam smoke]
+smoke (gloomy 5.375s): You just did the opposite of saying. Loudly. At dusk. To my face.
+[cam pickles]
+pickles (smug 3.675s): She's at the bakery. Eating a bun. Happy as anything.
+[cam wide]
+smoke (neutral 3.725s): Then fetch her. The Line waits for its leader.
+[cam pickles]
+[face pickles furious 0.85]
+pickles (furious 3.625s): She's not the leader. That's what I came to tell you.
+[cam smoke]
+smoke (neutral 2.3s): Nobody told her that.
+[cam pickles]
+pickles (smug 2.3s): I'm telling you. That counts.
+[cam smoke]
+smoke (gloomy 3.875s): It counts for you. It doesn't count for the wool.
+[cam pickles]
+[face pickles furious 0.85]
+pickles (furious 2.775s): Then give me the pouch and stop arguing.
+[cam smoke]
+smoke (neutral 4.5s): I'm not arguing. I'm waiting for you to hear yourself.
+[cam wide]
+pickles (neutral 0.95s): Hear what.
+smoke (gloomy 1.975s): Nothing. Wind. Take it.
+[cam pickles]
+pickles (neutral 1.85s): That's it? No speech?
+[cam smoke]
+smoke (sleepy 3s): You'd hate it. It'd have her in it.
+[cam wide]
+pickles (smug 2.1s): Fine. I carry. I lead. Both.
+[cam smoke]
+smoke (neutral 2.175s): Then carry it like one.
+[cam pickles]
+[act pickles shrug 0.7]
+pickles (neutral 2.55s): Like what? Say it plain for once.
+[cam smoke]
+smoke (gloomy 3.3s): Like the town's in there. Because it is.
+[cam wide]
+pickles (smug 1.825s): It's a bulb, old cat.
+smoke (neutral 2.35s): Then it's a light bulb. Walk.
+[cam pickles]
+[face pickles furious 0.85]
+pickles (furious 3.4s): Don't follow me. You'll slow the whole thing down.
+[cam wide]
+smoke (sleepy 4.25s): I always follow. Slower, lately. But I follow.
+
+[set rink]
+slip (excited 3.9s): Tinsel! Tinsel tinsel tinsel! You fell out of the sky!
+[cam tinsel]
+[face tinsel furious 0.85]
+tinsel (furious 4.7s): I did not fall. I climbed out a round window, if you must know.
+[cam slip]
+slip (giddy 3.025s): Through the round one! I saw! Little dust cat!
+[cam tinsel]
+tinsel (neutral 5.425s): I'm not little. I'm the right size for the strand. That's the whole point of me.
+[cam wide]
+slip (neutral 2.225s): strands are up. You are down. Sit? SIT.
+[cam tinsel]
+tinsel (panicked 6.025s): I can't sit. The Long Line walk is tonight and nobody told me it started, and —
+[cam wide]
+slip (excited 2.45s): Breathing hole! Watch. Watch watch watch.
+[cam tinsel]
+[face tinsel furious 0.85]
+tinsel (furious 3.075s): Don't you dare dive. Slip. Please don't —
+[cam wide]
+slip (giddy 0.775s): Splash.
+tinsel (gloomy 5.25s): You're wet again. Wonderful. Now the ice is a mess and I'm still stuck here.
+slip (smug 4.25s): Berg! That berg, left of the bench. I know them all. Every berg.
+[cam tinsel]
+tinsel (neutral 3.425s): Then carry me across. Fast. Toward the ridge.
+[cam slip]
+[face slip gloomy 0.85]
+slip (gloomy 4.725s): Ridge has no water. Ridges are the worst. Ridges are for climbing things.
+[cam tinsel]
+tinsel (neutral 5.4s): Which is why I need you. You can't climb strands, fine. Neither can he.
+[cam wide]
+slip (neutral 1.925s): He? Who he? Orange he?
+[cam tinsel]
+tinsel (neutral 2.925s): Don't say it like it's good news.
+[cam slip]
+slip (smug 4.775s): He ran past my hole just now. Smelled like attic dust and lies.
+[cam tinsel]
+tinsel (neutral 5s): He doesn't smell like lies. He smells like... actually, keep going.
+[cam slip]
+slip (smug 5.025s): Lies smell like warm pennies. Attic dust smells like old hats. He had both.
+[cam tinsel]
+[face tinsel gloomy 0.85]
+tinsel (gloomy 6.475s): Old hats. The attic had a sign about old hats. You're telling me things I already feared.
+[cam slip]
+slip (smug 3.5s): I'm good at that. Fearful things. Fearful fearful things.
+[cam wide]
+tinsel (neutral 3.85s): Enough. I'll wade and you float. I steer, you push.
+[cam slip]
+slip (panicked 5.625s): No no. You freeze. Freezing cats walk strands badly. Smoke said. Smoke said once.
+[cam tinsel]
+tinsel (furious 4.35s): You've talked to Smoke? When? No. Later. Get on the ice, seal.
+[cam wide]
+slip (excited 2.625s): I'm getting on. See? Getting. Getting getting.
+tinsel (neutral 3.8s): Good. Now the big berg, the left one, and don't spin it.
+[cam slip]
+slip (smug 1.975s): Spinning is the fast part.
+[cam tinsel]
+[face tinsel furious 0.85]
+tinsel (furious 3.95s): No spinning. Ridge. Straight. Ridge ridge ridge, if you like.
+[cam slip]
+slip (giddy 3.65s): She said it. Ridge ridge ridge. Boarding! Boarding the dust cat!
+[cam tinsel]
+tinsel (neutral 3.725s): That's not what boarding means. Never mind. Push off.
+[cam wide]
+slip (neutral 3.875s): Hold the bow fluff. Not the neck fluff. Neck fluff is mine.
+tinsel (neutral 3.775s): I'm holding the bow fluff. I'm holding it. Go.
+[cam slip]
+slip (neutral 2.425s): Which way, dust cat? Which which which?
+[cam wide]
+tinsel (panicked 4.4s): Toward the dark strands. Where the walk is. Where he went without me.
+[cam slip]
+slip (excited 4.3s): He went THAT way. Orange went that way. I smelled it going that way.
+[cam tinsel]
+[face tinsel furious 0.85]
+tinsel (furious 6.025s): Then that way it is. Faster, seal. The walk started and I'm late to my own job.
+[cam wide]
+slip (giddy 3.6s): Late late! Chasing! I love chasing. Chase chase chase!
+
+[set ridge dark]
+pickles (smug 3.425s): Wind's a joke up here. Small joke. Rude, but small.
+smoke (neutral 2.75s): Mind the third flag. It's loose.
+[cam pickles]
+pickles (smug 2.825s): I don't mind flags. Flags mind me.
+[cam smoke]
+smoke (neutral 3.45s): Everything minds you. That's the problem, Pickles.
+[cam pickles]
+pickles (neutral 2.975s): Go home. Your knees are filing complaints.
+[cam smoke]
+smoke (neutral 2.575s): Home is dark till you're done.
+[cam wide]
+pickles (smug 1.95s): Then it waits. Dark keeps.
+[cam smoke]
+[face smoke gloomy 0.85]
+smoke (gloomy 4.1s): Dark doesn't keep. Dark spreads. Ask any window.
+[cam pickles]
+pickles (neutral 2.25s): You're not helping. You're weathering.
+[cam wide]
+smoke (neutral 3.225s): I'm below you. Below is what I do.
+[cam pickles]
+pickles (smug 2.925s): Below. Sure. Retire louder, why don't you.
+[cam smoke]
+smoke (neutral 3.05s): Slower, but not quieter. Keep walking.
+[cam pickles]
+pickles (smug 2.425s): I walk fine. I walk beautiful.
+[cam wide]
+[act smoke wiggle 0.7]
+smoke (neutral 4.6s): Beautiful wobbles on the downbeat. Watch your tail wind.
+[cam pickles]
+pickles (smug 3.1s): My tail doesn't take orders from the sky.
+[cam smoke]
+smoke (neutral 3.7s): The sky doesn't take orders either. Even split.
+[cam pickles]
+pickles (neutral 3.45s): You're doing the quiet thing. I hate the quiet thing.
+[cam wide]
+smoke (neutral 1.925s): Then fill it. Walk.
+[act pickles nod 0.7]
+pickles (smug 2.45s): Fine. Walking. Beautifully. Alone-ish.
+[cam smoke]
+smoke (neutral 3.975s): Strand's singing flat. Feel it through your pads?
+[cam pickles]
+pickles (neutral 2.8s): I feel wind. Wind and your wheezing.
+[cam smoke]
+smoke (neutral 3.95s): That's not wheezing. That's forty years of opinion.
+[cam pickles]
+pickles (smug 2.1s): Opinions don't hold up ropes.
+[cam smoke]
+smoke (neutral 3.8s): No. Feet do. And hers listen better than yours.
+[cam pickles]
+[face pickles furious 0.85]
+pickles (furious 2.4s): Don't. Don't say her name up here.
+[cam smoke]
+smoke (neutral 3.45s): She's not a swear, Pickles. She's the walk.
+[cam wide]
+pickles (smug 2.75s): I'm the walk. Tonight I'm the whole walk.
+[cam smoke]
+smoke (neutral 4.575s): Then be the whole walk without breaking it. Leave the flag be.
+[cam pickles]
+pickles (neutral 2.275s): It's crooked. Crooked offends me.
+[cam wide]
+smoke (shout 2.375s): Leave it. Pickles. Leave it.
+pickles (smug 0.775s): Flick.
+smoke (panicked 0.875s): No —
+pickles (panicked 2.275s): Caught it. Barely. Barely counts.
+[cam smoke]
+[face smoke gloomy 0.85]
+smoke (gloomy 4.2s): The strand's jumped its guide. Feel it? Sideways pull.
+[cam pickles]
+pickles (neutral 2.2s): It's fine. It's a little sideways.
+[cam wide]
+smoke (neutral 3.9s): Sideways is how dark gets in. Keep moving north.
+[cam pickles]
+pickles (furious 3.025s): Stop following me. You'll fall apart up here.
+[cam smoke]
+smoke (neutral 3.1s): Then I'll fall apart somewhere useful.
+[cam wide]
+[act pickles nod 0.7]
+pickles (neutral 3.925s): Fine. North. But walk behind me where I can't hear you breathing.
+smoke (neutral 3.575s): Behind. Where I've always been. Go on, then.
+
+[set fireside]
+dolly (smug 4.25s): There. Plugged in. Stand back, Gus, this is the future switching on.
+[cam gus]
+gus (neutral 4.35s): I am standing back. I am the furthest back a man can stand.
+[cam wide]
+[act dolly nod 0.7]
+dolly (excited 0.95s): Three. Two.
+gus (neutral 1.525s): One. You skipped one.
+dolly (neutral 2.2s): Nobody counts the one. Click.
+[cam gus]
+gus (gloomy 3.825s): Half of them are on. The other half are thinking about it.
+[cam dolly]
+dolly (neutral 3.275s): They're warming up. It says so on the box. Click.
+[cam gus]
+[face gus gloomy 0.85]
+gus (gloomy 4s): Now the warm half went off. Now the cold half blinked twice and quit.
+[cam wide]
+dolly (neutral 2.075s): Click. Click. There. That's, what, a third?
+gus (smug 4.3s): A third of a string is not a string. That's a suggestion of a string.
+[cam dolly]
+dolly (furious 3.825s): You wanted them up. I put them up. Idiot-proof, the man said.
+[cam gus]
+gus (smug 4.275s): He said idiot-resistant. There's a difference and we're living in it.
+[cam dolly]
+[face dolly furious 0.85]
+dolly (furious 2.775s): Don't quote the box man at me, Gus.
+[cam gus]
+gus (smug 4.125s): Somebody has to. You bought forty feet of dentist's waiting room.
+[cam wide]
+dolly (neutral 3.975s): It's white light. Clean. Modern. Nobody has to climb anything.
+[cam gus]
+gus (gloomy 3.975s): White light. Like a hospital corridor. Like a very festive morgue.
+[cam wide]
+dolly (neutral 3.95s): Turn around and look at the old string out that window, then.
+[face gus gloomy 0.85]
+gus (gloomy 3.375s): I'm looking. It's dark. That's rather the problem, isn't it.
+[cam dolly]
+dolly (neutral 5.575s): One more night. If the old string glows end to end before sunrise, it stays. Deal.
+[cam gus]
+gus (smug 5.6s): Burns true, you were going to say. It doesn't burn, Dolly. It's wool and glass stars.
+[cam dolly]
+dolly (furious 4.9s): You know what I mean. All of it, end to end, or down it comes tomorrow.
+[cam gus]
+[face gus gloomy 0.85]
+gus (gloomy 3.325s): You'd take it down. You, who knitted a stocking for the mouser.
+[cam dolly]
+dolly (furious 4.325s): That stocking has nothing to do with municipal lighting.
+[cam gus]
+gus (smug 4.375s): Everything has to do with the stocking. That's Christmas in a sentence.
+[cam dolly]
+dolly (neutral 4.075s): Stop making sense at me. Shake on it. One night, that's the deal.
+[cam wide]
+gus (neutral 3.2s): Shaking. Feel that? That's a deal and a sore hand.
+[act dolly wiggle 0.7]
+dolly (neutral 3.75s): Your hand's fine. You shake hands like you're churning butter.
+[cam gus]
+gus (smug 3.775s): And you click switches like you're shelling peas. We're a matched set.
+[cam wide]
+dolly (gloomy 4.175s): Look at it out there. Forty years of some cat's knees, that string.
+gus (neutral 4.75s): And the fish is hanging out there in the dark, waiting for whoever keeps it lit.
+[cam dolly]
+[face dolly gloomy 0.85]
+dolly (gloomy 4.4s): Somebody usually drinks that saucer of cream, is all I'm saying.
+[cam gus]
+gus (neutral 3.5s): Then leave the saucer where it is. Leave everything where it is.
+[cam dolly]
+dolly (neutral 3.65s): One night, Gus. The string proves itself or it doesn't.
+[cam wide]
+gus (excited 3.825s): It'll prove itself. It always has. It's got a good record.
+[cam dolly]
+dolly (neutral 4.025s): Records don't glow. Somebody has to be out there doing it.
+[cam gus]
+gus (smug 4.075s): Then let's hope somebody's small and quick and out there tonight.
+[cam dolly]
+dolly (neutral 3.65s): Hope doesn't hold a string. But fine. Hand me my coat.
+[cam wide]
+gus (neutral 2.6s): Where are we going? It's Christmas Eve.
+[cam dolly]
+dolly (neutral 4.675s): We're going to the square to watch a string earn its keep or not.
+[cam wide]
+gus (giddy 3.5s): I'll bring the cocoa. And the good chair. And my doubts.
+
+[set square dark]
+gus (giddy 5.075s): Well now! Look who's come to walk the String. Smoke finally send up his apprentice?
+[act gus clap 0.7]
+gus (giddy 3.35s): He must've. That old cat plans everything twice.
+[cam pickles]
+pickles (smug 3.3s): I don't need sending. I'm leading tonight. Solo.
+[cam gus]
+gus (neutral 3.15s): Solo! Big word for a small cat with a big hat.
+[cam wide]
+pickles (smug 1.925s): The hat is regulation.
+[cam gus]
+gus (neutral 5.4s): Course it is. I've got cocoa. The kind with the lumps you pretend are intentional.
+[cam pickles]
+pickles (smug 3.525s): Cats don't drink cocoa. Cats walk strands. Watch me.
+[cam wide]
+gus (excited 1.95s): Walking! He's walking! Attaboy!
+pickles (smug 2.45s): Stop cheering. It's undignified.
+[cam gus]
+[act gus clap 0.7]
+gus (giddy 4.65s): Undignified! He says, forty feet up a Christmas rope in a Santa hat.
+[cam pickles]
+pickles (smug 4.65s): The hat stays. Smoke wore one like it once, I bet. Probably. Doesn't matter.
+[cam gus]
+gus (neutral 5.825s): Smoke never wore a hat. He had that scarf, and that walk. Slow as Sunday, sure as taxes.
+[cam pickles]
+pickles (smug 2.85s): Sure as taxes. I'm sure as taxes.
+[cam gus]
+gus (neutral 3.25s): Course you are. Steady now, the wind's got teeth up there.
+[cam wide]
+pickles (smug 2.975s): The wind can keep its teeth. I've got claws.
+gus (neutral 3.45s): That's the spirit! Or the problem. Hard to tell with you.
+[cam pickles]
+pickles (smug 1.425s): It's the spirit.
+[cam wide]
+gus (neutral 3.25s): Smoke held this whole square lit by himself once,
+gus (neutral 2.875s): while the kettle froze in my hand. True story.
+[cam pickles]
+pickles (smug 3.1s): I know the stories. I'm making new ones.
+[cam gus]
+gus (neutral 5.925s): New stories need these old stars to sing. You have to listen for it, son, not fight it.
+[cam pickles]
+pickles (smug 2s): I don't listen. I lead.
+[cam gus]
+[face gus gloomy 0.85]
+gus (gloomy 2.85s): Aye. That's what worries the cocoa out of me.
+[cam pickles]
+pickles (smug 4.325s): Watch the strand. Watch it hold. Watch me walk it like it's nothing.
+[cam wide]
+gus (excited 3.35s): Halfway across already and nary a wobble!
+pickles (smug 2.7s): Nary. Nary a wobble. Say it louder.
+gus (excited 1.3s): NARY A WOBBLE!
+[cam pickles]
+pickles (smug 3s): Good. Now quiet. A leader works in silence.
+[cam gus]
+gus (neutral 5.25s): Silent as the grave. Which is a terrible thing to say up there, forget I said it.
+[cam wide]
+pickles (smug 1.95s): You could at least clap.
+[act gus clap 0.7]
+gus (giddy 2.55s): Clapping! Hands are for cocoa, but here —
+[cam pickles]
+pickles (smug 5.25s): There. A bauble, loose on the fir. Somebody left it crooked. Somebody should fix that.
+[cam wide]
+gus (panicked 2.475s): Leave the bauble, lad, the bauble's fine —
+pickles (smug 0.775s): Flick.
+gus (panicked 1.65s): Oh no. Oh no no no —
+[cam pickles]
+pickles (panicked 2.1s): It's fine. It's fine. It's —
+[cam gus]
+gus (panicked 3.1s): The strand. The strand's sagging. I saw a spark!
+[cam wide]
+pickles (panicked 2.125s): I see it. I see it.
+gus (panicked 2.575s): Get down from there, son. Get down now.
+
+[set ice]
+slip (excited 3.5s): Tinsel! The ice. The fast way. Fast fast fast.
+[cam tinsel]
+tinsel (neutral 5.25s): I have to reach the ridge before too late, Slip. Can you get me across?
+[cam wide]
+[act slip hop 0.7]
+slip (giddy 3.65s): Bergs. We use bergs. You jump, I push. Ready? Ready ready —
+[cam tinsel]
+tinsel (neutral 3.725s): That big flat one in the middle looks steady.
+[cam slip]
+slip (smug 2.475s): It was steady this morning. Jump!
+[cam tinsel]
+tinsel (furious 3.075s): Stop saying jump while I am jumping.
+[cam wide]
+slip (excited 3.325s): One more. The little one. Then the shore one. Then ridge.
+tinsel (neutral 4.15s): The little one is moving. Slip, it is moving away.
+[cam slip]
+slip (giddy 2.525s): It is being friendly. Jump anyway.
+[cam tinsel]
+[face tinsel furious 0.85]
+tinsel (furious 4.3s): That is not how bergs work. Do not push it. Slip. Do not —
+[cam wide]
+tinsel (panicked 0.875s): Splash.
+slip (panicked 2.825s): Oh no. Tinsel? Tinsel tinsel tinsel!
+[cam tinsel]
+tinsel (panicked 3.65s): The water is in my ears. It is in my EARS.
+[cam slip]
+slip (panicked 4s): Grab the friendly berg. It is sorry now. It wants to help.
+[cam tinsel]
+[face tinsel furious 0.85]
+tinsel (furious 4.775s): Nothing wants to help. Everything is ice. Everything is water.
+[cam wide]
+slip (shout 3.825s): Your paw. Give me your paw. The wet one. The other wet one.
+[cam tinsel]
+tinsel (panicked 3.875s): I cannot feel my paws. That is the problem.
+[cam wide]
+slip (shout 4.8s): Then give me the cold ones. I know where they are. Haul. Hauling. You are out.
+[cam tinsel]
+tinsel (gloomy 3.25s): I came out smaller. Is that possible?
+[cam slip]
+slip (neutral 4.125s): Water takes a little of you. It gives it back later. Mostly.
+[cam tinsel]
+[face tinsel furious 0.85]
+tinsel (furious 2.925s): Mostly is not a good word, Slip.
+[cam wide]
+slip (neutral 2.3s): Shake it off. Shake the pond off.
+tinsel (gloomy 4.25s): My shake is broken. Look at me. I am dripping crooked.
+[cam slip]
+slip (neutral 2.65s): You are not crooked. You are… diagonal.
+[cam tinsel]
+[face tinsel gloomy 0.85]
+tinsel (gloomy 5.9s): It does not feel like coming back. It feels like leaving. But we are not stopping.
+[cam slip]
+slip (neutral 2.425s): The ridge can wait. Ridges love waiting.
+[cam tinsel]
+tinsel (furious 4.225s): The String waits for nobody. Shore. Now. Both of us. Walking.
+[cam wide]
+slip (neutral 3.4s): You cannot walk yet. You are a mop. Mops lie down.
+[cam tinsel]
+[face tinsel furious 0.85]
+tinsel (furious 3.125s): This mop lies down at the ridge. Move.
+[cam wide]
+slip (neutral 3.475s): Wait. What are you — that is not a raft. That is me.
+[cam tinsel]
+tinsel (neutral 4.6s): Well, you told me to find a raft. I've found one with whiskers.
+[cam slip]
+slip (neutral 4.575s): Seals do not freeze. Seals are mostly blubber and opinion. Climb.
+[cam wide]
+[act tinsel nod 0.7]
+tinsel (gloomy 5.1s): Fine. But if I fall asleep on you, wake me in three steps. Three.
+
+[set ridge dark]
+pickles (smug 4.075s): That brass glint by the flag! I can see the empty socket!
+smoke (sleepy 1.9s): Hm. Small, isn't it.
+[cam pickles]
+[act pickles wiggle 0.7]
+pickles (smug 5.25s): Small? It's half the job. Then one flick at the pole and this town owes me dinner.
+[cam smoke]
+smoke (neutral 4.4s): Wind first. Walk second. Wind is bigger than you tonight.
+[cam pickles]
+pickles (smug 3.325s): Nothing is bigger than me. I've met everything.
+[cam smoke]
+smoke (neutral 4.625s): Say that into the wind. See which of you believes it.
+[cam pickles]
+pickles (excited 3.175s): Stay low, old man. I'll do the heroic part.
+[cam wide]
+smoke (panicked 1.65s): Pickles. The strap.
+pickles (neutral 1.35s): What about the —
+[cam smoke]
+smoke (panicked 4.475s): The flag bracket. It's got your pouch. Snagged. Don't pull —
+[cam wide]
+pickles (panicked 2.35s): I'm not pulling, I'm fixing —
+smoke (shout 1.775s): That IS pulling —
+pickles (panicked 1.775s): — fixing it LOUDLY —
+[cam smoke]
+[face smoke gloomy 0.85]
+smoke (gloomy 0.875s): Bulb.
+[cam wide]
+pickles (panicked 2.325s): I heard it. I heard it bounce.
+smoke (neutral 2.2s): Twice. It bounced twice.
+[cam pickles]
+pickles (neutral 3.725s): Bounces are fine. Bounces are practically landings.
+[cam smoke]
+[face smoke gloomy 0.85]
+smoke (gloomy 3.45s): It's rolling. Down the slope. Toward the pond.
+[cam wide]
+pickles (excited 3.25s): Then I chase it. Simple. I'm the fast one.
+[cam smoke]
+smoke (neutral 6.175s): Wait for it to stop. Chasing a rolling bulb is how cats end up in ponds.
+[cam pickles]
+pickles (neutral 2.85s): You chase it, then. You're closest to —
+[cam smoke]
+smoke (neutral 1.375s): I'm going.
+[face smoke gloomy 0.85]
+smoke (gloomy 3.25s): Legs. Pickles. My legs just voted.
+[cam wide]
+pickles (panicked 2.05s): Voted what. What did they vote.
+smoke (gloomy 0.75s): Sit.
+[cam pickles]
+pickles (furious 4.6s): You don't sit. You've never sat in your life. Forty years, no sitting.
+[cam smoke]
+smoke (sleepy 3s): There's a first sitting for every cat.
+[cam wide]
+[face pickles furious 0.85]
+pickles (furious 1.475s): That's not funny.
+[cam smoke]
+smoke (neutral 4.475s): It wasn't a joke. Snow's warm if you stop fighting it.
+[cam pickles]
+pickles (furious 3.275s): Stop fighting it? That's the whole — that's everything we —
+[cam wide]
+smoke (neutral 1.725s): Go get the bulb.
+[cam pickles]
+[face pickles furious 0.85]
+pickles (furious 2.35s): I'm not leaving you on a hill.
+[cam smoke]
+smoke (neutral 5.9s): You're not leaving me. You're going downhill. I'll be right here being furious about it.
+[cam pickles]
+pickles (panicked 3.15s): If I go down that slope, that's the pond,
+pickles (panicked 3.925s): and past the pond is — I don't know what's past the pond.
+[cam smoke]
+smoke (neutral 3.15s): The bulb knows. It's already asking.
+[cam pickles]
+pickles (furious 3.025s): Say something useful. Say you can still walk.
+[cam smoke]
+[face smoke gloomy 0.85]
+smoke (gloomy 5.5s): I can still watch. That's a job. Somebody has to see where it stops.
+[cam pickles]
+pickles (neutral 3.05s): Mark the spot. If it stops, remember the spot.
+[cam wide]
+smoke (neutral 0.825s): Go.
+pickles (furious 1.15s): Don't move.
+smoke (sleepy 2.175s): Wasn't planning on it.
+
+[set ice]
+tinsel (panicked 3.1s): He's here. Slip, the grey one — go, go, go.
+slip (excited 2.3s): Grey! Found! Found found found!
+tinsel (panicked 3.5s): Careful. He's not moving. Smoke? Smoke, it's me.
+[cam slip]
+slip (neutral 2.85s): Under. I go under. Raft. I am raft.
+[cam tinsel]
+tinsel (neutral 3.3s): Careful with his knees. Slip, gentle. GENTLE.
+[cam slip]
+slip (giddy 2.65s): Gentle. Gentle gentle. See? Flippers.
+[cam wide]
+tinsel (neutral 2.475s): Good. That's good. Hold him there.
+[cam tinsel]
+[face tinsel furious 0.85]
+tinsel (furious 2s): Where's the bulb, Pickles.
+[cam pickles]
+pickles (neutral 2.2s): It rolled. The slope ate it.
+[cam wide]
+tinsel (furious 2.325s): You locked me in an attic.
+pickles (gloomy 0.8s): Yes.
+[cam tinsel]
+[face tinsel furious 0.85]
+tinsel (furious 2.275s): That's it? That's the whole — yes?
+[cam pickles]
+pickles (neutral 3s): You want the long version or the bulb back.
+[cam tinsel]
+tinsel (furious 5.675s): I want both, obviously, and an apology, and my toes unfrozen, and —
+[cam pickles]
+pickles (smug 3.7s): The bulb first. Apologies go bad fast in cold.
+[cam slip]
+slip (giddy 3.775s): He means sorry. Orange words come out sideways. Sideways!
+[cam pickles]
+pickles (neutral 3.275s): I did NOT say — I was getting to it.
+[cam wide]
+tinsel (shout 5.025s): Quiet. Both of you. He's shivering and you're doing words at each other.
+[cam pickles]
+pickles (neutral 4.525s): He's always shivered. Forty years of shivering. It's basically his —
+[cam wide]
+[face tinsel furious 0.85]
+tinsel (furious 1.95s): Pickles. Stop helping.
+pickles (gloomy 1.075s): …Stopping.
+[cam slip]
+slip (neutral 3.55s): I hold the grey one. You two argue quieter. Quieter!
+[cam tinsel]
+tinsel (neutral 5.125s): We're not arguing. We're deciding. Pickles, the bulb rolled — which way, exactly.
+[cam pickles]
+pickles (neutral 3.575s): Bounced twice, then down the ice slope, toward the pond.
+pickles (neutral 2.675s): Fast. Like it had somewhere to be.
+[cam wide]
+tinsel (neutral 2.925s): Twice. Say that again. Bounced twice?
+pickles (neutral 2.175s): Twice. Why does twice matter.
+[cam tinsel]
+tinsel (excited 5.025s): Twice means it went over something with an edge. Under the ridge there's —
+[cam wide]
+pickles (neutral 1.1s): There's what.
+tinsel (neutral 4.725s): A cave, I think. Slip, get Smoke to the igloo. Then catch us up?
+[act slip clap 0.7]
+slip (giddy 4s): Igloo express! Climb on, Smoke. Fastest belly in the north!
+[cam tinsel]
+tinsel (smug 4.825s): You're not leading this time. I walk, you flick. That's the whole arrangement.
+[cam pickles]
+pickles (neutral 2.95s): …Fine. But I flick first if there's flicking.
+[cam tinsel]
+tinsel (smug 4.725s): Deal. Move. And Pickles — after the bulb, we're finishing that sentence. Yes.
+[cam wide]
+pickles (gloomy 1.875s): I heard it. Coming.
+[cam slip]
+slip (excited 2.675s): Warm raft coming through! Back in a splash!
+[cam tinsel]
+tinsel (neutral 3.575s): Two cats, one bulb, one night. Keep count with me.
+[cam pickles]
+pickles (neutral 3.75s): Three steps to the slope. I counted. Somebody had to.
+[cam wide]
+tinsel (smug 2.55s): Then show me where the ice breaks.
+
+[set cave]
+tinsel (excited 4.2s): There. The ledge. The bulb, whole, just sitting there like it's waiting.
+[act slip clap 0.7]
+slip (giddy 4.575s): Smoke's snug in the igloo! Oh, that is high. Somebody count how high.
+[cam tinsel]
+tinsel (neutral 4.5s): High enough. And don't touch anything. It rolls, we lose it again.
+tinsel (neutral 3.075s): I can climb the wall. Give me a boost.
+[cam pickles]
+pickles (smug 4.1s): You're soaked. Wet paws, smooth rock. Bad math. I've got the flick.
+[cam tinsel]
+[act tinsel wiggle 0.7]
+tinsel (furious 3.9s): Your flick broke the strand. Twice. I counted twice.
+[cam pickles]
+pickles (neutral 3s): That was wind. And a flag. And one bauble.
+[cam tinsel]
+tinsel (furious 3.2s): One bauble. Exactly. So no baubles.
+[cam pickles]
+pickles (smug 3.5s): Fine. One flick. But I size it first. Nobody rush.
+[cam wide]
+pickles (neutral 1.85s): Watch this. Pure habit.
+tinsel (neutral 3.825s): He batted a loose crystal shard clean off the wall.
+[cam slip]
+[act slip clap 0.7]
+slip (giddy 5.2s): It landed in the snow with a tick. That was practice. He practiced on accident.
+[cam pickles]
+pickles (smug 3.625s): That was the arc. Same height, same drop. I have it.
+[cam tinsel]
+tinsel (neutral 4.05s): Then take it. Take it now, before I argue again.
+[cam pickles]
+pickles (neutral 3.125s): One step back. Slip, flat. Flippers out. Still.
+[cam wide]
+slip (excited 1.825s): Still! Still still still.
+pickles (neutral 2.625s): One chip, just under the rim. Ready. Now!
+[act slip clap 0.7]
+slip (giddy 2.4s): I caught it! Whole! Not a scratch!
+[cam tinsel]
+tinsel (whisper 3.525s): Don't cheer. Don't move. Hold it like breath.
+[cam pickles]
+pickles (whisper 2.8s): Two blinks in the far tunnel. Then gone.
+[cam tinsel]
+tinsel (panicked 3.35s): Somebody's watching. Somebody lives down here.
+[cam wide]
+slip (panicked 3.525s): Or somebody wants the shiny. We go now. Now now.
+[cam tinsel]
+tinsel (neutral 4.05s): Pouch. Give me the pouch. I've carried nothing all night.
+[cam wide]
+tinsel (neutral 3.8s): Tissue. In. Strap twice around my neck. There.
+[cam tinsel]
+tinsel (smug 3.375s): Strap's mine. That's the job. That's the whole job.
+[cam pickles]
+pickles (neutral 2.3s): Your paws are still shaking.
+[cam tinsel]
+tinsel (neutral 3.625s): They're shaking and holding it. Both jobs done.
+[cam pickles]
+[act pickles wiggle 0.7]
+pickles (smug 3.1s): So my flick worked. Noted. Should I frame it?
+[cam tinsel]
+tinsel (smug 4.575s): Your flick worked. I'm saying it once. Don't get fat on it.
+[cam pickles]
+pickles (smug 2.95s): Once is plenty. Up the rubble, both of you.
+[cam wide]
+slip (excited 3.025s): Out! Out out out! And nobody drop the shiny!
+[cam tinsel]
+tinsel (neutral 4.475s): Nobody's dropping anything. Walk. Ridge next. Dawn after.
+[cam pickles]
+pickles (neutral 2.175s): And whatever blinked at us?
+[cam wide]
+tinsel (neutral 5.4s): Can follow if it wants. It'll be chasing three of us and a sunrise.
+
+[set kitchen]
+gus (neutral 3.95s): Say it again, nice and slow. What did the box actually promise?
+dolly (smug 4.1s): Weatherproof. Kid-safe. Idiot-proof, I believe, was your word.
+[cam gus]
+gus (neutral 4.175s): It said dependable. Dependable is not a promise, it's a mood.
+[cam dolly]
+dolly (gloomy 3.95s): Half of them came on, Gus. Half. Then a third. Then a smell.
+[cam gus]
+gus (neutral 2.3s): That smell was the deal dying.
+[cam wide]
+dolly (smug 3.1s): You clicked it twice. Maybe it wanted three.
+[cam gus]
+gus (smug 2.475s): It's not a kitten. It doesn't want.
+[cam dolly]
+dolly (neutral 3.9s): Fair. Still. The old string's got till dawn. We shook on it.
+[cam gus]
+gus (smug 2.325s): I shook. You nodded at the cocoa.
+[cam wide]
+dolly (neutral 4.025s): A nod at cocoa is binding in this house and you know it.
+gus (neutral 2.375s): Look outside. Tell me what you see.
+[cam dolly]
+[face dolly gloomy 0.85]
+dolly (gloomy 1.7s): Black. The square's black.
+[cam wide]
+gus (neutral 0.575s): And?
+dolly (gloomy 4s): And the old string's still up. Hope and squirrels, your words.
+[cam gus]
+gus (smug 2.65s): My words keep coming back with interest.
+[cam dolly]
+dolly (smug 4.175s): I never liked the new ones' color. Like a dentist's waiting room.
+[cam wide]
+gus (smug 1.825s): You said that at the store.
+dolly (smug 3.15s): I said it louder now. There's a difference.
+[cam gus]
+gus (neutral 3.225s): So we unbox the old lights. I'll find the ladder.
+[cam dolly]
+dolly (neutral 3.45s): Sit down, Gus. There's nothing in that box to un.
+[cam gus]
+[face gus gloomy 0.85]
+gus (gloomy 4.375s): The old string isn't ours to fix. That's the whole point of it.
+[cam dolly]
+dolly (neutral 3s): Somebody keeps it on, though. Every year. Who?
+[cam wide]
+gus (neutral 2.8s): Somebody with better knees than either of us.
+[cam dolly]
+dolly (smug 4.2s): You keep saying somebody like you haven't counted the saucers.
+[cam gus]
+gus (smug 4.125s): I count saucers because saucers tell the truth. Unlike boxes.
+[cam dolly]
+dolly (neutral 3.675s): The fish hung itself this year, did it? High up? On the fir?
+[cam wide]
+gus (neutral 1.3s): I hung the fish.
+[cam dolly]
+dolly (smug 3.95s): You hung the fish. Then who's been drinking the cream all week?
+[cam wide]
+gus (neutral 0.9s): The wind.
+dolly (smug 3.9s): The wind drinks from the left side and leaves whisker marks.
+[cam gus]
+gus (neutral 2.5s): I didn't say it was the wind.
+[cam dolly]
+dolly (smug 3.025s): You said the wind. Out loud. With your mouth.
+[cam gus]
+gus (neutral 2.65s): It's cold, Dolly. Let me have the wind.
+[cam wide]
+dolly (neutral 4.6s): Turn the saucer back over, then. Full. See if the wind has manners.
+[cam gus]
+[face gus gloomy 0.85]
+gus (gloomy 2.1s): Somebody usually drinks this.
+[cam dolly]
+dolly (gloomy 4.275s): And usually by now we'd have heard something. Purring. Anything.
+[cam gus]
+gus (neutral 3.125s): Then we wait. Hand on nothing, lights off, pot warm.
+[cam dolly]
+dolly (gloomy 3.025s): And if dawn comes and the square's still black?
+[cam wide]
+[face gus gloomy 0.85]
+gus (gloomy 4.05s): Then we take them down ourselves and I'll cry into the box.
+dolly (neutral 1.05s): You'd cry?
+
+[set aurora]
+smoke (sleepy 4.35s): In you come. Shut the flap before the cold eats the warm.
+tinsel (panicked 2.575s): It's trying. It got my tail.
+[cam smoke]
+smoke (neutral 5.55s): Kelp. Slip found it. Wrap it twice. No. Three times, around the shoulders.
+[cam tinsel]
+tinsel (neutral 2.6s): Three. You always say three.
+[cam smoke]
+smoke (smug 2.85s): I say it because it works.
+[cam tinsel]
+[face tinsel furious 0.85]
+tinsel (furious 4.35s): I've brought you something, Smoke. Feel inside this pouch.
+[cam smoke]
+smoke (neutral 4.6s): The bulb! I watched it roll right off the edge of the world.
+[cam tinsel]
+tinsel (gloomy 5.775s): We got it back. One empty socket, one frozen catch, and it's almost morning.
+[cam smoke]
+smoke (smug 3s): Mm. You count fast when you're scared.
+[cam wide]
+tinsel (neutral 2.55s): I'm not scared. I'm counting.
+smoke (smug 1.925s): Same thing, done well.
+[cam tinsel]
+tinsel (neutral 4.85s): Then count with me. One good plan. One dark ridge. One... what's the third thing?
+[cam wide]
+smoke (neutral 1.125s): The pole.
+[cam tinsel]
+[act tinsel nod 0.7]
+tinsel (furious 5.25s): Fine. Then I climb the pole and chew the catch loose with my own teeth.
+[cam smoke]
+smoke (neutral 4.55s): No. You'll crack a glass star and kill the whole strand there.
+[cam tinsel]
+tinsel (gloomy 4.025s): Then tell me what works, because chewing felt like help.
+[cam wide]
+smoke (smug 2.225s): Chewing felt like chewing.
+tinsel (neutral 1.3s): ...Say the rest.
+[cam smoke]
+smoke (neutral 4.825s): Past the ridge top there's a sign. Old wood. Says NORTH ENOUGH.
+[cam tinsel]
+tinsel (neutral 2.775s): I've never seen a sign up there.
+[cam smoke]
+smoke (neutral 6.2s): Nobody has. That's the point of it. Past the sign, the String climbs to a pole.
+[cam wide]
+tinsel (neutral 1.725s): And at the pole?
+[cam smoke]
+[face smoke gloomy 0.85]
+smoke (gloomy 7.225s): Too high to climb steady, too icy to hold. The catch jams every year. Right at the seam.
+[cam tinsel]
+tinsel (neutral 2.325s): Then how does it ever light?
+[cam smoke]
+smoke (neutral 5.375s): One flick. Precise. Exactly the weight that cracks ice and never the star.
+[cam wide]
+tinsel (excited 2.55s): Smoke. You did it every year?
+smoke (sleepy 2.025s): Every year. Alone.
+[cam tinsel]
+[face tinsel gloomy 0.85]
+tinsel (gloomy 4.7s): Alone. In that wind. Nobody even knew to say thank you.
+[cam smoke]
+smoke (smug 4.8s): Thank you is heavy to carry up a strand. I traveled light.
+[cam tinsel]
+tinsel (furious 3.475s): That's not light. That's lonely with good posture.
+[cam wide]
+smoke (neutral 2.475s): Hm. Softer. The igloo's thin.
+[cam tinsel]
+[face tinsel furious 0.85]
+tinsel (furious 6.525s): You went up forty times and told nobody, and Pickles nearly lost the whole town, and I —
+[cam smoke]
+smoke (whisper 4.05s): Tinsel. Three breaths. The wind can't follow a count.
+[cam wide]
+tinsel (neutral 1.575s): One. Two. Three.
+[cam smoke]
+smoke (neutral 2.65s): Good. Now. Pickles flicks the catch.
+smoke (neutral 5.275s): You walk the strand and shake the ice loose. Your whiskers know the rhythm.
+[cam wide]
+tinsel (smug 4.1s): He'll hate being told. He'll hate it worse that it's true.
+
+[set rink]
+slip (excited 5.7s): Map time! I make the map with my face. Pond first. Then ridge. Then the String. Then pole.
+[cam tinsel]
+tinsel (neutral 5.075s): No nap at the end. The String glows end to end before sunrise.
+tinsel (neutral 2.075s): That's the whole map, really.
+[cam pickles]
+pickles (smug 5.425s): So it's a walk. I'll walk it. Alone. Fast. Back before the second verse of the carols.
+[cam tinsel]
+tinsel (neutral 4.625s): You'll be back in the pond. Alone is what dropped the bulb, remember?
+[cam pickles]
+pickles (smug 5.25s): I caught the flag, didn't I? I catch everything. I'm extremely good at catching.
+[cam slip]
+[act slip clap 0.7]
+slip (giddy 4.925s): He catches so much. Once he caught my tail. By accident. I forgave it.
+[cam wide]
+tinsel (neutral 3.7s): Here's how it goes. You carry. I walk. You flick.
+[cam pickles]
+pickles (neutral 3.375s): You walk? The ridge strand nearly took me off twice.
+pickles (neutral 2.75s): It's wind up there. Wind with opinions.
+[cam tinsel]
+tinsel (neutral 6.7s): Smoke taught my feet to listen. Yours argue. He said it in front of you, so it's allowed.
+[cam slip]
+slip (smug 5.05s): I heard it too. It was awkward. I dove under the ice to not be there.
+[cam pickles]
+pickles (gloomy 4.625s): Fine. Walk. But if the strand sways, don't come crying down it at me.
+[cam wide]
+[act tinsel wiggle 0.7]
+tinsel (neutral 6.625s): If it sways, I steady it. If it sags, you anchor it. If the connector's iced, you flick.
+pickles (neutral 1.475s): And if I miss?
+[cam tinsel]
+tinsel (neutral 5.65s): You won't. You miss on purpose, when it's for show. This one's not for show.
+[cam pickles]
+pickles (smug 2.975s): Everything I do is a little for show.
+[cam tinsel]
+tinsel (neutral 4.425s): Then show them a town lit up. Better than a bow. Better than a hat.
+[cam wide]
+[act slip clap 0.7]
+slip (giddy 3.65s): The hat is good though. The hat stays. I voted hat.
+[cam pickles]
+pickles (neutral 4.375s): Nobody's voting the hat off. There's no vote. Stop inventing votes.
+[cam tinsel]
+tinsel (neutral 4.325s): Can we go? The lights don't wait and neither does the dark.
+[cam slip]
+slip (excited 2.5s): Route again! Pond, ridge, String, pole.
+slip (excited 3.975s): If we pass a fish, that's a bonus. Not the fish. A bonus fish.
+[cam wide]
+tinsel (neutral 3.225s): Not the fish. The fish is for the fir.
+[cam slip]
+slip (smug 4.825s): The fir doesn't eat it though. I checked. I licked it. Nobody saw. It's fine.
+[cam wide]
+pickles (furious 2.05s): You licked the sacred fish.
+[cam slip]
+slip (smug 3.625s): Quality control! Somebody has to. Dolly can't reach.
+[cam tinsel]
+tinsel (neutral 3.425s): We're not telling her. Ever. Berg to berg, right?
+[cam wide]
+[act slip hop 0.7]
+slip (excited 2.95s): Berg to berg! You sit, I swim, we bounce.
+slip (excited 4.8s): Last time you rode like a queen. Last time HE rode like luggage.
+[cam pickles]
+pickles (neutral 4.575s): I rode like a cat with dignity, which looks exactly like luggage, yes.
+[cam wide]
+tinsel (neutral 4.875s): Dignity can ride in the pouch this time. Pouch first, pride second.
+[cam pickles]
+pickles (neutral 2.425s): Who taught you to talk like that?
+[cam tinsel]
+tinsel (neutral 6.5s): An old cat with bad knees and good sense. Say thank you to him later, in your own way.
+[cam pickles]
+pickles (neutral 5.2s): I'll flick his scarf straight when we get home. That's my thank you. It's a good flick.
+[cam slip]
+slip (giddy 5.525s): That's a good thank you. I once thanked a herring. It was gone. Thank yous are hard.
+[cam wide]
+tinsel (neutral 3.375s): Breathe. All of us. Three breaths, then we move.
+[act pickles nod 0.7]
+pickles (neutral 2.475s): One. Two. Three. There. Counted. Happy?
+[cam tinsel]
+tinsel (neutral 4.875s): Then go. Before I count again and it turns into a rule.
+[cam pickles]
+pickles (neutral 5.65s): Fine. Carry. Walk. Flick. In that order, and nobody tells Smoke I agreed out loud.
+[cam slip]
+slip (shout 4.875s): He agreed! Out loud! I heard it and the moon heard it and the fish heard it!
+[cam wide]
+tinsel (excited 3.275s): Then it's binding. Berg to berg. Go.
+[act slip hop 0.7]
+slip (shout 1.925s): Bounce! Bounce bounce bounce!
+
+[set ice]
+pickles (panicked 3.775s): This berg is tipping. Tinsel! Your side is heavier!
+[cam tinsel]
+[act tinsel clap 0.7]
+tinsel (giddy 3.825s): I'm sitting perfectly still. You're the one flailing.
+[cam slip]
+slip (giddy 2.925s): Ready? Ready ready! Next berg, three hops!
+[cam wide]
+pickles (shout 2.35s): Wait — no — don't count down, just —
+slip (giddy 0.8s): Bounce!
+[cam pickles]
+pickles (panicked 3.225s): I'm on my back! Cats don't ride on their backs!
+[cam tinsel]
+tinsel (smug 3.3s): You look very dignified. Very leaderly.
+[cam pickles]
+[face pickles furious 0.85]
+pickles (furious 2.575s): Say one more word and I'm swimming.
+[cam wide]
+slip (giddy 1.575s): Again? Okay! Again!
+[cam pickles]
+pickles (panicked 3.125s): That was not a request, that was a — whoa!
+[cam tinsel]
+tinsel (excited 3.225s): Nice one, Slip. Dead center. He stuck it.
+[cam pickles]
+pickles (smug 3.325s): I stuck it. Deliberately. That was my landing.
+[cam wide]
+slip (shout 2.975s): Hold on! Ice cracking! Big floe, big crack!
+tinsel (panicked 1.975s): Slip, where'd he go? Slip!
+[cam pickles]
+pickles (panicked 3.5s): He dove. Why did he dive? The pond is cracking!
+[cam wide]
+slip (shout 3.025s): Down here! Put your paws on me and run!
+[cam tinsel]
+tinsel (excited 3.175s): You're holding the whole floe up. With your back.
+[cam wide]
+slip (shout 2.75s): Less talking! More running! Run run run!
+[cam pickles]
+pickles (shout 2.975s): Going! I'm going! Don't dip, don't dip, don't —
+[cam wide]
+tinsel (excited 2.775s): Shore! We made it. Slip, come on, out.
+[cam slip]
+[act slip clap 0.7]
+slip (giddy 2.3s): Cold! So cold. Best morning ever.
+[cam pickles]
+pickles (gloomy 3s): That's the ridge ahead. Wind's already at it.
+[cam tinsel]
+tinsel (neutral 3.175s): Then we don't stand here admiring it.
+[cam pickles]
+pickles (neutral 3.575s): I'm not admiring. I'm recovering. There's a difference.
+[cam wide]
+tinsel (smug 2.15s): Three breaths. Two. One. Up.
+[cam pickles]
+[face pickles furious 0.85]
+pickles (furious 2.65s): You can't just count me into things.
+[cam tinsel]
+tinsel (smug 2.875s): Worked, didn't it? You're already standing.
+[cam wide]
+slip (excited 3.825s): I know a shallow spot! Fast way up! Follow follow!
+pickles (neutral 3.75s): Lead on, seal. And if I fall in, you're carrying me.
+[cam slip]
+[act slip clap 0.7]
+slip (giddy 2.1s): You'd fit! Almost! Mostly!
+[cam wide]
+tinsel (excited 2.2s): Ridge next. Then the pole.
+pickles (neutral 2.85s): Then the pole. Say it less, walk it more.
+
+[set ridge dark]
+tinsel (neutral 4.875s): Wind's worse up here. Lean your shoulder into it, not your whiskers.
+pickles (panicked 1.725s): Can't. Teeth are full.
+[cam tinsel]
+[act tinsel wiggle 0.7]
+tinsel (neutral 3.875s): Then hum. Through your nose. It keeps the shake down.
+[cam wide]
+pickles (panicked 2.525s): Mm. Mm-hmm. That's not humming, that's dying.
+[cam tinsel]
+tinsel (neutral 2.8s): It's working. The strand's going still.
+[cam pickles]
+pickles (gloomy 4.475s): Good. Because I can't do this and be brave at the same time.
+[cam wide]
+tinsel (neutral 1.925s): Step left. Your left.
+pickles (panicked 2.325s): My left or the strand's left?
+[cam tinsel]
+tinsel (smug 3.45s): Do you have a different left than the strand?
+[cam wide]
+pickles (shout 4.2s): I'm upside down with a mouthful of wool! Everything's different!
+[cam tinsel]
+tinsel (neutral 2.575s): Stop chewing. Hold it, don't eat it.
+[cam pickles]
+pickles (panicked 2.35s): I'm holding! The wind is eating!
+[cam tinsel]
+tinsel (neutral 2.7s): Then bite down harder than the wind.
+[cam wide]
+pickles (panicked 2.85s): That's the worst advice I've ever — mmph.
+tinsel (neutral 1.95s): There. Feel that? Still.
+[cam pickles]
+pickles (gloomy 2.6s): I feel my teeth filing down.
+[cam tinsel]
+tinsel (neutral 5.225s): The flag tore loose! There's the empty socket. Hold tight while I get the spare.
+[cam wide]
+pickles (panicked 2.15s): If you move, the sag moves.
+[cam tinsel]
+tinsel (neutral 3.65s): It moves with me or against me. I pick with.
+[cam pickles]
+[face pickles whisper 0.85]
+pickles (whisper 2.1s): Say the counting thing. It helps.
+pickles (whisper 1.275s): I'm scared.
+[cam tinsel]
+tinsel (whisper 1.5s): I heard you.
+[cam wide]
+tinsel (neutral 1.3s): Three steps.
+pickles (panicked 0.775s): Three.
+tinsel (neutral 0.775s): Two.
+pickles (panicked 0.75s): Two.
+tinsel (neutral 0.85s): One.
+[cam pickles]
+[act pickles nod 0.7]
+pickles (shout 2.25s): One. Now what, now what, now what?
+[cam tinsel]
+tinsel (neutral 4.2s): There. The spare's in. Let the wool go on my count. Gently.
+[cam pickles]
+pickles (smug 2.475s): Gently is my whole middle name.
+[cam tinsel]
+tinsel (smug 3.525s): It is not. Your middle name is Trouble.
+[cam wide]
+pickles (smug 2.6s): Dolly said that once and it stuck.
+tinsel (neutral 0.9s): Drop.
+[cam pickles]
+pickles (excited 3.15s): It held. Tinsel, the star's pulsing! It held!
+[cam wide]
+tinsel (neutral 2.725s): Say the count again. For the next part.
+pickles (panicked 1.2s): Three steps.
+
+[set square dark]
+dolly (neutral 2.875s): Switch works either way. That's the joke of it.
+dolly (neutral 3.425s): One click, and we find out which town we live in.
+gus (neutral 3.7s): Then click it. My hands are freezing and the cocoa's going.
+dolly (neutral 0.975s): Not yet.
+[cam gus]
+gus (neutral 3.2s): You said pre-dawn. This is aggressively pre-dawn.
+[cam dolly]
+dolly (neutral 2.05s): I said wait for a sign.
+[cam gus]
+gus (neutral 3.55s): A sign. Like what, a burning bush? We're Methodists, Dolly.
+[cam dolly]
+dolly (neutral 5.175s): Like the clock. Like the old string humming. Like anything that isn't us guessing.
+[cam gus]
+gus (neutral 4.675s): The clock strikes five in four minutes. Is that a sign or a schedule?
+[cam wide]
+dolly (neutral 1.325s): Could be both.
+[act gus nod 0.7]
+gus (smug 4.45s): Fine. I'll count with the clock. That's not helping, that's just cold with rhythm.
+dolly (neutral 2.375s): You're pacing a hole in the snow.
+gus (smug 2.15s): It's my snow. I shoveled it.
+[cam dolly]
+dolly (neutral 5.1s): Forty years of some cat's knees, Gus. If it lights, it stays. That's the whole deal.
+[cam gus]
+gus (neutral 1.5s): And if it doesn't?
+[cam dolly]
+[face dolly gloomy 0.85]
+dolly (gloomy 4.9s): Then we hang the dentist lights and I never say another word about it.
+[cam gus]
+gus (smug 3.025s): You'd say words. You'd say words for twenty years.
+[cam wide]
+dolly (neutral 1.025s): Probably.
+gus (neutral 1.05s): And the fish?
+[cam dolly]
+dolly (neutral 2.4s): The fish is for whoever did it.
+[cam gus]
+gus (smug 4.95s): Whoever. You've met the candidates. It's cats, Dolly. It's been cats the whole time.
+[cam wide]
+dolly (neutral 2.075s): Then the fish is for cats.
+[cam gus]
+gus (neutral 5.075s): The fir doesn't eat, you know. Never has. Smells the fish every year and does nothing.
+[cam dolly]
+dolly (smug 1.775s): The fir's very polite.
+[cam wide]
+gus (neutral 4.3s): Put your hand on the switch. You keep looking at it like it'll bite.
+[cam dolly]
+dolly (neutral 3.425s): It might. Things that wait this long usually do.
+[cam wide]
+gus (neutral 1.125s): You're stalling.
+dolly (neutral 1.45s): I'm respecting.
+gus (smug 2.025s): Those rhyme, not the same thing.
+[cam dolly]
+dolly (neutral 4.225s): Go stand by the tree. If it lights, I want somebody under it.
+[cam gus]
+gus (neutral 1.75s): And if it doesn't light?
+[cam dolly]
+[face dolly gloomy 0.85]
+dolly (gloomy 4.575s): Then stand there anyway. Somebody should be under a tree either way.
+[cam gus]
+gus (gloomy 4.4s): That's the saddest sentence you've ever said, and Mum's eulogy exists.
+[cam dolly]
+dolly (neutral 2.725s): Go. Tell me when the clock does its thing.
+[cam wide]
+gus (neutral 4.625s): Going. Nothing up north but ice and, presumably, one very tired cat.
+[cam dolly]
+dolly (whisper 2.575s): Then hold your cocoa and listen.
+[cam gus]
+[face gus whisper 0.85]
+gus (whisper 2.175s): Listening. Coldly. On the record.
+[cam wide]
+dolly (whisper 1.125s): Shh. Look north.
+gus (whisper 4.85s): North's just dark. Darker than dark, even. That's not a sign, that's the absence of —
+dolly (whisper 0.75s): Wait.
+
+[set northpole spark]
+tinsel (excited 5.5s): There it is. The candy-striped pole. The connector's right up top, jammed with ice.
+[cam pickles]
+[face pickles gloomy 0.85]
+pickles (gloomy 3.125s): It's high. It's icy. And it's the whole town.
+[cam tinsel]
+tinsel (neutral 4.05s): Then we do it the way we planned. I walk. You flick. Ready?
+[cam pickles]
+pickles (smug 3.95s): I remember. I just prefer the parts where I'm brilliant.
+[cam wide]
+tinsel (neutral 5.425s): Wind's coming. I need my rhythm before I step on. Count with me.
+pickles (neutral 1.3s): Three. Two. One.
+[cam tinsel]
+tinsel (excited 4.375s): Step, purr, step. The strand's swinging. Feel it under me?
+[cam pickles]
+pickles (shout 4.1s): I feel the wind, not the strand! Lean with it, not against it!
+[cam tinsel]
+tinsel (excited 3.7s): That's the trick. My feet listen. Smoke said so.
+[cam pickles]
+pickles (smug 3.975s): He also said my feet argue. Tonight they're on my side.
+[cam wide]
+[act tinsel wiggle 0.7]
+tinsel (excited 5.175s): Ice is cracking off the connector! The wiggle works! Keep the swing going!
+[cam pickles]
+pickles (excited 3.6s): Climbing the gold ball. Don't look up, I'm very graceful.
+[cam tinsel]
+tinsel (panicked 3.325s): Don't joke on the ball! Pickles, the wind —
+[cam pickles]
+pickles (neutral 5.075s): Sizing it. One flick. Like the glass star on the tree. Like the chip in the cave.
+[cam tinsel]
+tinsel (excited 4.475s): Just like that. Wait for the swing. You'll feel it through the wool.
+[cam pickles]
+[face pickles whisper 0.85]
+pickles (whisper 1.725s): For the dark windows.
+[cam wide]
+tinsel (excited 0.85s): Now!
+pickles (shout 0.75s): Flick!
+[fx 1.35]
+tinsel (excited 4.875s): It seated! The connector seated! The stars are catching — look, north first!
+pickles (giddy 4.025s): It's running! The light's running south, over the ridge, over the pond —
+[act tinsel clap 0.7]
+tinsel (giddy 2.725s): Toward the square! Toward home!
+[cam pickles]
+pickles (giddy 4.725s): Whole String, end to end, before sunrise. We made sunrise look slow.
+[cam tinsel]
+tinsel (giddy 5.75s): You flicked it. One flick, just like the far pole every year. Smoke's flick.
+[cam pickles]
+pickles (smug 3.65s): Our flick. You set the swing. I only finished it.
+[cam tinsel]
+tinsel (giddy 3.8s): Say that again slower, I want to remember it.
+[cam pickles]
+pickles (smug 3.675s): No. It'll go to my head and I'll fall off something.
+[cam wide]
+tinsel (excited 3.925s): The star burst! Look up! The whole sky's in on it!
+[cam pickles]
+[act pickles clap 0.7]
+pickles (giddy 3.475s): Somebody's window just lit. That's the whole speech.
+[cam tinsel]
+tinsel (giddy 1.925s): That's Smoke's line.
+[cam pickles]
+pickles (smug 3.8s): It's a good line. He can have it back when he wakes up.
+[cam wide]
+tinsel (excited 4.825s): Light's over the square now. Dolly's window. Gus's window. All of them.
+[cam pickles]
+pickles (excited 3.7s): Then down, fast, before the fish gets eaten without us.
+[cam wide]
+[act tinsel clap 0.7]
+tinsel (giddy 3.85s): Race you to the ridge. Three steps. Two. One.
+pickles (giddy 1.625s): Hey! That's my count!
+tinsel (giddy 2.025s): It's ours now. Run!
+
+[set square lit]
+gus (excited 2.4s): Dolly. Dolly, look at it. Look at it!
+[cam dolly]
+dolly (neutral 4.05s): I'm looking, Gus. My hand's been on the switch the whole time.
+[cam wide]
+[act gus clap 0.7]
+gus (giddy 3.6s): Strand by strand! Like it's lighting itself on purpose!
+[cam dolly]
+dolly (neutral 4.2s): One square lit. Two. Three. All of them, Gus. Every single one.
+[cam gus]
+gus (smug 3.925s): Better than new, I'd say. Better than the box promised, anyway.
+[cam dolly]
+dolly (smug 3.075s): Hm. The dentist color never stood a chance.
+[cam gus]
+gus (neutral 2.7s): What's a dentist got to do with Christmas?
+[cam wide]
+dolly (neutral 4.075s): Nothing. Watch what happens when I turn off the new ones.
+gus (neutral 3.85s): You turned off the — oh. That's the old string doing all that.
+[cam dolly]
+dolly (smug 3.025s): Took you a full strand and a half. Here. Take this.
+[cam gus]
+gus (neutral 3.325s): The switch? Why me? You're the one who waited for a sign.
+[cam dolly]
+dolly (neutral 5.225s): The sign came. You were standing next to it. Hold it like it means something.
+[cam gus]
+gus (neutral 4.05s): It does mean something. Forty years of some cat's knees, you said.
+[cam dolly]
+dolly (neutral 4.625s): I said it stays. Out loud. In front of the fountain. No take-backs.
+[cam wide]
+gus (giddy 3.125s): Deal's a deal. It stays. The old string stays up.
+[cam dolly]
+dolly (smug 3.075s): The string stays, Gus. Not your hat on the string.
+[cam gus]
+gus (neutral 4.25s): I wasn't going to — well. Maybe a small garland. For the fir.
+[cam dolly]
+dolly (neutral 3.075s): Small. And nothing weighted. Nothing that swings.
+[cam gus]
+gus (neutral 3.5s): Why would anything swing? What swings on a Christmas tree?
+[cam wide]
+dolly (smug 3.9s): Ornaments. Baubles. Certain round things with a habit of falling.
+[cam gus]
+[act gus shrug 0.7]
+gus (gloomy 4.1s): You saw that too, then. The sag. I thought maybe I imagined it.
+[cam dolly]
+dolly (neutral 4.25s): You stopped cheering mid-word. I heard the spark from the bakery.
+[cam gus]
+gus (neutral 3.15s): And now it's lit anyway. Like it forgave us.
+[cam wide]
+dolly (neutral 4.325s): Look, Gus! Even the sag by the fir pulled tight. See that crooked star?
+[cam gus]
+gus (neutral 4.1s): I wasn't going to ask. I was going to say the fish.
+[cam wide]
+dolly (neutral 4.35s): The fish is for whoever did it. That's the custom. The whole custom.
+[cam gus]
+gus (neutral 3.375s): So somebody climbed tonight. Somebody small, maybe.
+[cam dolly]
+[act dolly shrug 0.7]
+dolly (neutral 3.825s): Maybe two somebodies. Don't look up. Whatever you do.
+[cam wide]
+gus (neutral 1.325s): Why, what's up — oh.
+dolly (neutral 2.775s): Mm. Wind in the wool. That's all that was.
+[cam gus]
+gus (excited 4.1s): That was not wind, Dolly. That crossed left to right. Deliberately.
+[cam dolly]
+dolly (neutral 4.1s): Then it's none of our business, is it. Drink your cocoa.
+[cam gus]
+[face gus gloomy 0.85]
+gus (gloomy 4.025s): I can't drink it. My eyes are doing something. Give me a minute.
+[cam dolly]
+dolly (neutral 3.65s): Take two. The string isn't going anywhere. It stays.
+[cam gus]
+gus (neutral 3.2s): Say it again, would you. I like the sound of it.
+[cam dolly]
+dolly (neutral 4.375s): It stays. Now stop crying into the good cocoa, you'll water it down.
+[cam gus]
+gus (neutral 2.4s): Too late. It's watered. Thoroughly watered.
+[cam wide]
+dolly (neutral 4.375s): Then come along. Fire's low and the saucer's still out by the door.
+[cam gus]
+[act gus shrug 0.7]
+gus (neutral 4.35s): The saucer! Somebody usually drinks that. Maybe tonight they did.
+[cam dolly]
+dolly (neutral 3.625s): Maybe they did. Leave the switch, Gus. It's earned its rest.
+[cam wide]
+gus (neutral 2.35s): Coming. One more look back first.
+dolly (neutral 1.575s): One more. Then home.
+
+[set fireside lit]
+smoke (sleepy 4.875s): Three cats, one fire, one saucer licked to a shine. Who drank it?
+tinsel (neutral 0.8s): Him.
+pickles (smug 0.8s): Him.
+[cam tinsel]
+tinsel (neutral 1.925s): Wait. I meant you.
+[cam wide]
+pickles (smug 1.7s): So did I. Un-meant.
+[cam smoke]
+smoke (smug 2.525s): Mustache says you, Tinsel.
+[cam wide]
+tinsel (neutral 3.725s): This is cocoa. From the cocoa. Gus spilled some.
+[cam pickles]
+pickles (smug 3.85s): Cream is white, Tinsel. Cocoa is brown. Basic whiskers.
+[cam tinsel]
+[face tinsel furious 0.85]
+tinsel (furious 4.725s): You had a whole head start! You came in through the cat door first.
+[cam pickles]
+pickles (smug 3.95s): I came in first because I walked fastest. Leadership.
+[cam smoke]
+smoke (sleepy 4.85s): Half a mile of rope and stars, and he leads with his tongue.
+[cam tinsel]
+tinsel (neutral 3.15s): Pickles. Look at me. Did you drink the cream?
+[cam wide]
+pickles (smug 1.375s): Define drank.
+smoke (sleepy 1.6s): Define saucer.
+[cam pickles]
+pickles (neutral 3.875s): It was cold out. Cream is warm. That's physics, not guilt.
+[cam tinsel]
+tinsel (neutral 3.25s): It's not warm, it's... fine, it was warm.
+[cam wide]
+smoke (sleepy 1.075s): Physics.
+pickles (neutral 1.85s): You'd have done the same.
+[cam tinsel]
+tinsel (neutral 3.275s): I'd have saved some. Three licks each. Three.
+[cam smoke]
+smoke (sleepy 2.775s): Sharing rule. Oldest one there is.
+[cam pickles]
+[act pickles nod 0.7]
+pickles (gloomy 3.6s): Fine. Fine! It was me. The whole saucer. Every drop.
+[cam wide]
+tinsel (neutral 2.325s): There. That wasn't so hard.
+[cam smoke]
+smoke (sleepy 3.25s): No more saucer for you, then. Ever.
+[cam pickles]
+pickles (panicked 3.4s): Wait, that's not... I thought confession was the point.
+[cam tinsel]
+tinsel (neutral 2.575s): It is. He's napping through it.
+[cam smoke]
+smoke (sleepy 2.075s): Am not. Mostly not.
+[cam pickles]
+pickles (neutral 3.65s): I'll fetch tomorrow's saucer. I'll guard it all day.
+[cam wide]
+tinsel (smug 3.35s): Guarding it means not drinking it. Can you?
+[cam pickles]
+[act pickles nod 0.7]
+pickles (smug 2.625s): One lick. For... quality. That's a job.
+[cam smoke]
+smoke (smug 2.575s): Quality control. Promote the boy.
+[cam tinsel]
+tinsel (neutral 3.4s): He'll drink it before the fire even pops.
+[cam wide]
+pickles (shout 2.1s): I am RIGHT HERE, Tinsel.
+tinsel (neutral 2.8s): I know exactly where you are.
+[cam smoke]
+smoke (sleepy 3.75s): Both of you. Quiet. I'm counting the tree lights.
+[cam wide]
+tinsel (neutral 1.25s): How many?
+[cam smoke]
+smoke (sleepy 3.65s): Lost count at three. Start again tomorrow.
+[cam pickles]
+[act pickles clap 0.7]
+pickles (giddy 4.775s): My star goes back up. Upside down. On purpose. That's the style now.
+[cam wide]
+tinsel (neutral 1.325s): It's crooked.
+[cam pickles]
+pickles (smug 2.075s): It's MINE is what it is.
+[cam wide]
+tinsel (sleepy 1.725s): Goodnight, Pickles.
+smoke (sleepy 2.675s): Home. Warm. Don't move till morning.
+
+[set bakery]
+dolly (neutral 4.225s): Fish for the fir had to come from somewhere. The fir doesn't eat.
+[cam pickles]
+pickles (smug 4.725s): The fir gets everything. Cream saucers. A whole fish. I got leftovers.
+[cam dolly]
+dolly (neutral 2.05s): You got breakfast. Eat it.
+[cam wide]
+pickles (neutral 3.075s): I'm eating. See? Eating. This is me eating.
+[cam dolly]
+dolly (neutral 2.375s): Slow down. Nobody's taking it.
+[cam wide]
+pickles (neutral 3.2s): Nobody's taking anything lately. That's new.
+dolly (neutral 0.7s): Chew.
+[cam pickles]
+pickles (neutral 3.95s): I heard the square lights held. All night. Better than new, even.
+[cam dolly]
+dolly (smug 2.8s): Gus says a lot of things into cocoa.
+[cam pickles]
+pickles (smug 4.125s): Gus says things into cocoa. He cried into it, didn't he.
+[cam wide]
+dolly (neutral 2.45s): He did. Says the town kept itself.
+[cam pickles]
+pickles (neutral 3.225s): Towns don't keep themselves. Somebody walks the —
+[cam dolly]
+dolly (neutral 1.75s): Walks the what. Say it.
+[cam pickles]
+pickles (panicked 2.45s): Nothing. You didn't hear a string.
+[cam wide]
+dolly (smug 1.425s): I heard string.
+pickles (neutral 1.45s): You heard weather.
+[cam dolly]
+dolly (neutral 4.3s): That hat's been through the pond, the ridge, and the north end. Smoke's retired.
+[cam pickles]
+pickles (neutral 3.45s): Retired. Sure. He's sleeping by a fire, that's all.
+[cam wide]
+dolly (neutral 3.55s): That's retirement, orange. Somebody keeps the string now.
+pickles (excited 2.875s): Keeps them how. Name the job. Say the word.
+[cam dolly]
+dolly (neutral 2.675s): I'm saying the word I said. Somebody.
+[cam pickles]
+pickles (excited 4.15s): Somebody's me. You're offering me the Line. I accept. Stamp it.
+[cam dolly]
+dolly (neutral 1.825s): I offered you fish.
+[cam wide]
+pickles (neutral 3.075s): With a speech attached. I heard the speech.
+[cam dolly]
+dolly (smug 2.875s): That was an observation about knees.
+[cam wide]
+pickles (neutral 2.3s): Whose knees? Mine are famous.
+[cam dolly]
+dolly (neutral 4.875s): Smoke's. Forty years of them. Somebody small has to learn before they quit.
+[cam pickles]
+pickles (neutral 3.95s): The cream one leads. I don't lead. Wait. I do. Which one am I.
+[cam wide]
+dolly (smug 1.875s): Carriers needn't apply.
+[act pickles wiggle 0.7]
+pickles (neutral 4.725s): I'm not a carrier. I flicked the — I did jobs. Job-adjacent things.
+[cam dolly]
+dolly (neutral 4.15s): Fir still needs its keeper. Morning shift. No climbing required.
+[cam pickles]
+pickles (gloomy 2.425s): Feeding a tree is not a title.
+[cam wide]
+dolly (smug 3.025s): Neither is a Santa hat, and look at you.
+[cam pickles]
+[act pickles nod 0.7]
+pickles (neutral 3.75s): Fine. The fir eats. I keep the fir. Somebody has to.
+[cam dolly]
+dolly (neutral 4.6s): Door's behind you, keeper. Square's expecting somebody by evening.
+[cam wide]
+pickles (excited 1.65s): Somebody'll be there.
+
+[set attic]
+tinsel (neutral 5.125s): Forty years of dust up here, and it still smells like tissue paper.
+[cam pickles]
+pickles (smug 2.375s): It smells like hats that failed.
+[cam smoke]
+smoke (neutral 2.375s): Hats don't fail. Heads do.
+[cam pickles]
+pickles (smug 3.475s): That's the sign's whole argument, and you're losing it.
+[cam wide]
+tinsel (excited 2.75s): Quiet. The box is over here. Look.
+[cam pickles]
+pickles (smug 3.25s): I see dust, dust, and a hat shaped like regret.
+[cam wide]
+tinsel (neutral 2.7s): Then look harder, because it's full.
+[cam pickles]
+pickles (panicked 3.75s): Full? The box was empty when I... when it was empty.
+[cam wide]
+smoke (neutral 1.35s): When you what?
+[cam pickles]
+pickles (smug 4.05s): When it was reportedly empty. Town gossip. Unverified.
+[cam smoke]
+smoke (neutral 4.15s): Mm. Gossip gets around. Up and down stairs, in the dark.
+[cam wide]
+tinsel (excited 4.25s): There's a new bulb in here. Wrapped proper, like the old one.
+[cam smoke]
+smoke (sleepy 2.9s): Humans know more than they say.
+[cam wide]
+tinsel (neutral 1.575s): How much more?
+[cam smoke]
+smoke (sleepy 2.325s): Enough to mend a stocking.
+[cam pickles]
+pickles (neutral 1.9s): A stocking? Whose stocking?
+[cam wide]
+tinsel (neutral 3.85s): The knitted one. The small one. It's here, beside the box.
+[cam tinsel]
+[act tinsel clap 0.7]
+tinsel (giddy 4.525s): She fixed the hole. She knitted it shut with... is that my fur?
+[cam pickles]
+pickles (smug 2.7s): It's orange. Statistically it's mine.
+[cam wide]
+tinsel (excited 3.05s): There's something in it. Three somethings.
+[cam pickles]
+pickles (smug 3.55s): Catnip mice. Three of them. She counted in threes.
+[cam tinsel]
+tinsel (giddy 4.225s): She counted in threes because I count in threes.
+[cam pickles]
+pickles (smug 5.05s): Or she counted the mice, and there happened to be three, and you're both wrong.
+[cam tinsel]
+[face tinsel furious 0.85]
+tinsel (furious 2.825s): Put it down, Pickles. It's not yours.
+[cam wide]
+pickles (smug 4.05s): I wasn't taking it. I was smelling it. Professionally.
+[cam tinsel]
+tinsel (furious 3.975s): You were shaking it. I saw your tail go first.
+[cam pickles]
+pickles (smug 2.6s): My tail has opinions. It's allowed.
+[cam wide]
+smoke (neutral 2.925s): Both of you. Sit. Look at the box.
+tinsel (neutral 4.375s): They filled it, Smoke. Someone climbed up here and filled it.
+[cam pickles]
+pickles (neutral 3.925s): Or the bulb grew back. Bulbs do that. In attics. With magic.
+[cam smoke]
+smoke (neutral 3.05s): No new magic. Not tonight, not ever.
+[cam tinsel]
+tinsel (neutral 3.85s): Then it was her. The baker. She knew about the spare.
+[cam pickles]
+pickles (smug 4.15s): She knew about the flick too. She said carriers needn't apply.
+[cam smoke]
+smoke (neutral 5s): Then she watched the strands all night, same as the rest of the town.
+[cam pickles]
+pickles (neutral 1.9s): She knows it was me.
+[cam smoke]
+[act smoke wiggle 0.7]
+smoke (neutral 4.75s): Everyone knows it was you. That's the trouble with a good flick.
+[cam wide]
+pickles (neutral 2.45s): Is that trouble or a compliment?
+smoke (sleepy 0.8s): Yes.
+[cam tinsel]
+tinsel (neutral 5.875s): So the stocking's a thank-you, the bulb's a spare, and nobody says anything out loud.
+[cam smoke]
+smoke (sleepy 6.075s): Humans know more than they say, and they say less than they know. Wrap it back up.
+[cam wide]
+pickles (smug 3.125s): One mouse each, and one for the box. Balanced.
+smoke (sleepy 4.875s): Take yours and go. The square's expecting somebody by evening.
+
+[set rink lit]
+slip (excited 3.15s): Snow puffs! Off my back! Chase! Chase chase!
+[cam pickles]
+pickles (smug 4.3s): I'm going, I'm going. Your dive splashes like a dropped pudding.
+[cam tinsel]
+[act tinsel nod 0.7]
+tinsel (giddy 3.2s): Three puffs this time. I counted. Three.
+[cam slip]
+slip (excited 2.45s): Count later! Chase now! Slippery!
+[cam wide]
+pickles (smug 3.625s): Nobody chases like me. Nobody. It's a known fact.
+[cam tinsel]
+tinsel (smug 2.725s): You fell in the seal hole twice.
+[cam pickles]
+pickles (smug 3s): Testing it. For safety. Somebody has to.
+[cam wide]
+slip (giddy 2.125s): Slide! On purpose! Like this!
+tinsel (smug 3.475s): That's not sliding, that's falling with confidence.
+[cam pickles]
+pickles (smug 2.475s): Same thing. I've said it for years.
+[cam slip]
+slip (excited 1.425s): Again! Again again!
+[cam wide]
+pickles (smug 3.525s): He wants the cherry game. The real one. With rules.
+[cam tinsel]
+tinsel (smug 3.2s): There are no rules. That's the whole game.
+[cam pickles]
+pickles (smug 4.375s): There's one rule. One paw stop. Watch the cherry. Frozen solid.
+[cam wide]
+slip (excited 1.7s): Cherry! Cherry cherry!
+[act pickles wiggle 0.7]
+pickles (smug 0.775s): Flick.
+tinsel (giddy 0.875s): Stopped.
+slip (excited 1.9s): His knee! Look at his knee!
+pickles (smug 1.375s): That's two. Flick.
+[cam tinsel]
+tinsel (smug 4.475s): Stopped. You bend your knee first, by the way. Tells me everything.
+[cam wide]
+pickles (smug 1.975s): Then watch my other knee.
+tinsel (giddy 2.55s): Missed me. Where did the cherry go?
+[cam slip]
+slip (excited 2.775s): Cold! Cold cold cold! Check my nose!
+[cam pickles]
+pickles (smug 3.6s): Don't move a whisker, Slip. It landed right on the tip.
+[cam wide]
+tinsel (giddy 2.85s): Three points to the goalkeeper.
+[cam slip]
+slip (excited 2.075s): I have a job? With points?
+[cam pickles]
+pickles (smug 3.1s): With a uniform. That cherry is your hat.
+[cam tinsel]
+[act tinsel clap 0.7]
+tinsel (giddy 2.775s): You gave away your only cherry.
+[cam pickles]
+pickles (smug 4.95s): It's a loan. You can't retire till you find somebody to wear your hat.
+[cam slip]
+slip (excited 3.15s): Never retiring. Never! Oh. I ate my hat.
+[cam tinsel]
+tinsel (sleepy 3.325s): Evening's coming. One more place to be.
+[cam wide]
+pickles (smug 2.575s): The roof. Smoke's saving us a spot.
+[act slip clap 0.7]
+slip (giddy 1.6s): Visit! Visit visit!
+pickles (smug 1.625s): Fine. Come on, then.
+[fx 1.4]
+
+[set aurora lit]
+smoke (sleepy 2.175s): Long Line's yours now.
+tinsel (excited 0.9s): Ours.
+[cam pickles]
+pickles (smug 2.125s): Mine. But they can visit.
+[cam tinsel]
+tinsel (smug 2.6s): That's the same word wearing a hat.
+[cam pickles]
+pickles (smug 1.325s): It's my hat.
+[cam wide]
+tinsel (smug 2.3s): It's Santa's hat. On loan.
+[cam smoke]
+smoke (sleepy 3.875s): Give it back every January. He never checks.
+[cam wide]
+[act pickles clap 0.7]
+pickles (giddy 0.7s): Ha.
+[cam tinsel]
+tinsel (giddy 2.175s): He laughed. Write it down.
+[cam pickles]
+pickles (smug 3.05s): Nobody's writing anything. It's Christmas.
+[cam smoke]
+smoke (neutral 3.55s): Day after, somewhere. So you've got a whole year.
+[cam tinsel]
+tinsel (excited 3.25s): To practice. Three walks. No, eleven.
+[cam wide]
+pickles (smug 1.725s): Twelve. I'm carrying.
+[cam smoke]
+smoke (neutral 4.7s): You'll carry it fine. You carried it when it was heavy.
+[cam tinsel]
+tinsel (neutral 3.25s): When it was heavier than you let it look.
+[cam pickles]
+[face pickles gloomy 0.85]
+pickles (gloomy 1.1s): Yeah. That.
+[cam smoke]
+smoke (smug 3.8s): Good flick, by the way. The last one. Textbook ugly.
+[cam wide]
+pickles (smug 1.225s): Ugly works.
+tinsel (smug 2.1s): Ugly held. That's better.
+[cam smoke]
+smoke (neutral 4.4s): Forty years I never once said thank you out loud.
+[cam tinsel]
+tinsel (giddy 1.6s): You just did.
+[cam wide]
+pickles (smug 2.35s): He said it to the wind.
+[cam smoke]
+smoke (neutral 4.3s): The wind walks the String too. Let it pass it on.
+[cam tinsel]
+tinsel (excited 3.025s): Then it's ours. The wind can witness.
+[cam pickles]
+pickles (neutral 3.725s): Mine. Ours. Fine. Ours. But I sit on the high end.
+[cam wide]
+tinsel (smug 1.575s): Deal. Three checks.
+[cam smoke]
+smoke (sleepy 4.025s): Then it's done. Lights hold. Cats hold. Town's kept.
+[cam tinsel]
+tinsel (neutral 3.025s): You'll still walk with us? Slow days?
+[cam smoke]
+smoke (sleepy 4.15s): I'll walk the warm parts. Fireside to saucer.
+[cam wide]
+pickles (smug 1.35s): Demanding route.
+[cam smoke]
+smoke (smug 3.125s): Somebody's got to guard the cream.
+[cam tinsel]
+[act tinsel clap 0.7]
+tinsel (giddy 4.85s): Pickles got to it first. He confessed. Under very little pressure.
+[cam smoke]
+smoke (sleepy 4.35s): I kept the saucer. Tomorrow I'll try keeping the cream.
+[cam pickles]
+pickles (giddy 2.925s): Go inside, old cat. You're leaking warm.
+[cam wide]
+smoke (sleepy 4.075s): Look. Somebody's window is lit. That's the whole speech.
+tinsel (excited 4.2s): Best speech in town. Nobody votes out here anyway.
+[fx 1.4]
