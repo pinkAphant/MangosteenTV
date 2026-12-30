@@ -5,7 +5,9 @@ on:
     branches: [main]
     paths:
       - 'src/shows/*.json'
+      - 'src/shows/*.script'
       - 'src/movies/*.json'
+      - 'src/movies/*.script'
       - 'src/engine/**'
       - 'scripts/build-catalog*.mjs'
       - 'scripts/catalog-feed.test.mjs'
@@ -28,6 +30,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
+      - run: npm ci
       - run: npm run test:tv
       - run: node scripts/build-catalog.mjs "$RUNNER_TEMP/catalog.json" "$GITHUB_SHA"
       - name: Publish validated JSON on its own branch
