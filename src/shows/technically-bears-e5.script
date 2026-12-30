@@ -1,0 +1,58 @@
+TITLE: TECHNICALLY BEARS
+EP: S1E11 The Waterbear Clause
+CHANNEL: 48
+SET: camp
+SEED: 278
+FOOD: bagel, soup
+CAST: hank, domino, kevin, tun
+ACTOR hank: name=Hank wear=partyhat
+ACTOR domino: name=Domino
+ACTOR kevin: name=Kevin
+
+[title S1E11  THE WATERBEAR CLAUSE]
+[cam wide]
+kevin (shout): Emergency roll call! A tiny stranger in a top hat is on our stump!
+[act kevin hop 0.8]
+tun (neutral): Afternoon. Transfer slip two seventy-eight. Tun, waterbear.
+[cam kevin]
+kevin (panicked): Waterbear! You cannot just staple bear onto water and move in!
+[cam hank]
+hank (smug): Easy, Kevin. You got in here by stapling bear onto koala.
+[act kevin bonk 0.8]
+[cam domino]
+domino (whisper): Look how small he is. He is travel-sized for emergencies.
+[cam kevin]
+kevin (furious): Size is suspicious! Admit it, you are two lab coats on a coat rack!
+[cam tun]
+tun (smug): One moss-green coat, one top hat, and zero cushioning brackets.
+[cam hank]
+hank (neutral): Let the bread cube ledger decide. State your bear credentials, pal.
+[cam tun]
+tun (neutral): I survive outer space, boiling soup, and Tuesday mornings.
+[cam domino]
+domino (giddy): Wait. How do you survive Tuesday mornings? Show me the math.
+[cam tun]
+tun (giddy): Dry out into a dusty speck on Monday. Plump back up in soup on demand.
+[act domino clap 0.8]
+[cam kevin]
+kevin (shout): Objection! Real bears hibernate! I sleep twenty hours a day!
+[cam tun]
+[face tun smug 1.1]
+tun (smug): Cute streak. I once napped in dry moss for thirty straight years.
+[cam hank]
+hank (panicked): Thirty years! Without rolling over or checking the bins once?
+[act hank shrug 0.8]
+[cam domino]
+domino (excited): Hank. He out-napped the entire committee. He is archival bear.
+[cam kevin]
+[act kevin spin 0.9]
+kevin (panicked): Wait! Take the gentleness test! Say something soft for the clipboard!
+[cam wide]
+[fx 1.2]
+tun (neutral): No sanding. One plain bagel, hole intact, and one tin of camp soup.
+hank (giddy): Clean hole right through the middle! No imaginary chives! He passes!
+[act hank dance 1.1]
+kevin (gloomy): Fine. Stamp two seventy-eight on the crouton, right beside the soup.
+domino (sleepy): Welcome home, tiny waterbear. Save me a dry corner on Monday.
+[act tun wave 0.9]
+[title RECEIPT TWO SEVENTY-EIGHT | Dry on Monday. Plump on demand.]
