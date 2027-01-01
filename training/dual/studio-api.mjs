@@ -1,6 +1,7 @@
 // Vite development only. Only explicit clicks on the local Studio page can
 // make paid inference requests. The secret and account path stay in Node.
 import fs from 'node:fs'
+import { propSystem } from '../../src/engine/propDocument.ts'
 import { prompt, tests } from './prompts.mjs'
 import { localTakes } from '../pocket/takes.mjs'
 const dir = '.training/dual/'
@@ -22,13 +23,10 @@ export function studioApi() {
           !/^(localhost|127\.0\.0\.1|\[::1\]):\d+$/.test(req.headers.host ?? '')
         )
           return send(403, { error: 'Local Studio only' })
-        const model = fs.existsSync(dir + 'resource') ? fs.readFileSync(dir + 'resource', 'utf8').trim() : ''
-        const ready =
-          Boolean(process.env.FIREWORKS_API_KEY) &&
-          /^accounts\/[\w-]+\/models\/mangosteen-cad-tv-504cbdcdc3$/.test(model) &&
-          fs.existsSync(dir + 'tuned.jsonl')
+        const model = process.env.MANGOSTEEN_MODEL || 'accounts/fireworks/models/glm-5p3-flash'
+        const ready = Boolean(process.env.FIREWORKS_API_KEY)
         if (req.method === 'GET' && req.url === '/status')
-          return send(200, { ready, configured: Boolean(process.env.FIREWORKS_API_KEY) })
+          return send(200, { ready, configured: ready })
         if (req.method === 'GET' && req.url === '/takes') {
           const takes = localTakes()
           for (const arm of ['tuned', 'base']) {
@@ -63,7 +61,7 @@ export function studioApi() {
           req.headers['content-type'] !== 'application/json'
         )
           return send(403, { error: 'Use the local Studio' })
-        if (!ready) return send(503, { error: 'The adapter is offline.' })
+        if (!ready) return send(503, { error: 'Set FIREWORKS_API_KEY for local Studio.' })
         if (busy) return send(429, { error: 'Another take is rendering.' })
         let args
         try {
@@ -96,7 +94,9 @@ export function studioApi() {
             signal: AbortSignal.timeout(120000),
             body: JSON.stringify({
               model,
-              messages: prompt(args.task, args.brief),
+              messages: args.task === 'cad'
+                ? [{role:'system', content:propSystem}, {role:'user', content:args.brief}]
+                : prompt(args.task, args.brief),
               temperature: args.task === 'cad' ? 0.15 : 0.68,
               reasoning_effort: 'low',
               max_tokens: 2400,

@@ -1,4 +1,5 @@
 import * as THREE from 'three'
+import { measurements } from '../../src/engine/propDocument.ts'
 import { connectivity } from './connectivity.mjs'
 import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js'
 import { assembly, compileCAD } from '../../src/engine/cadAssembly.ts'
@@ -55,7 +56,7 @@ export async function preview(text, stage) {
   controls.addEventListener('change', draw)
   controls.update()
   draw()
-  const components = connectivity(text)
+  const components = connectivity(measurements(text))
   const warnings = []
   if (components.length > 1)
     warnings.push('Disconnected parts · ' + components.map((group) => group.join(', ')).join('  /  '))

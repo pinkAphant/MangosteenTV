@@ -310,7 +310,7 @@ function validate(raw: unknown, movie: boolean): Show {
   return {
     format,
     ...(Array.isArray(r.food) && { food: r.food.filter(isSnack).slice(0, 2) }),
-    ...(typeof r.prop === 'string' && r.prop.length <= 8192 && { prop: r.prop }),
+    ...(typeof r.prop === 'string' && r.prop.length <= 32768 && { prop: r.prop }),
     title: cleanText(r.title).toUpperCase().slice(0, 32) || 'UNTITLED',
     episode: cleanText(r.episode).slice(0, 48) || undefined,
     ...(movie && (r.rating === 'G' || r.rating === 'PG') && { rating: r.rating }),

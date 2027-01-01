@@ -2,7 +2,7 @@
 import {readFileSync,writeFileSync,mkdirSync} from 'node:fs'
 import {resolve} from 'node:path'
 import {chromium} from 'playwright-core'
-import {exportSceneToRawGlb} from '@khr3/core'
+import {exportSceneToRawGlb} from '@khr3/core/bundle'
 import {js} from '../sand/preview.mjs'
 import assert from 'node:assert/strict'
 const dir=resolve('.training/native/dataset')

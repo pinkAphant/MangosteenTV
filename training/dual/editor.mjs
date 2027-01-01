@@ -3,11 +3,13 @@ import { scriptFromBrief, validateShow, validateMovie, runtimeOf } from '../../s
 import { itinerary } from '../../src/engine/emojiMovie.ts'
 import { toScript, parseScript } from '../../src/engine/screenplay.ts'
 import { price } from '../../src/engine/episodeCost.ts'
+import { localProp } from './local-prop.mjs'
 import { designs } from './examples.mjs'
 import { counter } from '../../scripts/counter-recipes.mjs'
 import { direct } from './direct.mjs'
 import finished from './finished.json'
-import { cadSystem, episodeSystem } from './prompts.mjs'
+import { episodeSystem } from './prompts.mjs'
+import { propSystem, importCard, measurements, parseProp } from '../../src/engine/propDocument.ts'
 import { messages, screenplay } from '../pocket/brief.mjs'
 const el = (id) => document.getElementById(id)
 const source = el('source'),
@@ -89,6 +91,7 @@ async function apply() {
   try {
     const text = source.value.trim()
     if (task === 'cad') {
+      parseProp(text)
       const { preview } = await import('./preview.mjs')
       if (id !== revision) return
       session?.dispose()
@@ -166,6 +169,17 @@ async function apply() {
   }
 }
 function compose() {
+  if (task === 'cad') {
+    try {
+      const { text, matched } = localProp(brief.value)
+      source.value = text
+      el('meter').textContent = 'Local template · ' + matched
+      return apply()
+    } catch (error) {
+      el('issues').textContent = error.message
+      return
+    }
+  }
   const story = emojiStory(brief.value, 47)
   if (!story) {
     el('issues').textContent = 'Pick an example or enter an emoji sequence.'
@@ -186,6 +200,10 @@ function load(index) {
   brief.value = row.brief
   if (row.source) {
     source.value = row.source
+    if (task === 'cad') {
+      try { source.value = importCard(row.source) }
+      catch { /* Keep invalid takes editable. */ }
+    }
     apply()
   } else compose()
 }
@@ -196,13 +214,13 @@ function select(t) {
   for (const k of ['movie', 'episode', 'cad']) el(k).setAttribute('aria-pressed', String(task === k))
   const cad = task === 'cad'
   updateAttachment()
-  el('local').hidden = cad
+  el('local').textContent = cad ? 'Match local prop' : 'Compose locally'
   el('fit').hidden = !cad
   el('apply').textContent = cad ? 'Build' : '▶ Play'
   el('export').textContent = cad ? '↓ KHR GLB' : '↓ JSON'
-  el('file').textContent = cad ? 'Assembly · millimeters' : 'Screenplay · flat text'
+  el('file').textContent = cad ? 'KHR3 CAD · JSON · meters' : 'Screenplay · flat text'
   el('help').textContent = cad ? 'CAD syntax' : 'Script syntax'
-  el('syntax').textContent = cad ? cadSystem : episodeSystem
+  el('syntax').textContent = cad ? propSystem : episodeSystem
   examples.length = 0
   if (drafts.has(t)) examples.push({ ...drafts.get(t), title: 'My last draft' })
   if (cad)
@@ -225,7 +243,9 @@ function select(t) {
 const pocketModel = 'MangosteenTV/Qwen-0.5B'
 let worker
 async function writeLocal(task, brief) {
-  const prompt = messages(task, task === 'cad' ? brief : screenplay(task, brief).brief)
+  const prompt = task === 'cad'
+    ? [{ role: 'system', content: propSystem }, { role: 'user', content: brief }]
+    : messages(task, screenplay(task, brief).brief)
   if (!brief.trim()) throw Error('Enter a brief first.')
   worker ??= new Worker(new URL('../../src/engine/modelWriter.worker.ts', import.meta.url), {
     type: 'module',
@@ -341,13 +361,16 @@ el('attach').onclick = () => {
   else apply()
 }
 for (const k of ['movie', 'episode', 'cad']) el(k).onclick = () => select(k)
-el('save').onclick = () => link(task + '.txt', source.value)
+el('save').onclick = () => link(task + (task === 'cad' ? '.json' : '.script'), source.value)
 el('fit').onclick = async () => {
   const id = revision
   try {
     const { fitCAD } = await import('../pocket/fit-cad.mjs')
     if (id !== revision) return
-    const fitted = fitCAD(source.value, brief.value)
+    const original = parseProp(source.value)
+    const result = JSON.parse(importCard(fitCAD(measurements(source.value), brief.value)))
+    result.name = original.name
+    const fitted = JSON.stringify(result)
     if (fitted === source.value.trim()) return apply()
     const title = 'Before fit · ' + brief.value.slice(0, 34)
     remember(title, source.value)
@@ -379,7 +402,7 @@ select(
 async function connect() {
   try {
     ready = (await (await fetch('/__mango-studio/status')).json()).ready
-    el('status').textContent = ready ? '● GLM 5.3 Flash · Mangosteen' : 'Local studio · adapter offline'
+    el('status').textContent = ready ? '● Fireworks · GLM 5.3 Flash' : 'Local studio · Fireworks offline'
     el('generate').disabled = !ready || busy
   } catch {
     el('status').textContent = 'Local studio'

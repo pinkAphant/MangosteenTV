@@ -1,12 +1,18 @@
 # Mangosteen TV and native CAD
 
-The same GLM-5.3-Flash adapter writes two kinds of text. The TV parses screenplays. The TypeScript assembly compiler calls `@khr3/cad` to build the geometry and `@khr3/core` to export the corresponding rigid body. The training SDK runs outside the TV. No model output is executed as code.
+Studio accepts screenplays and native KHR3 CAD JSON. The TV parses screenplays. The TypeScript assembly compiler calls `@khr3/cad` to build the geometry and `@khr3/core` to export the corresponding rigid body. The training SDK runs outside the TV. No model output is executed as code.
+
+## Build the training set
+
+Run `npm run data:writer` from the repository root with Node 26. The exporter writes train.jsonl, valid.jsonl, manifest.json and a Hugging Face dataset card under .training/screenwriter. Each row contains system, user and assistant messages. Inspect the task counts printed after validation. The frozen pilot below uses a different output format and separate files.
 
 ## Watch or edit locally
 
+Run `npm run cinema` to watch Eleven Seconds of Dot. In Studio CAD, choose **Match local prop** with a brief like `beac0n 90cm tall`. This searches 34 designs offline and scales uniformly to one dimension. Edit the JSON before exporting if you need different proportions.
+
 Run `npm run dev` and open [Studio](http://localhost:4448/take-room). **Compose locally** makes a script from emoji with no model request. **Play** validates the visible text and sends the resulting show to the embedded TV. [CAD](http://localhost:4448/take-room?task=cad) has an orbit preview, a recipe editor and KHR GLB export. Click **Use as prop** and switch to Movie or Episode. The first `[fx 2]` drops that object. The JSON download includes its editable recipe. Text downloads contain just the visible source.
 
-**Generate · GLM** makes one metered call with the current brief. It uses the local Vite server and the registered Fireworks adapter. The API key stays in the server process. The viewer, example picker, replays, editing and exports run locally. Serverless inference availability depends on the deployment. The editor marks invalid responses and leaves them editable.
+**Generate · GLM** makes one metered call with the current brief. It uses the local Vite server and the Fireworks model selected by MANGOSTEEN_MODEL (default accounts/fireworks/models/glm-5p3-flash). The API key stays in the server process. The viewer, example picker, replays, editing and exports run locally. Serverless inference availability depends on the deployment. The editor marks invalid responses and leaves them editable.
 
 | Emoji | Movie |
 | --- | --- |
