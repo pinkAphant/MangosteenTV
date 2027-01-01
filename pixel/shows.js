@@ -17,6 +17,16 @@ function backdrop(ctx,e,set){
   const n=setIndex(e,set),w=sets.naturalWidth/4,h=sets.naturalHeight/4
   if(w)ctx.drawImage(sets,n%4*w+3,Math.floor(n/4)*h+3,w-6,h-6,0,0,360,270)
   else {ctx.fillStyle='#674790';ctx.fillRect(0,0,360,270)}
+  if(e.slug==='eleven-seconds-of-dot'&&set==='rooftop'){
+    ctx.fillStyle='rgba(22,12,70,.62)'
+    ctx.fillRect(0,0,360,270)
+    ctx.fillStyle='#ffe7aa'
+    for(let i=0;i<50;i++)ctx.fillRect((i*137)%360,(i*i*19)%67,1,1)
+    for(let y=-12;y<=12;y++){
+      const w=Math.floor(Math.sqrt(144-y*y))
+      ctx.fillRect(305-w,34+y,2*w+1,1)
+    }
+  }
 }
 function shade(color,k){
   const val=parseInt(color.slice(1),16)

@@ -17,7 +17,8 @@
     "lab:generate": "node parts-lab/generate.mjs",
     "lab:render": "node parts-lab/render.mjs",
     "lab:test": "node --test parts-lab/*.test.mjs",
-    "train:writer": ".venv/bin/python training/train.py"
+    "train:writer": ".venv/bin/python training/train.py",
+    "cinema": "node scripts/cinema.mjs"
   },
   "dependencies": {
     "@huggingface/transformers": "^4.3.2",

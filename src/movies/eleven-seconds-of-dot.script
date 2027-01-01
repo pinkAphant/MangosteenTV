@@ -1,0 +1,164 @@
+TITLE: ELEVEN SECONDS OF DOT
+RATING: G
+SEED: 3511
+CAMERA: manual
+CAST: dot, hank, pip=frog
+ACTOR pip: name="Pip" color=#70ce91 accent=#ffcb54 voice=EN_M1 pitch=5
+
+[title THE LAST LIVE WEATHER REPORT | Channel 35 • 11:57 PM | 3]
+[set rooftop]
+[cam wide]
+hank (neutral): Good evening. We have a north wind, low cloud, and a spoon on the roof.
+[cam dot]
+dot (whisper): That's the wind gauge.
+[cam hank]
+hank (neutral): The wind gauge has soup on it.
+[cam wide]
+[act dot shrug 0.8]
+dot (giddy): West wind, then. Kitchen's over there.
+[cam hank]
+hank (neutral): And now, for the last time before the automatic weather map takes over...
+[cam dot]
+[act dot wave 1.4]
+[act dot hop 0.6]
+[act dot wave 1.4]
+[hold 1]
+[cam wide]
+hank (gloomy): You can put your arm down. I cut to the map.
+dot (neutral): How long did I get?
+hank (gloomy): Four seconds.
+dot (panicked): Hank. I need eleven.
+
+[set office]
+[cam wide]
+hank (neutral): We have a complaint on line two.
+dot (gloomy): About the spoon?
+hank (neutral): About tomorrow.
+[set train]
+[cam pip]
+pip (neutral): Hi. Your new map says it's raining in my seat.
+[act pip shrug 0.8]
+pip (neutral): Also, where's the rabbit?
+[set office]
+[cam dot]
+dot (excited): Pip?
+[set train]
+[cam pip]
+pip (excited): Mum!
+[act pip hop 0.7]
+pip (whisper): Hang on. You said you were going to bed an hour ago.
+[set office]
+[cam wide]
+hank (neutral): Young man, what day is it on that train?
+[set train]
+[cam pip]
+pip (neutral): Friday. We just went through the tunnel under Thursday.
+[hold 0.8]
+pip (smug): It saves six miles.
+
+[set office]
+[cam hank]
+hank (whisper): Dot. Your kid can tell us tomorrow's lottery numbers.
+[cam dot]
+dot (shout): Pip! Did you eat the pear?
+[set train]
+[cam pip]
+[face pip panicked 1.1]
+pip (neutral): I ate around the sticker.
+[set office]
+[cam wide]
+dot (neutral): He's on his first trip alone. There's a little television in the train.
+dot (neutral): Every night it gets our station for eleven seconds between two tunnels.
+[cam dot]
+dot (whisper): We do a thing.
+[act dot wave 1.1]
+dot (neutral): That means, did you get there?
+[act dot hop 0.7]
+dot (neutral): He does the hop. It means yes.
+[act dot wave 1.1]
+dot (whisper): And that means, good. Now I can go to sleep.
+[cam hank]
+hank (neutral): You do the hop too.
+[cam dot]
+dot (gloomy): I know. I have to imagine his half.
+
+[set train]
+[cam pip]
+pip (neutral): I can hear you, you know.
+[hold 0.8]
+pip (whisper): I do your half too.
+[cam wide]
+[act pip wave 1.1]
+[act pip hop 0.7]
+[act pip wave 1.1]
+[hold 1.2]
+pip (panicked): Other tunnel coming up. The screen is going all snowy.
+pip (shout): Mum, tomorrow look down when I go by!
+[hold 1]
+[title FRIDAY | Eleven seconds to midnight | 2.5]
+
+[set rooftop]
+[cam wide]
+dot (gloomy): Well, there's the map. And there's the train, right on time.
+hank (neutral): Did you know what the station paid me for that map?
+[cam dot]
+dot (neutral): What?
+[cam hank]
+hank (smug): A hundred feet of very good extension cord.
+[cam wide]
+[act hank spin 0.9]
+hank (shout): Camera three, you're live!
+[cam dot]
+dot (panicked): But his screen only gets the map!
+[cam hank]
+hank (neutral): He said look down.
+[hold 0.7]
+hank (whisper): Where do the tracks come out?
+[cam dot]
+dot (excited): The roof is level with the tracks.
+[cam wide]
+hank (shout): Eleven seconds. Go!
+
+# The crossing plays in real time. No dialogue over the three gestures.
+[set rooftop]
+[cam dot]
+[hold 1]
+[act dot wave 2]
+[set train]
+[cam pip]
+[face pip excited 1]
+[act pip hop 1]
+[hold 1]
+[set rooftop]
+[cam dot]
+[face dot giddy 1]
+[act dot wave 2]
+[set train]
+[cam pip]
+[act pip wave 2]
+
+[set rooftop]
+[cam wide]
+[hold 1.5]
+dot (whisper): He does a much bigger hop than I do.
+[cam hank]
+hank (neutral): Been practicing.
+[cam dot]
+dot (giddy): You put us on television?
+[cam hank]
+hank (neutral): Just the first wave. Then somebody stepped on the cord.
+[cam wide]
+[hold 1]
+dot (neutral): Hank, why are you hopping?
+[act hank hop 0.7]
+hank (giddy): There were sixty windows, Dot.
+[act hank wave 1.2]
+hank (excited): They all did it.
+[title ELEVEN SECONDS OF DOT | End of transmission | 3]
+[set train]
+[cam pip]
+[hold 1]
+pip (whisper): Oh, good. She's gone to bed.
+[hold 0.8]
+pip (gloomy): Now how do I get this sticker off my tongue?
+[title GOOD NIGHT | | 2]

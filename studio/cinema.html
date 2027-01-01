@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Eleven Seconds of Dot • Mangosteen TV</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% 34%,#322245,#100e1b 72%);color:#fff1cd;min-height:100svh;display:grid;place-items:center;font:600 14px monospace}
+main{width:min(94vw,97svh,860px)}header,footer{display:flex;align-items:center;gap:12px;padding:14px 0}header{justify-content:space-between;letter-spacing:.13em;color:#ffb790}
+section{position:relative;border:3px solid #514561;border-radius:20px;overflow:hidden;box-shadow:0 10px 44px #0007}canvas{display:block;width:100%;image-rendering:pixelated}
+section:after{content:'';pointer-events:none;position:absolute;inset:0;background:repeating-linear-gradient(#100e1b18 0 1px,transparent 1px 4px)}
+article{position:absolute;inset:0;display:grid;align-content:center;text-align:center;padding:4%;background:#140e2caa;text-shadow:0 4px #210c35}
+h1{font:bold clamp(24px,6vw,58px)/1.05 monospace;letter-spacing:-.04em;margin:0 0 14px;color:#ffe490}
+p{position:absolute;bottom:3%;width:92%;left:4%;margin:0;padding:.5em;background:#0f0a20ee;text-align:center;line-height:1.32;font-size:clamp(13px,2.4vw,20px)}
+strong{color:#83edd1}button{color:#151126;background:#ffd587;font:inherit;padding:.6em;border:0;border-radius:6px;cursor:pointer}input{min-width:40px;flex:1;accent-color:#83edd1}[hidden]{display:none}
+</style>
+<main><header><span>MANGOSTEEN TV</span><span>CH 35</span></header>
+<section><canvas width="360" height="270"></canvas><article><h1>ELEVEN SECONDS OF DOT</h1><span>THE MIDNIGHT PICTURE SHOW</span></article><p hidden><strong></strong> <span></span></p></section>
+<footer><button id="play">Play</button><input aria-label="Position" type="range" min="0" value="0" step=".01"><time></time><button id="voice">Voice off</button></footer></main>
+<script type="module">
+import {compile,getFrame,liveShot,titleShot,setReady} from './shows.js'
+const [ep,data]=await (await fetch('/feature.json')).json()
+const show=compile(data,ep), $=s=>document.querySelector(s), ctx=$('canvas').getContext('2d')
+const seek=$('input'), play=$('#play'), voice=$('#voice'), speech=window.speechSynthesis
+seek.max=ep.duration
+let animation, t=0, last=0, running=false, current, voiced=false
+const stamp=s=>Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0')
+function draw(){
+ const f=getFrame(show.frames,t),c=f.cue
+ if(c.do==='title')titleShot(ctx,ep,f.set)
+ else liveShot(ctx,ep,show,f,t)
+ $('time').textContent=(stamp(t)+' / '+stamp(ep.duration))
+ seek.value=t
+ if(current===c)return
+ current=c
+ $('article').hidden=c.do!=='title'
+ $('p').hidden=c.do!=='say'
+ if(c.do==='title'){$('h1').textContent=c.text;$('article span').textContent=c.sub||''}
+ if(c.do==='say'){
+   $('strong').textContent=show.cast[c.who].name.toUpperCase()
+   $('p span').textContent=c.text
+   if(voiced&&running){
+     speech.cancel()
+     const line=new SpeechSynthesisUtterance(c.text)
+     line.lang='en-US'
+     line.pitch={dot:1.22,hank:.73,pip:1.48}[c.who]
+     line.rate=1.08
+     speech.speak(line)
+   }
+ }
+}
+function tick(now){
+ if(!running)return
+ t=Math.min(ep.duration,t+(now-last)/1000);last=now;draw()
+ if(t>=ep.duration){running=false;play.textContent='Replay';return}
+ animation=requestAnimationFrame(tick)
+}
+function toggle(){
+ running=!running
+ play.textContent=running?'Pause':'Play'
+ if(!running){cancelAnimationFrame(animation);speech?.cancel();return}
+ if(t>=ep.duration)t=0
+ current=null;last=performance.now();animation=requestAnimationFrame(tick)
+}
+play.onclick=toggle
+voice.hidden=!speech
+voice.onclick=()=>{voiced=!voiced;voice.textContent=voiced?'Voice on':'Voice off';speech.cancel();current=null;draw()}
+seek.oninput=()=>{speech?.cancel();t=Number(seek.value);current=null;draw()}
+await setReady
+titleShot(ctx,ep);$('time').textContent='0:00 / '+stamp(ep.duration)
+</script></html>
