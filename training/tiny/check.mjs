@@ -1,6 +1,7 @@
 import {compile,parse} from './solids.mjs'
 import init from '../../.training/webtiny/node_modules/manifold-3d/manifold.js'
-import {loadKhrGlb,validateKhrGlb,disposeKhrBundle} from '@khr3/core'
+import { loadKhrGlb, disposeKhrBundle } from '@khr3/core/bundle'
+import { validateKhrGlb } from '@khr3/core/glb'
 import {Box3,Vector3,Raycaster} from 'three'
 import assert from 'node:assert/strict'
 import {writeFileSync} from 'node:fs'

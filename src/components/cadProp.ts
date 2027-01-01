@@ -1,4 +1,4 @@
-import RAPIER from '@dimforge/rapier3d-compat'
+import RAPIER from '@pinkaphant/rapier3d-simd-compat'
 import { Vector3 } from 'three'
 import { assembly } from '../engine/cadAssembly.ts'
 
@@ -28,7 +28,8 @@ export async function buildProp(source: string) {
     for (const part of specs) {
       const shape = part.collider?.shape
       if (!shape) continue
-      const mesh = root.getObjectByName(part.nodeName)!
+      const mesh = part.nodeName && root.getObjectByName(part.nodeName)
+      if (!mesh) throw Error('Missing prop collider node')
       const p = mesh.position.sub(center).multiplyScalar(scale)
       mesh.scale.setScalar(scale)
       const collider =

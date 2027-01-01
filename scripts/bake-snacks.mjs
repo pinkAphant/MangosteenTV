@@ -2,11 +2,13 @@
 import { readFile, writeFile } from 'node:fs/promises'
 import assert from 'node:assert/strict'
 import { Group, Mesh, MeshStandardMaterial, Box3, Vector3 } from 'three'
-import { ellipseProfile, roundedRectProfile, extrudeProfileGeometry, analyzeGeometry } from '@khr3/cad'
-import { exportKhrGlb, validateKhrGlb, loadKhrGlb } from '@khr3/core'
+import { ellipseProfile, roundedRectProfile, extrudeProfileGeometry, analyzeGeometry } from '@pinkaphant/kolmo/cad'
+import { exportKhrGlb } from '@khr3/core'
+import { validateKhrGlb } from '@khr3/core/glb'
+import { loadKhrGlb } from '@khr3/core/bundle'
 import { build as buildDesign } from '../parts-lab/build.mjs'
 import { labProps } from '../src/engine/emojiStory.ts'
-import RAPIER from '@dimforge/rapier3d-compat'
+import RAPIER from '@pinkaphant/rapier3d-simd-compat'
 
 await RAPIER.init()
 const cream = 0xffefad,

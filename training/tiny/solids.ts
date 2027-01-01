@@ -3,7 +3,7 @@ type Solid = {subtract(other:Solid):Solid; getMesh():{vertProperties:Float32Arra
 export type Kernel={cylinder(height:number,lo:number,hi:number,segments:number,center:boolean):Solid}
 // A small flat text subset. The model cannot supply or execute JavaScript.
 import { Mesh, MeshStandardMaterial, Group, BufferGeometry, Float32BufferAttribute } from 'three'
-import { extrudeProfileGeometry, roundedRectProfile, ellipseProfile, makeLathe } from '@khr3/cad'
+import { extrudeProfileGeometry, roundedRectProfile, ellipseProfile, makeLathe } from '@khr3/cad/mesh'
 import { exportKhrGlb } from '@khr3/core'
 const arity: Record<string,number>={box:3,ball:1,drum:2,washer:3}
 export function parse(text:string){

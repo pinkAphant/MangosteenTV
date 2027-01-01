@@ -1,5 +1,5 @@
 import { Group, Mesh, MeshStandardMaterial, Box3, Vector3 } from 'three'
-import { extrudeProfileGeometry, roundedRectProfile, makeLathe } from '@khr3/cad'
+import { extrudeProfileGeometry, roundedRectProfile, makeLathe } from '@khr3/cad/mesh'
 import { exportKhrGlb, type KhrExportNodeSpec, type KhrImplicitShape } from '@khr3/core'
 export function assembly(script: string) {
   const lines = script

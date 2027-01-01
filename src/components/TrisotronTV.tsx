@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import * as THREE from 'three'
 import { useThree, type ThreeEvent } from '@react-three/fiber'
-import { Bvh, Line, useCursor } from '@react-three/drei'
+import { Bvh, Line, useCursor } from '@pinkaphant/drei'
 import { loadTvModel } from '../engine/bootLoad'
 import { sweepPipe } from '@pinkaphant/kolmo/cad'
 import type { Signal } from '@preact/signals-core'

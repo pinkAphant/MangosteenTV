@@ -1,7 +1,8 @@
 import { chromium } from 'playwright-core'
 import assert from 'node:assert/strict'
 import fs from 'node:fs'
-import { validateKhrGlb, loadKhrGlb, disposeKhrBundle } from '@khr3/core'
+import { validateKhrGlb } from '@khr3/core/glb'
+import { loadKhrGlb, disposeKhrBundle } from '@khr3/core/bundle'
 const browser = await chromium.launch({ channel: 'chrome', args: ['--enable-unsafe-swiftshader'] })
 try {
   const page = await browser.newPage({ viewport: { width: 1320, height: 830 } })

@@ -1,5 +1,5 @@
 import { Group, Mesh, MeshStandardMaterial } from 'three'
-import { boxPart, makeSocket, makeTaperedStrut, analyzeGeometry, workstationSchema } from '@khr3/cad'
+import { boxPart, makeSocket, makeTaperedStrut, analyzeGeometry, workstationSchema } from '@pinkaphant/kolmo/cad'
 import Ajv from 'ajv'
 import { original, recipe } from './schema.mjs'
 

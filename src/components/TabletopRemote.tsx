@@ -5,7 +5,7 @@
 import { useRef, useState } from 'react'
 import * as THREE from 'three'
 import { useFrame, useThree, type ThreeEvent } from '@react-three/fiber'
-import { useCursor } from '@react-three/drei'
+import { useCursor } from '@pinkaphant/drei'
 import { cableAudio } from '../engine/cableAudio'
 import { isPrimaryPointer, lockOrbitUntilPointerUp } from '../engine/orbitLock'
 import type { TactilePokeRequest } from '../engine/vrmFingerIk'

@@ -181,7 +181,7 @@ export default defineConfig({
           if (!id.includes('node_modules')) return
           if (id.includes('/three/')) return 'vendor-three'
           if (id.includes('/@react-three/')) return 'vendor-r3f'
-          if (id.includes('/@dimforge/rapier3d-compat/')) return 'vendor-rapier'
+          if (id.includes('/@pinkaphant/rapier3d-simd-compat/')) return 'vendor-rapier'
           if (id.includes('/@huggingface/transformers/') || id.includes('/onnxruntime-web/')) return 'vendor-ml'
           if (id.includes('/react/') || id.includes('/react-dom/')) return 'vendor-react'
         },

@@ -1,6 +1,6 @@
 import * as T from 'three'
 import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js'
-import { validateKhrGlb } from '@khr3/core'
+import { validateKhrGlb } from '@khr3/core/glb'
 import { build, compile } from '../solids.ts'
 import { infer,type Model } from './predict.ts'
 import { refine } from './refine.ts'

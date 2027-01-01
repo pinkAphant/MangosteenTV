@@ -80,7 +80,8 @@ test('pixel art paints episode and film cues from the studio stage without chang
 
 test('screenSchema GLB write excludes PowerCord from cabinet collider and round-trips Socket_Screen', async () => {
   const THREE = await import('three')
-  const { loadKhrGlb, parseGlbJson, validateKhrGlb } = await import('@khr3/core')
+  const { loadKhrGlb } = await import('@khr3/core/bundle')
+  const { parseGlbJson, validateKhrGlb } = await import('@khr3/core/glb')
   const {
     DEFAULT_TRISOTRON_SCREEN,
     buildAnnotatedKhrDisplayGlbBytes,

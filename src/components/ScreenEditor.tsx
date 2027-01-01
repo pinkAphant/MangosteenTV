@@ -6,7 +6,7 @@ import {
   useState,
   type PointerEvent as ReactPointerEvent,
 } from 'react'
-import { Html } from '@react-three/drei'
+import { Html } from '@pinkaphant/drei'
 import { useThree } from '@react-three/fiber'
 import * as THREE from 'three'
 import type { ScreenPlacement } from '../engine/displayCadCompiler'

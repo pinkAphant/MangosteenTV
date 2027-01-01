@@ -1,7 +1,7 @@
 import { chromium } from 'playwright-core'
 import fs from 'node:fs'
 import assert from 'node:assert/strict'
-import { validateKhrGlb } from '@khr3/core'
+import { validateKhrGlb } from '@khr3/core/glb'
 import { cases } from './cases.mjs'
 import { localTakes } from './takes.mjs'
 const browser = await chromium.launch({ channel: 'chrome', args: ['--enable-unsafe-swiftshader'] })

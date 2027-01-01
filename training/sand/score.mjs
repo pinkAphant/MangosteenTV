@@ -1,7 +1,8 @@
 // Compare exported predictions only. Never execute generated Python in this tool.
 import { readFileSync, existsSync } from 'node:fs'
 import { resolve } from 'node:path'
-import { loadKhrGlb, validateKhrGlb, disposeKhrBundle } from '@khr3/core'
+import { loadKhrGlb, disposeKhrBundle } from '@khr3/core/bundle'
+import { validateKhrGlb } from '@khr3/core/glb'
 import { Box3, Vector3 } from 'three'
 import assert from 'node:assert/strict'
 const [split, directory] = process.argv.slice(2)

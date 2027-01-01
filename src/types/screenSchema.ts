@@ -1,5 +1,5 @@
 import * as THREE from 'three'
-import { computeShapeInertia, exportKhrGlb, type KhrExportNodeSpec } from '@khr3/core'
+import { exportKhrGlb, type KhrExportNodeSpec } from '@khr3/core'
 import { bakeGateAssetGlb } from '@pinkaphant/kolmo/gate'
 import type { ScreenPlacement } from '../engine/displayCadCompiler'
 export type { ScreenPlacement }
@@ -97,7 +97,7 @@ export async function normalizeUploadedDisplayGlb(
     kind: 'prop',
     rotDeg,
     sizeAxis: 'span',
-    targetMetres: targetSpanM,
+    targetMeters: targetSpanM,
   })
   const embeddedScreen = readScreenFromGLTF(baked.bundle.scene)
   return { scene: baked.bundle.scene, embeddedScreen }
@@ -144,7 +144,11 @@ export async function buildAnnotatedKhrDisplayGlbBytes(
       motion: {
         mass: massKg,
         centerOfMass: [cx, comY, cz],
-        inertiaDiagonal: computeShapeInertia({ type: 'box', size: [sx, sy, sz] }, massKg),
+        inertiaDiagonal: [
+          massKg * (sy * sy + sz * sz) / 12,
+          massKg * (sx * sx + sz * sz) / 12,
+          massKg * (sx * sx + sy * sy) / 12,
+        ],
         inertiaOrientation: [0, 0, 0, 1],
       },
     },

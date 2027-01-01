@@ -313,7 +313,7 @@ export function SnapAuthoringGizmo({
     }
   }, [active, camera, dragRef, hudStatus, onCommitScreen, pointer, raycaster, snapRef])
 
-  useFrame(({ clock }) => {
+  useFrame(({ elapsed }) => {
     const snap = snapRef.current
     const drag = dragRef.current
     const marker = markerGroupRef.current
@@ -345,7 +345,7 @@ export function SnapAuthoringGizmo({
         hoverRing.visible = false
         snapDiamond.visible = true
         dotMat.color.setHex(0xffd60a)
-        const pulse = 1 + Math.sin(clock.elapsedTime * 10) * 0.1
+        const pulse = 1 + Math.sin(elapsed * 10) * 0.1
         marker.scale.setScalar(baseScale * pulse)
       } else {
         // Hovering along triangle edge: cute solid grey center dot + solid grey outer circle

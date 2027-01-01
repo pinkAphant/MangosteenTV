@@ -15,7 +15,8 @@ import {makeRenderer} from './view.ts'
 import {infer} from './predict.ts'
 import {refine} from './refine.ts'
 import {compile,parse} from '../solids.ts'
-import {validateKhrGlb,loadKhrGlb,disposeKhrBundle} from '@khr3/core'
+import { validateKhrGlb } from '@khr3/core/glb'
+import { loadKhrGlb, disposeKhrBundle } from '@khr3/core/bundle'
 import {Box3,Vector3} from 'three'
 const view=makeRenderer()
 window.evaluateModel=async function(reference,model){

@@ -2,7 +2,8 @@ import * as THREE from 'three'
 import { connectivity } from './connectivity.mjs'
 import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js'
 import { assembly, compileCAD } from '../../src/engine/cadAssembly.ts'
-import { validateKhrGlb, loadKhrGlb, disposeKhrBundle } from '@khr3/core'
+import { validateKhrGlb } from '@khr3/core/glb'
+import { loadKhrGlb, disposeKhrBundle } from '@khr3/core/bundle'
 
 export async function preview(text, stage) {
   const data = await compileCAD(text)

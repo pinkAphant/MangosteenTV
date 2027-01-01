@@ -1,7 +1,9 @@
 // Build and test the same GLBs through Kolmo's asset library admission path.
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs'
 import { resolve } from 'node:path'
-import { exportKhrGlb, validateKhrGlb, disposeKhrBundle } from '@khr3/core'
+import { exportKhrGlb } from '@khr3/core'
+import { validateKhrGlb } from '@khr3/core/glb'
+import { disposeKhrBundle } from '@khr3/core/bundle'
 import { Box3, Vector3 } from 'three'
 import assert from 'node:assert/strict'
 import { admitGameAsset } from '../../../Kolmo/src/gate.ts'

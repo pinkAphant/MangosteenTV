@@ -3,7 +3,7 @@ import { chromium } from 'playwright-core'
 import { scriptFromBrief, validateShow, LOOKS, SETS, MOVIE_FORMAT } from '../src/engine/showScript.ts'
 import { groups, snacks, emojiKeys, animals, places, plots } from '../src/engine/emojiStory.ts'
 import { timeline, locate } from '../src/engine/timeline.ts'
-import { validateKhrGlb } from '@khr3/core'
+import { validateKhrGlb } from '@khr3/core/glb'
 import { readFile } from 'node:fs/promises'
 
 import { price } from '../src/engine/episodeCost.ts'

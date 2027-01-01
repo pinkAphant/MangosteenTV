@@ -1,7 +1,7 @@
 // Local and offline. Load every kept KHR file, verify it, and render two views.
 import { js } from './preview.mjs'
 import { chromium } from 'playwright-core'
-import { validateKhrGlb } from '@khr3/core'
+import { validateKhrGlb } from '@khr3/core/glb'
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs'
 import { createHash } from 'node:crypto'
 import assert from 'node:assert/strict'

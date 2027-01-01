@@ -7,7 +7,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import * as THREE from 'three'
 import { useFrame, useThree, type ThreeEvent } from '@react-three/fiber'
-import { Text, useCursor, useTexture } from '@react-three/drei'
+import { Text, useCursor, useTexture } from '@pinkaphant/drei'
 import { sweepPipe } from '@pinkaphant/kolmo/cad'
 import { cableAudio } from '../engine/cableAudio'
 import { isPrimaryPointer, lockOrbitUntilPointerUp } from '../engine/orbitLock'

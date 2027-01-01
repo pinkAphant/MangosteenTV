@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { Fullscreen, Container, Text } from '@react-three/uikit'
+import { Fullscreen, Container, Text } from '@pinkaphant/uikit'
 import type { ReadonlySignal, Signal } from '@preact/signals-core'
 import { useThree, type ThreeEvent } from '@react-three/fiber'
 import { DISPLAY_ARCHETYPES, type DisplayArchetypeId } from '../engine/displayCadCompiler'

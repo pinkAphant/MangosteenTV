@@ -7,7 +7,8 @@ import { designs } from './examples.mjs'
 import { assembly, compileCAD } from '../../src/engine/cadAssembly.ts'
 import { prompt, tests } from './prompts.mjs'
 import scripts from './scripts.json' with { type: 'json' }
-import { validateKhrGlb, loadKhrGlb, disposeKhrBundle } from '@khr3/core'
+import { validateKhrGlb } from '@khr3/core/glb'
+import { loadKhrGlb, disposeKhrBundle } from '@khr3/core/bundle'
 const out = process.argv.includes('--verify') ? '.training/dual-check/' : '.training/dual/'
 fs.mkdirSync(out, { recursive: true })
 // Frozen pilot adapter mangosteen-cad-tv-504cbdcdc3 predates wildlife emoji remaps,

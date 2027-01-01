@@ -4,7 +4,7 @@ import { library } from './engine/series'
 import { Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import * as THREE from 'three'
 import { Canvas } from '@react-three/fiber'
-import { GizmoHelper, GizmoViewport, Grid, OrbitControls } from '@react-three/drei'
+import { GizmoHelper, GizmoViewport, Grid, OrbitControls } from '@pinkaphant/drei'
 import { signal } from '@preact/signals-core'
 import { Tuner } from './components/Tuner'
 import { LoadingScreen } from './components/LoadingScreen'
@@ -397,10 +397,9 @@ export function App() {
 
       {view === 'watch' && <Skyline />}
       <Canvas
-        shadows={{ type: THREE.PCFShadowMap }}
         dpr={[1, 2]}
         style={{ touchAction: 'none', minHeight: 0, flex: 1 }}
-        gl={{ localClippingEnabled: true }}
+        gl={{ localClippingEnabled: true, shadows: { type: THREE.PCFShadowMap } }}
         camera={{ position: [0.42, 0.66, 2.08], fov: 38, near: 0.04, far: 80 }}
       >
         <FrameDisplay view={view} box={bounds} />

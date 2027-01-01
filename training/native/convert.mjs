@@ -3,7 +3,7 @@ import { createGunzip } from 'node:zlib'
 import { createInterface } from 'node:readline'
 import { createHash } from 'node:crypto'
 import { Vector3, Box3, Mesh, Group, MeshStandardMaterial } from 'three'
-import { makeLathe, extrudeProfileGeometry, buildLoftedSolid, ellipseProfile, roundedRectProfile } from '@khr3/cad'
+import { makeLathe, extrudeProfileGeometry, buildLoftedSolid, ellipseProfile, roundedRectProfile } from '@khr3/cad/mesh'
 const dir = '.training/native/',
   out = dir + 'dataset/'
 const round = (x) => Math.round(x * 1e8) / 1e8
@@ -263,7 +263,7 @@ function convert(parts) {
       ',options))'
     )
   })
-  const source = `import * as cad from '@khr3/cad'
+  const source = `import * as cad from '@khr3/cad/mesh'
 import { Group, Mesh, MeshStandardMaterial } from 'three'
 export function build() {
   const model = new Group()
