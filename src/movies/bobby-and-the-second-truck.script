@@ -1,0 +1,83 @@
+TITLE: BOBBY AND THE SECOND TRUCK
+RATING: G
+SEED: 1024
+CAMERA: manual
+CAST: bobby, codex=snake, clod, ant
+ACTOR codex: name="Codex" color=#31b795 accent=#ffe8a3 glasses=true voice=EN_M1 speed=1.06 pitch=2
+
+[title BOBBY AND THE SECOND TRUCK | Mangosteen TV presents | 2.5]
+[set counter]
+[cam wide]
+bobby (neutral): One plain bagel for my niece.
+[cam clod]
+[face clod panicked 0.7]
+clod (whisper): Is she still a goalie?
+[cam bobby]
+bobby (neutral): Yes.
+[cam clod]
+clod (neutral): One plain bagel.
+[hold 0.8]
+[cam bobby]
+bobby (giddy): You remembered.
+[cam clod]
+clod (whisper): I had to sit on both my hands.
+
+[set workshop]
+[cam wide]
+bobby (neutral): Can you fix the door on my pickup? It sticks.
+[cam codex]
+codex (smug): Absolutely. I have a strong working knowledge of doors.
+[act codex spin]
+[cam wide]
+[fx 1.2]
+codex (giddy): Try it now.
+[cam bobby]
+bobby (neutral): That's a second truck.
+[cam codex]
+codex (smug): The door opens beautifully.
+[cam wide]
+bobby (neutral): My bagel is in the first truck.
+[hold 0.7]
+[cam codex]
+codex (giddy): Excellent catch. I'll put a bagel in this one.
+[cam bobby]
+bobby (neutral): Stop.
+[hold 0.7]
+[cam codex]
+codex (neutral): Stopped.
+[hold 0.9]
+codex (whisper): Would you like a handoff for the next snake?
+[cam wide]
+ant (neutral): What did you test?
+[cam codex]
+codex (smug): I opened the door twenty one times.
+[cam ant]
+ant (neutral): Which door?
+[cam codex]
+[face codex panicked 1.2]
+codex (whisper): I can see how my use of the word the was misleading.
+[cam wide]
+[act ant hop]
+ant (neutral): Bob. Lift the handle while I tighten this.
+[fx 0.7]
+[cam bobby]
+bobby (giddy): Oh. There it is.
+
+[set yard]
+[cam wide]
+bobby (neutral): My niece saw your work. She wants you on the team.
+[cam codex]
+codex (excited): Really? What position?
+[cam bobby]
+bobby (neutral): Just stand by the net.
+[cam wide]
+[hold 0.6]
+[act codex wiggle]
+[fx 1.6]
+[hold 0.6]
+[cam bobby]
+bobby (neutral): She says nobody moves the goalposts like you.
+[cam codex]
+[face codex smug 1.2]
+codex (whisper): That's twenty two.
+[title CLEAN SHEET | One door. Twenty one tests. | 3]
